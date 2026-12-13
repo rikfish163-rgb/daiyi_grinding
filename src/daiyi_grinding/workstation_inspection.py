@@ -17,7 +17,7 @@ from .planning import constrain_roi
 from .thin_reference import THIN_REFERENCE_CONFIG, detect_thin_reference
 from .workstation_evaluation import aggregate_views, evaluate_view
 from .workstation_model import CELL_CONFIG, write_json
-from .workstation_quality import Reinspection, surface_anchors
+from .workstation_quality import MAX_ANCHORS, Reinspection, surface_anchors
 from .workstation_regrind import additional_regrind_paths, regrind_paths
 from .workstation_reuse import filter_path
 
@@ -90,15 +90,19 @@ def surface_permission(points, first_k, first_t, first_depth, permission):
     return allowed.reshape(points.shape[:-1])
 
 
-def observed_normal_height_mm(
-    detection, observation, quantile=NORMAL_HEIGHT_QUANTILE
-):
+def observed_normal_height_mm(detection, observation, quantile=None):
     """Estimate excess along visible CAD normals using only measured points.
 
     Optical-axis residuals can exceed machining tolerance in oblique views.
     Keep those detection pixels for scoring; decide machining from this robust
     normal component, independently of generated defect or removal labels.
     """
+    if quantile is None:
+        quantile = (
+            observation.get("seam_height_quantile", NORMAL_HEIGHT_QUANTILE)
+            if detection.kind == "seam"
+            else NORMAL_HEIGHT_QUANTILE
+        )
     rows, cols = detection.pixels.T
     displacement = (
         observation["xyz"][rows, cols]
@@ -178,8 +182,8 @@ def exclude_review_footprint(paths, reference_points, footprint_radius):
     return admitted, blocked
 
 
-def observed_paths(detection, observation):
-    """Ordered local contact paths with observed normals and bounded smoothing."""
+def observed_paths(detection, observation, *, root_support=None):
+    """Build contact paths, optionally cutting raw root gaps before smoothing."""
     if not machining_required(detection, observation):
         return []
     rows, cols = detection.pixels.T
@@ -230,74 +234,98 @@ def observed_paths(detection, observation):
     cloud_roi = np.r_[
         np.ones(len(raw), bool), np.zeros(len(context_points), bool)
     ]
-    filtered, report = filter_path(
-        nominal_path, cloud, observation["T"][:3, 3], cloud_roi
-    )
-    # Upstream smoothing does not confer machining safety. Reproject to the
-    # measured nominal chart before the full carried-object collision check.
-    tree = cKDTree(nominal)
-    _, nearest = tree.query(filtered)
-    correction = np.einsum("ij,j->i", nominal[nearest] - filtered, normal)
-    filtered += correction[:, None] * normal
     tool = observation["tool"]
-    allowed = constrain_roi(
-        filtered, observation, margin_m=tool.footprint_radius + 0.001
-    )
     paths = []
-    for part in allowed:
-        jumps = (
-            np.flatnonzero(
-                np.linalg.norm(np.diff(part, axis=0), axis=1) > 0.005
-            )
-            + 1
+    roots = (
+        root_support(nominal_path)
+        if root_support is not None
+        else [nominal_path]
+    )
+    for root in roots:
+        filtered, report = filter_path(
+            root, cloud, observation["T"][:3, 3], cloud_roi
         )
-        for continuous in np.split(part, jumps):
-            if len(continuous) < 2:
-                continue
-            arc = np.r_[
-                0,
-                np.cumsum(np.linalg.norm(np.diff(continuous, axis=0), axis=1)),
-            ]
-            boundaries = np.arange(0, arc[-1] + 0.032, 0.032)
-            for start, end in zip(boundaries[:-1], boundaries[1:]):
-                chosen = (arc >= start - 0.0016) & (arc <= end + 0.0016)
-                points = continuous[chosen]
-                if len(points) < 2:
-                    continue
-                paths.append(
-                    {
-                        "detection_id": detection.id,
-                        "kind": detection.kind,
-                        "xyz": points.tolist(),
-                        "nominal_xyz": points.tolist(),
-                        "observed_xyz": observed_path.tolist(),
-                        "normal": normal.tolist(),
-                        "normal_height_mm": observed_normal_height_mm(
-                            detection, observation
-                        ),
-                        "machining_required": True,
-                        "coordinate_frame": observation.get(
-                            "coordinate_frame", "workpiece_097"
-                        ),
-                        "clearance_mm": 3,
-                        "material_allowance_mm": CELL_CONFIG["planning"][
-                            "material_allowance_mm"
-                        ],
-                        "tool_diameter_mm": tool.footprint_radius * 2000,
-                        "tool_width_mm": tool.half_size[1] * 2000,
-                        "recipe": {
-                            "tool": tool.key,
-                            "feed_mm_s": 10 if detection.kind == "seam" else 7,
-                            "force_target_n": None,
-                            "overlap": None,
-                        },
-                        "filter": {
-                            "implementation": "original WeldGrind-V1 CPU filter",
-                            **report,
-                        },
-                        "root_source": "registered CAD depth at detected pixels; no generator coordinates",
-                    }
+        # Upstream smoothing does not confer machining safety. Reproject to
+        # the nominal chart, then recheck the original root witnesses.
+        tree = cKDTree(nominal)
+        _, nearest = tree.query(filtered)
+        correction = np.einsum("ij,j->i", nominal[nearest] - filtered, normal)
+        filtered += correction[:, None] * normal
+        supported = (
+            root_support(filtered) if root_support is not None else [filtered]
+        )
+        allowed = [
+            part
+            for segment in supported
+            for part in constrain_roi(
+                segment,
+                observation,
+                margin_m=tool.footprint_radius + 0.001,
+            )
+        ]
+        for part in allowed:
+            jumps = (
+                np.flatnonzero(
+                    np.linalg.norm(np.diff(part, axis=0), axis=1) > 0.005
                 )
+                + 1
+            )
+            for continuous in np.split(part, jumps):
+                if len(continuous) < 2:
+                    continue
+                arc = np.r_[
+                    0,
+                    np.cumsum(
+                        np.linalg.norm(np.diff(continuous, axis=0), axis=1)
+                    ),
+                ]
+                boundaries = np.arange(0, arc[-1] + 0.032, 0.032)
+                for start, end in zip(boundaries[:-1], boundaries[1:]):
+                    chosen = (arc >= start - 0.0016) & (arc <= end + 0.0016)
+                    points = continuous[chosen]
+                    if len(points) < 2:
+                        continue
+                    paths.append(
+                        {
+                            "detection_id": detection.id,
+                            "kind": detection.kind,
+                            "xyz": points.tolist(),
+                            "nominal_xyz": points.tolist(),
+                            "observed_xyz": observed_path.tolist(),
+                            "normal": normal.tolist(),
+                            "normal_height_mm": observed_normal_height_mm(
+                                detection, observation
+                            ),
+                            "machining_required": True,
+                            "coordinate_frame": observation.get(
+                                "coordinate_frame", "workpiece_097"
+                            ),
+                            "clearance_mm": 3,
+                            "material_allowance_mm": CELL_CONFIG["planning"][
+                                "material_allowance_mm"
+                            ],
+                            "tool_diameter_mm": tool.footprint_radius * 2000,
+                            "tool_width_mm": tool.half_size[1] * 2000,
+                            "recipe": {
+                                "tool": tool.key,
+                                "feed_mm_s": (
+                                    10 if detection.kind == "seam" else 7
+                                ),
+                                "force_target_n": None,
+                                "overlap": None,
+                            },
+                            "filter": {
+                                "implementation": (
+                                    "original WeldGrind-V1 CPU filter"
+                                ),
+                                **report,
+                            },
+                            "root_source": (
+                                "registered CAD depth at detected pixels; "
+                                "no generator coordinates"
+                            ),
+                        }
+                    )
     return paths
 
 
@@ -328,6 +356,27 @@ def hybrid_candidates(geometric, learned, shape):
 
 class Inspection:
     """Incremental region prediction and independent scoring at each table view."""
+
+    normal_height = False
+    save_depth_frames = True
+    anchor_limit = MAX_ANCHORS
+    seam_height_quantile = NORMAL_HEIGHT_QUANTILE
+    reference_source = "registered nominal CAD reference"
+
+    def classify_components(self, detections):
+        """Keep the reference detector's labels unless the station refines them."""
+        return detections
+
+    def reference_view(self, depth, intrinsics, camera):
+        """Render the clean, pose-matched workpiece and its visible support."""
+        reference = self.sim.render(mode="depth", reference=True)
+        segmentation = self.sim.render(mode="segmentation", reference=True)
+        geoms = [
+            identity
+            for identity in range(self.sim.model.ngeom)
+            if self.sim.model.geom(identity).name.startswith("wp_")
+        ]
+        return reference, np.isin(segmentation[..., 0], geoms)
 
     def __init__(
         self,
@@ -440,7 +489,9 @@ class Inspection:
     def _merge(self, detection, paths, observation, view_index):
         center = detection.xyz.mean(axis=0)
         matching = None
-        anchors = surface_anchors(detection, observation)
+        anchors = surface_anchors(
+            detection, observation, limit=self.anchor_limit
+        )
         for entry in self.regions:
             previous = entry["detection"]
             if detection.kind != previous.kind:
@@ -533,7 +584,9 @@ class Inspection:
                 "view_indices": sorted(set(entry["view_indices"])),
                 "normal_height_mm": entry["normal_height_mm"],
                 "machining_required": entry["machining_required"],
-                "normal_height_quantile": NORMAL_HEIGHT_QUANTILE,
+                "normal_height_quantile": self.seam_height_quantile
+                if entry["detection"].kind == "seam"
+                else NORMAL_HEIGHT_QUANTILE,
                 "target_remaining_height_mm": CELL_CONFIG["planning"][
                     "target_remaining_height_mm"
                 ],
@@ -541,18 +594,39 @@ class Inspection:
             for entry in self.regions
         ]
 
+    def register_observation(
+        self, detections, observation, view_index, *, root_support=None
+    ):
+        """Register an externally captured view through existing safety gates.
+
+        The optional root support callback returns disjoint admissible root
+        polylines. The fixed-camera scan retains its existing capture route.
+        """
+        detections = apply_review_envelope(detections, observation)
+        local_paths = []
+        for detection in detections:
+            if detection.kind in {"review", "preserve"}:
+                points = observation["reference_xyz"][tuple(detection.pixels.T)]
+                points = points[np.isfinite(points).all(axis=1)]
+                self.review_points.append(points)
+                self.protected_observations.append(
+                    {
+                        "view": view_index,
+                        "kind": detection.kind,
+                        "reference_points": len(points),
+                    }
+                )
+            paths = observed_paths(
+                detection, observation, root_support=root_support
+            )
+            self._merge(detection, paths, observation, view_index)
+            local_paths.extend(paths)
+        return detections, local_paths
+
     def capture(self, index):
         sim = self.sim
         rgb = sim.render()
         ideal = sim.render(mode="depth")
-        reference = sim.render(mode="depth", reference=True)
-        nominal_segmentation = sim.render(mode="segmentation", reference=True)
-        nominal_geoms = [
-            identity
-            for identity in range(sim.model.ngeom)
-            if sim.model.geom(identity).name.startswith("wp_")
-        ]
-        reference_mask = np.isin(nominal_segmentation[..., 0], nominal_geoms)
         intrinsics, camera = sim.camera_info()
         rng = np.random.default_rng(
             self.seed + 15191 + self.revision * 991 + index * 33
@@ -564,6 +638,9 @@ class Inspection:
         frame_count = REINSPECTION_DEPTH_FRAMES if self.reinspection else 1
         depth, depth_frames, sample_counts = sample_depth(
             ideal, rng, sigma, dropout, frame_count
+        )
+        reference, reference_mask = self.reference_view(
+            depth, intrinsics, camera
         )
         selection_mask = None
         if self.first_projection is None:
@@ -593,11 +670,13 @@ class Inspection:
                 selection_mask=selection_mask,
                 allow_sloped_surface=True,
                 config=CELL_DETECTOR_CONFIG,
+                normal_height=self.normal_height,
             )
             measured["normals"] = surface_normals(
                 measured["reference_xyz"], camera
             )
             measured["coordinate_frame"] = self.coordinate_frame
+            measured["seam_height_quantile"] = self.seam_height_quantile
             observed_counts = sample_counts[measured["surface"]]
             if len(observed_counts):
                 # Noise is estimated on the averaged depth. Account for the
@@ -608,7 +687,7 @@ class Inspection:
             measured["depth_sample_counts"] = sample_counts
             measured["depth_frame_count"] = frame_count
             measured["tool"] = sim.tool
-            return candidates, measured
+            return self.classify_components(candidates), measured
 
         detections, observation = inspect_depth(
             depth, sample_counts, frame_count
@@ -767,7 +846,7 @@ class Inspection:
             reference_object_mask=reference_mask,
             **(
                 {"depth_frames": depth_frames.astype(np.float32)}
-                if frame_count > 1
+                if frame_count > 1 and self.save_depth_frames
                 else {}
             ),
         )
@@ -814,7 +893,7 @@ class Inspection:
             "views": self.views,
             "camera_fixed": True,
             "coordinate_frame": self.coordinate_frame,
-            "source": "new fixed-camera RGB-D at measured encoder angle, registered nominal CAD reference",
+            "source": f"new fixed-camera RGB-D at measured encoder angle, {self.reference_source}",
             "truth_used_for_inference": False,
             "machining_eligibility_source": "positive measured displacement projected onto visible registered CAD normals, quantile 0.8",
             "learned_detector": self.learned_detector.metadata()

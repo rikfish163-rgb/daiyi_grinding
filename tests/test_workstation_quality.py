@@ -9,7 +9,11 @@ import numpy as np
 from daiyi_grinding.serve import validate
 from daiyi_grinding.workstation_delivery import site_acceptance
 from daiyi_grinding.workstation_model import grasp_frames
-from daiyi_grinding.workstation_quality import Reinspection, add_targets
+from daiyi_grinding.workstation_quality import (
+    Reinspection,
+    add_targets,
+    register_scan_paths,
+)
 from daiyi_grinding.workstation_transfers import continuous_joins, splice
 
 
@@ -130,10 +134,33 @@ class ReinspectionTests(unittest.TestCase):
         self.assertEqual(row["anchor_positive_lower_mm"], [None])
         self.assertFalse(report["observational_release"])
 
+    def test_rescan_reuses_only_local_regrinds_registered_identity(self):
+        original = {**self.target, "id": 1}
+        fresh = {**self.target, "id": 1, "points": np.array([[0.012, 0, 1]])}
+        local = {"detection_id": 1, "segment_id": 2, "regrind": {}}
+        measured = {"detection_id": 1, "segment_id": 1}
+        empty = {"detection_id": 7, "segment_id": 3}
+        targets, paths, association = register_scan_paths(
+            [original], [fresh], [measured, local, empty]
+        )
+        self.assertEqual([target["id"] for target in targets], [1, 2])
+        self.assertEqual([path["detection_id"] for path in paths], [2, 1])
+        self.assertEqual(measured["detection_id"], 1)
+        self.assertEqual(association["scan_ids_without_anchors"], [7])
+
     def test_new_regions_keep_stable_ids_and_skip_existing_support(self):
         added = {**self.target, "points": np.array([[0.010, 0, 1]])}
         rows = add_targets([self.target], [self.target, added])
         self.assertEqual([row["id"] for row in rows], [1, 2])
+
+    def test_survey_paths_keep_identity_when_a_new_scan_reuses_region_ids(self):
+        old = {**self.target, "id": 7}
+        new = {**self.target, "id": 1, "points": np.array([[0.012, 0, 1]])}
+        repeat = {**self.target, "id": 2}
+        scan_ids = {}
+        rows = add_targets([old], [new, repeat], scan_ids=scan_ids)
+        self.assertEqual([row["id"] for row in rows], [7, 8])
+        self.assertEqual(scan_ids, {1: 8, 2: 7})
 
     def test_supplementary_view_faces_missing_anchors(self):
         tracker = Reinspection(

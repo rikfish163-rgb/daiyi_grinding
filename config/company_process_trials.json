@@ -1,0 +1,397 @@
+{
+  "base_directory": "runs/enterprise_offline_20261123/",
+  "operation_columns": [
+    "scan_before",
+    "scan_after",
+    "admitted_paths",
+    "preflight",
+    "commands",
+    "integrated_motion"
+  ],
+  "trials": [
+    {
+      "id": "021_normal",
+      "initial_condition_group": "021_normal",
+      "workpiece_id": "021",
+      "directory": "cad021_20261202/common_rate_02/normal",
+      "layout": "normal",
+      "package": "config/workpieces/wp_021.json"
+    },
+    {
+      "id": "021_top",
+      "initial_condition_group": "021_top_20261202",
+      "workpiece_id": "021",
+      "directory": "cad021_20261202/common_rate_02/cad021_process",
+      "layout": "round",
+      "package": "config/workpieces/wp_021.json"
+    },
+    {
+      "id": "097_9501",
+      "initial_condition_group": "097_interrupted_9501",
+      "workpiece_id": "097",
+      "directory": "coverage9501_20261202/same_workpiece_multihead_rate0009_01",
+      "layout": "multi",
+      "package": "config/workpieces/wp_097.json"
+    },
+    {
+      "id": "097_97101",
+      "initial_condition_group": "097_interrupted_97101",
+      "workpiece_id": "097",
+      "directory": "registered_regrind_20261202/portable_07",
+      "layout": "registered",
+      "package": "config/workpieces/wp_097.json"
+    },
+    {
+      "id": "097_disturbed_adaptive",
+      "initial_condition_group": "097_thin_120483",
+      "workpiece_id": "097",
+      "directory": "station_process_20261202/pair_02/paired/disturbed/adaptive",
+      "layout": "paired",
+      "package": "config/workpieces/wp_097.json"
+    },
+    {
+      "id": "097_disturbed_fixed",
+      "initial_condition_group": "097_thin_120483",
+      "workpiece_id": "097",
+      "directory": "station_process_20261202/pair_02/paired/disturbed/fixed",
+      "layout": "paired",
+      "package": "config/workpieces/wp_097.json"
+    },
+    {
+      "id": "097_nominal_adaptive",
+      "initial_condition_group": "097_thin_120483",
+      "workpiece_id": "097",
+      "directory": "station_process_20261202/pair_02/nominal_completion/nominal/adaptive",
+      "layout": "paired",
+      "package": "config/workpieces/wp_097.json"
+    },
+    {
+      "id": "097_nominal_fixed",
+      "initial_condition_group": "097_thin_120483",
+      "workpiece_id": "097",
+      "directory": "station_process_20261202/pair_02/paired/nominal/fixed",
+      "layout": "paired",
+      "package": "config/workpieces/wp_097.json"
+    },
+    {
+      "id": "097_standard",
+      "initial_condition_group": "097_thin_120483",
+      "workpiece_id": "097",
+      "directory": "integration_20261202/standard_followup_01",
+      "layout": "standard",
+      "package": "config/workpieces/wp_097.json"
+    },
+    {
+      "id": "s01_cup",
+      "initial_condition_group": "s01_research_positive",
+      "workpiece_id": "901",
+      "directory": "company_expansion_20261202/station/s01_sidefork_04/process",
+      "layout": "round",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/package/wp_901.json"
+    },
+    {
+      "id": "s01_discovered",
+      "initial_condition_group": "s01_research_positive",
+      "workpiece_id": "901",
+      "directory": "company_expansion_20261202/discovery/s01_same_part_01",
+      "layout": "discovery",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/package/wp_901.json"
+    },
+    {
+      "id": "s01_normal",
+      "initial_condition_group": "s01_normal",
+      "workpiece_id": "901",
+      "directory": "company_expansion_20261202/station/s01_sidefork_04/normal",
+      "layout": "normal",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/package/wp_901.json"
+    },
+    {
+      "id": "s02_dish",
+      "initial_condition_group": "s02_research_positive",
+      "workpiece_id": "902",
+      "directory": "company_expansion_20261202/station/s02_sidefork_02/process",
+      "layout": "round",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/package/wp_902.json"
+    },
+    {
+      "id": "s02_normal",
+      "initial_condition_group": "s02_normal",
+      "workpiece_id": "902",
+      "directory": "company_expansion_20261202/station/s02_sidefork_01/normal",
+      "layout": "normal",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/package/wp_902.json"
+    },
+    {
+      "id": "s03_discovered",
+      "initial_condition_group": "s03_research_positive_20261223",
+      "workpiece_id": "903",
+      "directory": "company_expansion_20261202/discovery/s03_same_part_01",
+      "layout": "discovery",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_02/package/wp_903.json"
+    },
+    {
+      "id": "s03_housing",
+      "initial_condition_group": "s03_research_positive",
+      "workpiece_id": "903",
+      "directory": "company_expansion_20261202/station/s03_sidefork_03/process",
+      "layout": "round",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_02/package/wp_903.json"
+    },
+    {
+      "id": "s03_normal",
+      "initial_condition_group": "s03_normal",
+      "workpiece_id": "903",
+      "directory": "company_expansion_20261202/station/s03_sidefork_03/normal",
+      "layout": "normal",
+      "package": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_02/package/wp_903.json"
+    }
+  ],
+  "layouts": {
+    "round": {
+      "replay": "replay.json",
+      "scans": {
+        "before": [
+          "before_",
+          "before_quality.json"
+        ],
+        "after_first": [
+          "after_00_",
+          "after_00_quality.json"
+        ],
+        "after_regrind": [
+          "after_01_",
+          "after_01_quality.json"
+        ]
+      },
+      "operations": [
+        [
+          "before",
+          "after_first",
+          "round_00_admitted_paths.json",
+          "round_00_preflight.json",
+          "round_00_commands.json",
+          "round_00_execution.json"
+        ],
+        [
+          "after_first",
+          "after_regrind",
+          "round_01_admitted_paths.json",
+          "round_01_preflight.json",
+          "round_01_commands.json",
+          "round_01_execution.json"
+        ]
+      ]
+    },
+    "standard": {
+      "replay": "replay.json",
+      "scans": {
+        "before": [
+          "",
+          "perception_metrics.json"
+        ],
+        "after_first": [
+          "rescan_01_",
+          "rescan_01_perception_metrics.json"
+        ],
+        "after_regrind": [
+          "rescan_02_",
+          "rescan_02_perception_metrics.json"
+        ]
+      },
+      "operations": [
+        [
+          "before",
+          "after_first",
+          "admitted_paths.json",
+          "preflight.json",
+          "motion_commands.json",
+          "pass_00_execution.json"
+        ],
+        [
+          "after_first",
+          "after_regrind",
+          "rescan_01_admitted_paths.json",
+          "rescan_01_preflight.json",
+          "rescan_01_motion_commands.json",
+          "pass_01_execution.json"
+        ]
+      ]
+    },
+    "paired": {
+      "replay": "replay.json",
+      "scans": {
+        "before": [
+          "before_",
+          "before_perception_metrics.json"
+        ],
+        "after_first": [
+          "rescan_01_",
+          "rescan_01_perception_metrics.json"
+        ],
+        "after_regrind": [
+          "rescan_02_",
+          "rescan_02_perception_metrics.json"
+        ]
+      },
+      "operations": [
+        [
+          "before",
+          "after_first",
+          "pass_00_admitted_paths.json",
+          "pass_00_preflight.json",
+          "pass_00_motion_commands.json",
+          "pass_00_execution.json"
+        ],
+        [
+          "after_first",
+          "after_regrind",
+          "pass_01_admitted_paths.json",
+          "pass_01_preflight.json",
+          "pass_01_motion_commands.json",
+          "pass_01_execution.json"
+        ]
+      ]
+    },
+    "registered": {
+      "replay": "replay.json",
+      "scans": {
+        "before": [
+          "inspection_00_",
+          "inspection_00_quality.json"
+        ],
+        "after_first": [
+          "inspection_01_",
+          "inspection_01_quality.json"
+        ],
+        "whole_after_first": [
+          "survey_01_",
+          "survey_01_quality.json"
+        ],
+        "additional_before": [
+          "extended_01_",
+          "extended_01_quality.json"
+        ],
+        "after_second": [
+          "pass_01_operation_01_",
+          "pass_01_operation_01_quality.json"
+        ],
+        "whole_final": [
+          "survey_02_",
+          "survey_02_quality.json"
+        ]
+      },
+      "operations": [
+        [
+          "before",
+          "after_first",
+          "pass_00_operation_00_admitted.json",
+          "pass_00_operation_00_preflight.json",
+          "pass_00_operation_00_motion_commands.json",
+          "pass_00_operation_00_execution.json"
+        ],
+        [
+          "additional_before",
+          "after_second",
+          "pass_01_operation_00_admitted.json",
+          "pass_01_operation_00_preflight.json",
+          "pass_01_operation_00_motion_commands.json",
+          "pass_01_operation_00_execution.json"
+        ],
+        [
+          "after_second",
+          "whole_final",
+          "pass_01_operation_01_admitted.json",
+          "pass_01_operation_01_preflight.json",
+          "pass_01_operation_01_motion_commands.json",
+          "pass_01_operation_01_execution.json"
+        ]
+      ]
+    },
+    "multi": {
+      "replay": "workstation/replay.json",
+      "scans": {
+        "before": [
+          "workstation/before_",
+          "workstation/before_perception_metrics.json"
+        ],
+        "after_belt": [
+          "workstation/round_00_operation_01_after_",
+          "workstation/round_00_operation_01_after_perception_metrics.json"
+        ],
+        "after_wheel": [
+          "workstation/round_00_operation_02_after_",
+          "workstation/round_00_operation_02_after_perception_metrics.json"
+        ],
+        "whole": [
+          "workstation/whole_",
+          "workstation/whole_perception_metrics.json"
+        ]
+      },
+      "operations": [
+        [
+          "before",
+          "after_belt",
+          "round_00_operation_01_admitted_paths.json",
+          "round_00_operation_01_preflight.json",
+          "round_00_operation_01_commands.json",
+          "workstation/round_00_operation_01_execution.json"
+        ],
+        [
+          "after_belt",
+          "after_wheel",
+          "round_00_operation_02_admitted_paths.json",
+          "round_00_operation_02_preflight.json",
+          "round_00_operation_02_commands.json",
+          "workstation/round_00_operation_02_execution.json"
+        ]
+      ]
+    },
+    "normal": {
+      "scans": {
+        "normal": [
+          "before_",
+          "before_quality.json"
+        ]
+      },
+      "operations": [],
+      "control_receipt": "result.json",
+      "targets": "registered_targets.json"
+    },
+    "discovery": {
+      "replay": "same_part/replay.json",
+      "scans": {
+        "before": [
+          "same_part/before_",
+          "same_part/before_quality.json"
+        ],
+        "after_first": [
+          "same_part/after_00_",
+          "same_part/after_00_quality.json"
+        ],
+        "after_regrind": [
+          "same_part/after_01_",
+          "same_part/after_01_quality.json"
+        ]
+      },
+      "operations": [
+        [
+          "before",
+          "after_first",
+          "round_00_admitted_paths.json",
+          "round_00_preflight.json",
+          "round_00_commands.json",
+          "same_part/round_00_execution.json"
+        ],
+        [
+          "after_first",
+          "after_regrind",
+          "round_01_admitted_paths.json",
+          "round_01_preflight.json",
+          "round_01_commands.json",
+          "same_part/round_01_execution.json"
+        ]
+      ],
+      "sweep_directory": "."
+    }
+  }
+}

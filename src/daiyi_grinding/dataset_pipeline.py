@@ -142,9 +142,17 @@ class FeatureConfig:
     gate_max_height_span_mm: float = 3.0
     gate_min_hole_clearance_m: float = 0.012
     contour_smoothing_px: float = 2.0
+    flat_surface_top_band_mm: float | None = 12.0
 
     def __post_init__(self):
         """Reject thresholds that cannot produce a well-defined feature."""
+        if self.flat_surface_top_band_mm is not None and (
+            not math.isfinite(self.flat_surface_top_band_mm)
+            or self.flat_surface_top_band_mm <= 0
+        ):
+            raise ValueError(
+                "flat_surface_top_band_mm must be positive or None"
+            )
         if (
             not isinstance(self.draft_direction, tuple)
             or len(self.draft_direction) != 3
@@ -669,9 +677,7 @@ def extract_features(mesh, workpiece_id, mesh_path, config):
                 "area_mm2": area * 1e6,
                 "mean_height_mm": float(np.mean(heights) * 1000),
                 "height_span_mm": float(np.ptp(heights) * 1000),
-                "mean_top_access": float(
-                    np.mean(np.abs(draft_normals @ draft))
-                ),
+                "mean_top_access": float(np.mean(np.abs(normals @ draft))),
                 "mean_curvature_inv_m": float(
                     np.mean(_heightmap_curvature(heightmap, xy))
                 ),
@@ -853,11 +859,12 @@ def _flat_surface_points(heightmap, config, count=6):
     curvature = heightmap.curvature()
     supported_heights = heightmap.heights_m[support]
     top_band_mm = float(np.percentile(supported_heights, 95) * 1000)
-    candidate = (
-        support
-        & (distance >= 0.025)
-        & (heightmap.heights_m * 1000 >= top_band_mm - 12.0)
-    )
+    candidate = support & (distance >= 0.025)
+    if config.flat_surface_top_band_mm is not None:
+        candidate &= (
+            heightmap.heights_m * 1000
+            >= top_band_mm - config.flat_surface_top_band_mm
+        )
     if not candidate.any():
         return []
     rows, cols = np.nonzero(candidate)
@@ -1986,6 +1993,7 @@ def synthesize_defect(
     style=None,
     neighbourhood=None,
     surface_index=None,
+    geometry_validator=None,
 ):
     """Create one rooted defect on the CAD using extracted features."""
     entries = _defect_entries(kind, feature_set)
@@ -2132,6 +2140,11 @@ def synthesize_defect(
             ):
                 errors.append("overlaps an already generated defect")
                 continue
+            if geometry_validator is not None:
+                geometry_validator(candidate)
+                candidate.geometry_validation[
+                    "additional_validation_rejections"
+                ] = list(errors)
             occupied.append(candidate)
             return candidate
         except (ValueError, RuntimeError) as error:
@@ -2151,6 +2164,7 @@ def generate_defects(
     *,
     neighbourhood=None,
     surface_index=None,
+    geometry_validator=None,
 ):
     """Generate one instance of each requested defect kind."""
     occupied = []
@@ -2175,6 +2189,7 @@ def generate_defects(
                 occupied,
                 neighbourhood=neighbourhood,
                 surface_index=surface_index,
+                geometry_validator=geometry_validator,
             )
         )
     return instances

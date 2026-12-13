@@ -6,6 +6,7 @@ import csv
 import hashlib
 import json
 import time
+from collections import Counter
 from numbers import Integral
 from pathlib import Path
 
@@ -47,14 +48,21 @@ def unexpected_contacts(sim, data, phase):
             sim.model.geom(int(contact.geom2)).name,
         )
         workpiece_pair = a.startswith("wp_") or b.startswith("wp_")
-        if workpiece_pair and sim.tool.geom in (a, b):
+        mounted = getattr(sim, "mounted_tool", False)
+        if not mounted and workpiece_pair and sim.tool.geom in (a, b):
             if (
                 phase in {"trace", "approach", "retract"}
                 and contact.dist > -0.0008
             ):
                 continue
         if workpiece_pair and (a.startswith("fix_") or b.startswith("fix_")):
-            if phase in {"home", "grasp", "lift", "return", "release"}:
+            if mounted or phase in {
+                "home",
+                "grasp",
+                "lift",
+                "return",
+                "release",
+            }:
                 continue
         contacts.append(
             {"pair": [a, b], "penetration_mm": -float(contact.dist) * 1000}
@@ -304,6 +312,8 @@ def motion_binding(sim):
         )
     ]
     paths.append(source.parents[1] / "config" / "workstation.json")
+    if getattr(sim, "mounted_tool", False):
+        paths.extend([source / "turntable.py", source / "turntable_model.py"])
     package = getattr(sim, "workpiece_package", None)
     package_path = getattr(package, "path", None)
     if package_path is not None and Path(package_path).is_file():
@@ -335,6 +345,11 @@ def motion_binding(sim):
             geometry.update(memoryview(array))
     payload = {
         "schema_version": 1,
+        **(
+            {"fixture_pose": sim.body_transform(sim.workpiece).tolist()}
+            if getattr(sim, "mounted_tool", False)
+            else {}
+        ),
         **(
             {"workpiece_id": package.workpiece_id}
             if package is not None and getattr(package, "workpiece_id", None)
@@ -622,9 +637,14 @@ class GeometricRemoval:
                 }
             )
 
+    def tool_pose(self):
+        """Return the workpiece pose in the fixed tool's world frame."""
+        return self.sim.body_transform(self.sim.workpiece)
+
     def cut(self, duration_s=0.0):
-        """Remove swept stock, bounded by this interval's engaged duration."""
-        pose = self.sim.body_transform(self.sim.workpiece)
+        """Remove swept stock and report whether this sample changed it."""
+        pose = self.tool_pose()
+        active = False
         for part in self.parts:
             vertices, cutting = clip_excess(
                 part["vertices"],
@@ -651,6 +671,8 @@ class GeometricRemoval:
                 part["address"] : part["address"] + part["count"]
             ] = compiled
             self.changed = True
+            active = True
+        return active
 
     def updates(self):
         updates = []
@@ -766,11 +788,22 @@ def execute(
     removal=None,
     prefix="",
     stop_requested=None,
+    record_sweep=None,
 ):
-    """Continuously integrate the servo and free workpiece with grasp constraints."""
+    """Continuously integrate the servo and free workpiece with grasp constraints.
+
+    An optional ``record_sweep(segment_id, phase, pose, duration_s)`` callback
+    receives actual workpiece poses at the stock model's update cadence. It
+    receives these samples even when the stock model did not remove anything.
+    """
     invalid_binding = binding_failure(sim, commands)
     if invalid_binding:
         raise ValueError(invalid_binding["reason"])
+    mounted = getattr(sim, "mounted_tool", False)
+    if mounted and any(
+        item.get("event") or item["attached"] for item in commands
+    ):
+        raise ValueError("持刀工位禁止抓取或释放工件")
     removal = GeometricRemoval(sim) if removal is None else removal
     start_sim = float(sim.data.time)
     times, curve = joint_curve(sim, commands, start_sim)
@@ -782,12 +815,20 @@ def execute(
     history = []
     replay = sim.replay_recording
     trace_errors = []
+    tip_samples = []
     surface_errors = []
     grasp_errors = []
     orientation_errors = []
     unexpected = []
     max_force = 0.0
     contact_steps = 0
+    phase_steps = Counter()
+    segment_steps = Counter()
+    segment_contact_steps = Counter()
+    segment_stock_samples = Counter()
+    timestep = float(sim.model.opt.timestep)
+    sweep_interval = 5 * timestep
+    tool_geom = sim.model.geom(sim.tool.geom).id
     next_publish = start_sim
     next_log = start_sim
     step = 0
@@ -834,18 +875,35 @@ def execute(
             and command["phase"] in {"approach", "trace", "retract"}
             else 0
         )
+        if mounted:
+            sim.data.ctrl[sim.model.actuator("head_speed").id] = (
+                command.get("spindle_rad_s", 0) if mode == "removal" else 0
+            )
         sim.apply_motion_feedforward(acceleration)
         mujoco.mj_step(sim.model, sim.data)
         mujoco.mj_forward(sim.model, sim.data)
         if not np.isfinite(sim.data.qpos).all():
             raise RuntimeError("MuJoCo 状态出现非有限数")
         step += 1
+        phase = command["phase"]
+        segment_id = command.get("segment_id", 0)
+        identity = (segment_id, phase)
+        phase_steps[phase] += 1
+        segment_steps[identity] += 1
         if (
             mode == "removal"
-            and command["phase"] in {"trace", "approach"}
+            and (phase == "trace" or (not mounted and phase == "approach"))
             and step % 5 == 0
         ):
-            removal.cut(duration_s=5 * sim.model.opt.timestep)
+            if removal.cut(duration_s=sweep_interval):
+                segment_stock_samples[identity] += 1
+            if record_sweep is not None:
+                record_sweep(
+                    segment_id,
+                    phase,
+                    sim.body_transform(sim.workpiece),
+                    sweep_interval,
+                )
         collisions = unexpected_contacts(sim, sim.data, command["phase"])
         if collisions:
             unexpected.extend(
@@ -857,17 +915,16 @@ def execute(
                 )
         force = 0.0
         for contact_index, contact in enumerate(sim.data.contact):
-            if sim.model.geom(sim.tool.geom).id in (
-                contact.geom1,
-                contact.geom2,
-            ):
+            if tool_geom in (contact.geom1, contact.geom2):
                 wrench = np.zeros(6)
                 mujoco.mj_contactForce(
                     sim.model, sim.data, contact_index, wrench
                 )
                 force += max(0.0, float(wrench[0]))
         max_force = max(max_force, force)
-        contact_steps += int(force > 0)
+        if force > 0:
+            contact_steps += 1
+            segment_contact_steps[identity] += 1
         actual = sim.body_transform(sim.gripper)
         sample_t = min(float(sim.data.time), times[-1])
         desired = sim.desired_gripper_pose(curve(sample_t))
@@ -878,29 +935,49 @@ def execute(
             if command["phase"] == "trace":
                 trace_errors.append(error)
                 actual_workpiece = sim.body_transform(sim.workpiece)
-                desired_workpiece = desired @ sim.gripper_from_workpiece
                 point = np.asarray(command["point"])
-                actual_surface = (
-                    actual_workpiece[:3, :3] @ point + actual_workpiece[:3, 3]
-                )
-                desired_surface = (
-                    desired_workpiece[:3, :3] @ point + desired_workpiece[:3, 3]
-                )
+                if mounted:
+                    fraction = np.clip(
+                        (sample_t - times[index - 1])
+                        / (times[index] - times[index - 1]),
+                        0,
+                        1,
+                    )
+                    start = np.asarray(commands[index - 2]["point"])
+                    point = start + fraction * (point - start)
+                    actual_surface = actual[:3, 3]
+                    tip_samples.append(
+                        (actual_surface - actual_workpiece[:3, 3])
+                        @ actual_workpiece[:3, :3]
+                    )
+                    desired_surface = (
+                        actual_workpiece[:3, :3] @ point
+                        + actual_workpiece[:3, 3]
+                    )
+                else:
+                    desired_workpiece = desired @ sim.gripper_from_workpiece
+                    actual_surface = (
+                        actual_workpiece[:3, :3] @ point
+                        + actual_workpiece[:3, 3]
+                    )
+                    desired_surface = (
+                        desired_workpiece[:3, :3] @ point
+                        + desired_workpiece[:3, 3]
+                    )
+                    held_workpiece = actual @ sim.gripper_from_workpiece
+                    grasp_error = float(
+                        np.linalg.norm(
+                            actual_surface
+                            - held_workpiece[:3, :3] @ point
+                            - held_workpiece[:3, 3]
+                        )
+                        * 1000
+                    )
+                    grasp_errors.append(grasp_error)
                 surface_error = float(
                     np.linalg.norm(actual_surface - desired_surface) * 1000
                 )
                 surface_errors.append(surface_error)
-                held_workpiece = actual @ sim.gripper_from_workpiece
-                grasp_error = float(
-                    np.linalg.norm(
-                        actual_workpiece[:3, :3] @ point
-                        + actual_workpiece[:3, 3]
-                        - held_workpiece[:3, :3] @ point
-                        - held_workpiece[:3, 3]
-                    )
-                    * 1000
-                )
-                grasp_errors.append(grasp_error)
                 orientation_errors.append(
                     float(
                         np.rad2deg(
@@ -1011,11 +1088,32 @@ def execute(
         "unexpected_contact_count": len(unexpected),
         "unexpected_contacts": unexpected[:20],
         "tool_contact_steps": contact_steps,
-        "contact_duration_s": float(contact_steps * sim.model.opt.timestep),
+        "contact_duration_s": contact_steps * timestep,
+        "stock_engagement_duration_s": (
+            sum(segment_stock_samples.values()) * sweep_interval
+        ),
+        "phase_duration_s": {
+            phase: count * timestep for phase, count in phase_steps.items()
+        },
+        "segment_phase_timing": [
+            {
+                "segment_id": segment_id,
+                "phase": phase,
+                "duration_s": count * timestep,
+                "tool_contact_duration_s": (
+                    segment_contact_steps[segment_id, phase] * timestep
+                ),
+                "stock_engagement_duration_s": (
+                    segment_stock_samples[segment_id, phase] * sweep_interval
+                ),
+            }
+            for (segment_id, phase), count in segment_steps.items()
+        ],
+        "stock_engagement_sample_interval_s": sweep_interval,
         "max_contact_force_n": max_force,
         "interrupted": interrupted,
         "last_phase": last_phase,
-        "rigid_grasp_constraint": True,
+        "rigid_grasp_constraint": not mounted,
         "joint_positions_teleported_during_execution": False,
         "material_removal_simulated": mode == "removal",
         "material_removal_model": (
@@ -1039,8 +1137,12 @@ def execute(
         )
         if grasp_errors
         else None,
-        "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+        "surface_tracking_scope": "actual tip against interpolated target in measured fixture frame"
+        if mounted
+        else "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
         "removal": removal.summary(),
     }
     write_json(sim.output / f"{prefix}execution.json", result)
+    if mounted:
+        np.save(sim.output / f"{prefix}trace_tcp_workpiece_m.npy", tip_samples)
     return result, removal

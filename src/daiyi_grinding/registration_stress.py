@@ -89,7 +89,9 @@ class SurfaceProjector:
     its centroid sphere, so faces whose sphere can improve that distance are
     also projected. A large face cannot be missed merely because its centroid
     is far away. Queries stay local without building a points-by-all-faces
-    triangle array.
+    triangle array. Triangle arithmetic uses a local origin and unit longest
+    edge so absolute library tolerances do not move metre-scale surface points
+    onto the edges of small CAD faces. Inputs and results remain metres.
     """
 
     def __init__(self, mesh, candidate_faces=256, batch_size=128):
@@ -103,6 +105,25 @@ class SurfaceProjector:
             mesh.triangles - mesh.triangles_center[:, None, :], axis=2
         ).max(axis=1)
         self.max_face_radius = float(self.face_radii.max())
+        self._face_origins_m = mesh.triangles[:, 0, :]
+        local = mesh.triangles - self._face_origins_m[:, None, :]
+        edges = np.stack(
+            [local[:, 1], local[:, 2], local[:, 2] - local[:, 1]], axis=1
+        )
+        lengths = np.linalg.norm(edges, axis=2).max(axis=1)
+        # A zero-length triangle is a point. Keeping a scale of one preserves
+        # that degenerate geometry without dividing by zero or discarding it.
+        self._face_scales_m = np.where(lengths > 0, lengths, 1.0)
+        self._unit_triangles = local / self._face_scales_m[:, None, None]
+
+    def _closest_on_faces(self, face_ids, points_m):
+        """Use the same scale-independent face arithmetic for both searches."""
+        origins = self._face_origins_m[face_ids]
+        scales = self._face_scales_m[face_ids, None]
+        closest = trimesh.triangles.closest_point(
+            self._unit_triangles[face_ids], (points_m - origins) / scales
+        )
+        return origins + closest * scales
 
     def project(self, points_m):
         points = np.asarray(points_m, float)
@@ -121,12 +142,11 @@ class SurfaceProjector:
             candidate_ids = np.asarray(candidate_ids)
             if candidate_ids.ndim == 1:
                 candidate_ids = candidate_ids[:, None]
-            triangles = self.mesh.triangles[candidate_ids]
             query = np.repeat(
                 batch[:, None, :], self.candidate_faces, axis=1
             ).reshape(-1, 3)
-            closest = trimesh.triangles.closest_point(
-                triangles.reshape(-1, 3, 3), query
+            closest = self._closest_on_faces(
+                candidate_ids.reshape(-1), query
             ).reshape(batch.shape[0], self.candidate_faces, 3)
             distance = np.linalg.norm(closest - batch[:, None, :], axis=2)
             best = distance.argmin(axis=1)
@@ -154,8 +174,8 @@ class SurfaceProjector:
                 ]
                 if not len(fallback):
                     continue
-                candidates = trimesh.triangles.closest_point(
-                    self.mesh.triangles[fallback],
+                candidates = self._closest_on_faces(
+                    fallback,
                     np.repeat(point[None, :], len(fallback), axis=0),
                 )
                 distances = np.linalg.norm(candidates - point, axis=1)

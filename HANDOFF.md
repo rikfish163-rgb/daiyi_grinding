@@ -1,5 +1,86 @@
 # 当前 ESTUN 工位与本机工程交接
 
+## 2026-12-13 转台固定工件仿真
+
+`daiyi-turntable` 对应 12 月 11 日现场交流的优先场景。默认先验收侧相机观测、轨迹与主轴关闭的空走。097 混合件和 021 可见水平面换件样例均完成空走。`--mode removal` 单独运行仿真去除，最多三轮。原抓件工位继续用 `daiyi-workstation`。入口内部持共享锁，每次使用新目录。
+
+先看[复现命令与判据](docs/turntable_20261213.md)，再查[换件空走](runs/enterprise_offline_20261123/turntable_20261213/validation_02/021_plane/result.json)、[首磨复检](runs/enterprise_offline_20261123/turntable_20261213/validation_02/097_removal/result.json)和[低去除率回磨](runs/enterprise_offline_20261123/turntable_20261213/validation_02/097_wear/result.json)。现场仍需标定相机、夹具、转台轴线和工具中心点，核对真实刀具数模与盲区。仿真参数不用于实机。
+
+## 2026-12-03 薄余量复检
+
+新增 `thin_stock_*` 模块提供同件前后 RGB-D、独立曝光、多机位对应和局部高度候选，模型独立保存，生产默认保留。模型与采集策略只由训练族及 p07/p08 验证族选择；已登记区域复检、空预测和尺寸放行分开解释。[实验报告](docs/thin_stock_reinspection_20261203.md) · [可运行模型、数据与样例](runs/enterprise_offline_20261123/thin_reinspection_20261202/README.md)
+
+正式采集策略使用 `fusion_policy_04.json`。原概率图的正常 `repeat_views` 与正常重复对照 `views` 命名冲突已由回归测试锁定，旧索引会被拒绝，原目录保留。侧腔强噪声、同薄余量前次扫描、0.06 mm 信号及跨渲染器学习失效仍有不利结果；最初磨前扫描应随同件过程保存。输出 PNG 与 NPZ 只表示识别候选，不下发实机动作。
+
+## 公司数据与工件扩充
+
+工件代号 s01–s03 分别对应杯壳、方盘、侧腔壳体，901–903 是它们的仿真工位包代号。工件来源、数据单位和可复现入口集中在[数据与打磨流程实验报告](docs/company_data_and_process_20261202.md)。旧数据可按 [catalog.json](runs/enterprise_offline_20261123/company_expansion_20261202/catalog/catalog.json) 查询，实跑的前后观测与 XYZ 反馈按 [process_examples_03](runs/enterprise_offline_20261123/company_expansion_20261202/process_examples_03/manifest.json) 中的工序编号读取。
+
+本轮正式数据有 39,600 条观测和 1,100 个仿真几何。新权重单独存于 `learning/fit_02/model.pt`，独立测试涵盖 021 与 s03 整族。负责人可从数据目录取得训练划分、四组评测、实际拒绝、现场采集包与同件量测入口。[公司数据交付目录](runs/enterprise_offline_20261123/company_expansion_20261202/README.md) · [复算记录](runs/enterprise_offline_20261123/company_expansion_20261202/delivery_01/evidence.json)
+
+## 2026-12-02 单工件仿真实验
+
+097 断续批缝种子 97101 复跑使用 `.venv/bin/python scripts/run_registered_regrind.py --whole-part --output 新目录`。初始登记点与仿真夹姿在 `config/registered_regrind_097.json`。[独立复跑回执](runs/enterprise_offline_20261123/registered_regrind_20261202/portable_07/summary.json)
+
+9501 同件先用固定砂带，再用 Ø45 × 18 mm 小磨轮。0.009 mm/s 工况走完 3/3 段，共 28.860 mm，整件终检 25/25 点合格，意外接触为 0。[两磨具实验入口](runs/enterprise_offline_20261123/coverage9501_20261202/README.md) · [六视角整件终检](runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_rate0009_01/whole_workpiece_reinspection.json)
+
+飞边形态和截面评估使用 `.venv/bin/python -m daiyi_grinding.shape_sampling --output 新目录`。在 097 上训练、021 上评估根线定位使用 `.venv/bin/python -m daiyi_grinding.root_sampling --output 新目录`。[输入、指标与复现说明](docs/shape_sampling_20261202.md) · [逐点定位结果](runs/enterprise_offline_20261123/shape_sampling_20261202/root_localization_01/report.md)
+
+[实验报告与复现命令](docs/simulation_optimization_20261202.md)列出各工件的输入、运动积分、磨后复测和待采实物数据。[11 月 24、26 日组会记录](runs/enterprise_offline_20261123/integration_20261202/meeting_sources.json)保留了本轮采用的阶段目标和文档版本。
+
+## 2026-12-02 CAD 布局与 ESTUN 图像标定
+
+独立入口为 `.venv/bin/python -m daiyi_grinding.layout_alignment_experiment --output 新目录`，
+见 [布局核验报告](docs/layout_alignment_20261202.md)与
+[完成运行](runs/enterprise_offline_20261123/layout_alignment_20261202/verification_05/result.json)。
+16 项 CAD 尺寸、13 项编译几何、7 个布局控制和 8 个相机控制通过；
+30 帧图像分为 24 个训练姿态与 6 个留出姿态，留出最差点为 1.597548 mm。
+22 项相关回归及 Ruff 两项检查通过，使用既有 MuJoCo 锁、EGL 和单线程。
+
+独立工装源文件保留 6/10 mm 局部结构差异，完整 CAD 场景有 7/30 帧未检出棋盘；
+`source_revision_review_required=true`、`geometry_equivalence_certified=false`、
+`enterprise_measured=false`。所有现场观测模板为空，未将 CAD 拟合作为实测。
+机器人只做私有克隆中的静态 FK 与渲染，没有积分执行动作。
+170 个输入文件运行前后哈希一致，默认模型与配置保持原值，历史失败和源快照保留。
+
+## 2026-12-02 存档手眼标定的纯 CPU 改进
+
+[联合重投影报告](docs/layout_hand_eye_refinement_20261202.md)与
+[独立结果](runs/enterprise_offline_20261123/layout_alignment_20261202/hand_eye_refinement_01/result.json)
+复用原角点、K、棋盘尺寸和 FK；以原 24-fit 几何解为唯一初值，
+check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评分。
+24 帧联合像素解的相机误差为 0.242157446 mm / 0.018179679°，
+同一 240 留出点 RMS/P95/max 为 0.245685741 / 0.421425908 / 0.544346233 mm。
+17 个完整场景可见训练帧的共同留出 P95 为 0.364450006 mm，
+完整场景自身留出最大值为 0.699037325 mm，最大角点残差仍约 4.4 px。
+完整场景重检测仍 23/30，7 个缺测均保留。
+
+独立入口为 `.venv/bin/python -m daiyi_grinding.layout_hand_eye_refinement --output 新目录`，
+没有新建 MuJoCo、FK/IK、渲染、运动或共享锁；34 个输入哈希不变。
+31 项相关 CPU 回归和 Ruff 两项检查通过。
+原几何解、默认模型、原门限及真实数据保持，现场标定与 0.1 mm 精度尚待实测。
+
+## 2026-12-02 单件随臂示教扫描
+
+新增独立 `src/daiyi_grinding/taught_scan/` 和
+[`docs/taught_scan_20261202.md`](docs/taught_scan_20261202.md)。
+入口为 `.venv/bin/python -m daiyi_grinding.taught_scan`；保存实际可达视角、
+相机反馈、原始点见证与根部缺测 / 稀疏对照。`create_taught_session` /
+`reload_taught_session` 将同一采集检查点接到既有确认微调、规划、执行和终检。
+虚拟相机安装与 097 根部支持参数尚未实机标定，有限视角保持未放行。
+完整案例已完成五个实际采集位、确认微调、四段真实伺服积分和同点终检：
+241564 步、0 非预期接触，五视角 `DONE / reinspection_requires_review` 保留。
+`daiyi_grinding.taught_scan.full_reinspection` 从同一磨后检查点完成标准固定相机
+六视角 / 54 帧整件终检，原 96 个登记点全部可测、整件观测放行，
+原示教会话和材料检查点 SHA 保持不变。回执在 `full_reinspection_same_state_v1/`，
+同点 JSON / CSV 和汇总在 `chain_evidence_v1/`。
+新数据全部位于 `runs/enterprise_offline_20261123/taught_scan_20261202/`，
+包含锁忙、旧安装碰撞和低分辨率根线碎片的原始失败记录。
+最终 34 项专项与 4 项默认 mock 会话回归、Ruff 两项、编译和两个 CLI 导入通过，
+详见 [示教专项验证](runs/enterprise_offline_20261123/taught_scan_20261202/verification_v3/checks.json)。
+[`运行索引`](runs/enterprise_offline_20261123/taught_scan_20261202/README.md)
+集中列出三条件对照、连续加工、两种终检、同点数据和复现命令。
+
 ## 2026-11-24 阶段集成交付（数据集 / 规划与换夹 / 自适应工艺 / 可介入会话）
 
 当前离线与仿真主链已完成四路能力集成并通过全仓规定验证（**Ruff 两项通过、JS 语法检查通过、464 项单测通过、mixed 14 条路径、normal 0 条路径**）：
@@ -17,7 +98,7 @@
 
 ### 仍待现场与后续推进的边界
 - **真实实物数据与企业验收**：当前所有结果均为离线/仿真验证（`enterprise_measured=false`、`physical_changeover_certified=[]`），真实工件扫描、实机手眼/TCP/夹具标定与实际材料去除率辨识待现场数据到位后标定。
-- **9501 剩余两段与夹具/工作站约束**：当前单夹持/转台换夹下已实际攻克源段 3，其余两段受物理夹爪与砂带结构干涉限制，后续需结合真实夹爪选型或多工位换夹方案扩展。
+- **9501 夹持与工位约束。** 11 月 24 日的砂带基线仅执行了第 3 段。12 月 2 日用同一仿真工位的砂带和小磨轮完成了全部三段。现场夹姿、两处磨具安装和材料去除率仍需实测。[最新实跑](runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_rate0009_01/report.md)
 - **感知模型再训练**：数据管线已具备双母件多缺陷样本生成能力，待采集真实样件数据或扩充样本规模后开展跨母件检测模型训练与 `unseen_cad` 泛化评估。
 
 ---

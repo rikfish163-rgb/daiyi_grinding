@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 
@@ -98,8 +99,103 @@ def _side_defect(mesh, rng, seam=False):
     }
 
 
+def _cad021_process_defect(mesh_path, seed, profile):
+    """Attach explicitly declared synthetic stock to a verified 021 CAD chart."""
+    import trimesh
+
+    from .cad_defects import supported_heights, top_support
+    from .workpiece_packages import load_workpiece_package
+
+    package = load_workpiece_package("021")
+    if Path(mesh_path).resolve() != package.mesh_path:
+        raise ValueError("cad021_process 只接受登记的 021 CAD")
+    if not isinstance(profile, dict):
+        raise ValueError("021 工艺试验须显式提供模拟缺陷输入")
+    try:
+        points = np.asarray(profile["nominal_xyz"], float)
+        normal = np.asarray(profile["normal"], float)
+        peak = float(profile["peak_height_mm"])
+        variation = float(profile["height_variation_mm"])
+        radius = float(profile["footprint_radius_mm"]) / 1000
+        if (
+            profile["workpiece_id"] != "021"
+            or profile["coordinate_frame"] != package.coordinate_frame
+            or profile["units"] != "m"
+            or profile["scope"] != "explicit_synthetic_process"
+            or points.ndim != 2
+            or points.shape[1] != 3
+            or len(points) < 2
+            or not np.isfinite(points).all()
+            or normal.shape != (3,)
+            or not np.allclose(normal, [0, 0, 1])
+            or not np.isfinite([peak, variation, radius]).all()
+            or not 0 <= variation < peak
+            or radius <= 0
+        ):
+            raise ValueError("021 模拟缺陷须有有限米制顶面图与正余量")
+    except (KeyError, TypeError, OverflowError) as error:
+        raise ValueError("021 模拟缺陷输入不完整") from error
+    support = top_support(str(package.mesh_path))
+    if not np.allclose(
+        supported_heights(support, points), points[:, 2], atol=1e-7
+    ):
+        raise ValueError("021 名义图未落在登记 CAD 顶面上")
+    center = points.mean(axis=0)
+    coordinates = np.linspace(-radius, radius, 29)
+    u, v = np.meshgrid(coordinates, coordinates, indexing="ij")
+    xy = center[:2] + np.c_[u.ravel(), v.ravel()]
+    base = np.c_[xy, supported_heights(support, xy)]
+    height = peak + np.random.default_rng(seed).uniform(-variation, variation)
+    profile_height = (
+        height
+        / 1000
+        * np.maximum(0, 1 - (u.ravel() ** 2 + v.ravel() ** 2) / radius**2)
+        ** 1.3
+    )
+    normals = np.tile(normal, (len(base), 1))
+    vertices = base + normals * (profile_height - 0.00008)[:, None]
+    faces = []
+    for row in range(28):
+        for col in range(28):
+            first = row * 29 + col
+            faces.extend(
+                (
+                    [first, first + 29, first + 30],
+                    [first, first + 30, first + 1],
+                )
+            )
+    return [
+        (
+            trimesh.Trimesh(vertices, faces, process=False),
+            {
+                "workpiece_id": "021",
+                "kind": "burr",
+                "label": 2,
+                "region": "top_flange",
+                "height_peak_mm": float(profile_height.max() * 1000 - 0.08),
+                "nominal_plane_z_m": float(center[2]),
+                "surface_normal": normal.tolist(),
+                "original_vertices": vertices.tolist(),
+                "base_vertices": base.tolist(),
+                "vertex_normals": normals.tolist(),
+                "scope": "explicit_synthetic_process",
+            },
+        )
+    ]
+
+
 def generate_cell_defects(mesh_path, seed, case, casting_profile=BASE_PROFILE):
     """Keep legacy top cases and add visible side patches for full-cell testing."""
+    if case == "normal":
+        return []
+    if case == "company_station_process":
+        from .company_station_process import generate_process_stock
+
+        return generate_process_stock(mesh_path, seed, casting_profile)
+    # The independent 021 runner supplies this process input explicitly. It is
+    # not a registered enterprise scan or a default public workstation case.
+    if case == "cad021_process":
+        return _cad021_process_defect(mesh_path, seed, casting_profile)
     if case in CASTING_CASES:
         return generate_casting_defects(mesh_path, seed, case, casting_profile)
     defects = generate_defects(mesh_path, seed, case)

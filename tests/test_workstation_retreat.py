@@ -52,6 +52,9 @@ class ObservedOuterWallRetreatTests(unittest.TestCase):
 
     def test_observed_outer_wall_finishes_processing_and_home(self):
         commands, admitted, check = build_plan(self.sim, [self.path])
+        # Bound candidate work independently of the wall-clock safety budget.
+        self.assertLessEqual(check["rows"][0]["attempts"], 100, check["rows"])
+        self.assertEqual(check["rows"][0]["budget"]["seconds_limit"], 12)
         self.assertTrue(check["all_paths_passed"], check["rows"])
         self.assertEqual(admitted[0]["nominal_xyz"], self.path["nominal_xyz"])
         self.assertEqual(commands[-1]["phase"], "home")

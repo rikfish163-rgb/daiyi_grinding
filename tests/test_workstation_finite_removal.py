@@ -61,7 +61,7 @@ def stock_simulator():
 class FiniteRemovalTests(unittest.TestCase):
     def test_stock_accumulates_rate_without_crossing_the_tool_surface(self):
         removal = GeometricRemoval(stock_simulator(), rate_mm_s=1.0)
-        removal.cut(duration_s=0.5)
+        self.assertTrue(removal.cut(duration_s=0.5))
         self.assertAlmostEqual(
             removal.summary()["remaining_peak_mm"], 4.5, places=5
         )
@@ -73,6 +73,7 @@ class FiniteRemovalTests(unittest.TestCase):
         self.assertAlmostEqual(
             removal.summary()["remaining_peak_mm"], 0.1, places=5
         )
+        self.assertFalse(removal.cut(duration_s=10))
         np.testing.assert_array_equal(removal.parts[0]["base"][:, 2], 0)
 
     def test_time_outside_the_actual_footprint_does_not_remove_stock(self):
@@ -81,7 +82,7 @@ class FiniteRemovalTests(unittest.TestCase):
         sim.data.qpos[1] += 1
         sim.data.time += 30
         mujoco.mj_forward(sim.model, sim.data)
-        removal.cut(duration_s=30)
+        self.assertFalse(removal.cut(duration_s=30))
         np.testing.assert_array_equal(
             removal.parts[0]["vertices"], removal.parts[0]["initial"]
         )

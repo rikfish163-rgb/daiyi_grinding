@@ -160,7 +160,7 @@ def _observation_shape_or_raise(observation):
     }
 
 
-def surface_anchors(detection, observation):
+def surface_anchors(detection, observation, *, limit=MAX_ANCHORS):
     """Save referred CAD samples, independent of future detector outputs."""
     rows, cols = detection.pixels.T
     points = observation["reference_xyz"][rows, cols]
@@ -171,33 +171,62 @@ def surface_anchors(detection, observation):
         & (np.linalg.norm(normals, axis=1) > MIN_NORMAL_LENGTH)
     )
     points, normals = points[valid], normals[valid]
-    if len(points) > MAX_ANCHORS:
-        keep = np.linspace(0, len(points) - 1, MAX_ANCHORS, dtype=int)
+    if limit is not None and len(points) > limit:
+        keep = np.linspace(0, len(points) - 1, limit, dtype=int)
         points, normals = points[keep], normals[keep]
     return points, normals
 
 
-def add_targets(targets, candidates):
-    """Keep independent newly observed regions in subsequent scan rounds."""
+def add_targets(targets, candidates, *, scan_ids=None):
+    """Keep registered CAD supports and optionally map this scan's IDs to them."""
     saved = list(targets)
     for candidate in candidates:
         points = candidate["points"]
         if not len(points):
             continue
-        already_registered = any(
-            len(target["points"])
-            and np.mean(cKDTree(target["points"]).query(points)[0] <= 0.002)
-            >= 0.75
-            for target in saved
+        match = next(
+            (
+                target
+                for target in saved
+                if len(target["points"])
+                and np.mean(cKDTree(target["points"]).query(points)[0] <= 0.002)
+                >= 0.75
+            ),
+            None,
         )
-        if not already_registered:
-            saved.append(
-                {
-                    **candidate,
-                    "id": max((t["id"] for t in saved), default=0) + 1,
-                }
-            )
+        if match is None:
+            match = {
+                **candidate,
+                "id": max((row["id"] for row in saved), default=0) + 1,
+            }
+            saved.append(match)
+        if scan_ids is not None:
+            scan_ids[candidate["id"]] = match["id"]
     return saved
+
+
+def register_scan_paths(targets, candidates, paths):
+    """Resolve fresh detections in this scan; local regrinds already use registered IDs."""
+    scan_ids = {}
+    registered = add_targets(targets, candidates, scan_ids=scan_ids)
+    mapped = []
+    missing = set()
+    for path in paths:
+        identity = path["detection_id"]
+        if "regrind" in path:
+            mapped.append(path)
+        elif identity in scan_ids:
+            mapped.append({**path, "detection_id": scan_ids[identity]})
+        else:
+            missing.add(identity)
+    return (
+        registered,
+        mapped,
+        {
+            "scan_to_registered": scan_ids,
+            "scan_ids_without_anchors": sorted(missing),
+        },
+    )
 
 
 class Reinspection:

@@ -302,6 +302,24 @@ def _quaternion(matrix):
     return Rotation.from_matrix(matrix).as_quat()[[3, 0, 1, 2]]
 
 
+def _camera_mount_transform(value):
+    """Validate an optional optical camera-to-gripper transform in meters."""
+    if value is None:
+        return None
+    mount = np.asarray(value, dtype=float)
+    if (
+        mount.shape != (4, 4)
+        or not np.isfinite(mount).all()
+        or not np.allclose(mount[3], [0, 0, 0, 1])
+        or not np.allclose(
+            mount[:3, :3].T @ mount[:3, :3], np.eye(3), atol=1e-7
+        )
+        or not np.isclose(np.linalg.det(mount[:3, :3]), 1)
+    ):
+        raise ValueError("随臂相机须提供米制刚体 T_gripper_camera")
+    return mount.copy()
+
+
 def _convex_proxy(points, path):
     """Export a small convex collision piece, retaining its CAD coordinates."""
     import trimesh
@@ -589,7 +607,11 @@ def prepare_workpiece_collision_assets(workpiece_package=None, output=None):
                         )
     record = {
         "schema_version": 3,
-        "source": str(package.mesh_path.relative_to(ASSETS)),
+        "source": str(
+            package.mesh_path.relative_to(ASSETS)
+            if package.mesh_path.is_relative_to(ASSETS)
+            else package.mesh_path
+        ),
         "source_sha256": digest,
         "major_horizontal_cad_planes_m": major_planes,
         "slice_boundaries_m": levels,
@@ -614,10 +636,12 @@ def build_scene(
     workpiece_id="097",
     workpiece_package=None,
     cell_package=None,
+    camera_mount=None,
 ):
     """Compose the declared workpiece, shared cell and independent excess meshes."""
     package = load_workpiece_package(workpiece_package or workpiece_id)
     cell = cell_package or package.cell
+    camera_mount = _camera_mount_transform(camera_mount)
     out = Path(output).resolve()
     out.mkdir(parents=True, exist_ok=True)
     gripper_from_workpiece, loading_rotation = package.grasp_frames(grasp_setup)
@@ -760,6 +784,36 @@ def build_scene(
     contact_site.set("pos", _numbers(tool.contact))
 
     gripper = root.find(".//body[@name='grinding_gripper']")
+    if camera_mount is not None:
+        mount = camera_mount
+        # The public transform uses optical +Z forward/+Y down. MuJoCo
+        # cameras use -Z forward/+Y up, so only the camera axes are flipped.
+        sensor = ET.SubElement(
+            gripper,
+            "body",
+            name="taught_scan_camera_mount",
+            pos=_numbers(mount[:3, 3]),
+            quat=_numbers(_quaternion(mount[:3, :3])),
+        )
+        ET.SubElement(
+            sensor,
+            "camera",
+            name="taught_scan",
+            quat="0 1 0 0",
+            fovy=str((camera_config or cell.config["camera"])["fovy_deg"]),
+        )
+        ET.SubElement(
+            sensor,
+            "geom",
+            name="camera_taught_housing",
+            type="box",
+            pos="0 0 -0.04",
+            size="0.05 0.035 0.025",
+            mass="0.25",
+            rgba="0.13 0.38 0.46 1",
+            contype="1",
+            conaffinity="1",
+        )
     ET.SubElement(
         gripper,
         "site",
@@ -796,7 +850,9 @@ def build_scene(
         name="turntable_disk",
         type="cylinder",
         size=_numbers([cell.config["turntable"]["radius_m"], 0.014]),
-        pos="0 0 -0.025",
+        pos=_numbers(
+            [0, 0, cell.config["turntable"].get("disk_offset_m", -0.025)]
+        ),
         rgba="0.16 0.4 0.48 1",
         mass="8",
         contype="0",
@@ -813,11 +869,28 @@ def build_scene(
         forcerange="-800 800",
     )
     ET.SubElement(workpiece, "freejoint", name="workpiece_free")
+    if package.declaration.get("research_fixture_on_turntable", False):
+        # Side-oriented research supports must retain the same physical pairing
+        # while the encoder rotates the part. Production tooling stays fixed.
+        world.remove(fixture)
+        table.append(fixture)
+        fixture.set("pos", "0 0 0")
     for body in root.findall(".//body"):
         if "gravcomp" in body.attrib:
             body.set("gravcomp", "0")
 
     proxies = prepare_collision_assets()
+    # Explicit research packages can supply matching side-gripper CAD pieces.
+    # Production packages continue to use the supplied assembly's cached CAD.
+    research_gripper = package.declaration.get(
+        "research_gripper_collision_meshes"
+    )
+    if research_gripper is not None:
+        if not research_gripper or any(
+            not Path(path).is_file() for path in research_gripper
+        ):
+            raise ValueError("研究抓手须声明实际存在的同源碰撞网格")
+        proxies["gripper"] = research_gripper
     proxies["workpiece"] = prepare_workpiece_collision_assets(package, out)[
         "pieces"
     ]
@@ -975,6 +1048,18 @@ def build_scene(
 class Workstation:
     """MuJoCo state for the actual cell, including a free casting and grasp weld."""
 
+    mounted_tool = False
+
+    def configure_scene(self):
+        """Finalize the end effector before compiling the cell."""
+
+    def initial_pose(self):
+        """Return the nominal end-effector home transform."""
+        home_wp = np.eye(4)
+        home_wp[:3, :3] = self.loading_rotation
+        home_wp[:3, 3] = self.loading_position + [0, 0, 0.35]
+        return home_wp @ self.workpiece_from_gripper
+
     def __init__(
         self,
         output,
@@ -988,6 +1073,7 @@ class Workstation:
         workpiece_id="097",
         workpiece_package=None,
         cell_package=None,
+        camera_mount=None,
     ):
         self.workpiece_package = load_workpiece_package(
             workpiece_package or workpiece_id
@@ -995,6 +1081,7 @@ class Workstation:
         self.workpiece_id = self.workpiece_package.workpiece_id
         self.cell_package = cell_package or self.workpiece_package.cell
         self.cell_config = self.cell_package.config
+        self.camera_mount = _camera_mount_transform(camera_mount)
         self.loading_position = self.workpiece_package.loading_position.copy()
         self.seed = seed
         self.camera_setup = camera_setup
@@ -1032,7 +1119,9 @@ class Workstation:
             self.camera_config,
             workpiece_package=self.workpiece_package,
             cell_package=self.cell_package,
+            camera_mount=self.camera_mount,
         )
+        self.configure_scene()
         self.model = mujoco.MjModel.from_xml_path(str(self.scene_file))
         self.data = mujoco.MjData(self.model)
         self.scratch = mujoco.MjData(self.model)
@@ -1046,16 +1135,24 @@ class Workstation:
         )
         self.lower = self.model.jnt_range[self.joints, 0] + 0.005
         self.upper = self.model.jnt_range[self.joints, 1] - 0.005
-        self.gripper = self.model.body("grinding_gripper").id
+        self.gripper = self.model.body(
+            "tool_tip" if self.mounted_tool else "grinding_gripper"
+        ).id
         self.workpiece = (
             self.model.body("workpiece_097")
             if self.workpiece_id == "097"
             else self.model.body(self.workpiece_package.body_name)
         ).id
-        self.tcp = self.model.site("gripper_frame").id
+        self.tcp = self.model.site(
+            "tool_tcp" if self.mounted_tool else "gripper_frame"
+        ).id
         self.wp_qadr = self.model.joint("workpiece_free").qposadr[0]
         self.fixture_weld = self.model.equality("fixture_hold").id
-        self.gripper_weld = self.model.equality("gripper_hold").id
+        self.gripper_weld = (
+            None
+            if self.mounted_tool
+            else self.model.equality("gripper_hold").id
+        )
         self.table_joint = self.model.joint("turntable_angle").id
         self.table_qadr = int(self.model.jnt_qposadr[self.table_joint])
         self.table_dof = int(self.model.jnt_dofadr[self.table_joint])
@@ -1070,12 +1167,8 @@ class Workstation:
         self.desired_acceleration = np.zeros(self.model.nv)
         self.inertial_force = np.zeros(self.model.nv)
         mujoco.mj_forward(self.model, self.data)
-        home_wp = np.eye(4)
-        home_wp[:3, :3] = self.loading_rotation
-        home_wp[:3, 3] = self.loading_position + [0, 0, 0.35]
-        home_grip = home_wp @ self.workpiece_from_gripper
         self.home = self.ik(
-            home_grip, np.array([1.19, -0.1, 0.7, 2.5, 0.7, -2.7])
+            self.initial_pose(), np.array([1.19, -0.1, 0.7, 2.5, 0.7, -2.7])
         )[0]
         self.data.qpos[self.q_index] = self.home
         self.data.ctrl[self.arm_actuators] = self.home
@@ -1158,31 +1251,42 @@ class Workstation:
             camera_setup=self.camera_setup,
             workpiece_package=self.workpiece_package,
             cell_package=self.cell_package,
+            camera_mount=self.camera_mount,
         )
 
     def ik(self, transform, seed):
         """Solve all six axes for the gripper frame; preserve published limits."""
         target_position = transform[:3, 3]
         target_rotation = transform[:3, :3]
+        last_q = last_rotation_error = None
 
         def residual(q):
+            nonlocal last_q, last_rotation_error
             self.scratch.qpos[self.q_index] = q
             # IK needs kinematics, not full contact/constraint dynamics.
             mujoco.mj_kinematics(self.model, self.scratch)
             mujoco.mj_comPos(self.model, self.scratch)
-            return np.r_[
-                12 * (self.scratch.site_xpos[self.tcp] - target_position),
-                Rotation.from_matrix(
-                    target_rotation
-                    @ self.scratch.site_xmat[self.tcp].reshape(3, 3).T
-                ).as_rotvec(),
-            ]
+            last_q = q.copy()
+            last_rotation_error = Rotation.from_matrix(
+                target_rotation
+                @ self.scratch.site_xmat[self.tcp].reshape(3, 3).T
+            ).as_rotvec()
+            return np.concatenate(
+                (
+                    12 * (self.scratch.site_xpos[self.tcp] - target_position),
+                    last_rotation_error,
+                )
+            )
 
         jac_position = np.zeros((3, self.model.nv))
         jac_rotation = np.zeros((3, self.model.nv))
 
         def jacobian(q):
-            error = residual(q)[3:]
+            # least_squares requests the derivative at its last evaluated pose.
+            # Recompute FK if the caller supplies a different iterate.
+            if last_q is None or not np.array_equal(q, last_q):
+                residual(q)
+            error = last_rotation_error
             mujoco.mj_jacSite(
                 self.model, self.scratch, jac_position, jac_rotation, self.tcp
             )
@@ -1250,21 +1354,20 @@ class Workstation:
         return transform
 
     def set_scratch_pose(self, q, attached=False):
+        """Place both bodies, then run dynamics and contact checks at that pose."""
         self.scratch.qpos[self.q_index] = q
-        mujoco.mj_forward(self.model, self.scratch)
-        transform = (
-            self.body_transform(self.gripper, self.scratch)
-            @ self.gripper_from_workpiece
-            if attached
-            else np.block(
-                [
-                    [self.loading_rotation, self.loading_position[:, None]],
-                    [np.zeros((1, 3)), np.ones((1, 1))],
-                ]
+        if attached:
+            # Only the gripper transform is needed before placing the free body.
+            mujoco.mj_kinematics(self.model, self.scratch)
+            pose = (
+                self.body_transform(self.gripper, self.scratch)
+                @ self.gripper_from_workpiece
             )
-        )
+            position, rotation = pose[:3, 3], pose[:3, :3]
+        else:
+            position, rotation = self.loading_position, self.loading_rotation
         self.scratch.qpos[self.wp_qadr : self.wp_qadr + 7] = np.r_[
-            transform[:3, 3], _quaternion(transform[:3, :3])
+            position, _quaternion(rotation)
         ]
         mujoco.mj_forward(self.model, self.scratch)
 
@@ -1293,7 +1396,10 @@ class Workstation:
             self.data.qfrc_bias[self.dof_index]
             + self.inertial_force[self.dof_index]
         )
-        if self.data.eq_active[self.gripper_weld]:
+        if (
+            self.gripper_weld is not None
+            and self.data.eq_active[self.gripper_weld]
+        ):
             mujoco.mj_jac(
                 self.model,
                 self.data,
@@ -1378,8 +1484,10 @@ class Workstation:
         renderer.update_scene(self.data, camera=camera, scene_option=options)
         return renderer.render().copy()
 
-    def camera_info(self, width=1024, height=768, frame="workpiece"):
-        camera = self.model.camera("inspection").id
+    def camera_info(
+        self, width=1024, height=768, frame="workpiece", *, camera="inspection"
+    ):
+        camera = self.model.camera(camera).id
         focal = (
             0.5 * height / np.tan(np.deg2rad(self.model.cam_fovy[camera]) / 2)
         )
@@ -1421,7 +1529,8 @@ class Workstation:
             .tolist(),
             "workpiece_transform": self.body_transform(self.workpiece).tolist(),
             "gripper_transform": self.body_transform(self.gripper).tolist(),
-            "grasp_attached": bool(self.data.eq_active[self.gripper_weld]),
+            "grasp_attached": self.gripper_weld is not None
+            and bool(self.data.eq_active[self.gripper_weld]),
             "fixture_attached": bool(self.data.eq_active[self.fixture_weld]),
             "turntable_angle_deg": float(
                 np.rad2deg(self.data.qpos[self.table_qadr])

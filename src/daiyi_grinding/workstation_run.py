@@ -49,7 +49,7 @@ from .workstation_motion import (
     preflight,
 )
 from .workstation_planning import build_plan
-from .workstation_quality import add_targets
+from .workstation_quality import register_scan_paths
 from .workstation_reuse import provenance
 from .workstation_transfers import shorten_transfers
 from .workstation_web import export_scene
@@ -617,27 +617,38 @@ def run(args):
                 if stopping["reason"] != "followup_planning":
                     break
                 status("planning")
+                candidates, remaining_paths, association = register_scan_paths(
+                    targets, reinspection.registered_targets(), remaining_paths
+                )
+                recheck["followup_region_ids"] = association
                 commands, admitted, followup = plan_current(
                     remaining_paths, prefix=prefix
                 )
                 export_commands(out, commands, prefix=prefix)
                 recheck["followup_preflight"] = followup
-                next_ids = {path["detection_id"] for path in admitted}
-                targets = add_targets(
-                    targets,
-                    [
-                        target
-                        for target in reinspection.registered_targets()
-                        if target["id"] in next_ids
-                        or target["kind"] == "review"
-                    ],
-                )
+                next_ids = {target["id"] for target in targets} | {
+                    path["detection_id"] for path in admitted
+                }
+                targets = [
+                    target
+                    for target in candidates
+                    if target["id"] in next_ids or target["kind"] == "review"
+                ]
                 recheck["next_round_registered_ids"] = [
                     target["id"] for target in targets
                 ]
-                permitted_paths.extend(
-                    path for path in remaining_paths if "regrind" not in path
+                next_segment = max(
+                    (path["segment_id"] for path in permitted_paths), default=0
                 )
+                for path in remaining_paths:
+                    if (
+                        "regrind" not in path
+                        and path["detection_id"] in next_ids
+                    ):
+                        next_segment += 1
+                        permitted_paths.append(
+                            {**path, "segment_id": next_segment}
+                        )
                 if not admitted or not followup["passed"]:
                     stopping["reason"] = "followup_safety_rejected"
                     recheck["stopping_reason"] = stopping["reason"]

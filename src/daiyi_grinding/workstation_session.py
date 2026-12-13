@@ -2222,7 +2222,9 @@ def load_session(
 class _MujocoBackend:
     """Reuse the production inspector, planner and servo under the caller's lock."""
 
-    def __init__(self, directory, config, checkpoint):
+    def __init__(
+        self, directory, config, checkpoint, *, workstation_factory=None
+    ):
         import mujoco
         import numpy as np
 
@@ -2234,7 +2236,8 @@ class _MujocoBackend:
                 "该会话后端当前仅接入 097；021 需接入对应 WorkpiecePackage 后端"
             )
         self.directory, self.config = directory, config
-        self.sim = Workstation(
+        factory = workstation_factory or Workstation
+        self.sim = factory(
             directory / "models" / config["grasp_setup"],
             config["seed"],
             config["case"],
@@ -2559,7 +2562,7 @@ class _MujocoBackend:
                 ).tolist(),
             }
 
-    def manual_region(self, roi_spec, observation_path):
+    def manual_region(self, roi_spec, observation_path, *, root_support=None):
         import numpy as np
 
         from .thin_reference import detect_thin_reference
@@ -2597,7 +2600,12 @@ class _MujocoBackend:
                 "人工 ROI 覆盖正常保留结构或超高余料，不能绕过保护分类"
             )
         eligible = [
-            (candidate, observed_paths(candidate, observation))
+            (
+                candidate,
+                observed_paths(
+                    candidate, observation, root_support=root_support
+                ),
+            )
             for candidate in candidates
         ]
         eligible = [

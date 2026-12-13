@@ -109,6 +109,30 @@ class LocalRegrindTests(unittest.TestCase):
         self.assertEqual(paths[0]["regrind"]["minimum_observations"], 9)
         self.assertGreater(paths[0]["regrind"]["minimum_lower_mm"], 0.3)
 
+    def test_local_trace_uses_its_own_geometry_for_fresh_admission(self):
+        heights = [0.1] * 21
+        heights[10] = 0.5
+        admitted = {
+            **self.source,
+            "segment_id": 8,
+            "source_segment_id": 4,
+            "source_interval_mm": [10.0, 30.0],
+            "source_length_mm": 40.0,
+            "source_coverage_ratio": 0.5,
+            "split_from": 4,
+        }
+        paths, _ = regrind_paths(
+            [self.target], self.quality(heights), [admitted]
+        )
+        self.assertEqual(len(paths), 1)
+        local = paths[0]
+        self.assertNotIn("source_segment_id", local)
+        self.assertNotIn("source_interval_mm", local)
+        self.assertNotIn("source_length_mm", local)
+        self.assertNotIn("split_from", local)
+        self.assertEqual(local["regrind"]["source_segment_id"], 8)
+        self.assertLess(len(local["nominal_xyz"]), len(admitted["nominal_xyz"]))
+
     def test_same_round_local_aliases_do_not_schedule_duplicate_grinding(self):
         points = np.asarray(self.source["nominal_xyz"])[7:14]
         candidates = [

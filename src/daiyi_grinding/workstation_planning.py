@@ -225,6 +225,21 @@ class Commands:
         segment_id=0,
     ):
         goal = wp_pose @ self.sim.workpiece_from_gripper
+        self.end_effector_leg(
+            goal, phase, speed, event, point, detection_id, segment_id
+        )
+
+    def end_effector_leg(
+        self,
+        goal,
+        phase,
+        speed=0.12,
+        event=None,
+        point=None,
+        detection_id=0,
+        segment_id=0,
+    ):
+        """Connect world-frame TCP poses, checking interpolated joint motion."""
         start_pose, start_q = self.pose.copy(), self.q.copy()
         distance = float(np.linalg.norm(goal[:3, 3] - start_pose[:3, 3]))
         angle = float(
@@ -336,8 +351,10 @@ def segment_candidates(path, tool, search=None, *, max_roll_candidates=None):
     """Search planar contact offsets, normal roll and small process tilts.
 
     Belt coordinates remain inside the declared abrasive face with a fixed
-    edge margin. Coarse normal-aligned candidates precede bounded refinements;
-    every yielded pose still requires CAD pressure, IK and full curve checks.
+    edge margin. Try all normal rolls at each contact before moving across the
+    face, so blocked wrist orientations do not consume the budget at every
+    offset. Coarse candidates precede bounded refinements; every yielded pose
+    still requires CAD pressure, IK and full curve checks.
     """
     search = search or DEFAULT_WORKPIECE_PACKAGE.contact_search
     normal = np.asarray(path["normal"], dtype=float)
@@ -383,15 +400,15 @@ def segment_candidates(path, tool, search=None, *, max_roll_candidates=None):
                 deviation = Rotation.from_rotvec(
                     np.eye(3)[axis] * np.deg2rad(tilt)
                 )
-                for roll in rolls:
-                    rotation = (
-                        deviation
-                        * Rotation.from_rotvec(
-                            NORMAL * np.deg2rad(roll + refinement)
-                        )
-                        * alignment
-                    ).as_matrix()
-                    for contact in contacts:
+                for contact in contacts:
+                    for roll in rolls:
+                        rotation = (
+                            deviation
+                            * Rotation.from_rotvec(
+                                NORMAL * np.deg2rad(roll + refinement)
+                            )
+                            * alignment
+                        ).as_matrix()
                         yield rotation, contact, roll + refinement
 
 
@@ -524,7 +541,12 @@ def _build_grasp_cycle(sim, paths, mode="removal", publish=None):
     loading_position = getattr(sim, "loading_position", LOADING_POSITION)
     loading = transform(sim.loading_rotation, loading_position)
     lift = transform(sim.loading_rotation, loading_position + [0, 0, 0.38])
-    staging = transform(sim.loading_rotation, [-0.6, -0.65, 1.10])
+    staging = transform(
+        sim.loading_rotation,
+        builder.config["planning"].get(
+            "staging_position_world_m", [-0.6, -0.65, 1.10]
+        ),
+    )
     rows, accepted = [], []
     begin = time.monotonic()
     if not paths:

@@ -38,7 +38,7 @@ _WORKER_CACHE: dict[str, tuple] = {}
 
 
 def _worker_load_cad(package_source, config_dict):
-    key = json.dumps(package_source, sort_keys=True)
+    key = json.dumps([package_source, config_dict], sort_keys=True)
     cached = _WORKER_CACHE.get(key)
     if cached is not None:
         return cached

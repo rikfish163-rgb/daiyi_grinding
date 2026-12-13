@@ -144,6 +144,18 @@ def load_cell_package(path=CELL_CONFIG_FILE):
         if np.any(face <= 0) or not 0 < belt["layer_thickness_mm"] < np.inf:
             raise ValueError("砂带有效面与厚度须为正有限值")
         planning = config["planning"]
+        if "disk_offset_m" in config["turntable"]:
+            _array(
+                config["turntable"]["disk_offset_m"],
+                (),
+                "turntable.disk_offset_m",
+            )
+        if "staging_position_world_m" in planning:
+            _array(
+                planning["staging_position_world_m"],
+                (3,),
+                "planning.staging_position_world_m",
+            )
         for key in (
             "max_search_seconds_per_segment",
             "material_allowance_mm",

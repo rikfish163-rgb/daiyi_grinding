@@ -239,10 +239,14 @@ def surface_normals(reference_xyz, camera):
     return normals
 
 
-def observed_normal_height_mm(
-    detection, observation, quantile=NORMAL_HEIGHT_QUANTILE
-):
+def observed_normal_height_mm(detection, observation, quantile=None):
     """Replay the cell's measured CAD-normal excess calculation on arrays."""
+    if quantile is None:
+        quantile = (
+            observation.get("seam_height_quantile", NORMAL_HEIGHT_QUANTILE)
+            if detection.kind == "seam"
+            else NORMAL_HEIGHT_QUANTILE
+        )
     rows, cols = detection.pixels.T
     displacement = (
         observation["xyz"][rows, cols]

@@ -83,6 +83,7 @@ def detect_thin_reference(
     reference_object_mask=None,
     selection_mask=None,
     allow_sloped_surface=False,
+    normal_height=False,
 ):
     """Extract measurable thin protrusions against a normal registered view.
 
@@ -95,6 +96,7 @@ def detect_thin_reference(
         inspection_bounds: Lower and upper metric XYZ inspection limits.
         roi: Optional permitted polygon in image pixel coordinates.
         config: Frozen development thresholds and geometry classifications.
+        normal_height: Classify height along registered local CAD normals.
 
     Returns:
         Detection objects and planning-compatible measured observation fields.
@@ -232,6 +234,15 @@ def detect_thin_reference(
     components = mapping[components]
     count = len(seeded_components)
     residual = np.maximum(signed_difference, 0.0)
+    if normal_height:
+        normals = np.cross(
+            np.gradient(reference_xyz, axis=1),
+            np.gradient(reference_xyz, axis=0),
+        )
+        lengths = np.linalg.norm(normals, axis=2)
+        displacement = xyz - reference_xyz
+        projected = np.abs(np.einsum("ijk,ijk->ij", displacement, normals))
+        np.divide(projected, lengths, out=residual, where=lengths > 1e-12)
     detections = []
     unresolved_components = []
     selected_mask = np.zeros(depth.shape, bool)

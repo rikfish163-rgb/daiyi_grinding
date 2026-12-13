@@ -5,6 +5,16 @@ from scipy.spatial import cKDTree
 
 ANCHOR_TRACE_MATCH_M = 0.002
 MAX_TRACE_GAP_M = 0.005
+MOTION_COVERAGE_FIELDS = {
+    "source_segment_id",
+    "source_length_mm",
+    "source_interval_mm",
+    "source_interval",
+    "source_coverage_ratio",
+    "coverage_ratio",
+    "split_from",
+    "overlap_mm",
+}
 
 
 def regrind_paths(
@@ -104,7 +114,13 @@ def regrind_paths(
             covered |= support
             evidence = [row for row, used in zip(positive, support) if used]
             path = {
-                **source,
+                # Fresh admission measures this local trace. Keep its parent
+                # as permission evidence, separate from motion coverage.
+                **{
+                    key: value
+                    for key, value in source.items()
+                    if key not in MOTION_COVERAGE_FIELDS
+                },
                 "segment_id": start_segment_id + len(paths),
                 "xyz": part.tolist(),
                 "nominal_xyz": part.tolist(),

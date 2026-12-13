@@ -67,6 +67,102 @@ class RegistrationStressTests(unittest.TestCase):
         np.testing.assert_allclose(distance, [0.001], atol=1e-12)
         np.testing.assert_array_equal(face, [0])
 
+    def test_small_cad_face_projection_preserves_interior_and_normal_distance(
+        self,
+    ):
+        triangle = np.array(
+            [
+                [-0.1659604161977768, -0.086858369410038, 0.11046717315912247],
+                [
+                    -0.1657394915819168,
+                    -0.08678320795297623,
+                    0.11010784655809402,
+                ],
+                [
+                    -0.16531233489513397,
+                    -0.0868779644370079,
+                    0.11007817089557648,
+                ],
+            ]
+        )
+        interior = np.array([0.21943394, 0.12769627, 0.65286979]) @ triangle
+        normal = np.cross(triangle[1] - triangle[0], triangle[2] - triangle[0])
+        normal /= np.linalg.norm(normal)
+        points = np.array([interior, interior + normal * 0.00004])
+        translation = np.array([0.22, -0.14, 0.31])
+        for scale in (0.001, 1.0, 1000.0):
+            with self.subTest(scale=scale):
+                mesh = trimesh.Trimesh(
+                    vertices=triangle * scale + translation,
+                    faces=[[0, 1, 2]],
+                    process=False,
+                )
+                closest, distance, face = SurfaceProjector(mesh).project(
+                    points * scale + translation
+                )
+                np.testing.assert_allclose(
+                    closest,
+                    np.tile(interior * scale + translation, (2, 1)),
+                    rtol=0,
+                    atol=scale * 1e-12,
+                )
+                np.testing.assert_allclose(
+                    distance / scale, [0, 0.00004], rtol=0, atol=1e-12
+                )
+                np.testing.assert_array_equal(face, [0, 0])
+
+    def test_small_face_fallback_uses_the_same_correct_surface_distance(self):
+        mesh = trimesh.Trimesh(
+            vertices=[
+                [0, 0, 0],
+                [0.0008, 0, 0],
+                [0, 0.0008, 0],
+                [0.000049, 0.000049, 0.00001],
+                [0.000051, 0.000049, 0.00001],
+                [0.00005, 0.000051, 0.00001],
+            ],
+            faces=[[0, 1, 2], [3, 4, 5]],
+            process=False,
+        )
+        closest, distance, face = SurfaceProjector(
+            mesh, candidate_faces=1
+        ).project([[0.00005, 0.00005, 0.000001]])
+        np.testing.assert_allclose(
+            closest, [[0.00005, 0.00005, 0]], rtol=0, atol=1e-15
+        )
+        np.testing.assert_allclose(distance, [0.000001], rtol=0, atol=1e-15)
+        np.testing.assert_array_equal(face, [0])
+
+    def test_degenerate_faces_retain_point_and_segment_projection(self):
+        start, middle, end = [0, 0, 0], [0.0004, 0, 0], [0.0008, 0, 0]
+        for vertices in (
+            [start, start, end],
+            [start, end, start],
+            [start, end, end],
+            [start, middle, end],
+            [start, start, start],
+        ):
+            with self.subTest(vertices=vertices):
+                mesh = trimesh.Trimesh(
+                    vertices=vertices, faces=[[0, 1, 2]], process=False
+                )
+                points = np.array(
+                    [[-0.0001, 0.0002, 0], [0.0003, 0.0002, 0], [0.001, 0, 0]]
+                )
+                expected = np.zeros_like(points)
+                if np.any(np.asarray(vertices)):
+                    expected[:, 0] = np.clip(points[:, 0], 0, 0.0008)
+                closest, distance, _ = SurfaceProjector(mesh).project(points)
+                np.testing.assert_allclose(
+                    closest, expected, rtol=0, atol=1e-15
+                )
+                np.testing.assert_allclose(
+                    distance,
+                    np.linalg.norm(points - expected, axis=1),
+                    rtol=0,
+                    atol=1e-15,
+                )
+
     def test_vector_error_budget_matches_analytic_rms(self):
         budget = run_error_budget(seed=20261123, samples=20000)
         self.assertAlmostEqual(

@@ -1,12 +1,36 @@
 # 戴屹视觉打磨
 
+2026-12-13 新增[转台固定工件、机械臂持刀、固定侧相机仿真](docs/turntable_20261213.md)。`.venv/bin/daiyi-turntable --output runs/enterprise_offline_20261123/turntable_demo_01` 默认只扫描和空走，主轴关闭。用新目录加 `--mode removal` 可验证模拟首磨、复检与有界回磨。原抓件到固定磨具的 `daiyi-workstation` 入口保留。[转台实验记录](runs/enterprise_offline_20261123/turntable_20261213/validation_02/)
+
+磨后薄余量现在有同件前后观测、独立复拍和局部高度入口，输出实际观测像素及工件坐标候选。历史 s03 单帧薄余量 F1 从 0.045617 提高到 0.526908；新确认批、正常误报、弱信号漏检与跨渲染器限制集中在[薄余量复检实验](docs/thin_stock_reinspection_20261203.md)。[模型、复拍策略与样例](runs/enterprise_offline_20261123/thin_reinspection_20261202/README.md)
+
+公司样品的杯壳、方盘和侧腔壳体均已按照片外廓建立研究模型，三种模型完成了仿真首磨和回磨。39,600 条 RGB-D 记录覆盖 13 个来源族，配有逐点标签、名义轨迹和独立留出。整站积分反馈、公开实拍和企业现场采集空表可从同一目录读取。[数据与打磨流程实验报告](docs/company_data_and_process_20261202.md) · [数据、样本包与复现入口](runs/enterprise_offline_20261123/company_expansion_20261202/README.md)
+
+本轮四种识别方法均在相同的 6,480 张留出仿真观测上评分。组会可按飞边、毛刺和浇冒口残根查看已标注缺陷像素的检出比例，以及典型样本的漏检位置。[四模型评测](runs/enterprise_offline_20261123/company_expansion_20261202/learning/benchmark_02/report.md) · [逐缺陷召回图](runs/enterprise_offline_20261123/company_expansion_20261202/learning/benchmark_02/generated_kind_recall.png) · [三类样例](runs/enterprise_offline_20261123/company_expansion_20261202/learning/benchmark_02/three_kind_examples.png) · [最终评分核验](runs/enterprise_offline_20261123/company_expansion_20261202/learning/benchmark_02/validation_receipt.json)
+
+2026-12-02，097 断续批缝种子 97101 在固定砂带完成三趟加工，整件终检 51/51 点、4/4 区通过。种子 9501 使用同件砂带和固定小磨轮，走完三段共 28.860 mm，按 0.009 mm/s 去除率加工后，六视角终检 25/25 点通过。两例及 021、随臂示教、进给和刀盘对照的复现命令均在报告中。[仿真实验报告](docs/simulation_optimization_20261202.md)
+
+40 种合成飞边的形态与截面对照用 `.venv/bin/python -m daiyi_grinding.shape_sampling --output 新目录` 复现。2 mm 下采样的根线定位对照用 `.venv/bin/python -m daiyi_grinding.root_sampling --output 新目录`，097 训练、021 留出。[实验说明](docs/shape_sampling_20261202.md) · [逐样本结果](runs/enterprise_offline_20261123/shape_sampling_20261202/root_localization_01/report.md)
+
+同日的 [CAD 工位配准与相机位姿核验](docs/layout_alignment_20261202.md)提供独立入口
+`.venv/bin/python -m daiyi_grinding.layout_alignment_experiment --output 新目录`，
+记录源 STEP、既有网格、编译几何、布局正负例及 30 帧 ESTUN 图像标定。
+独立工装源存在 6/10 mm 局部结构差异，完整场景有 7 帧未检出棋盘；
+现场测点与实际相机外参继续保持未观测。
+
+存档图像的[纯 CPU 手眼联合重投影改进](docs/layout_hand_eye_refinement_20261202.md)
+提供 `.venv/bin/python -m daiyi_grinding.layout_hand_eye_refinement --output 新目录`。
+保留原六帧留出和 23/30 完整场景支持，24 帧拟合将留出点 P95 从
+1.384945 mm 降为 0.421426 mm；完整场景仍有约 4.4 px 角点残差，
+当前没有现场 0.1 mm 精度证据。
+
 当前默认是公司 CAD 的 **ESTUN iER220-2700 完整工位**：固定相机按转盘编码器
 采集六视角，自动检测批缝/毛刺、实时预测路径；抓手夹持 097 铸件送到固定砂带，
 完成携件避障、实际动力学执行、余料几何去除、复检与补磨。
 磨具、安装底座、定位夹具、抓手和工件均为独立对象。
 
 主工程位于 `/home/dianrobot/daiyi_grinding/`。工况根据 `INDEX_LOCAL.md`
-和 11/19 最新飞书组会材料确定；具体见
+和 11/19 飞书组会材料确定；具体见
 [当前仿真说明](docs/workstation_simulation.md)、
 [组会成果接入与验证](docs/workstation_upgrade_20261119.md)。
 已实际复用曹正恒公开的 CPU 轨迹滤波代码；缺失的 SAM/动作权重未被冒充为
@@ -49,6 +73,17 @@ MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
 过磨、负边界不确定或非法复检会停止自动回磨。
 
 ## 离线加工与结果示例
+
+2026-12-02 新增独立的
+[单件随臂示教扫描入口](docs/taught_scan_20261202.md)：
+`.venv/bin/python -m daiyi_grinding.taught_scan` 按示教关节位实际积分走位，
+用采集时实得相机变换融合并保留原始支持点，根部缺测先切段再进入几何识别、
+人工确认微调和既有规划。`--execute` 可从同一采集检查点接续现有会话；
+示例审批明确标为离线脚本操作，有限视角不声明全件观测放行。
+从同一磨后检查点接标准固定相机六视角的
+`daiyi_grinding.taught_scan.full_reinspection` 已单独通过整件观测门，
+96 个初始登记点保持相同。默认固定相机入口保留原行为，
+复现命令、同点数据和失败记录见该说明。
 
 当前主链用合成 RGB-D 和 MuJoCo 连续积分执行识别、携件加工、磨后复检
 与有界回磨。薄批缝配置 `097_thin_seam` 使用正常 CAD 参考与几何检测器；

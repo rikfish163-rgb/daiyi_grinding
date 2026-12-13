@@ -674,7 +674,27 @@ class AdaptiveProcessController:
     def update_from_observation(
         self, before, after, *, engaged_seconds, force_n
     ):
-        """Update the relative gain from matched before/after observations."""
+        """Fit the force-and-time removal model from matched observations."""
+        rate = (
+            self.limits.nominal_removal_mm_per_n_s * force_n
+            if type(force_n) in (int, float)
+            else None
+        )
+        return self._update_from_observation(
+            before, after, engaged_seconds, rate, force_n=force_n
+        )
+
+    def update_from_contact_observation(
+        self, before, after, *, engaged_seconds, nominal_rate_mm_s
+    ):
+        """Fit a time-only removal model when no calibrated force is available."""
+        return self._update_from_observation(
+            before, after, engaged_seconds, nominal_rate_mm_s
+        )
+
+    def _update_from_observation(
+        self, before, after, engaged_seconds, nominal_rate_mm_s, *, force_n=None
+    ):
         if not isinstance(before, AnchorObservation) or not isinstance(
             after, AnchorObservation
         ):
@@ -687,9 +707,9 @@ class AdaptiveProcessController:
             type(engaged_seconds) not in (int, float)
             or not math.isfinite(engaged_seconds)
             or engaged_seconds <= 0.0
-            or type(force_n) not in (int, float)
-            or not math.isfinite(force_n)
-            or force_n <= 0.0
+            or type(nominal_rate_mm_s) not in (int, float)
+            or not math.isfinite(nominal_rate_mm_s)
+            or nominal_rate_mm_s <= 0.0
         ):
             self._invalid_updates_ignored += 1
             return self.estimate
@@ -704,7 +724,9 @@ class AdaptiveProcessController:
                 np.ascontiguousarray(array, dtype=np.float64).tobytes()
             )
         fingerprint.update(
-            np.asarray([engaged_seconds, force_n], dtype=np.float64).tobytes()
+            np.asarray(
+                [engaged_seconds, nominal_rate_mm_s], dtype=np.float64
+            ).tobytes()
         )
         fingerprint.update("|".join(before.roles.tolist()).encode())
         identity = fingerprint.hexdigest()
@@ -726,11 +748,7 @@ class AdaptiveProcessController:
         if len(delta) > 1:
             variance += float(np.var(delta, ddof=1)) / len(delta)
         measurement_sigma = math.sqrt(max(variance, 1e-12))
-        basis = (
-            self.limits.nominal_removal_mm_per_n_s
-            * float(force_n)
-            * float(engaged_seconds)
-        )
+        basis = float(nominal_rate_mm_s * engaged_seconds)
         if basis <= 1e-6:
             return self.estimate
         observed = float(np.mean(delta))
@@ -772,7 +790,11 @@ class AdaptiveProcessController:
             "relative_rate": float(self._relative_rate),
             "relative_sigma": float(math.sqrt(self._variance)),
             "engaged_seconds": float(engaged_seconds),
-            "force_n": float(force_n),
+            **(
+                {"force_n": float(force_n)}
+                if force_n is not None
+                else {"nominal_rate_mm_s": float(nominal_rate_mm_s)}
+            ),
         }
         self.history.append(row)
         return self.estimate
