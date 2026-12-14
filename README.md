@@ -8,9 +8,20 @@
 
 ## 直接打开 MuJoCo 场景
 
-下载完整的 [ier220_workstation](assets/ier220_workstation/) 目录，保留 XML、网格和碰撞目录之间的相对路径。在 MuJoCo 查看器中打开 [097 转台持磨头](assets/ier220_workstation/scene_turntable_097.xml) 或 [097 抓件工位](assets/ier220_workstation/scene_grasp_097.xml)。两者都带 `scan_start` 扫描起点。单独查看工件可打开 [097](assets/ier220_workstation/meshes/workpiece/wp_097.xml) 或 [021](assets/ier220_workstation/meshes/workpiece/wp_021.xml)。
+1. 在 GitHub 文件页点击 **Download raw file** 下载约 32 MB 的 [ESTUN_MuJoCo.zip](assets/ESTUN_MuJoCo.zip)。解压得到 `ier220_workstation/`，保留 XML、`meshes/` 和 `collision_*` 的相对位置。已克隆仓库时，可直接使用 [assets/ier220_workstation/](assets/ier220_workstation/)。
+2. 启动 MuJoCo 桌面查看器，将 [scene_turntable_097.xml](assets/ier220_workstation/scene_turntable_097.xml) 拖入窗口，查看固定工件、机械臂持磨头和侧相机。要看机械臂抓件对固定砂带的工位，打开 [scene_grasp_097.xml](assets/ier220_workstation/scene_grasp_097.xml)。
+3. 在查看器中将关键帧 `0`（`scan_start`）载入为扫描起点。选择 `cell_overview` 查看整站，`inspection` 查看扫描相机，或 `process_closeup` 查看加工区域。
 
-[全部场景、工件和部件索引](assets/ier220_workstation/README.md)列出文件用途。XML 加载模型和初始状态，完整识别、规划及执行流程由下方命令启动。
+也可在解压目录的上一级通过 Python 启动查看器。本工程以 MuJoCo `3.17.0` 验证。
+
+```bash
+python -m pip install mujoco==3.17.0
+python -m mujoco.viewer --mjcf="ier220_workstation/scene_turntable_097.xml"
+```
+
+在仓库根目录运行时给模型路径加上 `assets/` 前缀。单独查看 097、021、s01、s02 或 s03 时，打开 `meshes/workpiece/` 下的对应 `wp_*.xml`，并将配套的 `wp_*_c0.stl` 放在同一目录。全部模型和部件见 [工位模型索引](assets/ier220_workstation/README.md)。
+
+场景 XML 用于加载模型和初始状态。自动识别、轨迹规划和闭环复检通过下方项目命令运行。
 
 ## 选择仿真工位
 
