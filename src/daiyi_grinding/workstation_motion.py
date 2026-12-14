@@ -12,10 +12,12 @@ from pathlib import Path
 
 import mujoco
 import numpy as np
-from scipy.interpolate import PchipInterpolator
+from scipy.interpolate import CubicHermiteSpline, PchipInterpolator
 from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation, Slerp
 
+from . import fixed_station, project
+from .file_io import sha256_file
 from .workstation_model import (
     LOADING_POSITION,
     WHEEL_CENTER,
@@ -294,7 +296,14 @@ def joint_curve(sim, commands, start_time=0):
         or np.any(np.diff(times) <= 0)
     ):
         raise ValueError("命令时间须严格递增，六轴关节位置须为有限数")
-    return times, PchipInterpolator(times, positions, axis=0)
+    curve = PchipInterpolator(times, positions, axis=0)
+    if getattr(sim, "mounted_tool", False) and getattr(sim, "precision", False):
+        slopes = curve(times, 1)
+        for index, (before, after) in enumerate(zip(commands, commands[1:]), 1):
+            if (before["phase"] == "trace") != (after["phase"] == "trace"):
+                slopes[index] = 0
+        curve = CubicHermiteSpline(times, positions, slopes, axis=0)
+    return times, curve
 
 
 def motion_binding(sim):
@@ -313,7 +322,7 @@ def motion_binding(sim):
     ]
     paths.append(source.parents[1] / "config" / "workstation.json")
     if getattr(sim, "mounted_tool", False):
-        paths.extend([source / "turntable.py", source / "turntable_model.py"])
+        paths.extend(source / name for name in fixed_station.SOURCE_FILES)
     package = getattr(sim, "workpiece_package", None)
     package_path = getattr(package, "path", None)
     if package_path is not None and Path(package_path).is_file():
@@ -346,7 +355,10 @@ def motion_binding(sim):
     payload = {
         "schema_version": 1,
         **(
-            {"fixture_pose": sim.body_transform(sim.workpiece).tolist()}
+            {
+                "fixture_pose": sim.body_transform(sim.workpiece).tolist(),
+                "precision": getattr(sim, "precision", False),
+            }
             if getattr(sim, "mounted_tool", False)
             else {}
         ),
@@ -374,12 +386,14 @@ def motion_binding(sim):
             "key": getattr(sim.tool, "key", None),
             "geom": sim.tool.geom,
         },
-        "scene_sha256": hashlib.sha256(Path(scene).read_bytes()).hexdigest()
-        if scene is not None
-        else None,
+        "scene_sha256": sha256_file(scene) if scene is not None else None,
         "collision_model_sha256": geometry.hexdigest(),
         "source_hashes": {
-            path.name: hashlib.sha256(path.read_bytes()).hexdigest()
+            (
+                str(path.relative_to(project.SOURCE))
+                if path.is_relative_to(project.SOURCE)
+                else path.name
+            ): sha256_file(path)
             for path in paths
         },
     }
@@ -489,6 +503,9 @@ def preflight(
             "reason": "命令超出已发布的六轴关节限位",
             "joint_limits_failed": True,
         }
+    joint_step = PREFLIGHT_JOINT_STEP_RAD / (
+        4 if getattr(sim, "precision", False) else 1
+    )
     counts = []
     for index, duration in enumerate(np.diff(times)):
         speed = curve_interval_speed_bound(curve, index, duration)
@@ -497,9 +514,7 @@ def preflight(
             if sampling_policy == "legacy_four"
             else max(
                 4,
-                int(
-                    np.ceil(np.max(speed) * duration / PREFLIGHT_JOINT_STEP_RAD)
-                ),
+                int(np.ceil(np.max(speed) * duration / joint_step)),
             )
         )
         counts.append(count)
@@ -551,7 +566,7 @@ def preflight(
         "sampling_policy": sampling_policy,
         "max_samples_per_command": max(counts),
         "checked_interpolated_samples": required_samples,
-        "joint_step_bound_rad": PREFLIGHT_JOINT_STEP_RAD
+        "joint_step_bound_rad": joint_step
         if sampling_policy == "bounded_joint"
         else None,
         "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification",
@@ -641,6 +656,10 @@ class GeometricRemoval:
         """Return the workpiece pose in the fixed tool's world frame."""
         return self.sim.body_transform(self.sim.workpiece)
 
+    def depth_limit(self, part, pose, depth, duration_s):
+        """Maximum removable normal stock in metres over this exposure."""
+        return self.rate_mm_s * duration_s / 1000
+
     def cut(self, duration_s=0.0):
         """Remove swept stock and report whether this sample changed it."""
         pose = self.tool_pose()
@@ -661,7 +680,9 @@ class GeometricRemoval:
                     part["vertices"] - vertices,
                     part["normals"],
                 )
-                depth = np.minimum(depth, self.rate_mm_s * duration_s / 1000)
+                depth = np.minimum(
+                    depth, self.depth_limit(part, pose, depth, duration_s)
+                )
                 if not np.any(depth > 0):
                     continue
                 vertices = part["vertices"] - part["normals"] * depth[:, None]
@@ -800,6 +821,7 @@ def execute(
     if invalid_binding:
         raise ValueError(invalid_binding["reason"])
     mounted = getattr(sim, "mounted_tool", False)
+    precision = mounted and getattr(sim, "precision", False)
     if mounted and any(
         item.get("event") or item["attached"] for item in commands
     ):
@@ -821,13 +843,15 @@ def execute(
     orientation_errors = []
     unexpected = []
     max_force = 0.0
+    tool_contacts = []
     contact_steps = 0
     phase_steps = Counter()
     segment_steps = Counter()
     segment_contact_steps = Counter()
     segment_stock_samples = Counter()
     timestep = float(sim.model.opt.timestep)
-    sweep_interval = 5 * timestep
+    sweep_steps = 1 if precision else 5
+    sweep_interval = sweep_steps * timestep
     tool_geom = sim.model.geom(sim.tool.geom).id
     next_publish = start_sim
     next_log = start_sim
@@ -869,6 +893,11 @@ def execute(
             target_q
             + (kv + sim.model.dof_damping[sim.dof_index]) * velocity / kp
         )
+        if precision:
+            friction = sim.model.dof_frictionloss[sim.dof_index]
+            sim.data.ctrl[sim.arm_actuators] += (
+                friction * np.clip(velocity / 0.002, -1, 1) / kp
+            )
         sim.data.ctrl[sim.model.actuator("spindle_speed").id] = (
             180
             if sim.tool.key == "wheel"
@@ -893,7 +922,7 @@ def execute(
         if (
             mode == "removal"
             and (phase == "trace" or (not mounted and phase == "approach"))
-            and step % 5 == 0
+            and step % sweep_steps == 0
         ):
             if removal.cut(duration_s=sweep_interval):
                 segment_stock_samples[identity] += 1
@@ -921,6 +950,21 @@ def execute(
                     sim.model, sim.data, contact_index, wrench
                 )
                 force += max(0.0, float(wrench[0]))
+                if precision and wrench[0] > 0:
+                    tool_contacts.append(
+                        {
+                            "time_s": float(sim.data.time),
+                            "phase": phase,
+                            "segment_id": segment_id,
+                            "normal_force_n": float(wrench[0]),
+                            "depth_mm": -float(contact.dist) * 1000,
+                            "pair": [
+                                sim.model.geom(int(geom)).name
+                                for geom in contact.geom
+                            ],
+                            "position_world_m": contact.pos.copy(),
+                        }
+                    )
         max_force = max(max_force, force)
         if force > 0:
             contact_steps += 1
@@ -1037,6 +1081,8 @@ def execute(
             )
             if delay > 0:
                 time.sleep(min(delay, 0.05))
+    if precision:
+        write_json(sim.output / f"{prefix}tool_contacts.json", tool_contacts)
     with (sim.output / f"{prefix}execution.csv").open("w", newline="") as file:
         writer = csv.writer(file)
         writer.writerow(
@@ -1125,6 +1171,8 @@ def execute(
         else None,
         "tool": sim.tool.summary(),
         "force_control_validated": False,
+        "friction_feedforward": precision,
+        "stock_sample_interval_s": sweep_interval,
         "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
         "surface_tracking_p95_mm": float(np.quantile(surface_errors, 0.95))
         if surface_errors

@@ -54,6 +54,9 @@ class SyncScopeTests(unittest.TestCase):
         calls = self.invoke("push-code")
         self.assertEqual(len(calls), 2)
         self.assertIn("src/daiyi_grinding/", calls[0])
+        self.assertLess(
+            calls[0].index("--include=*/"), calls[0].index("--exclude=*")
+        )
         self.assertEqual(
             calls[0][-1],
             "4090:/home/hts/demo1/packages/daiyi_grinding/src/daiyi_grinding/",

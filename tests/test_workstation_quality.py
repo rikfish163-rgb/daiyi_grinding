@@ -90,6 +90,22 @@ class ReinspectionTests(unittest.TestCase):
         self.assertEqual(row["anchor_positive_observation_counts"], [9])
         self.assertEqual(row["anchor_observation_counts"], [9])
 
+    def test_local_uncertainty_can_withhold_but_never_relax_release(self):
+        evidence = self.evidence(0.21)
+        tracker = Reinspection([self.target])
+        evidence["pixel_sigma_mm"] = np.array([[0.06, 0.025], [0.025, 0.025]])
+        tracker.observe(evidence, 0)
+        result = tracker.report(0.30)
+        self.assertFalse(result["observational_release"])
+        np.testing.assert_allclose(
+            result["regions"][0]["anchor_bounds_mm"], [[0.09, 0.33]]
+        )
+        for invalid in (np.nan, 0.01, -0.1):
+            evidence["pixel_sigma_mm"][0, 0] = invalid
+            tracker = Reinspection([self.target])
+            self.assertEqual(tracker.observe(evidence, 0), 0)
+            self.assertTrue(tracker.invalid_observations)
+
     def test_high_point_confirmation_uses_its_own_repeat_view(self):
         tracker = Reinspection([self.target])
         repeated = {

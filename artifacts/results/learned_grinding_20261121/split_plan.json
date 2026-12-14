@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "task": "visible 097 flash/burr segmentation -> measured paths -> safe carried-workpiece execution -> reinspection",
+  "profile": "team_prior_20261121",
+  "training_seeds": [
+    9301,
+    9302,
+    9401,
+    9402,
+    9403,
+    9404
+  ],
+  "validation_seeds": [
+    9501,
+    9502
+  ],
+  "test_seeds": [
+    9601,
+    9602
+  ],
+  "historical_training_batch": "runs/data_reuse_20261121/team_prior_batch_final_02",
+  "new_batch": "runs/learned_grinding_20261121/synthetic_extension_01",
+  "same_entity_views_cases_tiles_share_split": true,
+  "test_used_for_model_selection": false,
+  "real_scans_used": false,
+  "appearance_calibrated": false,
+  "force_process_calibrated": false
+}

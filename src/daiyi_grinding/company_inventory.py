@@ -1068,7 +1068,7 @@ def archives_and_missing(inv):
     collection = inv.collection(
         "archived_resources", "local_archive", "archive"
     )
-    for folder in ("attachments", "."):
+    for folder in ("attachments", ".", "assets/cad/robot"):
         for path in sorted((inv.root / folder).glob("*.zip")):
             with zipfile.ZipFile(path) as archive:
                 members = [

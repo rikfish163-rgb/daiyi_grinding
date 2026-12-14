@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import argparse
 import csv
 import json
 import math
@@ -23,14 +22,19 @@ from .casting_profiles import (
     profile_provenance,
 )
 from .planning import path_length
-from .workstation_defects import WORKSTATION_CASES
 from .workstation_delivery import simulation_receipt
 from .workstation_inspection import (
     CELL_DETECTOR_CONFIG,
     NORMAL_HEIGHT_QUANTILE,
     Inspection,
 )
-from .workstation_jobs import JOB_FIELDS, JOB_FILE, job_profile, job_profiles
+from .workstation_jobs import (
+    JOB_FIELDS,
+    JOB_FILE,
+    job_profile,
+    job_profiles,
+    station_parser,
+)
 from .workstation_model import (
     CAMERA_SETUPS,
     CELL_CONFIG,
@@ -50,6 +54,7 @@ from .workstation_motion import (
 )
 from .workstation_planning import build_plan
 from .workstation_quality import register_scan_paths
+from .workstation_receipts import check_station_motion
 from .workstation_reuse import provenance
 from .workstation_transfers import shorten_transfers
 from .workstation_web import export_scene
@@ -65,10 +70,10 @@ def continuation_reason(
     observational_release,
 ):
     """Choose continuation from sensor evidence and the remaining pass budget."""
-    if mode != "removal":
-        return "clearance_pass_complete"
     if not motion_gate_passed:
         return "motion_safety_gate"
+    if mode != "removal":
+        return "clearance_pass_complete"
     if quality.get("overgrind", 0):
         return "overgrind_requires_disposition"
     if quality.get("negative_limit_risk", 0):
@@ -514,16 +519,17 @@ def run(args):
                 result["execution"] = execution
                 result["robot_executed"] = True
                 result["material_removal_simulated"] = args.mode == "removal"
-                result["motion_gate_passed"] = all(
-                    item["unexpected_contact_count"] == 0
-                    and item["tracking_trace_p95_mm"] is not None
-                    and item["tracking_trace_p95_mm"]
-                    < CELL_CONFIG["planning"]["tracking_p95_limit_mm"]
-                    and item["surface_tracking_p95_mm"] is not None
-                    and item["surface_tracking_p95_mm"]
-                    < CELL_CONFIG["planning"]["tracking_p95_limit_mm"]
-                    for item in result["executions"]
-                )
+                receipt = check_station_motion(sim, execution, mode=args.mode)
+                execution["motion_receipt"] = receipt
+                result["motion_gate_passed"] = receipt["passed"]
+                if not receipt["passed"]:
+                    result["observational_release"] = False
+                    result["geometric_goal_complete"] = False
+                    result["goal_complete"] = False
+                    result["controller_stopping"]["reason"] = (
+                        "motion_safety_gate"
+                    )
+                    break
                 write_json(out / "result.json", result)
                 status("rescanning")
                 removal.upload()
@@ -715,17 +721,10 @@ def run(args):
             sim.close()
 
 
-def positive_removal_rate(value):
-    """Decode a finite, positive synthetic normal-depth rate in mm/s."""
-    rate = float(value)
-    if not math.isfinite(rate) or rate <= 0:
-        raise argparse.ArgumentTypeError("去除率必须是有限正数，单位 mm/s")
-    return rate
-
-
 def parser():
-    argument_parser = argparse.ArgumentParser(description=__doc__)
-    argument_parser.add_argument("--seed", type=int, default=7007)
+    argument_parser = station_parser(
+        __doc__, mode="removal", max_passes=2, removal_rate=None
+    )
     argument_parser.add_argument("--workpiece-profile", choices=job_profiles())
     argument_parser.add_argument("--workpiece-id", default="097")
     argument_parser.add_argument(
@@ -738,11 +737,6 @@ def parser():
         help="独立仿真固定相机布局，低位侧视用于名义 CAD 外壁补采",
     )
     argument_parser.add_argument(
-        "--case",
-        choices=WORKSTATION_CASES,
-        default="mixed",
-    )
-    argument_parser.add_argument(
         "--casting-profile", choices=available_profiles(), default=BASE_PROFILE
     )
     argument_parser.add_argument(
@@ -752,27 +746,13 @@ def parser():
     argument_parser.add_argument("--roi")
     argument_parser.add_argument("--ids")
     argument_parser.add_argument(
-        "--mode", choices=("removal", "clearance"), default="removal"
-    )
-    argument_parser.add_argument(
-        "--views", choices=("single", "multi"), default="multi"
-    )
-    argument_parser.add_argument(
         "--tool", choices=("belt", "wheel"), default="belt"
     )
     argument_parser.add_argument(
         "--planner", choices=("global", "segmented"), default="segmented"
     )
     argument_parser.add_argument("--compare-planners", action="store_true")
-    argument_parser.add_argument(
-        "--max-passes", type=int, choices=(1, 2, 3), default=2
-    )
     argument_parser.add_argument("--realtime-factor", type=float, default=2.0)
-    argument_parser.add_argument(
-        "--removal-rate-mm-s",
-        type=positive_removal_rate,
-        help="仿真假定法向去除率（mm/s），按实际工具足迹与积分时长累积",
-    )
     argument_parser.add_argument(
         "--detector",
         choices=("geometric", "learned", "hybrid"),

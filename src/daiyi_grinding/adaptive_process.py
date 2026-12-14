@@ -30,6 +30,7 @@ from pathlib import Path
 import numpy as np
 
 from . import project
+from .file_io import sha256_file, write_json
 
 SCHEMA = "daiyi-adaptive-process-v1"
 OUTPUT_ROOT = project.RUNS / "enterprise_offline_20261123/p1_data_process_01"
@@ -49,23 +50,6 @@ SESSION_OVERRIDE_KEYS = (
     "passes",
     "dwell_scale",
 )
-
-
-def write_json(path, value):
-    """Write finite JSON with a trailing newline."""
-    Path(path).write_text(
-        json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-
-
-def sha256_file(path):
-    """Return the SHA-256 digest of one local file."""
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def _finite(value, name, minimum=None, maximum=None):

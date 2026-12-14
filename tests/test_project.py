@@ -16,6 +16,30 @@ from daiyi_grinding import calibration, project, run, serve, vla_experiment
 
 
 class ProjectIntegrationTests(unittest.TestCase):
+    def test_nested_sources_and_meshes_are_portable(self):
+        from daiyi_grinding.fixed_station import SOURCE_FILES
+        from daiyi_grinding.learned_defects import registered_checkpoint
+
+        self.assertTrue(
+            registered_checkpoint().is_relative_to(project.ROOT / "assets")
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            snapshot = Path(directory)
+            project.snapshot_sources(snapshot)
+            for name in (*SOURCE_FILES, "taught_scan/capture.py"):
+                self.assertEqual(
+                    (snapshot / name).read_bytes(),
+                    (project.SOURCE / name).read_bytes(),
+                )
+        station = project.ROOT / "assets/ier220_workstation"
+        manifest = json.loads((station / "manifest.json").read_text())
+        for group in manifest.values():
+            for items in group.values() if isinstance(group, dict) else [group]:
+                for name, mesh, *_ in items:
+                    self.assertFalse(Path(mesh).is_absolute())
+                    self.assertEqual(Path(mesh).name, name)
+                    self.assertTrue((station / mesh).is_file(), mesh)
+
     def test_imports_and_resources_from_outside_checkout(self):
         with tempfile.TemporaryDirectory() as directory:
             subprocess.run(
@@ -39,6 +63,7 @@ class ProjectIntegrationTests(unittest.TestCase):
                 "daiyi-vla",
                 "daiyi-serve",
                 "daiyi-workstation",
+                "daiyi-turntable",
                 "daiyi-workstation-benchmark",
                 "daiyi-defect-study",
                 "daiyi-cad-defects",

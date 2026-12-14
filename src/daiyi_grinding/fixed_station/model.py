@@ -6,9 +6,9 @@ from dataclasses import dataclass
 import mujoco
 import numpy as np
 
-from .cad_defects import camera_axes
-from .workstation_model import Workstation, _numbers
-from .workstation_motion import GeometricRemoval, transform
+from ..cad_defects import camera_axes
+from ..workstation_model import Workstation, _numbers
+from ..workstation_motion import GeometricRemoval, transform
 
 
 @dataclass(frozen=True)
@@ -43,6 +43,32 @@ class MountedHead:
 
 class HeadRemoval(GeometricRemoval):
     """Use measured tip, spindle velocity and casting pose for each sweep."""
+
+    def depth_limit(self, part, pose, depth, duration_s):
+        """Scale by local sliding speed and a bounded elastic engagement proxy."""
+        limit = super().depth_limit(part, pose, depth, duration_s)
+        if not getattr(self.sim, "precision", False):
+            return limit
+        radial = part["vertices"] @ pose[1:3, :3].T + pose[1:3, 3]
+        radius_ratio = (
+            np.linalg.norm(radial, axis=1) / self.sim.tool.footprint_radius
+        )
+        pressure_ratio = np.clip(depth / 0.00015, 0, 1)
+        return limit * 1.5 * radius_ratio * pressure_ratio
+
+    def summary(self):
+        result = super().summary()
+        if getattr(self.sim, "precision", False):
+            result["local_removal"] = {
+                "reference_rad_s": 180,
+                "reference_radius_mm": 2000
+                * self.sim.tool.footprint_radius
+                / 3,
+                "saturation_depth_mm": 0.15,
+                "model": "rotational sliding speed times capped normal overlap, no measured force or substrate erosion",
+                "calibrated": False,
+            }
+        return result
 
     def tool_pose(self):
         tip = self.sim.body_transform(self.sim.gripper)

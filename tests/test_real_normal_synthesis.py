@@ -634,12 +634,8 @@ class ClosedLoopHarvestTests(unittest.TestCase):
     def test_real_saved_functional_runs_preserve_empirical_scope_and_status(
         self,
     ):
-        base = project.RUNS / "enterprise_offline_20261123/functional_resume"
+        base = project.ROOT / "artifacts/results/functional_resume"
         names = ["thin_120483_finite_03", "burr_2026112397_low_camera_02"]
-        if not all((base / name / "result.json").is_file() for name in names):
-            self.skipTest(
-                "historical offline runs are not installed in this checkout"
-            )
         with tempfile.TemporaryDirectory() as tmp:
             thin = harvest_closed_loop_hard_examples(
                 base / names[0], Path(tmp) / "thin"

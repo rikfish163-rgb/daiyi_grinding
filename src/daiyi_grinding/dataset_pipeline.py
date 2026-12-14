@@ -33,6 +33,7 @@ from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 
 from . import project
+from .file_io import sha256_file, write_json
 
 SCHEMA = "daiyi-dataset-pipeline-v1"
 BUNDLE_SCHEMA = "daiyi-casting-sample-bundle-v1"
@@ -64,23 +65,6 @@ def unit(vectors):
     values = np.asarray(vectors, dtype=float)
     return values / np.maximum(
         np.linalg.norm(values, axis=-1, keepdims=True), 1e-12
-    )
-
-
-def sha256_file(path):
-    """Return the SHA-256 digest of one local file."""
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
-
-
-def write_json(path, value):
-    """Write finite JSON with a trailing newline."""
-    Path(path).write_text(
-        json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n",
-        encoding="utf-8",
     )
 
 

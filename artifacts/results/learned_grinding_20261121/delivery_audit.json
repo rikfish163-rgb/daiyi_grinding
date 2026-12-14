@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-21",
+  "timezone": "Asia/Shanghai",
+  "scope": "current ESTUN iER220-2700 / 097 CAD / fixed-belt synthetic grinding",
+  "trained_model": {
+    "checkpoint": "runs/learned_grinding_20261121/training_01/model.pt",
+    "sha256": "972f7fad8177f47ce47097d8c6eb277c8ddd31d1fe29c0f99a76a9d7c098b1c9",
+    "parameters": 387683,
+    "selected_step": 800,
+    "threshold": 0.35
+  },
+  "data": {
+    "cad_count": 1,
+    "episodes": 70,
+    "rgbd_views": 420,
+    "training_views": 252,
+    "validation_views": 84,
+    "test_views": 84,
+    "test_seeds": [
+      9601,
+      9602
+    ],
+    "real_scans_used": false
+  },
+  "frozen_test": {
+    "metrics": {
+      "foreground": {
+        "tp": 16490,
+        "fp": 1055,
+        "fn": 1048,
+        "precision": 0.9398689085209462,
+        "recall": 0.9402440415098643,
+        "f1": 0.940056437590856,
+        "iou": 0.8868929166890765
+      },
+      "per_kind": {
+        "seam": {
+          "tp": 16403,
+          "fp": 1051,
+          "fn": 952,
+          "precision": 0.9397845766013522,
+          "recall": 0.9451454912129069,
+          "f1": 0.9424574104398288,
+          "iou": 0.8911767901771162
+        },
+        "burr": {
+          "tp": 86,
+          "fp": 5,
+          "fn": 97,
+          "precision": 0.945054945054945,
+          "recall": 0.46994535519125685,
+          "f1": 0.6277372262773723,
+          "iou": 0.4574468085106383
+        }
+      },
+      "macro_class_f1": 0.7850973183586005
+    },
+    "normal_false_positive_pixels": 0,
+    "used_for_selection": false,
+    "truth_used_for_inference": false
+  },
+  "paired_test": {
+    "views": 84,
+    "geometric": {
+      "foreground": {
+        "tp": 6419,
+        "fp": 41,
+        "fn": 11119,
+        "precision": 0.9936532507739938,
+        "recall": 0.3660052457520812,
+        "f1": 0.5349612467705642,
+        "iou": 0.36515160134251096
+      },
+      "per_kind": {
+        "seam": {
+          "tp": 4167,
+          "fp": 21,
+          "fn": 13188,
+          "precision": 0.9949856733524355,
+          "recall": 0.24010371650821088,
+          "f1": 0.38685419857958503,
+          "iou": 0.2398135359116022
+        },
+        "burr": {
+          "tp": 53,
+          "fp": 2219,
+          "fn": 130,
+          "precision": 0.023327464788732395,
+          "recall": 0.2896174863387978,
+          "f1": 0.043177189409368634,
+          "iou": 0.022064945878434637
+        }
+      },
+      "macro_class_f1": 0.21501569399447684
+    },
+    "learned_measurable": {
+      "foreground": {
+        "tp": 15099,
+        "fp": 218,
+        "fn": 2439,
+        "precision": 0.9857674479336684,
+        "recall": 0.8609305508039685,
+        "f1": 0.919129508446203,
+        "iou": 0.8503604415408876
+      },
+      "per_kind": {
+        "seam": {
+          "tp": 15028,
+          "fp": 217,
+          "fn": 2327,
+          "precision": 0.98576582486061,
+          "recall": 0.8659176029962546,
+          "f1": 0.921963190184049,
+          "iou": 0.8552242203505577
+        },
+        "burr": {
+          "tp": 71,
+          "fp": 1,
+          "fn": 112,
+          "precision": 0.9861111111111112,
+          "recall": 0.3879781420765027,
+          "f1": 0.5568627450980392,
+          "iou": 0.3858695652173913
+        }
+      },
+      "macro_class_f1": 0.7394129676410441
+    },
+    "geometric_review_pixels": 6719
+  },
+  "actual_execution": {
+    "run": "runs/learned_grinding_20261121/burr_9101_closed_loop_01",
+    "role": "development closed-loop execution, not frozen test",
+    "admitted_paths": 4,
+    "executed": true,
+    "motion_gate_passed": true,
+    "task_status": "partial",
+    "goal_complete": false,
+    "matching_objects": 1,
+    "generated_objects": 3,
+    "machining_point_p95_mm": 0.7522289304510911,
+    "unexpected_contacts": 0,
+    "stock": {
+      "initial_peak_mm": 2.73245711753195,
+      "remaining_peak_mm": 0.2355972260901229,
+      "modified_vertices": 983,
+      "vertex_completion_rate": 1,
+      "residual_regions": [
+        {
+          "name": "added_defect_0",
+          "kind": "burr",
+          "region": "top_flange",
+          "remaining_peak_mm": 0.2355972260901229,
+          "vertices_above_0_3mm": 0
+        },
+        {
+          "name": "added_defect_1",
+          "kind": "burr",
+          "region": "top_flange",
+          "remaining_peak_mm": 0.17825260945941723,
+          "vertices_above_0_3mm": 0
+        },
+        {
+          "name": "added_defect_2",
+          "kind": "burr",
+          "region": "outer_wall",
+          "remaining_peak_mm": 0.07435778200583869,
+          "vertices_above_0_3mm": 0
+        }
+      ],
+      "nominal_cad_modified": false,
+      "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+    }
+  },
+  "checks": {
+    "full_tests_passed": 93,
+    "verify_log": "runs/learned_grinding_20261121/verify_01.log",
+    "source_hashes_match": true,
+    "checkpoint_hash_verified": true,
+    "synthetic_extension_audit_passed": true
+  },
+  "web": {
+    "url": "http://127.0.0.1:8848/",
+    "record_id": "76b62b3e0c1e455e8d9b8b74cc11ce96",
+    "http_status": 200,
+    "replay_visibly_completed": true,
+    "console_errors_and_warnings": 0,
+    "model_selection_invalidates_plan_verified": true,
+    "component_selection_and_visibility_verified": true,
+    "proof": "runs/learned_grinding_20261121/workstation_model_ui.jpg"
+  },
+  "limits": [
+    "one CAD and synthetic observations; real 097 scan calibration missing",
+    "burr recall and category correctness remain insufficient",
+    "complex mixed defects not fully removed; motion/collision limits retain failed paths",
+    "geometric excess clipping, no calibrated force/rate/heat/roughness/overcut validation"
+  ]
+}

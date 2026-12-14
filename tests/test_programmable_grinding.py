@@ -25,8 +25,8 @@ DEMO_ROOT = (
     / "enterprise_offline_20261123/dataset_scale_20261124/programmable_demo"
 )
 HISTORICAL_RESULT = (
-    project.RUNS
-    / "enterprise_offline_20261123/functional_resume/thin_120483_finite_03/result.json"
+    project.ROOT
+    / "artifacts/results/functional_resume/thin_120483_finite_03/result.json"
 )
 FIXED_TIME = "2026-11-24T00:00:00+00:00"
 
@@ -636,6 +636,45 @@ class ProgrammableSafetyTests(unittest.TestCase):
 
 
 class HistoricalReplayTests(unittest.TestCase):
+    def empty_archive(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        folder = Path(directory.name)
+        for name in ("paths", "detections", "registered_regions"):
+            (folder / f"{name}.json").write_text("[]")
+        return folder / "result.json"
+
+    def test_scan_only_archive_needs_no_reinspection(self):
+        path = self.empty_archive()
+        path.write_text(json.dumps({"mode": "clearance"}))
+        adapter = SavedRunReplayAdapter.from_run(path)
+        self.assertFalse(adapter.plan([], round_index=0)["preflight"]["passed"])
+
+    def test_motion_rejection_can_end_before_the_first_reinspection(self):
+        path = self.empty_archive()
+        run = {
+            "mode": "removal",
+            "preflight": {"passed": True},
+            "executions": [
+                {
+                    "unexpected_contact_count": 0,
+                    "tracking_trace_p95_mm": 0.1,
+                    "surface_tracking_p95_mm": 0.1,
+                    "motion_receipt": {"passed": False},
+                }
+            ],
+            "reinspections": [],
+        }
+        path.write_text(json.dumps(run))
+        adapter = SavedRunReplayAdapter.from_run(path)
+        feedback = adapter.execute({"paths": []}, round_index=0)
+        self.assertFalse(feedback["motion_gate_passed"])
+        self.assertFalse(feedback["execution_complete"])
+        run["executions"][0]["motion_receipt"]["passed"] = True
+        path.write_text(json.dumps(run))
+        with self.assertRaisesRegex(ValueError, "reinspection"):
+            SavedRunReplayAdapter.from_run(path)
+
     def test_real_saved_run_replays_two_observation_rounds_without_new_motion(
         self,
     ):

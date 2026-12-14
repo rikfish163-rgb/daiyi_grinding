@@ -1,1 +1,1 @@
-"""RGB-D perception, path planning and FR5 grinding simulation."""
+"""RGB-D inspection, trajectory planning and offline ESTUN and FR5 simulation."""

@@ -7,6 +7,7 @@ from types import SimpleNamespace
 from daiyi_grinding.workstation_receipts import (
     check_motion_receipt,
     check_station_motion,
+    recorded_motion_passed,
 )
 
 
@@ -28,6 +29,12 @@ class MotionReceiptTests(unittest.TestCase):
         result = check_motion_receipt(self.feedback, self.terminal_state, 1.0)
         self.assertTrue(result["passed"])
         self.assertEqual(result["failed_checks"], [])
+
+    def test_only_legacy_records_can_omit_the_entire_motion_receipt(self):
+        self.assertIsNone(recorded_motion_passed({}))
+        for value in (None, {}, {"passed": 1}, {"passed": "false"}):
+            with self.assertRaises(ValueError):
+                recorded_motion_passed({"motion_receipt": value})
 
     def test_surface_p95_does_not_hide_failed_trace_tracking(self):
         self.feedback["tracking_trace_p95_mm"] = 1.1
@@ -69,6 +76,7 @@ class MotionReceiptTests(unittest.TestCase):
         for field, value in (
             ("interrupted", True),
             ("unexpected_contact_count", 1),
+            ("unexpected_contact_count", False),
             ("last_phase", "trace"),
         ):
             with self.subTest(field=field):
@@ -78,6 +86,14 @@ class MotionReceiptTests(unittest.TestCase):
                         "passed"
                     ]
                 )
+
+    def test_clearance_requires_explicit_zero_tool_contact_steps(self):
+        for steps in (None, False, 1):
+            feedback = {**self.feedback, "tool_contact_steps": steps}
+            result = check_motion_receipt(
+                feedback, self.terminal_state, 1.0, clearance=True
+            )
+            self.assertEqual(result["failed_checks"], ["no_tool_contact"])
 
     def test_home_requires_measured_fixture_hold_and_grasp_release(self):
         for state in (

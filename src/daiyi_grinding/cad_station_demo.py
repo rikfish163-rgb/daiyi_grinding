@@ -8,7 +8,6 @@ view uses the same CAD pose with only the added defect meshes hidden.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import os
 import shutil
@@ -21,6 +20,7 @@ from PIL import Image
 from . import project
 from .cad_defects import camera_axes
 from .evaluation import score
+from .file_io import sha256_file, write_json
 from .perception import overlay
 from .planning import path_length, plan
 from .reference_detection import configuration, detect_reference
@@ -31,13 +31,6 @@ ADDED_SOURCE = (
     project.RUNS
     / "defect_study_20261118/cad_dataset/development/mixed_seed7007"
 )
-
-
-def write_json(path, value):
-    Path(path).write_text(
-        json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
-        encoding="utf-8",
-    )
 
 
 def build_scene(output):
@@ -122,19 +115,16 @@ def capture(output=DEFAULT_OUTPUT, width=1024, height=768):
         "reference_detection.py",
         "planning.py",
         "cad_station_demo.py",
+        "file_io.py",
     ):
         shutil.copyfile(project.SOURCE / name, snapshots / name)
     hashes = {
-        "original_station": hashlib.sha256(
-            STATION_SOURCE.read_bytes()
-        ).hexdigest(),
+        "original_station": sha256_file(STATION_SOURCE),
         "addition_files": {
-            path.name: hashlib.sha256(path.read_bytes()).hexdigest()
-            for path in defect_files
+            path.name: sha256_file(path) for path in defect_files
         },
         "source": {
-            path.name: hashlib.sha256(path.read_bytes()).hexdigest()
-            for path in snapshots.glob("*.py")
+            path.name: sha256_file(path) for path in snapshots.glob("*.py")
         },
     }
     try:

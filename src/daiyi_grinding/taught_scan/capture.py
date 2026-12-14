@@ -2,63 +2,17 @@
 
 from __future__ import annotations
 
-import fcntl
-import json
-import os
-from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
 
-from .. import project
+from ..file_io import write_json
+from ..workstation_runtime import RUN_ROOT as EXPERIMENT_ROOT
+from ..workstation_runtime import simulation_lock as simulation_lock
 from .cloud import CapturedView, rigid_transform
 
-RUN_ROOT = project.RUNS / "enterprise_offline_20261123/taught_scan_20261202"
-MUJOCO_LOCK = project.RUNS / "enterprise_offline_20261123/mujoco.lock"
-
-
-def write_json(path, value):
-    """Publish reproducible JSON without nonfinite measurements."""
-    path = Path(path)
-    temporary = path.with_suffix(path.suffix + ".tmp")
-    temporary.write_text(
-        json.dumps(
-            value,
-            ensure_ascii=False,
-            indent=2,
-            allow_nan=False,
-            default=lambda item: (
-                str(item) if isinstance(item, Path) else item.tolist()
-            ),
-        )
-        + "\n",
-        encoding="utf-8",
-    )
-    temporary.replace(path)
-
-
-@contextmanager
-def simulation_lock(*, already_held=False, wait=False):
-    """Use the shared lock once, optionally joining its explicit run queue."""
-    for name, value in {
-        "MUJOCO_GL": "egl",
-        "OMP_NUM_THREADS": "1",
-        "MKL_NUM_THREADS": "1",
-        "OPENBLAS_NUM_THREADS": "1",
-    }.items():
-        os.environ[name] = value
-    if already_held:
-        yield
-        return
-    MUJOCO_LOCK.parent.mkdir(parents=True, exist_ok=True)
-    with MUJOCO_LOCK.open("a+") as stream:
-        mode = fcntl.LOCK_EX if wait else fcntl.LOCK_EX | fcntl.LOCK_NB
-        fcntl.flock(stream, mode)
-        try:
-            yield
-        finally:
-            fcntl.flock(stream, fcntl.LOCK_UN)
+RUN_ROOT = EXPERIMENT_ROOT / "taught_scan_20261202"
 
 
 def optical_pose(position, target):

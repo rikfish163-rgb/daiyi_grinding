@@ -20,9 +20,9 @@ from scipy.spatial.transform import Rotation
 
 from .cad_defects import DEFAULT_MESH
 from .casting_scan_calibration import closest_surface, load_cloud
+from .file_io import sha256_file as sha256
+from .file_io import write_json
 from .project import RUNS
-from .team_data_reuse import sha256
-from .workstation_model import write_json
 
 INPUT_SCHEMA = "enterprise-registration-input-v1"
 OUTPUT_SCHEMA = "enterprise-registration-stress-v1"

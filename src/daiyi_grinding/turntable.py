@@ -1,336 +1,36 @@
 """Run the side-camera ESTUN simulation with a fixture-held workpiece."""
 
-import argparse
-import hashlib
 from dataclasses import replace
-from itertools import combinations
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
-from scipy import ndimage
 from scipy.spatial import cKDTree
-from scipy.spatial.transform import Rotation
 
 from . import project
-from .perception import unproject
-from .taught_scan.capture import simulation_lock, write_json
-from .turntable_model import HeadRemoval, TurntableStation
-from .workstation_defects import WORKSTATION_CASES
-from .workstation_inspection import CELL_DETECTOR_CONFIG, Inspection
-from .workstation_model import CELL_CONFIG, source_hashes
-from .workstation_motion import bind_commands, execute, preflight, transform
-from .workstation_planning import Commands, _path_rejection
+from .file_io import sha256_file, write_json
+from .fixed_station import CLEARANCE_MM, SOURCE_FILES
+from .fixed_station.inspection import (
+    PlaneInspection,
+    SideInspection,
+    covered_fragments,
+)
+from .fixed_station.model import HeadRemoval, TurntableStation
+from .fixed_station.planning import (
+    head_lift_mm,
+    local_normals,
+    plan_group,
+    table_groups,
+)
+from .fixed_station.precision import refine_normals
+from .workstation_jobs import station_parser
+from .workstation_model import CELL_CONFIG, CELL_PACKAGE, source_hashes
+from .workstation_motion import execute
 from .workstation_quality import register_scan_paths
-from .workstation_run import positive_removal_rate
+from .workstation_receipts import check_station_motion
+from .workstation_runtime import RUN_ROOT, simulation_lock
 
 LIMITS = CELL_CONFIG["planning"]
-RUN_ROOT = project.RUNS / "enterprise_offline_20261123"
-CLEARANCE_MM = 7.0
-
-
-def interrupted_seams(detections):
-    """Recognize aligned, separated ridge fragments without filling the gaps."""
-    fragments = {}
-    result = list(detections)
-    for index, item in enumerate(detections):
-        if (
-            item.kind != "burr"
-            or item.width_mm > CELL_DETECTOR_CONFIG.seam_max_width_mm
-            or item.length_mm
-            < CELL_DETECTOR_CONFIG.seam_min_aspect * item.width_mm
-        ):
-            continue
-        center = item.xyz.mean(axis=0)
-        _, _, axes = np.linalg.svd(item.xyz - center, full_matrices=False)
-        fragments[index] = center, axes[0]
-    for first, second in combinations(fragments, 2):
-        start, tangent = fragments[first]
-        end, other = fragments[second]
-        span = np.linalg.norm(end - start)
-        half_lengths = (
-            detections[first].length_mm + detections[second].length_mm
-        ) / 2
-        if not 0 < span * 1000 - half_lengths <= 10:
-            continue
-        direction = (end - start) / span
-        if (
-            span * 1000 + half_lengths < CELL_DETECTOR_CONFIG.seam_min_length_mm
-            or min(abs(direction @ tangent), abs(direction @ other)) < 0.94
-        ):
-            continue
-        for index in (first, second):
-            result[index] = replace(
-                detections[index],
-                kind="seam",
-                reason="separate aligned fragments of an interrupted ridge",
-            )
-    return result
-
-
-class SideInspection(Inspection):
-    """Classify oblique views by normal height and retain averaged depths."""
-
-    normal_height = True
-    save_depth_frames = False
-    anchor_limit = None
-    seam_height_quantile = 0.95
-    classify_components = staticmethod(interrupted_seams)
-
-    def _merge(self, detection, paths, observation, view_index):
-        for path in paths:
-            path["root_source"] = self.reference_source
-            path["clearance_mm"] = CLEARANCE_MM
-        super()._merge(detection, paths, observation, view_index)
-
-    def capture(self, index):
-        observation = super().capture(index)
-        if self.reinspection is not None:
-            isolated = sparse_excess(observation)
-            if isolated:
-                self.geometric_review.append(
-                    {"view": index, "isolated_positive_pixels": isolated}
-                )
-        return observation
-
-
-class PlaneInspection(SideInspection):
-    """Infer a level flange from depth alone inside a fixed fixture volume."""
-
-    reference_source = "dominant observed horizontal plane, no CAD depth"
-
-    def reference_view(self, depth, intrinsics, camera):
-        return measured_plane(depth, intrinsics, camera)
-
-
-def measured_plane(depth, intrinsics, camera):
-    """Keep bounded deviations surrounded by observed coplanar support."""
-    points = unproject(depth, intrinsics, camera)
-    height = points[..., 2]
-    inside = (
-        (np.abs(points[..., 0]) < 0.27)
-        & (np.abs(points[..., 1]) < 0.23)
-        & (height > 0.15)
-        & (height < 0.41)
-    )
-    bins, counts = np.unique(np.round(height[inside], 4), return_counts=True)
-    if not len(counts) or counts.max() < 1000:
-        raise ValueError("可见水平面支持不足，拒绝推断未知件轨迹")
-    plane = bins[counts.argmax()]
-    support = inside & (np.abs(height - plane) < 0.00015)
-    plane = np.median(height[support])
-    filled = ndimage.binary_fill_holes(
-        ndimage.binary_closing(support, iterations=1)
-    )
-    rays = (
-        unproject(np.ones_like(depth), intrinsics, camera)[..., 2]
-        - camera[2, 3]
-    )
-    reference = np.full_like(depth, np.nan, dtype=float)
-    np.divide(plane - camera[2, 3], rays, out=reference, where=rays < -0.01)
-    return reference, filled & inside & (np.abs(height - plane) < 0.015)
-
-
-def covered_fragments(paths, radius):
-    """Find short, differently classified views already inside a seam sweep."""
-    seams = [path["nominal_xyz"] for path in paths if path["kind"] == "seam"]
-    if not seams:
-        return set()
-    tree = cKDTree(np.vstack(seams))
-    burrs = {}
-    for path in paths:
-        if path["kind"] == "burr":
-            burrs.setdefault(path["detection_id"], []).extend(
-                path["nominal_xyz"]
-            )
-    return {
-        identity
-        for identity, points in burrs.items()
-        if tree.query(points)[0].max() < radius
-    }
-
-
-def sparse_excess(observation):
-    """Check repeated, above-tolerance pixels below the component size gate."""
-    selected = (
-        observation["surface"]
-        & ~observation["mask"]
-        & (observation["depth_sample_counts"] >= 2)
-    )
-    displacement = (
-        observation["xyz"][selected] - observation["reference_xyz"][selected]
-    )
-    height = np.einsum(
-        "ij,ij->i", displacement, observation["normals"][selected]
-    )
-    return int(
-        np.count_nonzero(
-            height * 1000 - 2 * observation["noise_sigma_mm"]
-            > LIMITS["target_remaining_height_mm"]
-        )
-    )
-
-
-def local_normals(path, target):
-    """Estimate tip axes from nearby observed reference pixels on the same face."""
-    points = np.asarray(path["nominal_xyz"])
-    normals = np.asarray(target["normals"])
-    same_face = normals @ path["normal"] > 0.9
-    if not same_face.any():
-        raise ValueError("无同面法向支持")
-    tree = cKDTree(np.asarray(target["points"])[same_face])
-    distances, indices = tree.query(points, k=min(9, tree.n))
-    if tree.n == 1:
-        distances, indices = distances[:, None], indices[:, None]
-    if np.any(distances[:, 0] > 0.005):
-        raise ValueError("轨迹偏离登记表面")
-    axes = np.median(normals[same_face][indices], axis=1)
-    return axes / np.linalg.norm(axes, axis=1, keepdims=True)
-
-
-def recipe(path, mode):
-    """Size a simulated pass from observed stock, independent of plant wear."""
-    height = path["normal_height_mm"]
-    if not np.isfinite(height) or not 0 < height <= 5:
-        raise ValueError("观测高度不在自动加工范围内")
-    if mode == "clearance":
-        return {
-            "offset_mm": CLEARANCE_MM,
-            "feed_mm_s": 24.0,
-            "spindle_rad_s": 0.0,
-        }
-    speed = 210.0 if height > 1 else 150.0
-    capacity = path["tool_diameter_mm"] / 2 * 2.0 * speed / 180
-    feed = min(path["recipe"]["feed_mm_s"], capacity / height)
-    if path.get("followup"):
-        feed = min(feed, 0.5 * path["recipe"]["feed_mm_s"])
-    return {
-        "offset_mm": LIMITS["material_allowance_mm"],
-        "feed_mm_s": feed,
-        "spindle_rad_s": speed,
-    }
-
-
-def table_groups(paths):
-    """Index outer walls toward the robot and keep the top at zero yaw."""
-    groups = {}
-    for path in paths:
-        normal = np.asarray(path["normal"])
-        angle = 0
-        if normal[2] < 0.8:
-            yaw = np.rad2deg(np.arctan2(normal[1], normal[0])) + 180
-            angle = int(round((135 - yaw) / 30) * 30) % 360
-        groups.setdefault(angle, []).append(path)
-    return sorted(groups.items())
-
-
-def append_trace(builder, path, parameters, roll):
-    """Build checked transfers and normal approaches around one observed line."""
-    sim = builder.sim
-    fixture = sim.body_transform(sim.workpiece)
-    normals = path["tip_normals"]
-    base_rotation = (
-        np.diag([1, -1, -1])
-        @ Rotation.from_euler("z", roll, degrees=True).as_matrix()
-    )
-    offset = parameters["offset_mm"] / 1000
-    points = np.asarray(path["nominal_xyz"]) + offset * normals
-    approach = points[0] + normals[0] * 0.06
-    retract = points[-1] + normals[-1] * 0.06
-
-    def move(point, phase, speed=0.12, index=0):
-        outward = fixture[:3, :3] @ normals[index]
-        rotation = (
-            Rotation.align_vectors([-outward], [[0, 0, -1]])[0].as_matrix()
-            @ base_rotation
-        )
-        position = fixture[:3, :3] @ point + fixture[:3, 3]
-        before = len(builder.items)
-        builder.end_effector_leg(
-            transform(rotation, position),
-            phase,
-            speed,
-            point=point,
-            detection_id=path["detection_id"],
-            segment_id=path["segment_id"],
-        )
-        if phase == "trace":
-            count = len(builder.items) - before
-            for step, command in enumerate(builder.items[before:], 1):
-                start = points[index - 1]
-                command["point"] = start + (point - start) * step / count
-
-    first = len(builder.items)
-    if normals[0, 2] < 0.8:
-        outside = approach.copy()
-        outside[:2] += normals[0, :2] * 0.13
-        above = outside.copy()
-        above[2] = 0.57
-        move(above, "transfer")
-        move(outside, "transfer")
-    move(approach, "transfer")
-    move(points[0], "approach", 0.035)
-    for index, point in enumerate(points[1:], 1):
-        move(point, "trace", parameters["feed_mm_s"] / 1000, index)
-    move(retract, "retract", 0.04, -1)
-    if normals[-1, 2] < 0.8:
-        outside = retract.copy()
-        outside[:2] += normals[-1, :2] * 0.13
-        move(outside, "transfer", index=-1)
-        above = outside.copy()
-        above[2] = 0.57
-        move(above, "transfer", index=-1)
-    for command in builder.items[first:]:
-        if command["phase"] in {"approach", "trace"}:
-            command["spindle_rad_s"] = parameters["spindle_rad_s"]
-
-
-def plan_group(sim, paths, mode):
-    """Try bounded spindle rolls and check the actual continuous return route."""
-    builder = Commands(sim)
-    rows = []
-    for path in paths:
-        reason, length = _path_rejection(path, sim.workpiece_package, sim.tool)
-        row = {
-            "segment_id": path["segment_id"],
-            "length_mm": length,
-            "detection_id": path["detection_id"],
-            "admitted": False,
-        }
-        rows.append(row)
-        if reason:
-            row["reason"] = reason
-            continue
-        if "tip_normals" not in path:
-            row["reason"] = path.get("normal_rejection", "缺少局部法向支持")
-            continue
-        try:
-            parameters = recipe(path, mode)
-        except ValueError as error:
-            row["reason"] = str(error)
-            continue
-        row["recipe"] = parameters
-        saved = builder.saved()
-        failures = []
-        for roll in (0, 90, -90, 180):
-            try:
-                append_trace(builder, path, parameters, roll)
-            except ValueError as error:
-                builder.restore(saved)
-                failures.append(str(error))
-            else:
-                row.update(admitted=True, roll_deg=roll)
-                break
-        if failures:
-            row["rejections"] = failures
-    if not builder.items or not all(row["admitted"] for row in rows):
-        return [], {"passed": False, "rows": rows}
-    try:
-        builder.end_effector_leg(sim.initial_pose(), "home")
-    except ValueError as error:
-        return [], {"passed": False, "rows": rows, "reason": str(error)}
-    commands = bind_commands(sim, builder.items)
-    return commands, {**preflight(sim, commands), "rows": rows}
 
 
 def execute_group(sim, paths, mode, removal, prefix):
@@ -361,17 +61,12 @@ def execute_group(sim, paths, mode, removal, prefix):
         removal=removal,
         prefix=prefix,
     )
-    result.update(executed=True, execution=feedback)
-    limit = LIMITS["tracking_p95_limit_mm"]
-    result["motion_passed"] = (
-        not feedback["unexpected_contact_count"]
-        and not feedback["interrupted"]
-        and all(
-            feedback[key] is not None and feedback[key] < limit
-            for key in ("tracking_trace_p95_mm", "surface_tracking_p95_mm")
-        )
-        and bool(sim.data.eq_active[sim.fixture_weld])
-        and (mode != "clearance" or feedback["tool_contact_steps"] == 0)
+    receipt = check_station_motion(sim, feedback, mode=mode)
+    result.update(
+        executed=True,
+        execution=feedback,
+        motion_passed=receipt["passed"],
+        motion_receipt=receipt,
     )
     return result
 
@@ -437,6 +132,9 @@ def cycle(sim, mode, max_passes, rate, angles, *, detector="cad"):
     if detector == "plane" and mode != "clearance":
         raise ValueError("无数模模式只允许观测与空走")
     inspection_type = PlaneInspection if detector == "plane" else SideInspection
+    if angles is None:
+        angles = CELL_CONFIG["turntable"]["angles_deg"]
+    complete_scan = set(CELL_CONFIG["turntable"]["angles_deg"]).issubset(angles)
     removal = HeadRemoval(sim, rate_mm_s=rate)
     passes = []
     samples = []
@@ -495,12 +193,29 @@ def cycle(sim, mode, max_passes, rate, angles, *, detector="cad"):
                 permitted.append({**path, "segment_id": len(permitted) + 1})
         write_json(sim.output / f"pass_{index:02d}_targets.json", targets)
         by_id = {target["id"]: target for target in targets}
+        confirmed = {
+            region["id"]: region["upper_peak_mm"]
+            for region in (quality or {}).get("regions", [])
+            if region.get("status_reason") == "positive_excess"
+        }
         for path in paths:
             path["followup"] = index > 0
             try:
-                path["tip_normals"] = local_normals(
-                    path, by_id[path["detection_id"]]
-                )
+                axes = local_normals(path, by_id[path["detection_id"]])
+                if getattr(sim, "precision", False):
+                    axes = refine_normals(path["nominal_xyz"], axes)
+                    if mode == "removal":
+                        path["footprint_lift_mm"] = head_lift_mm(
+                            sim,
+                            path["nominal_xyz"],
+                            axes,
+                            by_id[path["detection_id"]],
+                        )
+                    if path["detection_id"] in confirmed:
+                        path["confirmed_peak_upper_mm"] = confirmed[
+                            path["detection_id"]
+                        ]
+                path["tip_normals"] = axes
             except ValueError as error:
                 path["normal_rejection"] = str(error)
         write_json(sim.output / f"pass_{index:02d}_paths.json", paths)
@@ -542,6 +257,9 @@ def cycle(sim, mode, max_passes, rate, angles, *, detector="cad"):
         "max_passes": max_passes,
         "tool": sim.tool.summary(),
         "detector": detector,
+        "precision": getattr(sim, "precision", False),
+        "sensor_stress": getattr(sim, "sensor_stress", False),
+        "scan_angles_deg": list(angles),
         "reference_source": inspection_type.reference_source,
         "camera": sim.camera_config,
         "real_calibration_verified": False,
@@ -557,7 +275,8 @@ def cycle(sim, mode, max_passes, rate, angles, *, detector="cad"):
         "clearance_evaluation": coverage,
         "stage_one_passed": reason == "clearance_pass_complete"
         and detected_all
-        and initial["view_count"] == 6
+        and complete_scan
+        and initial["view_count"] >= len(angles)
         and bool(coverage)
         and all(row["covered"] == row["above_limit"] for row in coverage),
         "goal_complete": released
@@ -567,26 +286,34 @@ def cycle(sim, mode, max_passes, rate, angles, *, detector="cad"):
 
 
 def parser():
-    arguments = argparse.ArgumentParser(description=__doc__)
+    arguments = station_parser(
+        __doc__, mode="clearance", max_passes=3, removal_rate=2.0
+    )
     arguments.add_argument(
         "--workpiece-id", choices=("097", "021"), default="097"
-    )
-    arguments.add_argument("--case", choices=WORKSTATION_CASES, default="mixed")
-    arguments.add_argument("--seed", type=int, default=7007)
-    arguments.add_argument(
-        "--mode", choices=("clearance", "removal"), default="clearance"
-    )
-    arguments.add_argument(
-        "--views", choices=("single", "multi"), default="multi"
     )
     arguments.add_argument(
         "--detector", choices=("cad", "plane"), default="cad"
     )
     arguments.add_argument(
-        "--max-passes", type=int, choices=(1, 2, 3), default=3
+        "--precision",
+        action="store_true",
+        help="精细轨迹、粘连缺陷分离及局部速度去除模型",
     )
     arguments.add_argument(
-        "--removal-rate-mm-s", type=positive_removal_rate, default=2.0
+        "--sensor-stress",
+        action="store_true",
+        help="距离、入射角、边缘缺测与逐帧偏差压力测试",
+    )
+    arguments.add_argument(
+        "--dense-scan", action="store_true", help="每 30° 扫描，保留原六个机位"
+    )
+    arguments.add_argument(
+        "--camera-height-m",
+        type=float,
+        choices=(1.12, 1.16, 1.20, 1.28, 1.40),
+        default=1.20,
+        help="固定侧相机世界坐标高度，瞄准点不变",
     )
     arguments.add_argument("--output", type=Path, required=True)
     return arguments
@@ -600,32 +327,48 @@ def main(argv=None):
         raise ValueError("种子须非负，研究合成 casting 工况仅支持 097")
     if args.detector == "plane" and args.mode != "clearance":
         raise ValueError("无数模模式只允许观测与空走")
+    if args.dense_scan and args.views == "single":
+        raise ValueError("单视角与加密扫描不能同时启用")
+    angles = [0] if args.views == "single" else None
+    if args.dense_scan:
+        angles = list(range(0, 360, 30))
     output = args.output.resolve()
     if RUN_ROOT.resolve() not in output.parents:
         raise ValueError(f"新实验须在 {RUN_ROOT} 下")
     output.mkdir(parents=True)
     write_json(output / "config.json", vars(args))
+    camera = {
+        **CELL_CONFIG["camera"],
+        "position_world_m": [
+            *CELL_CONFIG["camera"]["position_world_m"][:2],
+            args.camera_height_m,
+        ],
+    }
+    cell = replace(CELL_PACKAGE, config={**CELL_CONFIG, "camera": camera})
     with simulation_lock(wait=True):
         sim = TurntableStation(
             output,
             args.seed,
             args.case,
             workpiece_id=args.workpiece_id,
-            camera_setup="low_side_simulation",
+            camera_setup="low_side_simulation"
+            if args.camera_height_m == 1.2
+            else "original",
+            cell_package=cell,
         )
         try:
+            sim.precision = args.precision
+            sim.sensor_stress = args.sensor_stress
             hashes = source_hashes(args.workpiece_id)
-            for name in ("turntable.py", "turntable_model.py"):
-                hashes[name] = hashlib.sha256(
-                    (project.SOURCE / name).read_bytes()
-                ).hexdigest()
+            for name in SOURCE_FILES:
+                hashes[name] = sha256_file(project.SOURCE / name)
             write_json(output / "source_hashes.json", hashes)
             result = cycle(
                 sim,
                 args.mode,
                 args.max_passes,
                 args.removal_rate_mm_s,
-                [0] if args.views == "single" else None,
+                angles,
                 detector=args.detector,
             )
             write_json(output / "result.json", result)

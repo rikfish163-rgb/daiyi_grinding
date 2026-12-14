@@ -1,0 +1,705 @@
+{
+  "passed": true,
+  "profile": "team_prior_20261121",
+  "counts": {
+    "episodes": 56,
+    "views": 336,
+    "objects": 88,
+    "fragments": 152,
+    "visible_objects": 75,
+    "root_samples": 7417,
+    "depth_consistent_root_samples": 1464,
+    "adapted_clouds_executed": 271,
+    "adapted_clouds_empty": 65,
+    "normal_false_positive_pixels": 0,
+    "normal_predicted_paths": 0
+  },
+  "source_hashes_match": true,
+  "hash_scope": "recorded frozen generation snapshots and unchanged CAD",
+  "raw_labels_isolated": true,
+  "shared_materials_verified": true,
+  "fixed_camera_and_integrated_encoder_verified": true,
+  "root_to_original_CAD_max_mm": 1.1370473920057824e-12,
+  "backprojection_numeric_max_mm": 0.00017242367143390056,
+  "macro_min_visible_pixels": 2099,
+  "depth_noise_mad_sigma_mm_range": [
+    0.11956458538770676,
+    0.12029363214969635
+  ],
+  "source_kind": "team synthetic prior; real 097 scan not obtained",
+  "metric_scope": "synthetic file, geometry and numerical checks; no real metrology",
+  "samples": [
+    {
+      "case": "casting_flash",
+      "seed": 9401,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.0,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9402,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 1,
+        "review": 3,
+        "preserve": 0
+      },
+      "f1": 0.7365053978408637,
+      "predicted_paths": 4
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9403,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 3,
+        "preserve": 0
+      },
+      "f1": 0.07635327635327635,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9404,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.047019311502938706,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9501,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.5869652139144342,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9502,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 1,
+        "review": 3,
+        "preserve": 0
+      },
+      "f1": 0.4153605015673981,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9601,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 1,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.4084419615145872,
+      "predicted_paths": 4
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9602,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 4,
+        "preserve": 0
+      },
+      "f1": 0.0,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9401,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 3,
+        "preserve": 0
+      },
+      "f1": 0.5726256983240223,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9402,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 3,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.9099099099099099,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9403,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.34712411705348134,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9404,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 3,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.5808580858085809,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9501,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 3,
+        "preserve": 0
+      },
+      "f1": 0.5462653288740246,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9502,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.5923344947735192,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9601,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 3,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.9144811858608894,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9602,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.3520408163265306,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9401,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.9873524451939292,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9402,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 0,
+        "preserve": 1
+      },
+      "f1": 0.9260748530776368,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9403,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 1,
+        "preserve": 1
+      },
+      "f1": 0.1703896103896104,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9404,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 1,
+        "preserve": 1
+      },
+      "f1": 0.7370914258645191,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9501,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.9886694723211396,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9502,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 1,
+        "preserve": 1
+      },
+      "f1": 0.500865551067513,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9601,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 1,
+        "preserve": 1
+      },
+      "f1": 0.7911344853493614,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9602,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 1,
+        "preserve": 1
+      },
+      "f1": 0.7387083157450401,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9401,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.7868453105968332,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9402,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.3802197802197802,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9403,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 3,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.631858407079646,
+      "predicted_paths": 4
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9404,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 3,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.7784679089026915,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9501,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 3,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.8908765652951699,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9502,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 3,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.8676171079429735,
+      "predicted_paths": 4
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9601,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 3,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.7484276729559748,
+      "predicted_paths": 4
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9602,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 3,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.9157792836398838,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9401,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.21052631578947367,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9402,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.8157894736842105,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9403,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.5970149253731343,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9404,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.7441860465116279,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9501,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.8225806451612904,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9502,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.5945945945945946,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9601,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.7,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9602,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.4857142857142857,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9401,
+      "counts_by_predicted_kind": {
+        "seam": 2,
+        "burr": 2,
+        "review": 4,
+        "preserve": 1
+      },
+      "f1": 0.5742056074766355,
+      "predicted_paths": 5
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9402,
+      "counts_by_predicted_kind": {
+        "seam": 3,
+        "burr": 5,
+        "review": 8,
+        "preserve": 0
+      },
+      "f1": 0.8053386341047849,
+      "predicted_paths": 12
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9403,
+      "counts_by_predicted_kind": {
+        "seam": 3,
+        "burr": 2,
+        "review": 8,
+        "preserve": 1
+      },
+      "f1": 0.4804119919073018,
+      "predicted_paths": 6
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9404,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 6,
+        "review": 5,
+        "preserve": 1
+      },
+      "f1": 0.5875971795335383,
+      "predicted_paths": 8
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9501,
+      "counts_by_predicted_kind": {
+        "seam": 2,
+        "burr": 4,
+        "review": 8,
+        "preserve": 1
+      },
+      "f1": 0.5898543767002721,
+      "predicted_paths": 9
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9502,
+      "counts_by_predicted_kind": {
+        "seam": 2,
+        "burr": 6,
+        "review": 8,
+        "preserve": 1
+      },
+      "f1": 0.5657216494845361,
+      "predicted_paths": 10
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9601,
+      "counts_by_predicted_kind": {
+        "seam": 2,
+        "burr": 6,
+        "review": 9,
+        "preserve": 0
+      },
+      "f1": 0.6529655669731387,
+      "predicted_paths": 11
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9602,
+      "counts_by_predicted_kind": {
+        "seam": 2,
+        "burr": 3,
+        "review": 7,
+        "preserve": 1
+      },
+      "f1": 0.4194722474977252,
+      "predicted_paths": 7
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9401,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9402,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9403,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9404,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9501,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9502,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9601,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9602,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    }
+  ]
+}

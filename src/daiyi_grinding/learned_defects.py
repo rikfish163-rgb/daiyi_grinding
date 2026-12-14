@@ -7,7 +7,6 @@ registration assumption in the current simulation.
 
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import time
@@ -18,6 +17,7 @@ import numpy as np
 from scipy import ndimage
 
 from . import project
+from .file_io import sha256_file as file_sha256
 from .perception import Detection
 from .thin_reference import _fill_for_geometry, _measure_region
 
@@ -36,14 +36,6 @@ FEATURE_NAMES = (
 )
 FEATURE_VERSION = "rgbd_registered_v1"
 REGISTRY_FILE = project.ROOT / "config/learned_detector.json"
-
-
-def file_sha256(path):
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as file:
-        for chunk in iter(lambda: file.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def registered_checkpoint():

@@ -15,8 +15,9 @@ from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 
 from .cad_defects import DEFAULT_MESH
-from .team_data_reuse import distribution, sha256
-from .workstation_model import write_json
+from .file_io import sha256_file as sha256
+from .file_io import write_json
+from .team_data_reuse import distribution
 
 
 def _lzf_decode(data, size):

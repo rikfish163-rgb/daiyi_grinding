@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import os
 import shutil
 import time
 from pathlib import Path
@@ -24,24 +23,12 @@ from .company_discovery import (
     freeze_prediction,
 )
 from .company_station_packages import RUN_ROOT
+from .file_io import write_json as _save
 from .workpiece_packages import load_workpiece_package
 from .workstation_receipts import check_station_motion
+from .workstation_runtime import require_cpu_environment, simulation_lock
 
 DISCOVERY_ROOT = RUN_ROOT / "discovery"
-
-
-def _save(path, value):
-    Path(path).write_text(
-        json.dumps(
-            value,
-            ensure_ascii=False,
-            indent=2,
-            allow_nan=False,
-            default=lambda item: item.tolist(),
-        )
-        + "\n",
-        encoding="utf-8",
-    )
 
 
 def _reference(path):
@@ -88,6 +75,8 @@ def _snapshot_sources(output):
         "workstation_planning",
         "workstation_quality",
         "workstation_receipts",
+        "workstation_runtime",
+        "file_io",
         "workstation_regrind",
         "workstation_inspection",
         "thin_reference",
@@ -435,15 +424,12 @@ def run_preflight(output, package_path, prediction_path):
     This creates the same package's nominal plant, checks every contact and
     connecting motion in scratch state, and integrates no grinding motion.
     """
-    from .cad021_validation import CPU_ENVIRONMENT, mujoco_lock
     from .company_station import audit_geometry
     from .company_station_process import nominal_chart
     from .workstation_model import Workstation
     from .workstation_planning import build_plan
 
-    for key, expected in CPU_ENVIRONMENT.items():
-        if os.environ.get(key) != expected:
-            raise RuntimeError(f"Expected {key}={expected}")
+    require_cpu_environment()
     output = _new_output(output)
     _snapshot_sources(output)
     prediction, digest = load_frozen_prediction(prediction_path)
@@ -469,7 +455,7 @@ def run_preflight(output, package_path, prediction_path):
         result["stop_reason"] = "predicted_root_admission_blocked"
         _save(output / "result.json", result)
         return result
-    with mujoco_lock():
+    with simulation_lock(wait=True):
         sim = Workstation(
             output / "model", case="normal", workpiece_package=package
         )
@@ -520,9 +506,7 @@ def run_simulation(
     bounded same-part passes. Physical robot commands are never issued.
     """
     from .cad021_validation import (
-        CPU_ENVIRONMENT,
         RecordedRemoval,
-        mujoco_lock,
         observed_change,
         scan_021,
     )
@@ -533,9 +517,7 @@ def run_simulation(
     from .workstation_planning import build_plan
     from .workstation_regrind import regrind_paths
 
-    for key, expected in CPU_ENVIRONMENT.items():
-        if os.environ.get(key) != expected:
-            raise RuntimeError(f"Expected {key}={expected}")
+    require_cpu_environment()
     if (
         case not in {"normal", "process"}
         or not np.isfinite(rate_mm_s)
@@ -563,7 +545,7 @@ def run_simulation(
     }
     sim, removal = None, None
     stage = "plant_setup"
-    with mujoco_lock():
+    with simulation_lock(wait=True):
         try:
             chart = nominal_chart(package)
             plant = process_input(package, chart)

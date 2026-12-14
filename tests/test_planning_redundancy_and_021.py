@@ -12,6 +12,8 @@ from scipy.spatial.transform import Rotation
 from daiyi_grinding.planning_stress import PlanningFixture
 from daiyi_grinding.workstation_motion import transform
 
+CLOCKED_GRASP = Path(__file__).parent / "fixtures/clocked_grasp"
+
 
 class WorkpiecePackageTests(unittest.TestCase):
     def test_invalid_cad_units_and_nonrigid_grasps_are_rejected_at_loading_boundary(
@@ -140,17 +142,12 @@ class ContactRedundancyTests(unittest.TestCase):
     def test_clocked_grasp_uses_safe_belt_width_to_admit_interrupted_trace(
         self,
     ):
-        from daiyi_grinding.project import ROOT
         from daiyi_grinding.workstation_model import Workstation
         from daiyi_grinding.workstation_motion import preflight
         from daiyi_grinding.workstation_planning import build_plan
 
-        source = (
-            ROOT
-            / "runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_prepare_01"
-        )
-        paths = json.loads((source / "paths.json").read_text())
-        profile = json.loads((source / "profile.json").read_text())
+        paths = json.loads((CLOCKED_GRASP / "paths.json").read_text())
+        profile = json.loads((CLOCKED_GRASP / "profile.json").read_text())
         with tempfile.TemporaryDirectory() as directory:
             sim = Workstation(
                 directory,
@@ -326,16 +323,11 @@ class MultiGraspPlanningTests(unittest.TestCase):
     def test_automatic_grasp_fallback_emits_verified_operations_and_fixture_checkpoint(
         self,
     ):
-        from daiyi_grinding.project import ROOT
         from daiyi_grinding.workstation_model import Workstation
         from daiyi_grinding.workstation_planning import build_plan
 
-        source = (
-            ROOT
-            / "runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_prepare_01"
-        )
-        paths = json.loads((source / "paths.json").read_text())
-        profile = json.loads((source / "profile.json").read_text())
+        paths = json.loads((CLOCKED_GRASP / "paths.json").read_text())
+        profile = json.loads((CLOCKED_GRASP / "profile.json").read_text())
         with tempfile.TemporaryDirectory() as directory:
             sim = Workstation(
                 directory,

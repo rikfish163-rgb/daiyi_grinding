@@ -39,6 +39,8 @@ from PIL import Image, ImageDraw
 from scipy import ndimage
 from scipy.optimize import linear_sum_assignment
 
+from .file_io import sha256_file as sha256
+from .file_io import write_json
 from .learned_defects import (
     REGISTRY_FILE,
     LearnedDetector,
@@ -106,27 +108,10 @@ SOURCE_FILES = (
 )
 
 
-def sha256(path):
-    """Hash a file without importing the simulation-backed report helpers."""
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
 def file_record(path, **metadata):
     """Absolute file reference with its actual content hash."""
     path = Path(path).resolve()
     return {"path": str(path), "sha256": sha256(path), **metadata}
-
-
-def write_json(path, value):
-    """Write strict JSON; non-finite metrics must be explicit nulls."""
-    Path(path).write_text(
-        json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-        encoding="utf-8",
-    )
 
 
 def stable_hash(value):

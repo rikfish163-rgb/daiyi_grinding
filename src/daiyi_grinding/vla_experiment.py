@@ -8,7 +8,6 @@ repository does not bundle VLA weights or external model code.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import os
 import platform
@@ -21,26 +20,14 @@ from pathlib import Path
 import numpy as np
 
 from . import project
+from .file_io import sha256_file as sha_file
+from .file_io import write_json
 
 DEFAULT_OUTPUT = project.RUNS / "vla/shadow_new"
 PROMPTS = {
     "grind": "Use the ball abrasive held by the left robot arm to trace the narrow casting parting seam and local burrs on the metal flange. Preserve the broad design rib, boss and recessed opening. Keep the other arm still.",
     "hold": "Keep both robot arms still. Do not touch the metal flange.",
 }
-
-
-def sha_file(path):
-    h = hashlib.sha256()
-    with Path(path).open("rb") as f:
-        for block in iter(lambda: f.read(8 * 1024 * 1024), b""):
-            h.update(block)
-    return h.hexdigest()
-
-
-def write_json(path, value):
-    Path(path).write_text(
-        json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
-    )
 
 
 def prepare(args):

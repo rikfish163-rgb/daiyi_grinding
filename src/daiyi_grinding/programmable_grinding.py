@@ -24,6 +24,8 @@ from pathlib import Path
 from typing import Callable, Literal, Protocol
 
 from . import project
+from .file_io import write_json as _write_json
+from .workstation_receipts import recorded_motion_passed, valid_tracking_error
 
 CHECKPOINT_SCHEMA = "daiyi-programmable-grinding-checkpoint-v1"
 TRACE_SCHEMA = "daiyi-programmable-grinding-trace-v1"
@@ -154,17 +156,6 @@ def _ids(value, name):
 
 def _timestamp():
     return datetime.now(UTC).isoformat()
-
-
-def _write_json(path, value):
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_suffix(path.suffix + ".tmp")
-    temporary.write_text(
-        json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    temporary.replace(path)
 
 
 def _observed_regions(rows):
@@ -415,14 +406,28 @@ class SavedRunReplayAdapter:
             )
         )["planning"]["tracking_p95_limit_mm"]
         rounds = []
-        for index, execution in enumerate(result.get("executions", [])):
-            recheck = result["reinspections"][index]
-            previous = result["reinspections"][index - 1] if index else None
-            motion_gate = execution["unexpected_contact_count"] == 0 and all(
-                execution.get(key) is not None
-                and execution[key] < tracking_limit
-                for key in ("tracking_trace_p95_mm", "surface_tracking_p95_mm")
+        executions = result.get("executions", [])
+        rechecks = result.get("reinspections", [])
+        for index, execution in enumerate(executions):
+            previous = rechecks[index - 1] if index else None
+            rejected = recorded_motion_passed(execution) is False
+            motion_gate = (
+                not rejected
+                and execution["unexpected_contact_count"] == 0
+                and all(
+                    valid_tracking_error(execution.get(key), tracking_limit)
+                    for key in (
+                        "tracking_trace_p95_mm",
+                        "surface_tracking_p95_mm",
+                    )
+                )
             )
+            if index < len(rechecks):
+                quality = rechecks[index]["region_reinspection"]
+            elif rejected and index == len(executions) - 1:
+                quality = {}
+            else:
+                raise ValueError("Missing reinspection for recorded motion")
             rounds.append(
                 {
                     "preflight": _json_copy(
@@ -443,9 +448,9 @@ class SavedRunReplayAdapter:
                             if key in execution
                         },
                         "motion_gate_passed": motion_gate,
-                        "execution_complete": True,
+                        "execution_complete": not rejected,
                     },
-                    "quality": _quality_report(recheck["region_reinspection"]),
+                    "quality": _quality_report(quality),
                 }
             )
         return cls(

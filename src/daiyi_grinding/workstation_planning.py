@@ -134,6 +134,7 @@ class Commands:
         self.clock = 0.0
         self.max_error = 0.0
         self.rrt_repairs = 0
+        self.blocking_contact = None
 
     def saved(self):
         return (
@@ -153,6 +154,12 @@ class Commands:
             self.budget.check("collision")
         self.sim.set_scratch_pose(q, self.attached)
         contacts = unexpected_contacts(self.sim, self.sim.scratch, phase)
+        if contacts and getattr(self.sim, "mounted_tool", False):
+            self.blocking_contact = {
+                "phase": phase,
+                "tcp_world_m": self.sim.scratch.xpos[self.sim.gripper].copy(),
+                **max(contacts, key=lambda contact: contact["penetration_mm"]),
+            }
         if self.budget is not None:
             self.budget.check()
         return contacts
@@ -252,6 +259,11 @@ class Commands:
         count = max(
             1, int(np.ceil(max(distance / 0.008, angle / np.deg2rad(4))))
         )
+        if phase == "trace" and getattr(self.sim, "precision", False):
+            count = max(
+                count,
+                int(np.ceil(max(distance / 0.0005, angle / np.deg2rad(1)))),
+            )
         curve = Slerp(
             [0, 1], Rotation.from_matrix([start_pose[:3, :3], goal[:3, :3]])
         )

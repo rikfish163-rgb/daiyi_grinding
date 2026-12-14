@@ -6,6 +6,12 @@ from daiyi_grinding.workstation_run import continuation_reason
 
 
 class WorkstationStoppingTests(unittest.TestCase):
+    def test_rejected_clearance_cannot_report_a_completed_pass(self):
+        self.assertEqual(
+            continuation_reason("clearance", False, {}, [], 0, 1, False),
+            "motion_safety_gate",
+        )
+
     def test_overgrind_stops_even_when_another_path_and_budget_remain(self):
         reason = continuation_reason(
             "removal", True, {"overgrind": 1}, [object()], 0, 3, False

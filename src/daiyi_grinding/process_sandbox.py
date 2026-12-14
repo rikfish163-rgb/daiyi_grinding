@@ -25,6 +25,8 @@ from pathlib import Path
 import numpy as np
 
 from . import project
+from .file_io import sha256_file as sha256
+from .file_io import write_json as _write_json
 
 CONFIG_FILE = project.ROOT / "config/process_sandbox_20261123.json"
 OUTPUT_ROOT = project.RUNS / "enterprise_offline_20261123/process"
@@ -62,15 +64,6 @@ R_AND_D_ROLES = (
     "measurement_uncertainty",
     "adaptive_control",
 )
-
-
-def sha256(path):
-    """Return the SHA-256 of a local file for provenance-only pinning."""
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def load_config(path=CONFIG_FILE):
@@ -965,13 +958,6 @@ COMPARISON_FIELDS = (
     "fixed_failures",
     "contract_failures",
 )
-
-
-def _write_json(path, value):
-    Path(path).write_text(
-        json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
 
 
 def _artifact(path, base):

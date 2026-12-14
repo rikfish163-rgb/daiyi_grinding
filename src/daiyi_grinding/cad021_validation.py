@@ -10,21 +10,19 @@ from __future__ import annotations
 
 import argparse
 import copy
-import fcntl
 import hashlib
 import importlib.metadata
 import json
-import os
 import shlex
 import sys
 import time
-from contextlib import contextmanager
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
 from scipy.spatial.transform import Rotation
 
+from .file_io import write_json as _save
 from .perception import project
 from .project import ROOT
 from .thin_reference import detect_thin_reference
@@ -36,35 +34,23 @@ from .workstation_inspection import (
     sample_depth,
     surface_normals,
 )
-from .workstation_model import Workstation, source_hashes, write_json
+from .workstation_model import Workstation, source_hashes
 from .workstation_motion import GeometricRemoval, execute
 from .workstation_planning import build_plan
 from .workstation_quality import Reinspection
 from .workstation_receipts import check_station_motion
 from .workstation_regrind import regrind_paths
+from .workstation_runtime import (
+    CPU_ENVIRONMENT,
+    MUJOCO_LOCK,
+    require_cpu_environment,
+    simulation_lock,
+)
 
 RUN_ROOT = ROOT / "runs/enterprise_offline_20261123/cad021_20261202"
-LOCK_PATH = ROOT / "runs/enterprise_offline_20261123/mujoco.lock"
 LEGACY_VALIDATION = (
     ROOT / "runs/enterprise_offline_20261123/p0b_planning_03/validate.py"
 )
-CPU_ENVIRONMENT = {
-    "MUJOCO_GL": "egl",
-    "OMP_NUM_THREADS": "1",
-    "MKL_NUM_THREADS": "1",
-    "OPENBLAS_NUM_THREADS": "1",
-}
-
-
-def _save(path, value):
-    write_json(
-        path,
-        json.loads(
-            json.dumps(
-                value, default=lambda item: item.tolist(), allow_nan=False
-            )
-        ),
-    )
 
 
 def _reference(path):
@@ -75,15 +61,9 @@ def _reference(path):
     }
 
 
-@contextmanager
 def mujoco_lock():
-    """Serialize model creation, rendering and integration in this runner."""
-    with LOCK_PATH.open("a") as stream:
-        fcntl.flock(stream, fcntl.LOCK_EX)
-        try:
-            yield
-        finally:
-            fcntl.flock(stream, fcntl.LOCK_UN)
+    """Retain blocking acquisition for existing CAD and capture scripts."""
+    return simulation_lock(wait=True)
 
 
 def nominal_chart():
@@ -729,9 +709,7 @@ def run(output, *, seed=20261202, rate_mm_s=0.5):
         raise ValueError("021 运行须使用 cad021_20261202 下的新子目录")
     if not np.isfinite(rate_mm_s) or rate_mm_s <= 0:
         raise ValueError("模拟去除率须为正有限 mm/s")
-    for name, expected in CPU_ENVIRONMENT.items():
-        if os.environ.get(name) != expected:
-            raise RuntimeError(f"Expected {name}={expected}")
+    require_cpu_environment()
     output.mkdir(parents=True, exist_ok=False)
     chart = nominal_chart()
     command = [
@@ -755,16 +733,13 @@ def run(output, *, seed=20261202, rate_mm_s=0.5):
             "seed": seed,
             "synthetic_removal_rate_mm_s": rate_mm_s,
             "environment": CPU_ENVIRONMENT,
-            "lock_path": str(LOCK_PATH),
+            "lock_path": str(MUJOCO_LOCK),
             "lock_owner": "this runner; no additional outer flock",
             "command": command,
         },
     )
     hashes = source_hashes("021")
     hashes[Path(__file__).name] = _reference(__file__)["sha256"]
-    hashes["workstation_receipts.py"] = _reference(
-        Path(__file__).with_name("workstation_receipts.py")
-    )["sha256"]
     _save(output / "source_hashes.json", hashes)
     snapshots = output / "source_snapshot"
     snapshots.mkdir()

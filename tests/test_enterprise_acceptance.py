@@ -158,6 +158,16 @@ class EnterpriseAcceptanceTests(unittest.TestCase):
         self.assertEqual(matrix["signed_surface"]["evidence_status"], "pass")
         self.assertEqual(matrix["signed_surface"]["status"], "unknown")
 
+    def test_station_rejection_holds_even_with_good_tracking(self):
+        def reject_motion(result):
+            result["executions"][-1]["motion_receipt"] = {"passed": False}
+            result["motion_gate_passed"] = False
+
+        report = self.rewrite_cycle(reject_motion)
+        rows = {row["id"]: row for row in report["matrix"]}
+        self.assertEqual(rows["motion_tracking"]["status"], "fail")
+        self.assertEqual(rows["simulation_cycle"]["status"], "fail")
+
     def test_no_motion_control_does_not_claim_a_motion_pass(self):
         matrix = self.matrix("normal_no_action")
         self.assertEqual(matrix["motion_tracking"]["status"], "unknown")

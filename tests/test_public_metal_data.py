@@ -5,6 +5,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 from PIL import Image
@@ -60,9 +61,11 @@ class PublicAcquisitionTests(unittest.TestCase):
             original = b"publisher original\x00\x01"
             with zipfile.ZipFile(root / "good.zip", "w") as archive:
                 archive.writestr("a/source.bin", original)
-            rows = data.extract_archive(
-                root / "good.zip", root / "out", root / "m"
-            )
+            with patch.object(data.shutil, "disk_usage") as usage:
+                usage.return_value.free = 10 * 1024**3 + len(original)
+                rows = data.extract_archive(
+                    root / "good.zip", root / "out", root / "m"
+                )
             self.assertEqual((root / "out/a/source.bin").read_bytes(), original)
             self.assertEqual(
                 rows[0]["sha256"], hashlib.sha256(original).hexdigest()
@@ -71,6 +74,20 @@ class PublicAcquisitionTests(unittest.TestCase):
                 data.extract_archive(
                     root / "good.zip", root / "out", root / "m"
                 )
+
+    def test_insufficient_disk_space_prevents_partial_extraction(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            with zipfile.ZipFile(root / "good.zip", "w") as archive:
+                archive.writestr("sample.bin", b"x")
+            with patch.object(data.shutil, "disk_usage") as usage:
+                usage.return_value.free = 10 * 1024**3
+                with self.assertRaisesRegex(OSError, "disk headroom"):
+                    data.extract_archive(
+                        root / "good.zip", root / "out", root / "m"
+                    )
+            self.assertFalse((root / "out").exists())
+            self.assertFalse((root / "m").exists())
 
     def test_cached_download_must_match_original_source_and_hash(self):
         with tempfile.TemporaryDirectory() as tmp:

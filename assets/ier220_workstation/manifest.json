@@ -3,7 +3,7 @@
     "columns": [
       [
         "columns_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c0.stl",
+        "meshes/station/columns_c0.stl",
         [
           0.64,
           0.64,
@@ -13,7 +13,7 @@
       ],
       [
         "columns_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c1.stl",
+        "meshes/station/columns_c1.stl",
         [
           0.32,
           0.32,
@@ -23,7 +23,7 @@
       ],
       [
         "columns_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c2.stl",
+        "meshes/station/columns_c2.stl",
         [
           1.0,
           1.0,
@@ -33,7 +33,7 @@
       ],
       [
         "columns_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c3.stl",
+        "meshes/station/columns_c3.stl",
         [
           0.0,
           1.0,
@@ -43,7 +43,7 @@
       ],
       [
         "columns_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c4.stl",
+        "meshes/station/columns_c4.stl",
         [
           0.36,
           0.46,
@@ -53,7 +53,7 @@
       ],
       [
         "columns_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c5.stl",
+        "meshes/station/columns_c5.stl",
         [
           0.51,
           0.04,
@@ -63,7 +63,7 @@
       ],
       [
         "columns_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c6.stl",
+        "meshes/station/columns_c6.stl",
         [
           0.0,
           0.0,
@@ -73,7 +73,7 @@
       ],
       [
         "columns_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c7.stl",
+        "meshes/station/columns_c7.stl",
         [
           0.12,
           0.13,
@@ -83,7 +83,7 @@
       ],
       [
         "columns_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c8.stl",
+        "meshes/station/columns_c8.stl",
         [
           1.0,
           1.0,
@@ -93,7 +93,7 @@
       ],
       [
         "columns_c9.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/columns_c9.stl",
+        "meshes/station/columns_c9.stl",
         [
           0.0,
           0.0,
@@ -105,7 +105,7 @@
     "loading_station": [
       [
         "loading_station_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c0.stl",
+        "meshes/station/loading_station_c0.stl",
         [
           0.32,
           0.32,
@@ -115,7 +115,7 @@
       ],
       [
         "loading_station_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c1.stl",
+        "meshes/station/loading_station_c1.stl",
         [
           1.0,
           1.0,
@@ -125,7 +125,7 @@
       ],
       [
         "loading_station_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c2.stl",
+        "meshes/station/loading_station_c2.stl",
         [
           0.87,
           0.41,
@@ -135,7 +135,7 @@
       ],
       [
         "loading_station_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c3.stl",
+        "meshes/station/loading_station_c3.stl",
         [
           0.05,
           0.52,
@@ -145,7 +145,7 @@
       ],
       [
         "loading_station_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c4.stl",
+        "meshes/station/loading_station_c4.stl",
         [
           0.0,
           0.0,
@@ -155,7 +155,7 @@
       ],
       [
         "loading_station_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c5.stl",
+        "meshes/station/loading_station_c5.stl",
         [
           0.22,
           0.22,
@@ -165,7 +165,7 @@
       ],
       [
         "loading_station_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c6.stl",
+        "meshes/station/loading_station_c6.stl",
         [
           0.22,
           0.0,
@@ -175,7 +175,7 @@
       ],
       [
         "loading_station_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c7.stl",
+        "meshes/station/loading_station_c7.stl",
         [
           0.08,
           1.0,
@@ -185,7 +185,7 @@
       ],
       [
         "loading_station_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c8.stl",
+        "meshes/station/loading_station_c8.stl",
         [
           0.0,
           1.0,
@@ -195,7 +195,7 @@
       ],
       [
         "loading_station_c9.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c9.stl",
+        "meshes/station/loading_station_c9.stl",
         [
           1.0,
           0.22,
@@ -205,7 +205,7 @@
       ],
       [
         "loading_station_c10.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/loading_station_c10.stl",
+        "meshes/station/loading_station_c10.stl",
         [
           1.0,
           0.15,
@@ -217,7 +217,7 @@
     "safety_fences": [
       [
         "safety_fences_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/safety_fences_c0.stl",
+        "meshes/station/safety_fences_c0.stl",
         [
           0.0,
           0.0,
@@ -227,7 +227,7 @@
       ],
       [
         "safety_fences_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/safety_fences_c1.stl",
+        "meshes/station/safety_fences_c1.stl",
         [
           0.96,
           0.64,
@@ -237,7 +237,7 @@
       ],
       [
         "safety_fences_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/safety_fences_c2.stl",
+        "meshes/station/safety_fences_c2.stl",
         [
           0.32,
           0.32,
@@ -247,7 +247,7 @@
       ],
       [
         "safety_fences_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/safety_fences_c3.stl",
+        "meshes/station/safety_fences_c3.stl",
         [
           1.0,
           1.0,
@@ -257,7 +257,7 @@
       ],
       [
         "safety_fences_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/safety_fences_c4.stl",
+        "meshes/station/safety_fences_c4.stl",
         [
           0.52,
           0.52,
@@ -267,7 +267,7 @@
       ],
       [
         "safety_fences_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/safety_fences_c5.stl",
+        "meshes/station/safety_fences_c5.stl",
         [
           0.0,
           0.0,
@@ -279,7 +279,7 @@
     "pedestal_plate": [
       [
         "pedestal_plate_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/pedestal_plate_c0.stl",
+        "meshes/station/pedestal_plate_c0.stl",
         [
           0.32,
           0.32,
@@ -289,7 +289,7 @@
       ],
       [
         "pedestal_plate_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/pedestal_plate_c1.stl",
+        "meshes/station/pedestal_plate_c1.stl",
         [
           0.0,
           0.0,
@@ -301,7 +301,7 @@
     "tool_tables": [
       [
         "tool_tables_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/tool_tables_c0.stl",
+        "meshes/station/tool_tables_c0.stl",
         [
           0.66,
           0.69,
@@ -311,7 +311,7 @@
       ],
       [
         "tool_tables_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/tool_tables_c1.stl",
+        "meshes/station/tool_tables_c1.stl",
         [
           0.0,
           0.0,
@@ -321,7 +321,7 @@
       ],
       [
         "tool_tables_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/tool_tables_c2.stl",
+        "meshes/station/tool_tables_c2.stl",
         [
           0.32,
           0.32,
@@ -331,7 +331,7 @@
       ],
       [
         "tool_tables_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/tool_tables_c3.stl",
+        "meshes/station/tool_tables_c3.stl",
         [
           0.0,
           0.0,
@@ -343,7 +343,7 @@
     "operator_dummy": [
       [
         "operator_dummy_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/operator_dummy_c0.stl",
+        "meshes/station/operator_dummy_c0.stl",
         [
           1.0,
           1.0,
@@ -355,7 +355,7 @@
     "cabinets": [
       [
         "cabinets_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c0.stl",
+        "meshes/station/cabinets_c0.stl",
         [
           0.32,
           0.32,
@@ -365,7 +365,7 @@
       ],
       [
         "cabinets_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c1.stl",
+        "meshes/station/cabinets_c1.stl",
         [
           0.6,
           0.64,
@@ -375,7 +375,7 @@
       ],
       [
         "cabinets_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c2.stl",
+        "meshes/station/cabinets_c2.stl",
         [
           0.52,
           0.55,
@@ -385,7 +385,7 @@
       ],
       [
         "cabinets_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c3.stl",
+        "meshes/station/cabinets_c3.stl",
         [
           1.0,
           1.0,
@@ -395,7 +395,7 @@
       ],
       [
         "cabinets_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c4.stl",
+        "meshes/station/cabinets_c4.stl",
         [
           0.05,
           0.05,
@@ -405,7 +405,7 @@
       ],
       [
         "cabinets_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c5.stl",
+        "meshes/station/cabinets_c5.stl",
         [
           1.0,
           0.0,
@@ -415,7 +415,7 @@
       ],
       [
         "cabinets_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c6.stl",
+        "meshes/station/cabinets_c6.stl",
         [
           0.03,
           0.03,
@@ -425,7 +425,7 @@
       ],
       [
         "cabinets_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c7.stl",
+        "meshes/station/cabinets_c7.stl",
         [
           0.52,
           0.52,
@@ -435,7 +435,7 @@
       ],
       [
         "cabinets_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c8.stl",
+        "meshes/station/cabinets_c8.stl",
         [
           0.0,
           0.21,
@@ -445,7 +445,7 @@
       ],
       [
         "cabinets_c9.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c9.stl",
+        "meshes/station/cabinets_c9.stl",
         [
           0.97,
           0.91,
@@ -455,7 +455,7 @@
       ],
       [
         "cabinets_c10.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c10.stl",
+        "meshes/station/cabinets_c10.stl",
         [
           1.0,
           1.0,
@@ -465,7 +465,7 @@
       ],
       [
         "cabinets_c11.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c11.stl",
+        "meshes/station/cabinets_c11.stl",
         [
           0.87,
           0.41,
@@ -475,7 +475,7 @@
       ],
       [
         "cabinets_c12.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c12.stl",
+        "meshes/station/cabinets_c12.stl",
         [
           0.01,
           0.01,
@@ -485,7 +485,7 @@
       ],
       [
         "cabinets_c13.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/cabinets_c13.stl",
+        "meshes/station/cabinets_c13.stl",
         [
           0.0,
           0.0,
@@ -497,7 +497,7 @@
     "vision_sensor": [
       [
         "vision_sensor_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c0.stl",
+        "meshes/station/vision_sensor_c0.stl",
         [
           0.48,
           0.0,
@@ -507,7 +507,7 @@
       ],
       [
         "vision_sensor_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c1.stl",
+        "meshes/station/vision_sensor_c1.stl",
         [
           1.0,
           1.0,
@@ -517,7 +517,7 @@
       ],
       [
         "vision_sensor_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c2.stl",
+        "meshes/station/vision_sensor_c2.stl",
         [
           1.0,
           0.9,
@@ -527,7 +527,7 @@
       ],
       [
         "vision_sensor_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c3.stl",
+        "meshes/station/vision_sensor_c3.stl",
         [
           1.0,
           1.0,
@@ -537,7 +537,7 @@
       ],
       [
         "vision_sensor_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c4.stl",
+        "meshes/station/vision_sensor_c4.stl",
         [
           0.1,
           0.1,
@@ -547,7 +547,7 @@
       ],
       [
         "vision_sensor_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c5.stl",
+        "meshes/station/vision_sensor_c5.stl",
         [
           0.32,
           0.32,
@@ -557,7 +557,7 @@
       ],
       [
         "vision_sensor_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c6.stl",
+        "meshes/station/vision_sensor_c6.stl",
         [
           0.03,
           0.03,
@@ -567,7 +567,7 @@
       ],
       [
         "vision_sensor_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c7.stl",
+        "meshes/station/vision_sensor_c7.stl",
         [
           1.0,
           1.0,
@@ -577,7 +577,7 @@
       ],
       [
         "vision_sensor_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c8.stl",
+        "meshes/station/vision_sensor_c8.stl",
         [
           0.05,
           0.05,
@@ -587,7 +587,7 @@
       ],
       [
         "vision_sensor_c9.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c9.stl",
+        "meshes/station/vision_sensor_c9.stl",
         [
           0.96,
           0.96,
@@ -597,7 +597,7 @@
       ],
       [
         "vision_sensor_c10.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c10.stl",
+        "meshes/station/vision_sensor_c10.stl",
         [
           0.47,
           0.62,
@@ -607,7 +607,7 @@
       ],
       [
         "vision_sensor_c11.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/vision_sensor_c11.stl",
+        "meshes/station/vision_sensor_c11.stl",
         [
           0.46,
           1.0,
@@ -619,7 +619,7 @@
     "stiff_spindle": [
       [
         "stiff_spindle_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c0.stl",
+        "meshes/station/stiff_spindle_c0.stl",
         [
           0.36,
           0.46,
@@ -629,7 +629,7 @@
       ],
       [
         "stiff_spindle_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c1.stl",
+        "meshes/station/stiff_spindle_c1.stl",
         [
           0.37,
           0.37,
@@ -639,7 +639,7 @@
       ],
       [
         "stiff_spindle_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c2.stl",
+        "meshes/station/stiff_spindle_c2.stl",
         [
           0.32,
           0.32,
@@ -649,7 +649,7 @@
       ],
       [
         "stiff_spindle_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c3.stl",
+        "meshes/station/stiff_spindle_c3.stl",
         [
           0.0,
           0.0,
@@ -659,7 +659,7 @@
       ],
       [
         "stiff_spindle_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c4.stl",
+        "meshes/station/stiff_spindle_c4.stl",
         [
           1.0,
           0.0,
@@ -669,7 +669,7 @@
       ],
       [
         "stiff_spindle_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c5.stl",
+        "meshes/station/stiff_spindle_c5.stl",
         [
           1.0,
           1.0,
@@ -679,7 +679,7 @@
       ],
       [
         "stiff_spindle_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c6.stl",
+        "meshes/station/stiff_spindle_c6.stl",
         [
           0.01,
           0.01,
@@ -689,7 +689,7 @@
       ],
       [
         "stiff_spindle_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c7.stl",
+        "meshes/station/stiff_spindle_c7.stl",
         [
           0.0,
           0.0,
@@ -699,7 +699,7 @@
       ],
       [
         "stiff_spindle_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/stiff_spindle_c8.stl",
+        "meshes/station/stiff_spindle_c8.stl",
         [
           0.0,
           0.0,
@@ -711,7 +711,7 @@
     "belt_grinder": [
       [
         "belt_grinder_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/belt_grinder_c0.stl",
+        "meshes/station/belt_grinder_c0.stl",
         [
           0.32,
           0.32,
@@ -723,7 +723,7 @@
     "floor": [
       [
         "floor_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/station/floor_c0.stl",
+        "meshes/station/floor_c0.stl",
         [
           0.32,
           0.32,
@@ -737,7 +737,7 @@
     "base": [
       [
         "base_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/base_c0.stl",
+        "meshes/robot/base_c0.stl",
         [
           1.0,
           0.29,
@@ -747,7 +747,7 @@
       ],
       [
         "base_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/base_c1.stl",
+        "meshes/robot/base_c1.stl",
         [
           0.31,
           0.4,
@@ -757,7 +757,7 @@
       ],
       [
         "base_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/base_c2.stl",
+        "meshes/robot/base_c2.stl",
         [
           0.0,
           0.0,
@@ -767,7 +767,7 @@
       ],
       [
         "base_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/base_c3.stl",
+        "meshes/robot/base_c3.stl",
         [
           0.69,
           0.64,
@@ -777,7 +777,7 @@
       ],
       [
         "base_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/base_c4.stl",
+        "meshes/robot/base_c4.stl",
         [
           0.32,
           0.32,
@@ -787,7 +787,7 @@
       ],
       [
         "base_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/base_c5.stl",
+        "meshes/robot/base_c5.stl",
         [
           0.6,
           0.64,
@@ -797,7 +797,7 @@
       ],
       [
         "base_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/base_c6.stl",
+        "meshes/robot/base_c6.stl",
         [
           0.22,
           0.22,
@@ -809,7 +809,7 @@
     "link1": [
       [
         "link1_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c0.stl",
+        "meshes/robot/link1_c0.stl",
         [
           1.0,
           0.29,
@@ -819,7 +819,7 @@
       ],
       [
         "link1_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c1.stl",
+        "meshes/robot/link1_c1.stl",
         [
           1.0,
           1.0,
@@ -829,7 +829,7 @@
       ],
       [
         "link1_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c2.stl",
+        "meshes/robot/link1_c2.stl",
         [
           0.03,
           0.03,
@@ -839,7 +839,7 @@
       ],
       [
         "link1_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c3.stl",
+        "meshes/robot/link1_c3.stl",
         [
           0.53,
           0.53,
@@ -849,7 +849,7 @@
       ],
       [
         "link1_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c4.stl",
+        "meshes/robot/link1_c4.stl",
         [
           0.56,
           0.53,
@@ -859,7 +859,7 @@
       ],
       [
         "link1_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c5.stl",
+        "meshes/robot/link1_c5.stl",
         [
           0.24,
           0.26,
@@ -869,7 +869,7 @@
       ],
       [
         "link1_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c6.stl",
+        "meshes/robot/link1_c6.stl",
         [
           0.07,
           0.07,
@@ -879,7 +879,7 @@
       ],
       [
         "link1_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c7.stl",
+        "meshes/robot/link1_c7.stl",
         [
           0.59,
           0.64,
@@ -889,7 +889,7 @@
       ],
       [
         "link1_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c8.stl",
+        "meshes/robot/link1_c8.stl",
         [
           0.05,
           0.05,
@@ -899,7 +899,7 @@
       ],
       [
         "link1_c9.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c9.stl",
+        "meshes/robot/link1_c9.stl",
         [
           0.38,
           0.34,
@@ -909,7 +909,7 @@
       ],
       [
         "link1_c10.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c10.stl",
+        "meshes/robot/link1_c10.stl",
         [
           0.45,
           0.45,
@@ -919,7 +919,7 @@
       ],
       [
         "link1_c11.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c11.stl",
+        "meshes/robot/link1_c11.stl",
         [
           0.78,
           0.78,
@@ -929,7 +929,7 @@
       ],
       [
         "link1_c12.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c12.stl",
+        "meshes/robot/link1_c12.stl",
         [
           1.0,
           0.0,
@@ -939,7 +939,7 @@
       ],
       [
         "link1_c13.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link1_c13.stl",
+        "meshes/robot/link1_c13.stl",
         [
           0.0,
           0.0,
@@ -951,7 +951,7 @@
     "link2": [
       [
         "link2_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link2_c0.stl",
+        "meshes/robot/link2_c0.stl",
         [
           1.0,
           1.0,
@@ -961,7 +961,7 @@
       ],
       [
         "link2_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link2_c1.stl",
+        "meshes/robot/link2_c1.stl",
         [
           1.0,
           0.29,
@@ -971,7 +971,7 @@
       ],
       [
         "link2_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link2_c2.stl",
+        "meshes/robot/link2_c2.stl",
         [
           0.56,
           0.53,
@@ -981,7 +981,7 @@
       ],
       [
         "link2_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link2_c3.stl",
+        "meshes/robot/link2_c3.stl",
         [
           0.05,
           0.05,
@@ -991,7 +991,7 @@
       ],
       [
         "link2_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link2_c4.stl",
+        "meshes/robot/link2_c4.stl",
         [
           0.45,
           0.45,
@@ -1001,7 +1001,7 @@
       ],
       [
         "link2_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link2_c5.stl",
+        "meshes/robot/link2_c5.stl",
         [
           1.0,
           0.0,
@@ -1011,7 +1011,7 @@
       ],
       [
         "link2_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link2_c6.stl",
+        "meshes/robot/link2_c6.stl",
         [
           0.0,
           0.0,
@@ -1023,7 +1023,7 @@
     "link3": [
       [
         "link3_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c0.stl",
+        "meshes/robot/link3_c0.stl",
         [
           1.0,
           0.29,
@@ -1033,7 +1033,7 @@
       ],
       [
         "link3_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c1.stl",
+        "meshes/robot/link3_c1.stl",
         [
           0.03,
           0.03,
@@ -1043,7 +1043,7 @@
       ],
       [
         "link3_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c2.stl",
+        "meshes/robot/link3_c2.stl",
         [
           0.53,
           0.53,
@@ -1053,7 +1053,7 @@
       ],
       [
         "link3_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c3.stl",
+        "meshes/robot/link3_c3.stl",
         [
           0.22,
           0.22,
@@ -1063,7 +1063,7 @@
       ],
       [
         "link3_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c4.stl",
+        "meshes/robot/link3_c4.stl",
         [
           0.32,
           0.32,
@@ -1073,7 +1073,7 @@
       ],
       [
         "link3_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c5.stl",
+        "meshes/robot/link3_c5.stl",
         [
           0.59,
           0.64,
@@ -1083,7 +1083,7 @@
       ],
       [
         "link3_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c6.stl",
+        "meshes/robot/link3_c6.stl",
         [
           0.38,
           0.34,
@@ -1093,7 +1093,7 @@
       ],
       [
         "link3_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c7.stl",
+        "meshes/robot/link3_c7.stl",
         [
           1.0,
           0.0,
@@ -1103,7 +1103,7 @@
       ],
       [
         "link3_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link3_c8.stl",
+        "meshes/robot/link3_c8.stl",
         [
           1.0,
           1.0,
@@ -1115,7 +1115,7 @@
     "link4": [
       [
         "link4_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c0.stl",
+        "meshes/robot/link4_c0.stl",
         [
           1.0,
           1.0,
@@ -1125,7 +1125,7 @@
       ],
       [
         "link4_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c1.stl",
+        "meshes/robot/link4_c1.stl",
         [
           0.22,
           0.22,
@@ -1135,7 +1135,7 @@
       ],
       [
         "link4_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c2.stl",
+        "meshes/robot/link4_c2.stl",
         [
           1.0,
           0.44,
@@ -1145,7 +1145,7 @@
       ],
       [
         "link4_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c3.stl",
+        "meshes/robot/link4_c3.stl",
         [
           0.45,
           0.45,
@@ -1155,7 +1155,7 @@
       ],
       [
         "link4_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c4.stl",
+        "meshes/robot/link4_c4.stl",
         [
           0.14,
           0.15,
@@ -1165,7 +1165,7 @@
       ],
       [
         "link4_c5.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c5.stl",
+        "meshes/robot/link4_c5.stl",
         [
           1.0,
           0.29,
@@ -1175,7 +1175,7 @@
       ],
       [
         "link4_c6.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c6.stl",
+        "meshes/robot/link4_c6.stl",
         [
           0.6,
           0.64,
@@ -1185,7 +1185,7 @@
       ],
       [
         "link4_c7.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c7.stl",
+        "meshes/robot/link4_c7.stl",
         [
           1.0,
           0.0,
@@ -1195,7 +1195,7 @@
       ],
       [
         "link4_c8.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link4_c8.stl",
+        "meshes/robot/link4_c8.stl",
         [
           0.0,
           0.0,
@@ -1207,7 +1207,7 @@
     "link5": [
       [
         "link5_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link5_c0.stl",
+        "meshes/robot/link5_c0.stl",
         [
           0.24,
           0.26,
@@ -1217,7 +1217,7 @@
       ],
       [
         "link5_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link5_c1.stl",
+        "meshes/robot/link5_c1.stl",
         [
           0.0,
           0.0,
@@ -1227,7 +1227,7 @@
       ],
       [
         "link5_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link5_c2.stl",
+        "meshes/robot/link5_c2.stl",
         [
           1.0,
           0.0,
@@ -1239,7 +1239,7 @@
     "link6": [
       [
         "link6_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link6_c0.stl",
+        "meshes/robot/link6_c0.stl",
         [
           1.0,
           1.0,
@@ -1249,7 +1249,7 @@
       ],
       [
         "link6_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link6_c1.stl",
+        "meshes/robot/link6_c1.stl",
         [
           0.24,
           0.26,
@@ -1259,7 +1259,7 @@
       ],
       [
         "link6_c2.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link6_c2.stl",
+        "meshes/robot/link6_c2.stl",
         [
           0.05,
           0.05,
@@ -1269,7 +1269,7 @@
       ],
       [
         "link6_c3.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link6_c3.stl",
+        "meshes/robot/link6_c3.stl",
         [
           0.6,
           0.64,
@@ -1279,7 +1279,7 @@
       ],
       [
         "link6_c4.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/robot/link6_c4.stl",
+        "meshes/robot/link6_c4.stl",
         [
           1.0,
           0.0,
@@ -1292,7 +1292,7 @@
   "gripper": [
     [
       "gripper_c0.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c0.stl",
+      "meshes/gripper/gripper_c0.stl",
       [
         0.32,
         0.32,
@@ -1302,7 +1302,7 @@
     ],
     [
       "gripper_c1.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c1.stl",
+      "meshes/gripper/gripper_c1.stl",
       [
         1.0,
         1.0,
@@ -1312,7 +1312,7 @@
     ],
     [
       "gripper_c2.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c2.stl",
+      "meshes/gripper/gripper_c2.stl",
       [
         0.59,
         0.64,
@@ -1322,7 +1322,7 @@
     ],
     [
       "gripper_c3.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c3.stl",
+      "meshes/gripper/gripper_c3.stl",
       [
         0.36,
         0.46,
@@ -1332,7 +1332,7 @@
     ],
     [
       "gripper_c4.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c4.stl",
+      "meshes/gripper/gripper_c4.stl",
       [
         0.09,
         0.1,
@@ -1342,7 +1342,7 @@
     ],
     [
       "gripper_c5.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c5.stl",
+      "meshes/gripper/gripper_c5.stl",
       [
         0.0,
         1.0,
@@ -1352,7 +1352,7 @@
     ],
     [
       "gripper_c6.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c6.stl",
+      "meshes/gripper/gripper_c6.stl",
       [
         0.0,
         0.0,
@@ -1362,7 +1362,7 @@
     ],
     [
       "gripper_c7.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c7.stl",
+      "meshes/gripper/gripper_c7.stl",
       [
         1.0,
         0.0,
@@ -1372,7 +1372,7 @@
     ],
     [
       "gripper_c8.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c8.stl",
+      "meshes/gripper/gripper_c8.stl",
       [
         0.22,
         0.0,
@@ -1382,7 +1382,7 @@
     ],
     [
       "gripper_c9.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c9.stl",
+      "meshes/gripper/gripper_c9.stl",
       [
         0.0,
         0.0,
@@ -1392,7 +1392,7 @@
     ],
     [
       "gripper_c10.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c10.stl",
+      "meshes/gripper/gripper_c10.stl",
       [
         0.6,
         0.64,
@@ -1402,7 +1402,7 @@
     ],
     [
       "gripper_c11.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c11.stl",
+      "meshes/gripper/gripper_c11.stl",
       [
         1.0,
         1.0,
@@ -1412,7 +1412,7 @@
     ],
     [
       "gripper_c12.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/gripper/gripper_c12.stl",
+      "meshes/gripper/gripper_c12.stl",
       [
         1.0,
         1.0,
@@ -1424,7 +1424,7 @@
   "fixture": [
     [
       "fixture_c0.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c0.stl",
+      "meshes/fixture/fixture_c0.stl",
       [
         0.89,
         0.39,
@@ -1434,7 +1434,7 @@
     ],
     [
       "fixture_c1.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c1.stl",
+      "meshes/fixture/fixture_c1.stl",
       [
         0.32,
         0.32,
@@ -1444,7 +1444,7 @@
     ],
     [
       "fixture_c2.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c2.stl",
+      "meshes/fixture/fixture_c2.stl",
       [
         0.0,
         0.0,
@@ -1454,7 +1454,7 @@
     ],
     [
       "fixture_c3.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c3.stl",
+      "meshes/fixture/fixture_c3.stl",
       [
         0.75,
         0.74,
@@ -1464,7 +1464,7 @@
     ],
     [
       "fixture_c4.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c4.stl",
+      "meshes/fixture/fixture_c4.stl",
       [
         0.0,
         0.0,
@@ -1474,7 +1474,7 @@
     ],
     [
       "fixture_c5.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c5.stl",
+      "meshes/fixture/fixture_c5.stl",
       [
         0.0,
         0.0,
@@ -1484,7 +1484,7 @@
     ],
     [
       "fixture_c6.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c6.stl",
+      "meshes/fixture/fixture_c6.stl",
       [
         0.36,
         0.46,
@@ -1494,7 +1494,7 @@
     ],
     [
       "fixture_c7.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c7.stl",
+      "meshes/fixture/fixture_c7.stl",
       [
         0.22,
         0.0,
@@ -1504,7 +1504,7 @@
     ],
     [
       "fixture_c8.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c8.stl",
+      "meshes/fixture/fixture_c8.stl",
       [
         1.0,
         0.0,
@@ -1514,7 +1514,7 @@
     ],
     [
       "fixture_c9.stl",
-      "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/fixture/fixture_c9.stl",
+      "meshes/fixture/fixture_c9.stl",
       [
         1.0,
         1.0,
@@ -1527,7 +1527,7 @@
     "021": [
       [
         "wp_021_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_021_c0.stl",
+        "meshes/workpiece/wp_021_c0.stl",
         [
           0.32,
           0.32,
@@ -1539,7 +1539,7 @@
     "097": [
       [
         "wp_097_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_097_c0.stl",
+        "meshes/workpiece/wp_097_c0.stl",
         [
           1.0,
           0.32,
@@ -1551,7 +1551,7 @@
     "surface": [
       [
         "wp_surface_c0.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_surface_c0.stl",
+        "meshes/workpiece/wp_surface_c0.stl",
         [
           0.05,
           0.52,
@@ -1561,7 +1561,7 @@
       ],
       [
         "wp_surface_c1.stl",
-        "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_surface_c1.stl",
+        "meshes/workpiece/wp_surface_c1.stl",
         [
           0.32,
           0.32,

@@ -54,6 +54,9 @@ def _inputs(output, arguments):
     sources = {}
     for path in [
         *Path(__file__).parent.glob("*.py"),
+        Path(__file__).parent.parent / "file_io.py",
+        Path(__file__).parent.parent / "workstation_runtime.py",
+        Path(__file__).parent.parent / "workstation_receipts.py",
         Path(__file__).parent.parent / "workstation_model.py",
         Path(__file__).parent.parent / "workstation_inspection.py",
         Path(__file__).parent.parent / "workstation_session.py",

@@ -9,32 +9,71 @@ from unittest.mock import patch
 
 import numpy as np
 
-from daiyi_grinding.perception import Detection
-from daiyi_grinding.taught_scan.capture import simulation_lock
-from daiyi_grinding.turntable import (
+from daiyi_grinding.fixed_station.inspection import (
     SideInspection,
     covered_fragments,
-    cycle,
-    grade_clearance,
-    inspection_hold,
     interrupted_seams,
-    local_normals,
     measured_plane,
-    parser,
-    recipe,
     sparse_excess,
 )
-from daiyi_grinding.turntable_model import (
+from daiyi_grinding.fixed_station.model import (
     HeadRemoval,
     MountedHead,
     TurntableStation,
 )
+from daiyi_grinding.fixed_station.planning import local_normals, recipe
+from daiyi_grinding.perception import Detection
+from daiyi_grinding.turntable import (
+    cycle,
+    execute_group,
+    grade_clearance,
+    inspection_hold,
+    parser,
+)
 from daiyi_grinding.workstation_inspection import machining_required
 from daiyi_grinding.workstation_motion import clip_excess
+from daiyi_grinding.workstation_runtime import simulation_lock
 from tests.test_workstation_session import inherited_mujoco_lock
 
 
 class TurntableTests(unittest.TestCase):
+    def test_group_requires_valid_tracking_home_and_contact_free_clearance(
+        self,
+    ):
+        feedback = {
+            "tracking_trace_p95_mm": 0.2,
+            "surface_tracking_p95_mm": 0.3,
+            "unexpected_contact_count": 0,
+            "tool_contact_steps": 0,
+            "interrupted": False,
+            "last_phase": "home",
+        }
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch("daiyi_grinding.turntable.plan_group") as plan,
+            patch("daiyi_grinding.turntable.execute") as execute,
+        ):
+            sim = SimpleNamespace(
+                output=Path(directory),
+                gripper_weld=None,
+                fixture_weld=0,
+                data=SimpleNamespace(eq_active=np.array([1, 0])),
+                cell_config={"planning": {"tracking_p95_limit_mm": 1.0}},
+            )
+            plan.return_value = ([], {"passed": True})
+            for mode, changes, expected in (
+                ("clearance", {}, True),
+                ("clearance", {"tool_contact_steps": 1}, False),
+                ("removal", {"tool_contact_steps": 1}, True),
+                ("removal", {"last_phase": "trace"}, False),
+                ("removal", {"surface_tracking_p95_mm": -0.1}, False),
+                ("removal", {"tracking_trace_p95_mm": False}, False),
+            ):
+                with self.subTest(mode=mode, changes=changes):
+                    execute.return_value = ({**feedback, **changes}, None)
+                    result = execute_group(sim, [], mode, None, "test_")
+                    self.assertIs(result["motion_passed"], expected)
+
     def test_budget_stops_after_final_scan_without_releasing_excess(self):
         normal = [0, 0, 1]
         points = [[0, 0, 0], [0.002, 0, 0]]

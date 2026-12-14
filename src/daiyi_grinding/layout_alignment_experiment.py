@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import argparse
 import copy
-import hashlib
 import importlib.util
 import itertools
 import json
@@ -26,6 +25,8 @@ from pathlib import Path
 import numpy as np
 
 from . import project
+from .file_io import sha256_file as _sha
+from .file_io import write_json as _write
 from .layout_alignment import (
     LANDMARK_SCHEMA,
     apply_transform,
@@ -35,6 +36,7 @@ from .layout_alignment import (
     residuals,
     rigid_matrix,
 )
+from .workstation_runtime import MUJOCO_LOCK, simulation_lock
 
 RUN_ROOT = (
     project.RUNS / "enterprise_offline_20261123/layout_alignment_20261202"
@@ -42,22 +44,9 @@ RUN_ROOT = (
 DEFAULT_OUTPUT = RUN_ROOT / "verification_01"
 ASSETS = project.ROOT / "assets/ier220_workstation"
 IMPORTER = project.ROOT / "scripts/import_ier220_to_mujoco.py"
-LOCK = project.RUNS / "enterprise_offline_20261123/mujoco.lock"
-
-
-def _write(path, value):
-    Path(path).write_text(
-        json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-        encoding="utf-8",
-    )
-
-
-def _sha(path):
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
+TOOLING = project.ROOT / "assets/cad/tooling"
+FIXTURE = TOOLING / "6102152210-底座定位夹具-V0.stp"
+GRIPPER = TOOLING / "6102152200-底座打磨抓手-V0.stp"
 
 
 def _importer():
@@ -219,7 +208,10 @@ def _export_bounds(items):
     import trimesh
 
     return _union(
-        [trimesh.load_mesh(item[1], process=False).bounds for item in items]
+        [
+            trimesh.load_mesh(ASSETS / item[1], process=False).bounds
+            for item in items
+        ]
     )
 
 
@@ -541,10 +533,7 @@ def audit_cad(output):
                 )
             )
     standalone, registrations, raw_standalone = {}, {}, []
-    for group, source in (
-        ("fixture", project.ROOT / "6102152210-底座定位夹具-V0.stp"),
-        ("gripper", project.ROOT / "6102152200-底座打磨抓手-V0.stp"),
-    ):
+    for group, source in (("fixture", FIXTURE), ("gripper", GRIPPER)):
         doc, shape_tool, _ = importer.load_step_xcaf(source)
         root, _ = _components(importer, shape_tool)
         values, points = [], []
@@ -635,8 +624,8 @@ def audit_cad(output):
     for source in (
         importer.LAYOUT_STP,
         importer.TOOLING_STP,
-        project.ROOT / "6102152210-底座定位夹具-V0.stp",
-        project.ROOT / "6102152200-底座打磨抓手-V0.stp",
+        FIXTURE,
+        GRIPPER,
         robot_file,
     ):
         unit_evidence[str(source)] = _step_unit_evidence(source)
@@ -844,15 +833,12 @@ def landmark_controls(output, cad_report, landmarks, cad_hash, seed):
 
 @contextmanager
 def _mujoco_lock(receipt):
-    import fcntl
-
     receipt.update(
-        lock_path=str(LOCK),
+        lock_path=str(MUJOCO_LOCK),
         requested_at=datetime.now().astimezone().isoformat(),
     )
     start = time.monotonic()
-    with LOCK.open("a+") as stream:
-        fcntl.flock(stream, fcntl.LOCK_EX)
+    with simulation_lock(wait=True):
         receipt.update(
             acquired_at=datetime.now().astimezone().isoformat(),
             wait_seconds=time.monotonic() - start,
@@ -862,7 +848,6 @@ def _mujoco_lock(receipt):
             yield
         finally:
             receipt["released_at"] = datetime.now().astimezone().isoformat()
-            fcntl.flock(stream, fcntl.LOCK_UN)
 
 
 def _station_camera_scene(output, package):
@@ -1378,8 +1363,8 @@ def _source_files():
         importer.LAYOUT_STP,
         importer.TOOLING_STP,
         importer.OFFICIAL_ROBOT_STEP_ZIP,
-        project.ROOT / "6102152200-底座打磨抓手-V0.stp",
-        project.ROOT / "6102152210-底座定位夹具-V0.stp",
+        GRIPPER,
+        FIXTURE,
         ASSETS / "manifest.json",
         ASSETS / "scene.xml",
         ASSETS / "subassembly_tooling.xml",
@@ -1390,12 +1375,14 @@ def _source_files():
     manifest = json.loads((ASSETS / "manifest.json").read_text())
     for kind in ("station", "robot", "workpiece"):
         for items in manifest[kind].values():
-            files.update(Path(item[1]) for item in items)
+            files.update(ASSETS / item[1] for item in items)
     for kind in ("fixture", "gripper"):
-        files.update(Path(item[1]) for item in manifest[kind])
+        files.update(ASSETS / item[1] for item in manifest[kind])
     for name in (
         "layout_alignment.py",
         "layout_alignment_experiment.py",
+        "file_io.py",
+        "workstation_runtime.py",
         "calibration.py",
         "robot_model.py",
         "cad_defects.py",
@@ -1463,7 +1450,7 @@ def run(output=DEFAULT_OUTPUT, *, seed=20261202, poses=30):
             output,
             cad,
             landmarks,
-            hashes[str(project.ROOT / "华科实验平台布局图.stp")],
+            hashes[str(_importer().LAYOUT_STP)],
             seed,
         )
         status["stage"] = "waiting_for_mujoco_lock"

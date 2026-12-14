@@ -15,7 +15,7 @@ if [[ "${DAIYI_SYNC_DRY_RUN:-0}" == 1 ]]; then
     sync_options+=(--dry-run)
 fi
 if [[ "$operation" == push-code ]]; then
-    rsync "${sync_options[@]}" --include='*.py' --exclude='*' \
+    rsync "${sync_options[@]}" --include='*/' --include='*.py' --exclude='*' --prune-empty-dirs \
         src/daiyi_grinding/ "${DAIYI_GPU_SSH}:${DAIYI_GPU_PROJECT}/src/daiyi_grinding/"
     rsync "${sync_options[@]}" pyproject.toml requirements.lock.txt README.md HANDOFF.md \
         "${DAIYI_GPU_SSH}:${DAIYI_GPU_PROJECT}/"

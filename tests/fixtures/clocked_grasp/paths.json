@@ -1,0 +1,385 @@
+[
+  {
+    "segment_id": 1,
+    "detection_id": 2,
+    "kind": "burr",
+    "view_index": 6,
+    "xyz": [
+      [
+        0.08617974510681896,
+        0.1451833880542,
+        0.36099975375301446
+      ],
+      [
+        0.08609971386971622,
+        0.1456990697228621,
+        0.36099974253850714
+      ],
+      [
+        0.08601966794489191,
+        0.14621484394696097,
+        0.3609997373062994
+      ]
+    ],
+    "nominal_xyz": [
+      [
+        0.08617974510681896,
+        0.1451833880542,
+        0.36099975375301446
+      ],
+      [
+        0.08609971386971622,
+        0.1456990697228621,
+        0.36099974253850714
+      ],
+      [
+        0.08601966794489191,
+        0.14621484394696097,
+        0.3609997373062994
+      ]
+    ],
+    "observed_xyz": [
+      [
+        0.08627547307404024,
+        0.1443954129253212,
+        0.36120529685186475
+      ],
+      [
+        0.08623716478873714,
+        0.14474655224996436,
+        0.36129170935704535
+      ],
+      [
+        0.08621823257274311,
+        0.14500650335015042,
+        0.3612798727512357
+      ],
+      [
+        0.08620273540845982,
+        0.14525022406391686,
+        0.36125065877724194
+      ],
+      [
+        0.08618385581573731,
+        0.14550972917006577,
+        0.3612386805203047
+      ],
+      [
+        0.08600453990098574,
+        0.14542781313587305,
+        0.36113906890852654
+      ],
+      [
+        0.08616945422076766,
+        0.1457481253042009,
+        0.36120401770731486
+      ],
+      [
+        0.08597933896497885,
+        0.14571725363910126,
+        0.3611596235104833
+      ],
+      [
+        0.08615291209248564,
+        0.14599647353914946,
+        0.36118028560990906
+      ],
+      [
+        0.08594019602235711,
+        0.1460720899591736,
+        0.3612512690329141
+      ],
+      [
+        0.08613834696429223,
+        0.14623546213377386,
+        0.36114656383472254
+      ],
+      [
+        0.08591489675073478,
+        0.1463617086199251,
+        0.3612725035138498
+      ],
+      [
+        0.08588759843954077,
+        0.14666058592641157,
+        0.3613040055555486
+      ],
+      [
+        0.08588904177222594,
+        0.1468244198198737,
+        0.361189097027997
+      ],
+      [
+        0.08586690190419839,
+        0.14709887926101972,
+        0.3611944358079967
+      ],
+      [
+        0.08586055523667926,
+        0.14729915577299368,
+        0.36111930989329316
+      ]
+    ],
+    "normal": [
+      1.1722324898965621e-07,
+      -1.3093975868446702e-07,
+      0.9999999999999846
+    ],
+    "normal_height_mm": 0.2742314364029829,
+    "coordinate_frame": "workpiece_097",
+    "material_allowance_mm": 0.08,
+    "clearance_mm": 3,
+    "tool_diameter_mm": 158.90574868141178,
+    "tool_width_mm": 75.192,
+    "recipe": {
+      "tool": "belt",
+      "feed_mm_s": 7,
+      "force_target_n": null
+    },
+    "root_source": "registered observed CAD support around an independently confirmed positive anchor",
+    "filter": {
+      "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+      "units": "mm",
+      "configuration": {
+        "smoothness_weight": 4.0,
+        "jerk_weight": 0.5,
+        "surface_weight": 2.0,
+        "surface_tolerance_mm": 0.3,
+        "max_removal_depth_mm": null,
+        "max_correction_mm": 0.35,
+        "huber_delta_mm": 0.75,
+        "outlier_mad_scale": 4.0,
+        "phase_switch_cost": 1.5,
+        "contact_probability_threshold": 0.65,
+        "corner_angle_degrees": 65.0,
+        "corner_window": 3,
+        "boundary_join_distance_mm": 0.5,
+        "boundary_join_weight": 4.0,
+        "admm_rho": 4.0,
+        "max_iterations": 160,
+        "tolerance_mm": 0.0002,
+        "surface": {
+          "voxel_size_mm": 0.25,
+          "neighbors": 24,
+          "radius_mm": 2.5,
+          "outlier_mad_scale": 4.0,
+          "min_neighbors": 8,
+          "max_normal_sigma_mm": 0.35,
+          "max_planarity_ratio": 0.25,
+          "min_tangent_ratio": 0.02,
+          "robust_iterations": 3
+        },
+        "background": {
+          "annulus_gap_mm": 0.25,
+          "annulus_width_mm": 2.0,
+          "annulus_width_scale": 0.5,
+          "max_annulus_width_mm": 6.0,
+          "min_points": 32,
+          "min_quadratic_points": 60,
+          "max_points": 4096,
+          "robust_iterations": 6,
+          "noise_floor_mm": 0.01,
+          "max_residual_sigma_mm": 0.2,
+          "model_residual_floor_mm": 0.04,
+          "max_model_residual_noise_ratio": 4.0,
+          "min_inlier_fraction": 0.7,
+          "min_tangent_ratio": 0.025,
+          "quadratic_min_relative_improvement": 0.25,
+          "quadratic_min_absolute_improvement_mm": 0.015,
+          "max_design_condition": 10000.0,
+          "max_slope": 1.5,
+          "min_view_cosine": 0.1,
+          "max_query_normal_distance_mm": 20.0
+        },
+        "background_weight": 8.0,
+        "background_tolerance_mm": 0.15,
+        "preserve_air_normal_height": true,
+        "air_normal_tolerance_mm": 0.15,
+        "global_continuity_guard": true
+      },
+      "points": 3,
+      "uses_ground_truth": false,
+      "execution_time_available": false,
+      "robot_dynamics_validated": false,
+      "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+      "inward_depth_limit_enabled": false,
+      "surface_term_enabled": false,
+      "surface_eligible_points": 0,
+      "surface_cloud": {
+        "input_points": 898,
+        "roi_points": 16,
+        "nonfinite_roi_points_removed": 0,
+        "duplicate_points_removed": 0,
+        "voxel_points": 15,
+        "statistical_outliers_removed": 0,
+        "retained_points": 15,
+        "normal_orientation": "toward_observation_camera",
+        "source": "observed_point_cloud_only",
+        "units": "mm"
+      },
+      "spike_candidates": 0,
+      "protected_geometric_corners": 0,
+      "short_phase_boundary_joins": 0,
+      "phase_changes": 0,
+      "correction_mean_mm": 3.766804488012564e-05,
+      "correction_max_mm": 0.00011300413464037692,
+      "endpoints_preserved": true,
+      "surface_exterior_violation_raw_mean_mm": 0.0,
+      "surface_exterior_violation_filtered_mean_mm": 0.0,
+      "iterations": 2,
+      "converged": true,
+      "primal_residual_mm": 2.205276990694006e-05,
+      "dual_residual_mm": 0.0001419728619998606,
+      "raw_continuity": {
+        "domain": "spatial_sequence_not_execution_time",
+        "points": 3,
+        "step_rms_mm": 0.5219018247669421,
+        "step_max_mm": 0.5220616474394533,
+        "step_p95_mm": 0.5220456627243172,
+        "step_within_phase_rms_mm": 0.5219018247669421,
+        "second_difference_rms_mm": 0.00031973254133864414,
+        "second_difference_max_mm": 0.00031973254133864414,
+        "second_difference_p95_mm": 0.00031973254133864414,
+        "second_difference_within_phase_rms_mm": 0.00031973254133864414,
+        "third_difference_rms_mm": 0.0,
+        "third_difference_max_mm": 0.0,
+        "third_difference_p95_mm": 0.0,
+        "third_difference_within_phase_rms_mm": 0.0
+      },
+      "filtered_continuity": {
+        "domain": "spatial_sequence_not_execution_time",
+        "points": 3,
+        "step_rms_mm": 0.5219018023861379,
+        "step_max_mm": 0.5219486568142617,
+        "step_p95_mm": 0.5219439711611096,
+        "step_within_phase_rms_mm": 0.5219018023861379,
+        "second_difference_rms_mm": 9.372427205789032e-05,
+        "second_difference_max_mm": 9.372427205789032e-05,
+        "second_difference_p95_mm": 9.372427205789032e-05,
+        "second_difference_within_phase_rms_mm": 9.372427205789032e-05,
+        "third_difference_rms_mm": 0.0,
+        "third_difference_max_mm": 0.0,
+        "third_difference_p95_mm": 0.0,
+        "third_difference_within_phase_rms_mm": 0.0
+      },
+      "global_continuity_guard": {
+        "enabled": true,
+        "blend_fraction": 1.0,
+        "uses_ground_truth": false,
+        "orders": [
+          2,
+          3
+        ],
+        "candidate_continuity": {
+          "domain": "spatial_sequence_not_execution_time",
+          "points": 3,
+          "step_rms_mm": 0.5219018023861379,
+          "step_max_mm": 0.5219486568142617,
+          "step_p95_mm": 0.5219439711611096,
+          "step_within_phase_rms_mm": 0.5219018023861379,
+          "second_difference_rms_mm": 9.372427205789032e-05,
+          "second_difference_max_mm": 9.372427205789032e-05,
+          "second_difference_p95_mm": 9.372427205789032e-05,
+          "second_difference_within_phase_rms_mm": 9.372427205789032e-05,
+          "third_difference_rms_mm": 0.0,
+          "third_difference_max_mm": 0.0,
+          "third_difference_p95_mm": 0.0,
+          "third_difference_within_phase_rms_mm": 0.0
+        },
+        "solver_residuals_describe": "pre-guard ADMM candidate",
+        "physical_penalties": "soft; continuity blending can reduce the correction"
+      },
+      "limitations": [
+        "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+        "observed surface is pre-machining, not a later-pass target surface",
+        "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+      ],
+      "background_cloud": {
+        "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+        "units": "mm",
+        "source": "observed_nonroi_point_cloud_only",
+        "uses_ground_truth": false,
+        "input_points": 898,
+        "roi_points": 16,
+        "nonroi_points": 882,
+        "nonfinite_points_removed": 0,
+        "oriented": true,
+        "model": "unavailable",
+        "available": false,
+        "support_points": 0,
+        "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+        "normal_distance_limit_mm": 20.0,
+        "reason": "degenerate_roi_footprint"
+      },
+      "background_eligible_points": 0,
+      "inconsistent_corridor_points": 0,
+      "air_normal_height_preserved_points": 0,
+      "air_normal_height_tolerance_mm": 0.15,
+      "air_normal_height_max_change_mm": 0.0,
+      "air_final_curve_height_checked_points": 0,
+      "air_final_curve_height_max_change_mm": null,
+      "background_lower_violation_raw_mean_mm": 0.0,
+      "background_lower_violation_filtered_mean_mm": 0.0,
+      "background_final_curve_checked_points": 0,
+      "background_final_curve_lower_violation_mean_mm": 0.0,
+      "surface_final_query_checked_points": 0,
+      "surface_final_query_exterior_violation_mean_mm": null,
+      "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+    },
+    "local_disposition": {
+      "basis": "independent signed positive lower bound",
+      "measurements": [
+        {
+          "view": 3,
+          "angle_deg": 180,
+          "pixel_row_col": [
+            697,
+            532
+          ],
+          "nominal_xyz_m": [
+            0.08607842026636714,
+            0.1459700599544887,
+            0.36099974750032354
+          ],
+          "nominal_normal": [
+            5.374034636270293e-05,
+            -3.723354881115368e-05,
+            0.999999997862819
+          ],
+          "estimate_mm": 0.36533422839316304,
+          "positive_lower_mm": 0.3061623580647843,
+          "independent_raw_samples": 9,
+          "cross_view_interval_mm": [
+            -0.06194403156892116,
+            0.42450609872154177
+          ],
+          "target_anchor_links": [
+            {
+              "target_id": 1,
+              "anchor_index": 2
+            },
+            {
+              "target_id": 2,
+              "anchor_index": 22
+            },
+            {
+              "target_id": 2,
+              "anchor_index": 23
+            },
+            {
+              "target_id": 2,
+              "anchor_index": 24
+            },
+            {
+              "target_id": 2,
+              "anchor_index": 25
+            }
+          ]
+        }
+      ],
+      "initial_P80_gate_changed": false,
+      "fresh_trace": true,
+      "previously_permitted_regrind_trace_used": false
+    }
+  }
+]

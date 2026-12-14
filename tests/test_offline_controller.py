@@ -28,10 +28,7 @@ from daiyi_grinding.offline_controller import (
     write_case_files,
 )
 
-HISTORICAL = (
-    Path(__file__).resolve().parents[1]
-    / "runs/daiyi_full_chain_20261122/final/thin_120483"
-)
+HISTORICAL = Path(__file__).resolve().parent / "fixtures/thin_120483"
 BASE_TIME = 1_800_000_000.0
 
 

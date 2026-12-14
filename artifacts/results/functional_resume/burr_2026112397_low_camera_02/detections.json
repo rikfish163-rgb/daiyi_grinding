@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "kind": "burr",
+    "pixels": 58,
+    "length_mm": 5.245580814003467,
+    "width_mm": 3.216057806688475,
+    "height_mm": 2.969177007675171,
+    "confidence": 0.98,
+    "reason": "compact positive material against registered reference",
+    "bbox": [
+      486,
+      369,
+      498,
+      375
+    ],
+    "best_view": 2,
+    "view_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "normal_height_mm": 1.2144895186363738,
+    "machining_required": true,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3
+  },
+  {
+    "id": 2,
+    "kind": "review",
+    "pixels": 65,
+    "length_mm": 4.473759889031144,
+    "width_mm": 3.3164636628001416,
+    "height_mm": 5.146938323974609,
+    "confidence": 0.98,
+    "reason": "positive material exceeds the deburring height envelope",
+    "bbox": [
+      382,
+      376,
+      393,
+      383
+    ],
+    "best_view": 1,
+    "view_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "normal_height_mm": 1.9726570582313165,
+    "machining_required": false,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3
+  },
+  {
+    "id": 3,
+    "kind": "review",
+    "pixels": 82,
+    "length_mm": 5.895960315424544,
+    "width_mm": 3.216057806688475,
+    "height_mm": 7.816510200500488,
+    "confidence": 0.98,
+    "reason": "positive material exceeds the deburring height envelope",
+    "bbox": [
+      431,
+      585,
+      439,
+      598
+    ],
+    "best_view": 2,
+    "view_indices": [
+      2
+    ],
+    "normal_height_mm": 1.8177823807497298,
+    "machining_required": false,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3
+  },
+  {
+    "id": 4,
+    "kind": "burr",
+    "pixels": 97,
+    "length_mm": 6.0502287036203555,
+    "width_mm": 4.540268502436242,
+    "height_mm": 2.9923558235168457,
+    "confidence": 0.98,
+    "reason": "compact positive material against registered reference",
+    "bbox": [
+      772,
+      465,
+      784,
+      474
+    ],
+    "best_view": 3,
+    "view_indices": [
+      3
+    ],
+    "normal_height_mm": 1.9509800623644664,
+    "machining_required": true,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3
+  }
+]

@@ -8,24 +8,29 @@ A step executes one region segment, including its checked return to the fixture.
 from __future__ import annotations
 
 import copy
-import fcntl
 import json
 import math
 import os
 import re
 import threading
 import uuid
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Protocol
 
-from . import project
+from .file_io import json_value, write_json
+from .workstation_receipts import valid_tracking_error
+from .workstation_runtime import (
+    CPU_ENVIRONMENT,
+    RUN_ROOT,
+    simulation_lock,
+)
+from .workstation_runtime import MUJOCO_LOCK as MUJOCO_LOCK
 
 os.environ.setdefault("MUJOCO_GL", "egl")
 
-SESSION_ROOT = project.RUNS / "enterprise_offline_20261123/sessions"
-MUJOCO_LOCK = project.RUNS / "enterprise_offline_20261123/mujoco.lock"
+SESSION_ROOT = RUN_ROOT / "sessions"
 STAGES = (
     "IDLE",
     "SCANNED",
@@ -88,23 +93,8 @@ def _timestamp():
     return datetime.now(UTC).isoformat()
 
 
-def _json_value(value):
-    if isinstance(value, Path):
-        return str(value)
-    return value.tolist()
-
-
 def _json_data(value):
-    return json.loads(json.dumps(value, default=_json_value, allow_nan=False))
-
-
-def _write_json(path, value):
-    temporary = path.with_suffix(path.suffix + ".tmp")
-    temporary.write_text(
-        json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
-        encoding="utf-8",
-    )
-    temporary.replace(path)
+    return json.loads(json.dumps(value, default=json_value, allow_nan=False))
 
 
 def _truth_free(value):
@@ -340,19 +330,9 @@ def _polygon(value):
     return value
 
 
-def _configure_cpu():
-    for key, value in {
-        "MUJOCO_GL": "egl",
-        "OMP_NUM_THREADS": "1",
-        "MKL_NUM_THREADS": "1",
-        "OPENBLAS_NUM_THREADS": "1",
-    }.items():
-        os.environ[key] = value
-
-
 def validate_session_config(body) -> dict:
     """Validate the SDK/HTTP creation boundary, without simulator creation."""
-    _configure_cpu()
+    os.environ.update(CPU_ENVIRONMENT)
     from .casting_profiles import BASE_PROFILE, available_profiles
     from .workstation_defects import WORKSTATION_CASES
     from .workstation_jobs import JOB_FIELDS, job_profile
@@ -525,7 +505,7 @@ class WorkstationSession:
             ]
             self._state["updated_at"] = _timestamp()
             _truth_free(self._state)
-            _write_json(self.directory / "session_state.json", self._state)
+            write_json(self.directory / "session_state.json", self._state)
 
     def _transition(self, stage, *, reason=None, backend=None):
         with self._state_lock:
@@ -593,21 +573,12 @@ class WorkstationSession:
 
     @contextmanager
     def _runtime(self, grasp_setup=None):
-        stream = None
-        if self._backend_factory is None:
-            for key, value in {
-                "MUJOCO_GL": "egl",
-                "OMP_NUM_THREADS": "1",
-                "MKL_NUM_THREADS": "1",
-                "OPENBLAS_NUM_THREADS": "1",
-            }.items():
-                os.environ[key] = value
-            if not self._mujoco_lock_held:
-                MUJOCO_LOCK.parent.mkdir(parents=True, exist_ok=True)
-                stream = MUJOCO_LOCK.open("a+")
-                fcntl.flock(stream, fcntl.LOCK_EX)
-        backend = None
-        try:
+        lock = (
+            simulation_lock(already_held=self._mujoco_lock_held, wait=True)
+            if self._backend_factory is None
+            else nullcontext()
+        )
+        with lock:
             checkpoint = self._state["material_checkpoint"]
             configuration = {
                 **self._state["config"],
@@ -620,16 +591,13 @@ class WorkstationSession:
                 configuration,
                 self.directory / checkpoint if checkpoint else None,
             )
-            yield backend
-        finally:
             try:
-                if backend is not None:
-                    self._save(backend)
-                    backend.close()
+                yield backend
             finally:
-                if stream is not None:
-                    fcntl.flock(stream, fcntl.LOCK_UN)
-                    stream.close()
+                try:
+                    self._save(backend)
+                finally:
+                    backend.close()
 
     def _publish(self, value):
         with self._state_lock:
@@ -906,7 +874,7 @@ class WorkstationSession:
             for reference in result["observations"]
         ]
         path = folder / "scan.json"
-        _write_json(path, result)
+        write_json(path, result)
         self._state["scan_snapshot"] = str(path.relative_to(self.directory))
         self._state["scans"].append(self._state["scan_snapshot"])
         self._state["observation_snapshots"] = result["observations"]
@@ -1772,7 +1740,7 @@ class WorkstationSession:
             folder
             / f"segment_{segment['segment_id']:06d}_{self._state['checkpoint_index']:06d}.json"
         )
-        _write_json(path, _json_data(commands))
+        write_json(path, commands)
         segment["commands_ref"] = str(path.relative_to(self.directory))
         return commands
 
@@ -1795,11 +1763,7 @@ class WorkstationSession:
             and contacts == 0
             and all(
                 (interrupted and execution.get(key) is None)
-                or (
-                    type(execution.get(key)) in (int, float)
-                    and math.isfinite(execution[key])
-                    and execution[key] < limit
-                )
+                or valid_tracking_error(execution.get(key), limit)
                 for key in ("tracking_trace_p95_mm", "surface_tracking_p95_mm")
             )
         )

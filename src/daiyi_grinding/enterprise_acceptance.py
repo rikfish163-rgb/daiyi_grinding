@@ -20,7 +20,9 @@ import time
 from datetime import datetime
 from pathlib import Path
 
+from .file_io import write_json as _write_json
 from .workstation_delivery import site_acceptance, surface_measurement_report
+from .workstation_receipts import recorded_motion_passed
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_REQUIREMENTS = ROOT / "config/enterprise_requirements_20261123.json"
@@ -136,13 +138,6 @@ def _hash(value, name):
     ):
         raise EvidenceError("invalid_sha256", f"{name} 须为小写 SHA256")
     return value
-
-
-def _write_json(path, value):
-    Path(path).write_text(
-        json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
 
 
 def artifact_reference(path, *, relative_to=None):
@@ -482,6 +477,9 @@ def _motion_row(data, requirements):
         and max(traces) < limit
         and max(surfaces) < limit
         and contacts == 0
+        and all(
+            recorded_motion_passed(item) is not False for item in executions
+        )
     )
     if executed and data.get("motion_gate_passed") is not motion_pass:
         raise EvidenceError(

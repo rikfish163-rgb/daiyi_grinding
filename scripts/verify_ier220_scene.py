@@ -13,7 +13,7 @@ import mujoco
 import numpy as np
 from PIL import Image
 
-OUT_DIR = Path("/home/dianrobot/daiyi_grinding/assets/ier220_workstation")
+OUT_DIR = Path(__file__).resolve().parents[1] / "assets" / "ier220_workstation"
 
 
 def solve_site_ik(model: mujoco.MjModel, data: mujoco.MjData, site_name: str, target_pos: np.ndarray, q_init: np.ndarray, n_iter: int = 120):

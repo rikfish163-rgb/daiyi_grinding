@@ -138,6 +138,9 @@ def run(session_dir, output, *, wait_for_lock=False, mujoco_lock_held=False):
                     *(
                         Path(__file__).parent.parent / name
                         for name in (
+                            "workstation_runtime.py",
+                            "file_io.py",
+                            "workstation_receipts.py",
                             "workstation_model.py",
                             "workstation_inspection.py",
                             "workstation_session.py",

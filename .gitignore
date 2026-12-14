@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .gpu.env
+.env.local
 .ruff_cache/
 *.egg-info/
 build/

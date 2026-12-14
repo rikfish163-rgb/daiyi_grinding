@@ -8,7 +8,6 @@ The clean reference uses the same pose and an ideal, configured camera.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import os
 import xml.etree.ElementTree as ET
@@ -21,6 +20,7 @@ from scipy.ndimage import distance_transform_edt, map_coordinates
 from scipy.spatial.transform import Rotation
 
 from . import project
+from .file_io import sha256_file, write_json
 
 CASES = ("normal", "seam", "burr", "mixed", "thin", "coarse", "noisy")
 DEFAULT_MESH = (
@@ -58,13 +58,6 @@ GENERATOR_CONFIG = {
         "4": "added excess requiring review",
     },
 }
-
-
-def write_json(path, value):
-    Path(path).write_text(
-        json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
-        encoding="utf-8",
-    )
 
 
 def camera_axes(position, target):
@@ -643,10 +636,8 @@ def generate_dataset(
         "cases": list(cases),
         "generator_config": GENERATOR_CONFIG,
         "mesh_path": str(mesh_path),
-        "mesh_sha256": hashlib.sha256(mesh_path.read_bytes()).hexdigest(),
-        "generator_sha256": hashlib.sha256(
-            Path(__file__).read_bytes()
-        ).hexdigest(),
+        "mesh_sha256": sha256_file(mesh_path),
+        "generator_sha256": sha256_file(__file__),
         "synthetic_defects": True,
         "reference_pose_known": True,
         "schema": {

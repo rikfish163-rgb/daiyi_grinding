@@ -23,6 +23,7 @@ from pathlib import Path
 from typing import Any, Callable, Iterable
 
 from . import project
+from .file_io import sha256_file
 
 PLAN_SCHEMA = "daiyi-offline-controller-plan-v1"
 RECEIPT_SCHEMA = "daiyi-controller-evidence-v1"
@@ -160,15 +161,6 @@ def _atomic_write(path, content):
     temporary = path.with_name(f".{path.name}.tmp")
     temporary.write_bytes(content)
     os.replace(temporary, path)
-
-
-def sha256_file(path):
-    """Hash one local file without loading large feedback files in memory."""
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def _text(value, name):

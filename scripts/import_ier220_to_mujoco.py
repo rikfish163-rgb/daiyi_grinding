@@ -29,18 +29,14 @@ from OCP.TopoDS import TopoDS
 from OCP.XCAFDoc import XCAFDoc_ColorType, XCAFDoc_DocumentTool
 from OCP.collections import Sequence_TDF_Label
 
-ROOT = Path("/home/dianrobot/daiyi_grinding")
+ROOT = Path(__file__).resolve().parents[1]
+CAD = ROOT / "assets" / "cad"
 OUT_DIR = ROOT / "assets" / "ier220_workstation"
 MESH_DIR = OUT_DIR / "meshes"
 
-LAYOUT_STP = ROOT / "华科实验平台布局图.stp"
-TOOLING_STP = ROOT / "机器人底座打磨定位工装和抓手.stp"
-OFFICIAL_ROBOT_STEP_ZIP = (
-    ROOT
-    / "047393B 1-iER220-2700 Model(1)"
-    / "047393B 1-iER220-2700 Model"
-    / "iER220-2700 Model(STEP).zip"
-)
+LAYOUT_STP = CAD / "station" / "华科实验平台布局图.stp"
+TOOLING_STP = CAD / "tooling" / "机器人底座打磨定位工装和抓手.stp"
+OFFICIAL_ROBOT_STEP_ZIP = CAD / "robot" / "iER220-2700 Model(STEP).zip"
 MANIFEST_PATH = OUT_DIR / "manifest.json"
 
 ROBOT_BASE_CAD = np.array([8860.1343, 723.0, 16494.9073], dtype=np.float64)
@@ -526,7 +522,7 @@ def build_mjcf(
 
 def save_manifest(station_assets, robot_assets, gripper_assets, fixture_assets, workpiece_assets):
     def ser(items):
-        return [[x[0], str(x[1]), list(x[2]), int(x[3])] for x in items]
+        return [[x[0], x[1].relative_to(OUT_DIR).as_posix(), list(x[2]), int(x[3])] for x in items]
 
     payload = {
         "station": {k: ser(v) for k, v in station_assets.items()},
@@ -541,7 +537,7 @@ def save_manifest(station_assets, robot_assets, gripper_assets, fixture_assets, 
 def load_manifest():
     data = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     def deser(items):
-        return [(x[0], Path(x[1]), tuple(x[2]), x[3], None) for x in items]
+        return [(x[0], OUT_DIR / x[1], tuple(x[2]), x[3], None) for x in items]
     return (
         {k: deser(v) for k, v in data["station"].items()},
         {k: deser(v) for k, v in data["robot"].items()},

@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 import copy
 import json
-import os
 import shlex
 import time
 from pathlib import Path
@@ -19,12 +18,8 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 
 from .cad021_validation import (
-    CPU_ENVIRONMENT,
-    LOCK_PATH,
     RecordedRemoval,
     _reference,
-    _save,
-    mujoco_lock,
     observed_change,
 )
 from .cad021_validation import scan_021 as scan_registered_cad
@@ -42,6 +37,7 @@ from .company_station_process import (
     surface_basis,
     surface_heights,
 )
+from .file_io import write_json as _save
 from .project import ROOT
 from .workpiece_packages import load_workpiece_package
 from .workstation_model import Workstation, source_hashes
@@ -49,6 +45,12 @@ from .workstation_motion import execute, unexpected_contacts
 from .workstation_planning import build_plan
 from .workstation_receipts import check_station_motion
 from .workstation_regrind import regrind_paths
+from .workstation_runtime import (
+    CPU_ENVIRONMENT,
+    MUJOCO_LOCK,
+    require_cpu_environment,
+    simulation_lock,
+)
 
 STATION_ROOT = RUN_ROOT / "station"
 
@@ -200,7 +202,7 @@ def audit_geometry(sim, chart):
 def run_case(output, package, *, case, seed, rate_mm_s):
     """Integrate only freshly confirmed positive stock and preserve all holds.
 
-    Callers must own mujoco_lock. Neither truth labels nor generated stock
+    Callers must own the simulation lock. Neither truth labels nor generated stock
     dimensions select paths, feed, release, or the number of regrinds.
     """
     package = load_workpiece_package(package)
@@ -489,9 +491,7 @@ def run(
         raise ValueError("未登记的研究工件或工况")
     if not np.isfinite(rate_mm_s) or rate_mm_s <= 0:
         raise ValueError("模拟去除率须为正有限 mm/s")
-    for name, expected in CPU_ENVIRONMENT.items():
-        if os.environ.get(name) != expected:
-            raise RuntimeError(f"Expected {name}={expected}")
+    require_cpu_environment()
     output.mkdir(parents=True, exist_ok=False)
     started = time.perf_counter()
     package = (
@@ -541,7 +541,7 @@ def run(
         "rate_mm_s": rate_mm_s,
         "command": command,
         "environment": CPU_ENVIRONMENT,
-        "lock_path": str(LOCK_PATH),
+        "lock_path": str(MUJOCO_LOCK),
         "lock_owner": "this runner; no outer flock",
         "cases": {},
         "source_hashes": source_hashes(package),
@@ -554,7 +554,7 @@ def run(
         "enterprise_acceptance_passed": False,
     }
     _save(output / "inputs.json", summary)
-    with mujoco_lock():
+    with simulation_lock(wait=True):
         for name in ("normal", "process") if case == "both" else (case,):
             summary["cases"][name] = run_case(
                 output / name,

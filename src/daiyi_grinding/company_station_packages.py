@@ -8,13 +8,14 @@ All generated declarations, tooling and source scenes live in run storage.
 from __future__ import annotations
 
 import copy
-import hashlib
 import json
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import numpy as np
 
+from .file_io import sha256_file
+from .file_io import write_json as _save
 from .project import ROOT
 from .workpiece_packages import load_workpiece_package
 
@@ -22,13 +23,6 @@ RUN_ROOT = ROOT / "runs/enterprise_offline_20261123/company_expansion_20261202"
 SAMPLE_DIRECTORY = RUN_ROOT / "sample_cads"
 RESEARCH_IDS = {"s01": "901", "s02": "902", "s03": "903"}
 SOURCE_SCENE = ROOT / "assets/ier220_workstation/scene.xml"
-
-
-def _save(path, value):
-    Path(path).write_text(
-        json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-        encoding="utf-8",
-    )
 
 
 def _numbers(values):
@@ -39,7 +33,7 @@ def _reference(path):
     path = Path(path).resolve()
     return {
         "path": str(path),
-        "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "sha256": sha256_file(path),
     }
 
 
@@ -175,8 +169,7 @@ def prepare_package(sample_id, output, *, sample_directory=SAMPLE_DIRECTORY):
         source.get("units") != "m"
         or source.get("workpiece_id") != sample_id
         or source.get("coordinate_frame") != f"workpiece_{sample_id}"
-        or source.get("cad_sha256")
-        != hashlib.sha256(mesh_path.read_bytes()).hexdigest()
+        or source.get("cad_sha256") != sha256_file(mesh_path)
     ):
         raise ValueError("照片近似 CAD 的身份、米制坐标或内容摘要不一致")
     mesh = trimesh.load_mesh(mesh_path, process=True)

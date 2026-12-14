@@ -6,7 +6,6 @@ are convex pieces derived from the same CAD, not controller-certified geometry.
 
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import xml.etree.ElementTree as ET
@@ -29,6 +28,7 @@ from .casting_profiles import (
     profile_hashes,
     sensor_for_profile,
 )
+from .file_io import sha256_file, write_json
 from .learned_defects import registered_model_hashes
 from .workpiece_packages import load_cell_package, load_workpiece_package
 from .workstation_jobs import JOB_FILE
@@ -43,6 +43,9 @@ CELL_PACKAGE = load_cell_package(CELL_CONFIG_FILE)
 CELL_CONFIG = CELL_PACKAGE.config
 DEFAULT_WORKPIECE_PACKAGE = load_workpiece_package()
 SOURCE_FILES = (
+    "file_io.py",
+    "workstation_runtime.py",
+    "workstation_receipts.py",
     "workstation_model.py",
     "workpiece_packages.py",
     "workstation_motion.py",
@@ -214,44 +217,23 @@ COMPONENTS = [
 ]
 
 
-def write_json(path, value):
-    """Atomically publish a state file while the browser is polling it."""
-    path = Path(path)
-    temporary = path.with_suffix(path.suffix + ".tmp")
-    with temporary.open("w") as stream:
-        json.dump(value, stream, ensure_ascii=False, allow_nan=False, indent=2)
-        stream.write("\n")
-    temporary.replace(path)
-
-
 def source_hashes(workpiece_id="097"):
     package = load_workpiece_package(workpiece_id)
+    inputs = (
+        package.source_scene,
+        package.mesh_path,
+        package.path,
+        CELL_CONFIG_FILE,
+        JOB_FILE,
+        CASTING_CONFIG_FILE,
+    )
     return {
         **{
-            name: hashlib.sha256(
-                (project.SOURCE / name).read_bytes()
-            ).hexdigest()
+            name: sha256_file(project.SOURCE / name)
             for name in SOURCE_FILES
             if (project.SOURCE / name).exists()
         },
-        package.source_scene.name: hashlib.sha256(
-            package.source_scene.read_bytes()
-        ).hexdigest(),
-        package.mesh_path.name: hashlib.sha256(
-            package.mesh_path.read_bytes()
-        ).hexdigest(),
-        package.path.name: hashlib.sha256(
-            package.path.read_bytes()
-        ).hexdigest(),
-        "workstation.json": hashlib.sha256(
-            CELL_CONFIG_FILE.read_bytes()
-        ).hexdigest(),
-        "workstation_jobs.json": hashlib.sha256(
-            JOB_FILE.read_bytes()
-        ).hexdigest(),
-        "casting_synthesis.json": hashlib.sha256(
-            CASTING_CONFIG_FILE.read_bytes()
-        ).hexdigest(),
+        **{path.name: sha256_file(path) for path in inputs},
         **profile_hashes(),
         **registered_model_hashes(),
     }
@@ -454,7 +436,7 @@ def prepare_belt_collision_assets():
     cache = ASSETS / "collision_belt_v4"
     manifest_file = cache / "manifest.json"
     source = ASSETS / "meshes/station/belt_grinder_c0.stl"
-    digest = hashlib.sha256(source.read_bytes()).hexdigest()
+    digest = sha256_file(source)
     if manifest_file.exists():
         saved = json.loads(manifest_file.read_text())
         if saved["source_sha256"] == digest:
@@ -514,7 +496,7 @@ def prepare_workpiece_collision_assets(workpiece_package=None, output=None):
             raise ValueError("新工件碰撞网格需要独立运行输出目录")
         cache = Path(output) / f"collision_workpiece_{package.workpiece_id}_v3"
     manifest_file = cache / "manifest.json"
-    digest = hashlib.sha256(package.mesh_path.read_bytes()).hexdigest()
+    digest = sha256_file(package.mesh_path)
     if manifest_file.is_file():
         saved = json.loads(manifest_file.read_text())
         if (

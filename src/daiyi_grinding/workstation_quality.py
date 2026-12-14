@@ -146,6 +146,18 @@ def _observation_shape_or_raise(observation):
         or np.any(sample_counts > frame_count)
     ):
         raise ValueError("Repeated-depth frame and sample counts are invalid")
+    if "pixel_sigma_mm" in observation:
+        sigma_map = np.asarray(observation["pixel_sigma_mm"])
+        if (
+            sigma_map.shape != surface.shape
+            or sigma_map.dtype.kind not in "iuf"
+            or not np.isfinite(sigma_map).all()
+            or np.any(sigma_map < noise)
+        ):
+            raise ValueError(
+                "Per-pixel uncertainty must respect the measured noise floor"
+            )
+        observation = {**observation, "pixel_sigma_mm": sigma_map}
     return {
         **observation,
         "T": camera,
@@ -359,9 +371,11 @@ class Reinspection:
             @ camera[:3, :3].T
         )
         residual_mm = np.einsum("ij,ij->i", meas - ref, normals) * 1000.0
+        sigma = observation["noise_sigma_mm"]
+        if "pixel_sigma_mm" in observation:
+            sigma = observation["pixel_sigma_mm"][rows, cols]
         sigma_mm = np.maximum(
-            observation["noise_sigma_mm"]
-            * np.abs(np.einsum("ij,ij->i", rays, normals)),
+            sigma * np.abs(np.einsum("ij,ij->i", rays, normals)),
             1e-4,
         )
         band = (
@@ -493,7 +507,10 @@ class Reinspection:
                     @ camera[:3, :3].T
                 )
                 # The sensor sigma is along camera Z, not the CAD normal.
-                normal_sigma = observation["noise_sigma_mm"] * np.abs(
+                sigma = observation["noise_sigma_mm"]
+                if "pixel_sigma_mm" in observation:
+                    sigma = observation["pixel_sigma_mm"][v, u]
+                normal_sigma = sigma * np.abs(
                     np.einsum("ij,ij->i", rays, normals[indices])
                 )
                 lower = residual - 2 * normal_sigma

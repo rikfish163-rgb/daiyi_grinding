@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import fcntl
 import hashlib
 import json
 import os
@@ -25,14 +24,15 @@ from .workstation_inspection import Inspection, exclude_review_footprint
 from .workstation_model import Workstation, source_hashes, write_json
 from .workstation_motion import GeometricRemoval, execute
 from .workstation_planning import build_plan
+from .workstation_receipts import check_station_motion
 from .workstation_regrind import additional_regrind_paths, regrind_paths
 from .workstation_run import continuation_reason, export_commands
+from .workstation_runtime import CPU_ENVIRONMENT, simulation_lock
 from .workstation_transfers import shorten_transfers
 
 EXPERIMENT_ROOT = (
     project.RUNS / "enterprise_offline_20261123/station_process_20261202"
 )
-MUJOCO_LOCK = EXPERIMENT_ROOT.parent / "mujoco.lock"
 SEED = 120483
 NOMINAL_RATE_MM_S = 0.009
 PLANT_RATES_MM_S = {"nominal": NOMINAL_RATE_MM_S, "disturbed": 0.00405}
@@ -422,18 +422,7 @@ def _run_trial(sim, plant_rate, policy):
             phases=phases,
         )
         phase = execution["phase_duration_s"]
-        motion_passed = (
-            not execution["interrupted"]
-            and execution["last_phase"] == "home"
-            and bool(sim.data.eq_active[sim.fixture_weld])
-            and not sim.data.eq_active[sim.gripper_weld]
-            and not execution["unexpected_contact_count"]
-            and all(
-                execution[key] is not None
-                and execution[key] < limits["tracking_p95_limit_mm"]
-                for key in ("tracking_trace_p95_mm", "surface_tracking_p95_mm")
-            )
-        )
+        motion_passed = check_station_motion(sim, execution)["passed"]
         row = {
             "pass_index": index,
             "admitted_segments": len(admitted),
@@ -539,15 +528,7 @@ def run_comparison(output, conditions):
         },
         "conditions": {},
         "command": [sys.executable, "-m", __spec__.name, *sys.argv[1:]],
-        "environment": {
-            key: os.environ.get(key)
-            for key in (
-                "MUJOCO_GL",
-                "OMP_NUM_THREADS",
-                "MKL_NUM_THREADS",
-                "OPENBLAS_NUM_THREADS",
-            )
-        },
+        "environment": {key: os.environ.get(key) for key in CPU_ENVIRONMENT},
         "enterprise_measured": False,
         "truth_used_for_control": False,
     }
@@ -557,8 +538,7 @@ def run_comparison(output, conditions):
         rate = PLANT_RATES_MM_S[condition]
         pair = {}
         for policy in POLICIES:
-            with MUJOCO_LOCK.open("r+") as lock:
-                fcntl.flock(lock, fcntl.LOCK_EX)
+            with simulation_lock(wait=True):
                 sim = Workstation(
                     output / condition / policy, seed=SEED, case="thin"
                 )

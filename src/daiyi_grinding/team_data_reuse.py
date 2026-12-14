@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 from collections import Counter
 from copy import deepcopy
@@ -13,7 +12,8 @@ import numpy as np
 
 from . import project
 from .casting_profiles import BASE_PROFILE, TEAM_PROFILE, load_profile
-from .workstation_model import write_json
+from .file_io import sha256_file as sha256
+from .file_io import write_json
 
 CAO_REPOSITORY = "https://huggingface.co/datasets/charlesH777/WeldGrind-Dataset"
 CAO_REVISION = "f422bf01fe770718a703ef6d4744cf2b9cea0b81"
@@ -26,14 +26,6 @@ YANG_DOCUMENT = project.ROOT / (
 YANG_UPDATE = project.ROOT / (
     "feishu_docs/飞边缺陷合成__wiki-LcFzw9XUoiiPGrkdFzTc9TT0n5e.md"
 )
-
-
-def sha256(path):
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def package_file(root, relative):

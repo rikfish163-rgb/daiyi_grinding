@@ -21,6 +21,8 @@ from pathlib import Path, PurePosixPath
 from PIL import Image
 
 from . import project
+from .file_io import sha256_file as sha256
+from .file_io import write_json
 
 DEFAULT_OUTPUT = (
     project.RUNS
@@ -73,18 +75,6 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def write_json(path, value):
-    """Atomically replace this experiment's own metadata."""
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_name(path.name + ".tmp")
-    temporary.write_text(
-        json.dumps(value, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    temporary.replace(path)
-
-
 def write_jsonl(path, rows):
     """Write relocatable records in deterministic order."""
     path = Path(path)
@@ -94,15 +84,6 @@ def write_jsonl(path, rows):
         for row in rows:
             stream.write(json.dumps(row, ensure_ascii=False) + "\n")
     temporary.replace(path)
-
-
-def sha256(path):
-    """Hash bytes, including originals that are not decoded by the indexer."""
-    digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def utc_now():

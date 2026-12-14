@@ -30,11 +30,22 @@ REINSPECTION_DEPTH_FRAMES = 9
 MAX_REINSPECTION_DEPTH_FRAMES = 25
 
 
-def sample_depth(ideal, rng, sigma_m, dropout, frame_count, previous_frames=()):
+def sample_depth(
+    ideal,
+    rng,
+    sigma_m,
+    dropout,
+    frame_count,
+    previous_frames=(),
+    *,
+    frame_bias_sigma_m=0.0,
+):
     """Acquire independent simulated depths at one fixed encoder pose."""
     frames = list(previous_frames)
     for _ in range(len(frames), frame_count):
         frame = ideal + rng.normal(0, sigma_m, ideal.shape)
+        if frame_bias_sigma_m:
+            frame += rng.normal(0, frame_bias_sigma_m)
         frame[rng.random(frame.shape) < dropout] = np.nan
         frames.append(frame)
     frames = np.stack(frames)
@@ -363,7 +374,7 @@ class Inspection:
     seam_height_quantile = NORMAL_HEIGHT_QUANTILE
     reference_source = "registered nominal CAD reference"
 
-    def classify_components(self, detections):
+    def classify_components(self, detections, observation=None):
         """Keep the reference detector's labels unless the station refines them."""
         return detections
 
@@ -635,9 +646,22 @@ class Inspection:
         sensor = sim.sensor_prior or CELL_CONFIG["camera"]
         sigma = 0.00025 if stress else sensor["depth_noise_sigma_mm"] / 1000
         dropout = 0.025 if stress else sensor["dropout_probability"]
-        frame_count = REINSPECTION_DEPTH_FRAMES if self.reinspection else 1
+        acquisition = {"sigma_m": sigma, "dropout": dropout}
+        sensor_stress = getattr(sim, "sensor_stress", False)
+        if sensor_stress:
+            from .fixed_station.precision import depth_stress
+
+            acquisition = depth_stress(ideal, intrinsics, sigma, dropout)
+        frame_count = (
+            REINSPECTION_DEPTH_FRAMES
+            if self.reinspection
+            else (5 if sensor_stress else 1)
+        )
         depth, depth_frames, sample_counts = sample_depth(
-            ideal, rng, sigma, dropout, frame_count
+            ideal,
+            rng,
+            **acquisition,
+            frame_count=frame_count,
         )
         reference, reference_mask = self.reference_view(
             depth, intrinsics, camera
@@ -685,9 +709,19 @@ class Inspection:
                     frame_count / observed_counts.min()
                 )
             measured["depth_sample_counts"] = sample_counts
+            if sensor_stress:
+                from .fixed_station.precision import depth_uncertainty
+
+                measured["pixel_sigma_mm"] = depth_uncertainty(
+                    depth,
+                    sample_counts,
+                    sigma,
+                    acquisition["frame_bias_sigma_m"],
+                    measured["noise_sigma_mm"],
+                )
             measured["depth_frame_count"] = frame_count
             measured["tool"] = sim.tool
-            return self.classify_components(candidates), measured
+            return self.classify_components(candidates, measured), measured
 
         detections, observation = inspect_depth(
             depth, sample_counts, frame_count
@@ -712,9 +746,8 @@ class Inspection:
                 depth, depth_frames, sample_counts = sample_depth(
                     ideal,
                     rng,
-                    sigma,
-                    dropout,
-                    frame_count,
+                    **acquisition,
+                    frame_count=frame_count,
                     previous_frames=depth_frames,
                 )
                 detections, observation = inspect_depth(
@@ -839,6 +872,17 @@ class Inspection:
             encoder_angle_deg=float(np.rad2deg(sim.data.qpos[sim.table_qadr])),
             synthetic_noise_sigma_mm=float(sigma * 1000),
             synthetic_dropout_probability=float(dropout),
+            **(
+                {
+                    "depth_sigma_mm": observation["pixel_sigma_mm"].astype(
+                        np.float32
+                    ),
+                    "sensor_stress": True,
+                    "frame_bias_sigma_m": acquisition["frame_bias_sigma_m"],
+                }
+                if sensor_stress
+                else {}
+            ),
             depth_frame_count=frame_count,
             depth_sample_counts=sample_counts.astype(np.uint8),
             surface=observation["surface"],
@@ -983,11 +1027,13 @@ class Inspection:
             quality = self.reinspection.report(
                 CELL_CONFIG["planning"]["target_remaining_height_mm"],
                 whole_workpiece_scan=(
-                    len(angles) == 6
+                    set(CELL_CONFIG["turntable"]["angles_deg"]).issubset(angles)
                     and self.roi is None
                     and self.whole_workpiece
                 ),
             )
+            if len(angles) > 6 and quality["coverage_scope"] == "six_view":
+                quality["coverage_scope"] = "six_view_with_extra_angles"
             quality["independent_geometric_signals"] = self.geometric_review
             quality["observational_release"] = (
                 quality["observational_release"] and not self.geometric_review

@@ -17,19 +17,13 @@ from . import project
 from .calibration import load_inspection_calibration
 from .evaluation import score, truth_image
 from .execution import execute, make_commands, preflight
+from .file_io import write_json
 from .geometry import generate
 from .perception import detect, observe_noise, overlay
 from .planning import path_length, plan
 from .sim import Simulation
 
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
-
-
-def write_json(path, value):
-    p = Path(path)
-    tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(json.dumps(value, indent=2, ensure_ascii=False))
-    tmp.replace(p)
 
 
 def export_paths(paths, out):
@@ -199,8 +193,7 @@ def run(args):
     write_json(out / "config.json", config)
     snapshot = out / "source_snapshot"
     snapshot.mkdir()
-    for p in project.SOURCE.glob("*.py"):
-        shutil.copyfile(p, snapshot / p.name)
+    project.snapshot_sources(snapshot)
     sim = Simulation(generate(args.seed, args.case))
     video = None
     try:

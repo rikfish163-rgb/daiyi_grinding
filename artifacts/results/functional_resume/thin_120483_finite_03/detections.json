@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "kind": "seam",
+    "pixels": 185,
+    "length_mm": 84.07579261864068,
+    "width_mm": 1.3842148627378705,
+    "height_mm": 0.5787372589111328,
+    "confidence": 0.4,
+    "reason": "thin positive connected ridge against registered reference",
+    "bbox": [
+      301,
+      385,
+      381,
+      477
+    ],
+    "best_view": 1,
+    "view_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "normal_height_mm": 0.3524851480980256,
+    "machining_required": true,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3
+  },
+  {
+    "id": 2,
+    "kind": "seam",
+    "pixels": 49,
+    "length_mm": 29.965245591692405,
+    "width_mm": 1.4896303565195377,
+    "height_mm": 0.734400749206543,
+    "confidence": 0.4,
+    "reason": "thin positive connected ridge against registered reference",
+    "bbox": [
+      202,
+      293,
+      247,
+      296
+    ],
+    "best_view": 0,
+    "view_indices": [
+      0
+    ],
+    "normal_height_mm": 0.37218654021965114,
+    "machining_required": true,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3
+  }
+]

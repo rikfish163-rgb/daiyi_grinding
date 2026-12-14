@@ -417,11 +417,7 @@ def build(output):
     )
     source = pack / "source"
     source.mkdir()
-    shutil.copytree(
-        project.SOURCE,
-        source / "src/daiyi_grinding",
-        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
-    )
+    project.snapshot_sources(source / "src/daiyi_grinding")
     for name in [
         "README.md",
         "HANDOFF.md",
@@ -430,8 +426,24 @@ def build(output):
         "requirements.lock.txt",
     ]:
         shutil.copyfile(project.ROOT / name, source / name)
-    for name in ["web", "docs", "assets", "scripts", "tests", "config"]:
-        shutil.copytree(project.ROOT / name, source / name)
+    for name in (
+        "web",
+        "docs",
+        "assets/fairino5_v6",
+        "assets/ier220_workstation",
+        "assets/models",
+        "scripts",
+        "tests",
+        "config",
+        "artifacts/results/functional_resume/thin_120483_finite_03",
+        "artifacts/results/functional_resume/burr_2026112397_low_camera_02",
+        "artifacts/results/learned_grinding_20261121",
+    ):
+        shutil.copytree(
+            project.ROOT / name,
+            source / name,
+            ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
+        )
     portable_delivery = source / "deliverables"
     portable_delivery.mkdir()
     shutil.copyfile(pdf, portable_delivery / pdf.name)

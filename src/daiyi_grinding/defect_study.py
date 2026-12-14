@@ -1,7 +1,6 @@
 """Reproducible paired defect experiments and original FR5 execution."""
 
 import argparse
-import hashlib
 import json
 import shutil
 import time
@@ -15,6 +14,7 @@ from PIL import Image
 from . import project
 from .calibration import load_inspection_calibration
 from .evaluation import score, truth_image
+from .file_io import sha256_file as file_hash
 from .geometry import generate
 from .perception import detect, observe_noise, overlay
 from .planning import path_length, plan
@@ -32,11 +32,6 @@ SPLITS = {
     "holdout": (6007, 6008, 6009, 6010, 6011, 6012),
 }
 DEFAULT_OUTPUT = project.RUNS / "defect_study_20261118"
-
-
-def file_hash(path):
-    """Hash a saved source or observation used by this experiment."""
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
 def prepare_coupon_dataset(output):
@@ -175,8 +170,7 @@ def frozen_snapshot(output, split, methods):
     """Record code and reference configuration before the evaluated split."""
     frozen = Path(output) / "coupon_comparison" / split / "source_snapshot"
     frozen.mkdir(parents=True, exist_ok=True)
-    for filename in project.SOURCE.glob("*.py"):
-        shutil.copyfile(filename, frozen / filename.name)
+    project.snapshot_sources(frozen)
     from .detector_candidates import candidate_configurations
 
     write_json(
@@ -189,8 +183,8 @@ def frozen_snapshot(output, split, methods):
             "candidate_configurations": candidate_configurations(),
             "reference_configuration": configuration(),
             "source_hashes": {
-                filename.name: file_hash(filename)
-                for filename in frozen.glob("*.py")
+                str(filename.relative_to(frozen)): file_hash(filename)
+                for filename in frozen.rglob("*.py")
             },
             "inputs": "one identical noisy observation per sample for methods",
             "additional_reference_input": ["cad_reference"],
@@ -407,11 +401,8 @@ def evaluate_cad_dataset(output, split, methods=None):
     if (comparison / "summary.json").exists():
         raise FileExistsError(f"Completed comparison exists: {comparison}")
     snapshot = comparison / "source_snapshot"
-    shutil.copytree(
-        project.SOURCE,
-        snapshot,
-        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
-    )
+    snapshot.mkdir()
+    project.snapshot_sources(snapshot)
     write_json(
         comparison / "protocol.json",
         {
@@ -421,8 +412,8 @@ def evaluate_cad_dataset(output, split, methods=None):
             "candidate_configurations": candidate_configurations(),
             "reference_configuration": configuration(),
             "source_hashes": {
-                filename.name: file_hash(filename)
-                for filename in snapshot.glob("*.py")
+                str(filename.relative_to(snapshot)): file_hash(filename)
+                for filename in snapshot.rglob("*.py")
             },
             "reference_input": "cad_reference has an ideal registered CAD view",
             "source_model_stage": "CAD version only, manufacturing stage unknown",
