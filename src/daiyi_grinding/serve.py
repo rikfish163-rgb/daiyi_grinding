@@ -1,4 +1,4 @@
-"""Local current-CAD workstation simulation, with retained FR5 evidence."""
+"""Local current-CAD workstation simulation."""
 
 from __future__ import annotations
 
@@ -17,8 +17,6 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
-import imageio_ffmpeg
-
 from .workstation_session import (
     SESSION_ROOT,
     SessionSafetyError,
@@ -29,11 +27,9 @@ from .workstation_session import (
     validate_session_config,
 )
 
-# Select the headless context before the legacy model imports MuJoCo.
 # isort: split
 
 from . import project
-from .cad_defects import CASES as LEGACY_CASES
 from .casting_profiles import BASE_PROFILE, available_profiles
 from .learned_defects import file_sha256, registered_checkpoint
 from .workstation_defects import WORKSTATION_CASES
@@ -44,7 +40,6 @@ from .workstation_replay import export_compact_replay
 ROOT = project.ROOT
 CASES = set(WORKSTATION_CASES)
 JOBS = {}
-VIDEO_JOBS = {}
 LOCK = threading.Lock()
 
 
@@ -56,8 +51,6 @@ def read_json(path, default=None):
 
 
 def run_directory(run_id):
-    if run_id in {"demo_v1", "demo_v2", "demo_v3"}:
-        return ROOT / "results" / run_id
     if not re.fullmatch(r"[a-f0-9]{32}", run_id or ""):
         raise ValueError("无效的运行编号")
     return project.RUNS / "interactive" / run_id
@@ -82,6 +75,8 @@ def payload(run_id):
     request = JOBS.get(run_id, {}).get("request") or read_json(
         project.RUNS / "interactive/.requests" / (run_id + ".json"), {}
     )
+    if result and result.get("scene") != "workstation":
+        raise FileNotFoundError("找不到对应的 ESTUN 工作站记录")
     files = (
         [p.name for p in out.iterdir() if p.is_file()] if out.exists() else []
     )
@@ -93,9 +88,8 @@ def payload(run_id):
         "paths": read_json(out / "paths.json", []),
         "files": files,
         "artifact_base": "/artifacts/" + str(out.relative_to(ROOT)) + "/",
-        "saved_demo": run_id.startswith("demo_"),
         "request": request,
-        "scene": (result or request).get("scene", "fr5"),
+        "scene": (result or request).get("scene"),
         "live": read_json(out / "live.json"),
         "components": read_json(out / "components.json", []),
         "after_paths": read_json(out / "after_paths.json", []),
@@ -116,22 +110,14 @@ def validate(body):
     case = body.get("case", "mixed")
     execute = body.get("execute", False)
     scene = body.get("scene", "workstation")
-    if body.get("source_id") and "scene" not in body:
-        scene = payload(body["source_id"]).get("scene", "fr5")
-    if scene not in {"workstation", "fr5"}:
-        raise ValueError("不支持的仿真场景模型")
-    if profile and scene != "workstation":
-        raise ValueError("工件预设仅支持当前 ESTUN 工作站")
+    if scene != "workstation":
+        raise ValueError("仅支持当前 ESTUN 工作站")
     grasp_setup = body.get("grasp_setup", "original")
-    if grasp_setup not in GRASP_SETUPS or (
-        scene != "workstation" and grasp_setup != "original"
-    ):
+    if grasp_setup not in GRASP_SETUPS:
         raise ValueError("不支持的夹持方案")
     targeted_rescan = body.get("targeted_rescan", False)
-    if type(targeted_rescan) is not bool or (
-        targeted_rescan and scene != "workstation"
-    ):
-        raise ValueError("仅工作站可启用复检补拍")
+    if type(targeted_rescan) is not bool:
+        raise ValueError("targeted_rescan 必须是布尔值")
     mode = body.get("mode", "removal")
     if mode not in {"removal", "clearance"}:
         raise ValueError("不支持的加工仿真模式")
@@ -141,13 +127,11 @@ def validate(body):
     tool = body.get("tool", "belt")
     if tool not in {"belt", "wheel"}:
         raise ValueError("不支持的固定磨具")
-    max_seed = 1000000 if scene == "workstation" else 100000
+    max_seed = 1000000
     if type(seed) is not int or not 0 <= seed <= max_seed:
         raise ValueError(f"场景种子须为 0–{max_seed} 的整数")
     if case not in CASES:
         raise ValueError("不支持的铸件场景")
-    if scene == "fr5" and case not in LEGACY_CASES:
-        raise ValueError("研究合成铸件工况仅支持当前 ESTUN 工作站")
     casting_profile = body.get("casting_profile", BASE_PROFILE)
     if casting_profile not in available_profiles():
         raise ValueError("不支持或尚未准备的缺陷构造参数版本")
@@ -156,15 +140,13 @@ def validate(body):
         raise ValueError("不支持的缺陷识别方式")
     checkpoint = None
     if detector in {"learned", "hybrid"}:
-        if scene != "workstation":
-            raise ValueError("专用分割模型仅支持当前 ESTUN 工作站")
         checkpoint = registered_checkpoint()
         if checkpoint is None:
             raise ValueError("专用分割模型尚未训练并验证")
     if type(execute) is not bool:
         raise ValueError("execute 必须是布尔值")
     roi = body.get("roi")
-    width, height = (1024, 768) if scene == "workstation" else (768, 576)
+    width, height = 1024, 768
     if roi is not None:
         if not isinstance(roi, list) or not 3 <= len(roi) <= 100:
             raise ValueError("ROI 须包含 3–100 个顶点")
@@ -210,16 +192,10 @@ def validate(body):
             source_result["seed"] != seed
             or source_result["case"] != case
             or source_result.get("roi") != roi
-            or source.get("scene", "fr5") != scene
-            or (scene == "workstation" and source_result.get("mode") != mode)
-            or (
-                scene == "workstation"
-                and source_result.get("views", "multi") != views
-            )
-            or (
-                scene == "workstation"
-                and source_result.get("tool", {}).get("key", "wheel") != tool
-            )
+            or source.get("scene") != scene
+            or source_result.get("mode") != mode
+            or source_result.get("views", "multi") != views
+            or source_result.get("tool", {}).get("key", "wheel") != tool
             or (
                 case.startswith("casting_")
                 and source_result.get("casting_profile", BASE_PROFILE)
@@ -237,22 +213,7 @@ def validate(body):
         ).get("checkpoint_sha256") != file_sha256(checkpoint):
             raise ValueError("识别模型权重已修改，请重新采集并预测")
         snapshot = run_directory(source_id) / "source_snapshot"
-        source_files = (
-            SOURCE_FILES
-            if scene == "workstation"
-            else (
-                "run.py",
-                "geometry.py",
-                "perception.py",
-                "planning.py",
-                "sim.py",
-                "execution.py",
-                "calibration.py",
-                "robot_model.py",
-                "assets.py",
-            )
-        )
-        for name in source_files:
+        for name in SOURCE_FILES:
             saved_source = snapshot / name
             if (
                 not saved_source.is_file()
@@ -261,8 +222,7 @@ def validate(body):
             ):
                 raise ValueError("计算模型已更新，请先重新拍照与规划")
         if (
-            scene == "workstation"
-            and read_json(run_directory(source_id) / "source_hashes.json")
+            read_json(run_directory(source_id) / "source_hashes.json")
             != source_hashes()
         ):
             raise ValueError("整站模型已更新，请重新采集观测并预测轨迹")
@@ -315,9 +275,7 @@ def start_job(request):
         command = [
             sys.executable,
             "-m",
-            "daiyi_grinding.workstation_run"
-            if request.get("scene") == "workstation"
-            else "daiyi_grinding.run",
+            "daiyi_grinding.workstation_run",
             "--seed",
             str(request["seed"]),
             "--case",
@@ -331,28 +289,23 @@ def start_job(request):
             command += ["--roi", str(roi_file)]
         if request["ids"] is not None:
             command += ["--ids", ",".join(map(str, request["ids"])) or "0"]
-        if request.get("scene") == "workstation":
-            command += ["--mode", request.get("mode", "removal")]
-            command += ["--grasp-setup", request.get("grasp_setup", "original")]
-            if request.get("targeted_rescan"):
-                command.append("--targeted-rescan")
-            command += ["--views", request.get("views", "multi")]
-            command += ["--tool", request.get("tool", "belt")]
-            command += [
-                "--casting-profile",
-                request.get("casting_profile", BASE_PROFILE),
-            ]
-            command += ["--detector", request.get("detector", "geometric")]
-            if request.get("workpiece_profile"):
-                command += ["--workpiece-profile", request["workpiece_profile"]]
-            if request.get("checkpoint"):
-                command += ["--checkpoint", request["checkpoint"]]
-            if not request["execute"]:
-                command += ["--perception-only"]
-        else:
-            command += (
-                ["--video"] if request["execute"] else ["--perception-only"]
-            )
+        command += ["--mode", request.get("mode", "removal")]
+        command += ["--grasp-setup", request.get("grasp_setup", "original")]
+        if request.get("targeted_rescan"):
+            command.append("--targeted-rescan")
+        command += ["--views", request.get("views", "multi")]
+        command += ["--tool", request.get("tool", "belt")]
+        command += [
+            "--casting-profile",
+            request.get("casting_profile", BASE_PROFILE),
+        ]
+        command += ["--detector", request.get("detector", "geometric")]
+        if request.get("workpiece_profile"):
+            command += ["--workpiece-profile", request["workpiece_profile"]]
+        if request.get("checkpoint"):
+            command += ["--checkpoint", request["checkpoint"]]
+        if not request["execute"]:
+            command += ["--perception-only"]
         mujoco_lock = project.RUNS / "enterprise_offline_20261123/mujoco.lock"
         mujoco_lock.parent.mkdir(parents=True, exist_ok=True)
         command = ["flock", str(mujoco_lock), *command]
@@ -374,12 +327,12 @@ def start_job(request):
         JOBS[run_id] = {
             "process": process,
             "request": request,
-            "artifact_finalizing": request.get("scene") == "workstation",
+            "artifact_finalizing": True,
         }
 
     def reap():
         code = process.wait()
-        if not code and request.get("scene") == "workstation":
+        if not code:
             try:
                 export_compact_replay(out)
             except Exception as error:
@@ -408,68 +361,6 @@ def start_job(request):
 
     threading.Thread(target=reap, daemon=True).start()
     return run_id
-
-
-def compatible_video(run_id):
-    out = run_directory(run_id)
-    source = out / "demo.mp4"
-    if (
-        not source.is_file()
-        or read_json(out / "status.json", {}).get("stage") != "complete"
-    ):
-        raise FileNotFoundError("当前运行尚无完整录像")
-    cache = project.RUNS / "interactive/.video"
-    cache.mkdir(parents=True, exist_ok=True)
-    target = cache / (run_id + ".webm")
-    with LOCK:
-        process = VIDEO_JOBS.get(run_id)
-        if target.exists() and (process is None or process.poll() == 0):
-            return {
-                "stage": "complete",
-                "url": "/artifacts/runs/interactive/.video/" + target.name,
-            }
-        if process is not None:
-            if process.poll() is None:
-                return {"stage": "encoding"}
-            if process.poll() == 0:
-                return {"stage": "encoding"}
-            raise ValueError("兼容录像生成失败，请下载原始 MP4")
-        temporary = cache / (run_id + "." + uuid.uuid4().hex + ".partial.webm")
-        command = [
-            imageio_ffmpeg.get_ffmpeg_exe(),
-            "-hide_banner",
-            "-loglevel",
-            "error",
-            "-y",
-            "-i",
-            str(source),
-            "-an",
-            "-vf",
-            "scale=960:-2",
-            "-c:v",
-            "libvpx",
-            "-deadline",
-            "realtime",
-            "-cpu-used",
-            "8",
-            "-threads",
-            "2",
-            "-b:v",
-            "1500k",
-            str(temporary),
-        ]
-        with (cache / (run_id + ".log")).open("wb") as log:
-            process = subprocess.Popen(
-                command, stdout=log, stderr=subprocess.STDOUT
-            )
-            VIDEO_JOBS[run_id] = process
-
-        def finish_video():
-            if process.wait() == 0:
-                temporary.replace(target)
-
-        threading.Thread(target=finish_video, daemon=True).start()
-    return {"stage": "encoding"}
 
 
 class SessionStore:
@@ -865,108 +756,76 @@ class Handler(BaseHTTPRequestHandler):
                     payload(parse_qs(parsed.query).get("id", [""])[0])
                 )
                 return
-            if parsed.path == "/api/video":
-                self.json_response(
-                    compatible_video(parse_qs(parsed.query).get("id", [""])[0])
-                )
-                return
             if parsed.path == "/api/workpiece-profiles":
                 self.json_response(job_profiles())
                 return
             if parsed.path == "/api/initial":
                 if (
                     parse_qs(parsed.query).get("scene", ["workstation"])[0]
-                    != "fr5"
+                    != "workstation"
                 ):
-                    active = next(
-                        (
-                            run_id
-                            for run_id, job in JOBS.items()
-                            if job["request"].get("scene") == "workstation"
-                            and job["process"].poll() is None
-                        ),
-                        None,
+                    self.json_response(
+                        {"error": "仅支持当前 ESTUN 工作站"}, 400
                     )
-                    latest_id = read_json(
-                        project.RUNS / "workstation/latest.json", {}
-                    ).get("id")
-                    for candidate in (active, latest_id):
-                        if not candidate:
-                            continue
-                        try:
-                            data = payload(candidate)
-                            if candidate == active or (
-                                data["status"].get("stage") == "complete"
-                                and read_json(
-                                    run_directory(candidate)
-                                    / "source_hashes.json"
-                                )
-                                == source_hashes()
-                            ):
-                                self.json_response(data)
-                                return
-                        except (ValueError, FileNotFoundError):
-                            continue
-                    request = validate(
-                        {
-                            "scene": "workstation",
-                            "seed": 7007,
-                            "case": "mixed",
-                            "execute": False,
-                        }
-                    )
-                    try:
-                        run_id = start_job(request)
-                        self.json_response(payload(run_id))
-                    except RuntimeError as error:
-                        self.json_response(
-                            {
-                                "id": None,
-                                "scene": "workstation",
-                                "status": {"stage": "empty"},
-                                "error": str(error),
-                                "detections": [],
-                                "paths": [],
-                                "files": [],
-                            }
-                        )
                     return
-                for candidate in ("demo_v3", "demo_v2", "demo_v1"):
+                active = next(
+                    (
+                        run_id
+                        for run_id, job in JOBS.items()
+                        if job["request"].get("scene") == "workstation"
+                        and job["process"].poll() is None
+                    ),
+                    None,
+                )
+                latest_id = read_json(
+                    project.RUNS / "workstation/latest.json", {}
+                ).get("id")
+                for candidate in (active, latest_id):
+                    if not candidate:
+                        continue
                     try:
                         data = payload(candidate)
-                    except FileNotFoundError:
+                        if candidate == active or (
+                            data["status"].get("stage") == "complete"
+                            and read_json(
+                                run_directory(candidate) / "source_hashes.json"
+                            )
+                            == source_hashes()
+                        ):
+                            self.json_response(data)
+                            return
+                    except (ValueError, FileNotFoundError):
                         continue
-                    if (
-                        data["result"]
-                        and data["status"].get("stage") == "complete"
-                    ):
-                        self.json_response(data)
-                        return
-                self.json_response(
+                request = validate(
                     {
-                        "id": None,
-                        "status": {"stage": "empty"},
-                        "detections": [],
-                        "paths": [],
-                        "files": [],
+                        "scene": "workstation",
+                        "seed": 7007,
+                        "case": "mixed",
+                        "execute": False,
                     }
                 )
+                try:
+                    run_id = start_job(request)
+                    self.json_response(payload(run_id))
+                except RuntimeError as error:
+                    self.json_response(
+                        {
+                            "id": None,
+                            "scene": "workstation",
+                            "status": {"stage": "empty"},
+                            "error": str(error),
+                            "detections": [],
+                            "paths": [],
+                            "files": [],
+                        }
+                    )
                 return
             path = unquote(parsed.path)
             if path.startswith("/artifacts/"):
                 target = (ROOT / path.removeprefix("/artifacts/")).resolve()
-                if not any(
-                    target.is_relative_to(base.resolve())
-                    for base in (project.RESULTS, project.RUNS)
+                if not target.is_relative_to(
+                    project.RUNS.resolve()
                 ) or target.name.startswith("."):
-                    self.send_error(404)
-                    return
-            elif path.startswith("/deliverables/"):
-                base = (ROOT / "deliverables").resolve()
-                target = (ROOT / path.lstrip("/")).resolve()
-                if not target.is_relative_to(base) or target.name.startswith(
-                    "."
-                ):
                     self.send_error(404)
                     return
             elif path.startswith("/docs/"):

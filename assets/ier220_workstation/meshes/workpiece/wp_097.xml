@@ -1,0 +1,10 @@
+<mujoco model="workpiece_097">
+  <asset>
+    <mesh name="wp_097" file="wp_097_c0.stl" inertia="shell" />
+  </asset>
+  <worldbody>
+    <body name="workpiece_097">
+      <geom type="mesh" mesh="wp_097" rgba="0.63 0.65 0.68 1" />
+    </body>
+  </worldbody>
+</mujoco>

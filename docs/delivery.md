@@ -4,10 +4,10 @@
 
 ## 交付范围
 
-- 清点 `runs/` 和 `results/` 下的 17 个 MP4 文件。周报和工作报告中的一段回放内容相同，共保留 16 段，含 9 段主要演示和 7 段历史导出、试拍或中断片段。新增的 15 段放在 `artifacts/videos/`，由 Git LFS 管理。原 FR5 演示保持原路径。
-- 清点两目录下的 `result.json` 和 `summary.json`，排除 `runs/verification-*` 临时自检目录。957 份有效文件对应 562 种不同内容。采集任务 `company_expansion_20261202/acquisition/matrix_02` 的汇总为空，清单的 `excluded` 保留中断说明。重复运行、调参和失败记录均不能用来推算独立工件成功率。
-- 另收录 `scores.json`、`benchmark.json`、`comparison.json` 等评测结果。早期缺陷实验的 [966 份逐样本指标](../artifacts/results/perception/defect_study_20261118/metrics_by_sample.json)按原路径汇总，每项保留原文件摘要。`learning/new_data_smoke_benchmark/report.json` 也是空文件，没有计入评测。
-- [交付清单](../artifacts/manifest.json)索引 1,050 个文件，包含结果、视频、配置、轨迹、部分反馈、历史基线、测试样本与冻结模型。键为仓库相对路径，`source` 为原始位置，`also_from` 指向同内容副本。`bytes` 和 `sha256` 用于核对下载内容。原始记录内部的绝对路径保持不变。
+- [12 段 ESTUN 视频](../artifacts/README.md)包括 5 段主要演示和 7 段历史导出、试拍或中断片段，全部由 Git LFS 管理。原始相机观测和视频回放不等于企业现场实测。
+- [模型目录](../assets/ier220_workstation/README.md)包含两个完整工位快照、四个基础装配和五个独立工件。XML 使用相对路径，需保留配套网格。
+- [CAD 逐样本指标](../artifacts/results/perception/defect_study_20261118/metrics_by_sample.json)涵盖 280 条初次对照与 336 条细缝对照。每条保留源记录摘要。重复采集和同一零件的不同视角不能累加为独立工件数。
+- [交付清单](../artifacts/manifest.json)按仓库路径记录来源、字节数与 SHA-256。`selection` 描述筛选范围，`source_sha256` 对应筛选前的原件，`sha256` 对应交付内容。历史目录摘要只统计保留的 35 个来源。早期统计的审计回执仅适用于原始运行。`excluded` 记录两个空文件。
 - 本地保留全量 RGB-D、训练集、逐步回放、临时日志和实验辅助脚本。新克隆可以运行两个工位和核验已发布记录。依赖历史数据的训练、诊断与视频重新渲染仍需要原实验盘。`attachments/` 和 `feishu_docs/` 中的参考资料不计入自研仿真视频。
 
 ## 下载与检查
@@ -24,7 +24,7 @@ mkdir -p runs/enterprise_offline_20261123
 flock runs/enterprise_offline_20261123/mujoco.lock bash scripts/verify.sh
 ```
 
-完整下载后应校验 1,050 个文件、16 段视频和 8,102 帧。感知入口自检固定种子 7，混合件应生成 14 条路径，正常件应生成 0 条。重新运行时创建独立目录，避免覆盖已有证据。
+完整下载后应校验 1,024 个文件、12 段视频和 3,223 帧。ESTUN 抓件工位自检采用种子 7007，混合件检出 4 个信号并生成 8 条路径，正常件为 0 个信号和 0 条路径。两项只做感知和规划。重新运行时创建独立目录，避免覆盖已有证据。
 
 ## 核对判据
 

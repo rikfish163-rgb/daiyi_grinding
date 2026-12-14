@@ -27,4 +27,5 @@ else
     .venv/bin/python -m pip install -e '.[dev]'
 fi
 .venv/bin/python -c 'import sys, mujoco; print(sys.version); print("MuJoCo", mujoco.__version__)'
-echo 'Next: bash scripts/verify.sh'
+mkdir -p runs/enterprise_offline_20261123
+echo 'Next: flock runs/enterprise_offline_20261123/mujoco.lock bash scripts/verify.sh'

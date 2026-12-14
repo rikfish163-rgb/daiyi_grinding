@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="s02_isolated_research">
+  <compiler angle="radian" />
+  <option gravity="0 0 0" />
+  <asset>
+    <mesh name="sample_mesh" file="wp_s02_c0.stl" />
+  </asset>
+  <worldbody>
+    <body name="workpiece_s02">
+      <geom name="wp_0" type="mesh" mesh="sample_mesh" contype="0" conaffinity="0" rgba="0.55 0.48 0.39 1" />
+      <geom name="conservative_envelope" type="box" size="0.0885 0.0885 0.031" pos="0.0 0.0 0.03" group="3" rgba="0.4 0.7 0.8 0.12" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -9,7 +9,7 @@
 
 转台入口可加 `--precision` 做精细空走或模拟去除。`--sensor-stress`、`--dense-scan` 和 `--camera-height-m` 分别控制模拟相机误差、分度采样和固定机位。[精度对照与失效样例](turntable_precision_20261213.md)分别报告轨迹跟踪、相机外参敏感性、首磨和回磨结果。
 
-两个工位共用运动检查。先看 `motion_gate_passed` 判断已执行的运动，再看各工位的覆盖与复检结果。`results/` 保存历史基线，`runs/` 是本地实验目录，Git 默认忽略。仅克隆仓库无法打开报告中指向 `runs/` 的视频和运行文件。
+两个工位共用运动检查。先看 `motion_gate_passed` 判断已执行的运动，再看各工位的覆盖与复检结果。`artifacts/results/` 保存交付摘要，`runs/` 是本地实验目录，Git 默认忽略。仅克隆仓库无法打开报告中指向 `runs/` 的视频和运行文件。
 
 磨后薄余量现在有同件前后观测、独立复拍和局部高度入口，输出实际观测像素及工件坐标候选。历史 s03 单帧薄余量 F1 从 0.045617 提高到 0.526908；新确认批、正常误报、弱信号漏检与跨渲染器限制集中在[薄余量复检实验](thin_stock_reinspection_20261203.md)。模型、复拍策略与样例（本地 `runs/enterprise_offline_20261123/thin_reinspection_20261202/README.md`）
 
@@ -43,7 +43,7 @@
 [当前仿真说明](workstation_simulation.md)、
 [组会成果接入与验证](workstation_upgrade_20261119.md)。
 已实际复用曹正恒公开的 CPU 轨迹滤波代码；缺失的 SAM/动作权重未被冒充为
-已复现的模型。历史 FR5 结果仍在原目录中保存。
+已复现的模型。
 
 2026-11-20 已加入[有根部的研究缺陷合成](casting_synthesis_20261120.md)：
 变厚、断续、卷曲、破裂飞边与不规则毛刺，附着到当前 097 CAD。
@@ -243,82 +243,10 @@ MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
 
 | 内容 | 文件 |
 | --- | --- |
-| 历史阶段安排 | [status.md](status.md) |
-| 主工程结构与数据流 | [architecture.md](architecture.md) |
-| 双机分工与推理命令 | [HANDOFF.md](../HANDOFF.md) |
-| 正式演示：14 段路径、120.87 秒 | [运行结果](../results/demo_v3/result.json)、[视频](../results/demo_v3/demo.mp4)、[执行 CSV](../results/demo_v3/execution.csv) |
-| 42 个合成场景、两方法 84 条配对记录 | [汇总](../results/benchmark_v3/summary.json)、[协议](../results/benchmark_v3/protocol.json)、[逐场景记录](../results/benchmark_v3/episodes.jsonl) |
-| 图像标定 | [结果](../results/calibration/calibration.json)、[方法](calibration.md) |
-| 外部 VLA 历史对照审计 | [audit.json](../results/vla/shadow_v1/audit.json)、[实验说明](vla_experiment.md)（只读历史对照，执行动作 0 条） |
-| 甲方资料 | [PDF](../deliverables/戴屹视觉打磨仿真验证与FR5计划.pdf)、[原始演示 ZIP](../deliverables/戴屹视觉打磨演示包.zip) |
-| 研究与真机推进 | [research.md](research.md)、[fr5_real_robot_plan.md](fr5_real_robot_plan.md) |
-| 既有实验记录 | [experiment_journal.md](experiment_journal.md) |
-| 原仿真复现、毛刺/批缝算法并行比较 | [2026-11-18 实验报告](defect_experiments_20261118.md)、[独立运行目录](../artifacts/results/perception/defect_study_20261118/) |
+| 代码与工位 | [工程结构](architecture.md) · [场景和工件](../assets/ier220_workstation/README.md) |
+| 图像标定 | [ESTUN 相机标定](layout_alignment_20261202.md) |
+| CAD 毛刺与拼缝检测 | [实验报告](defect_experiments_20261118.md) · [结果目录](../artifacts/results/perception/defect_study_20261118/) |
 | 公开缺陷资料与照片实测 | [来源与实验说明](defect_sources_20261118.md) |
-| 服务器完整资料位置 | [remote-artifacts.md](remote-artifacts.md) |
-
-## 保留的历史实验入口
-
-输出目录须使用新名字。当前 CLI 的默认输出均位于 `runs/`，不会替换固定基线。
-
-```bash
-# 感知、路径、动力学和视频。
-MUJOCO_GL=egl .venv/bin/daiyi-run \
-  --seed 7 --case mixed --video --output runs/demo_001
-
-# 感知与路径投影批测；动力学单独验证。
-MUJOCO_GL=egl .venv/bin/daiyi-benchmark \
-  --seeds 6 --seed-start 4007 --output runs/benchmark_001
-
-# ROI 使用原始图像中的像素坐标多边形 JSON。
-MUJOCO_GL=egl .venv/bin/daiyi-run \
-  --roi /absolute/path/roi.json --output runs/roi_001
-
-# 独立标定复现，不自动替换当前有效外参。
-MUJOCO_GL=egl .venv/bin/daiyi-calibrate --output runs/calibration_001
-```
-
-报告工具按需安装。重建输出使用独立目录，原始交付文件保留在 `deliverables/`。
-
-```bash
-.venv/bin/python -m pip install -e '.[reports]'
-.venv/bin/python -m daiyi_grinding.build_delivery --output runs/delivery_001
-```
-
-开发规则和 Google 公开规范来源见 [CONTRIBUTING.md](../CONTRIBUTING.md)。
-
-## 毛刺检测候选实验
-
-原 `geometry` 默认流程保持可复现。无 CAD 参考的 FR5 合成场景可使用
-`robust_local` 候选；该候选在观测深度噪声超过门槛时自动使用几何基线，
-输出的 `selected_backend` 记录实际后端。`multiscale` 保留为实验对照。
-
-```bash
-MUJOCO_GL=egl .venv/bin/daiyi-run --method robust_local \
-  --seed 6007 --case thin --video --output runs/thin_candidate_001
-
-# 实验扩展包含 CAD 三角网格造样与对比图依赖。
-.venv/bin/python -m pip install -e '.[experiments]'
-MUJOCO_GL=egl .venv/bin/daiyi-defect-study \
-  --stage prepare --output runs/defect_study_new
-MUJOCO_GL=egl .venv/bin/daiyi-defect-study \
-  --stage evaluate --split development --output runs/defect_study_new
-MUJOCO_GL=egl .venv/bin/daiyi-defect-study \
-  --stage select --output runs/defect_study_new
-MUJOCO_GL=egl .venv/bin/daiyi-defect-study \
-  --stage evaluate --split holdout --output runs/defect_study_new
-```
-
-CAD 底座使用独立参考检测器，必须提供与观测注册到同一姿态的正常参考
-深度。`cad_resolution` 生成两种像素分辨率下相同物理场景的观测；
-`cad_refinement` 比较原几何、常规参考与保留细批缝的参考检测，入口可用
-`.venv/bin/daiyi-cad-resolution --help` 和
-`.venv/bin/daiyi-cad-refinement --help` 查看。原 CAD 版本 `097`、`021`
-是文件标识，其制造阶段及原始缺陷尚未确认。
-
-本轮记录包含完整 FR5 动力学执行、CAD 静态检测与表面轨迹预览，两类
-结果分别解释。公开飞边照片为注塑塑料，不能作为真实金属铸件泛化成绩；
-真实去除量、恒力加工和表面质量仍待实测。
 
 ## 适用条件
 
@@ -328,7 +256,3 @@ CAD 底座使用独立参考检测器，必须提供与观测注册到同一姿�
 尚无标定恒力、材料去除速率、热效应和表面质量结论。真实机器人操作未接入。
 重复深度采集降低模拟随机噪声，仍需独立校准和交叉量测确认未知系统偏差；
 当前复检的不确定度模型保持未校准状态。
-
-下面是先前 FR5 实验的适用条件，保留用于解释历史结果：
-
-当前成果是合成 RGB-D 感知、轨迹规划与仿真执行。真实金属泛化、恒力磨削、材料去除和表面质量尚待实机验证。原几何基线薄批缝的正式评估召回为 28.01%；新增候选与 CAD 参考法的适用条件和独立种子结果见本轮实验报告。本工程未内置 VLA 模型或权重；历史外部 VLA 影子对照（`results/vla/shadow_v1/`）中允许执行的动作数为 0，当前主流程完全基于 RGB-D 几何检测与规划。

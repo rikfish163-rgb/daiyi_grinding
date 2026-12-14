@@ -2,9 +2,9 @@
 
 本工程参考 Google 公开的 [eng-practices](https://github.com/google/eng-practices) 和 [Python Style Guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)。架构、功能、复杂度、测试、命名和文档随同一项改动一起审阅；明确改善可维护性的改动可以交付，范围外的泛化留到真实需求出现时处理。
 
-`src/daiyi_grinding/` 是唯一主源码目录。测试放 `tests/`，网页静态文件放 `web/`，文档放 `docs/`。`results/` 保存固定基线与原始结果摘要。新实验写入 `runs/enterprise_offline_20261123/` 下的独立目录。发布按[交付说明](docs/delivery.md)整理 `artifacts/`。Python 包使用可编辑安装，模块导入不依赖当前工作目录。
+`src/daiyi_grinding/` 是唯一主源码目录。测试放 `tests/`，网页静态文件放 `web/`，文档放 `docs/`。`artifacts/results/` 保存实验结果摘要。新实验写入 `runs/enterprise_offline_20261123/` 下的独立目录。发布按[交付说明](docs/delivery.md)整理 `artifacts/`。Python 包使用可编辑安装，模块导入不依赖当前工作目录。
 
-新的 Python 代码使用四空格缩进、明确的模块名和 Google 风格 docstring。注释解释单位、坐标和设计原因。设备和模型依赖按执行阶段导入：基础感知、仿真和 VLA prepare/audit 不导入 torch，报告工具按需安装。
+新的 Python 代码使用四空格缩进、明确的模块名和 Google 风格 docstring。注释解释单位、坐标和设计原因。设备和模型依赖按执行阶段导入：基础感知和仿真 不导入 torch，报告工具按需安装。
 
 在本工程目录运行：
 

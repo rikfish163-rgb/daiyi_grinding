@@ -6,6 +6,12 @@
 
 [全部视频与实验结果](artifacts/README.md) · [交付与验收](docs/delivery.md) · [代码结构](docs/architecture.md) · [实验记录与历史命令](docs/experiment_guide.md) · [开发约定](CONTRIBUTING.md) · [工程交接](HANDOFF.md)
 
+## 直接打开 MuJoCo 场景
+
+下载完整的 [ier220_workstation](assets/ier220_workstation/) 目录，保留 XML、网格和碰撞目录之间的相对路径。在 MuJoCo 查看器中打开 [097 转台持磨头](assets/ier220_workstation/scene_turntable_097.xml) 或 [097 抓件工位](assets/ier220_workstation/scene_grasp_097.xml)。两者都带 `scan_start` 扫描起点。单独查看工件可打开 [097](assets/ier220_workstation/meshes/workpiece/wp_097.xml) 或 [021](assets/ier220_workstation/meshes/workpiece/wp_021.xml)。
+
+[全部场景、工件和部件索引](assets/ier220_workstation/README.md)列出文件用途。XML 加载模型和初始状态，完整识别、规划及执行流程由下方命令启动。
+
 ## 选择仿真工位
 
 | 场景 | 入口 | 默认行为 | 结果判据 |
@@ -48,7 +54,6 @@ flock "$base/mujoco.lock" .venv/bin/daiyi-workstation \
 | [config](config/) · [assets](assets/) | 工件与工位配置、CAD 源件、仿真网格、冻结模型 |
 | [tests](tests/) · [scripts](scripts/) | 测试与固定样本、安装、验证、导入和导出工具 |
 | [artifacts](artifacts/) | 本次交付的视频、结果、配置样例和 SHA-256 清单 |
-| [results](results/) · [deliverables](deliverables/) | 保留原路径的历史基线、FR5 简报与演示包 |
 | [docs](docs/) · [硬件资料](docs/hardware/) | 实验方法、局限、复现命令和设备资料 |
 | `runs/` · `external/` | 本地完整运行记录与独立外部项目，均不入库 |
 

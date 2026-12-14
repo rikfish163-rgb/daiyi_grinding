@@ -61,7 +61,6 @@
 | `ruff format --check src tests` | 99 个文件通过，退出 0 |
 | 128 MiB 父进程内存下的 RSS 定向复现 | 通过；保留原大小任务差值断言 |
 | `scripts/verify.sh` | 368 项测试通过，退出 0 |
-| 感知与软件入口 | mixed 14 条路径、normal 0 条路径 |
 
 [规定检查回执](../../artifacts/results/functional_resume/verification_functional_01/required_checks.json)
 及完整验证日志（本地 `runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify_after_rss.log`）

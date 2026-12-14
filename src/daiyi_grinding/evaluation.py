@@ -1,20 +1,9 @@
 """Ground truth is used only HERE, after the detector and planner have finished."""
 
 import numpy as np
-from scipy.ndimage import map_coordinates
 from scipy.spatial import cKDTree
 
 from .perception import unproject
-
-
-def truth_image(coupon, depth, K, T):
-    p = unproject(depth, K, T) - coupon.center
-    ny, nx = coupon.labels.shape
-    ix = (p[:, :, 0] / coupon.halfsize[0] + 1) * (nx - 1) / 2
-    iy = (p[:, :, 1] / coupon.halfsize[1] + 1) * (ny - 1) / 2
-    return map_coordinates(
-        coupon.labels, [iy, ix], order=0, mode="constant", cval=0
-    )
 
 
 def score(detections, truth, paths, K, T, depth):

@@ -32,7 +32,7 @@
 | 携件规划与运动 | `daiyi-planning-stress` | [连续曲线和留出记录](planning_stress_20261123.md) |
 | 粗磨、精磨和回磨 | `daiyi-process-sandbox` | [配对工艺沙盒](process_sandbox_20261123.md) |
 | 磨后双边容差 | `daiyi-reinspection-stress` | [signed 复检与停止](reinspection_stress_20261123.md) |
-| 控制与可靠性 | `daiyi-reliability-stress` | [控制故障与回执](reliability_stress_20261123.md) |
+| 控制与可靠性 | `daiyi-reliability-stress` | [控制故障与回执](../artifacts/results/validation/reliability/metrics.json) |
 | 统一运行与经验导出 | `daiyi-enterprise-offline` | [运行器与证据读取](#复现与证据读取) |
 
 模型调度按用户最新要求优先 anyrouter 的 6.1 Sol，其次 Gemini 4、其他来源的

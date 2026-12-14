@@ -1088,9 +1088,8 @@ class SessionHTTPTests(unittest.TestCase):
             self.request(f"/api/sessions/{identity}/segments")[0], 200
         )
         self.assertEqual(self.request("/api/sessions")[0], 200)
-        self.assertEqual(
-            self.request("/api/status?id=demo_v3")[1]["id"], "demo_v3"
-        )
+        self.assertEqual(self.request("/api/status?id=unknown")[0], 404)
+        self.assertEqual(self.request("/api/initial?scene=unknown")[0], 400)
         self.assertEqual(self.request("/api/run", {"seed": "invalid"})[0], 400)
 
     def test_long_execution_is_queryable_single_owned_and_active_load_is_read_only(

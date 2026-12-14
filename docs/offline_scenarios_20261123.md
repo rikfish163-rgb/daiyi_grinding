@@ -49,4 +49,4 @@ MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
 
 ## 代码回归
 
-Ruff 检查和此次修改文件的格式检查通过。基线已跟踪测试与场景新增测试共 119 项通过，其中场景测试 14 项。旧入口 `mixed` 和 `normal` 对照分别复现 14 条和 0 条路径。该回归以同一 MuJoCo 锁运行，测试进程未加载 Torch。 [单元测试日志](../runs/enterprise_offline_20261123/scenarios/workspace_regression_01/unittest.log) · [旧入口回归](../runs/enterprise_offline_20261123/scenarios/workspace_regression_01/entry_point_verification.log)
+Ruff 检查和此次修改文件的格式检查通过。基线已跟踪测试与场景新增测试共 119 项通过，其中场景测试 14 项。该回归以同一 MuJoCo 锁运行，测试进程未加载 Torch。 [单元测试日志](../runs/enterprise_offline_20261123/scenarios/workspace_regression_01/unittest.log)

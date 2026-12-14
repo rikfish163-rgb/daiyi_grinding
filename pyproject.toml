@@ -20,7 +20,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["ruff>=0.9,<1", "python-fcl==0.7.0.10"]
-reports = ["matplotlib>=3.9,<4", "reportlab>=4.2,<5"]
+reports = ["matplotlib>=3.9,<4"]
 experiments = ["trimesh>=4,<6", "matplotlib>=3.9,<4", "ijson>=3.3,<4"]
 learning = ["torch>=2.6,<3"]
 
@@ -29,10 +29,6 @@ daiyi-serve = "daiyi_grinding.serve:main"
 daiyi-workstation = "daiyi_grinding.workstation_run:main"
 daiyi-turntable = "daiyi_grinding.turntable:main"
 daiyi-workstation-benchmark = "daiyi_grinding.workstation_benchmark:main"
-daiyi-run = "daiyi_grinding.run:main"
-daiyi-benchmark = "daiyi_grinding.benchmark:main"
-daiyi-calibrate = "daiyi_grinding.calibration:main"
-daiyi-vla = "daiyi_grinding.vla_experiment:main"
 daiyi-defect-study = "daiyi_grinding.defect_study:main"
 daiyi-cad-defects = "daiyi_grinding.cad_defects:main"
 daiyi-casting-synthesis = "daiyi_grinding.casting_synthesis:main"

@@ -10,7 +10,6 @@ import numpy as np
 
 from daiyi_grinding.study_audit import (
     audit_cad_comparison,
-    audit_dataset,
     compare_fields,
     pixel_counts,
     pooled_summary,
@@ -123,60 +122,6 @@ class StudyAuditTests(unittest.TestCase):
         )
         self.assertEqual(len(issues), 2)
         self.assertIn("missing recall", issues[1])
-
-    def test_dataset_detects_copied_depth_across_splits(self):
-        with tempfile.TemporaryDirectory() as directory:
-            study = Path(directory)
-            dataset = study / "coupon_dataset"
-            dataset.mkdir()
-            protocol = {
-                "cases": ["normal"],
-                "splits": {"development": [5007], "holdout": [6007]},
-            }
-            (dataset / "generation_protocol.json").write_text(
-                json.dumps(protocol)
-            )
-            entries = []
-            for split, seed in (("development", 5007), ("holdout", 6007)):
-                sample = dataset / split / f"normal_{seed}"
-                sample.mkdir(parents=True)
-                observed = sample / "observation.npz"
-                truth_path = sample / "truth.npz"
-                depth = np.full((3, 4), 0.5, dtype=np.float32)
-                np.savez_compressed(
-                    observed,
-                    rgb=np.zeros((3, 4, 3), dtype=np.uint8),
-                    depth=depth,
-                    reference_depth=depth + 0.0001,
-                    K=np.eye(3),
-                    T_world_camera=np.eye(4),
-                    inspection_bounds=np.zeros((2, 3)),
-                )
-                np.savez_compressed(
-                    truth_path, truth=np.zeros((3, 4), dtype=np.uint8)
-                )
-                entries.append(
-                    {
-                        "id": f"{split}/normal_{seed}",
-                        "sample": str(sample.relative_to(study)),
-                        "split": split,
-                        "seed": seed,
-                        "case": "normal",
-                        "observation_sha256": sha256(observed),
-                        "truth_sha256": sha256(truth_path),
-                    }
-                )
-            (dataset / "index.json").write_text(json.dumps(entries))
-            audited = audit_dataset(study)
-            self.assertEqual(
-                audited["cross_split_duplicate_counts"]["depth_arrays"], 1
-            )
-            self.assertTrue(
-                any(
-                    "duplicate depth_arrays" in issue
-                    for issue in audited["issues"]
-                )
-            )
 
     def test_replay_blocks_detector_loading_private_cad_labels(self):
         observed = {

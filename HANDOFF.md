@@ -2,7 +2,7 @@
 
 ## 2026-12-14 工程交付
 
-首次接手先看[安装与两个工位的入口](README.md)、[视频与原始结果索引](artifacts/README.md)和[验收清单](docs/delivery.md)。CAD 源件归入 `assets/cad/`，网格保留在 `assets/ier220_workstation/`，冻结模型登记在 `config/learned_detector.json`。历史基线未移动。未打包的观测、训练数据和逐步回放仍需本地实验盘。
+首次接手先看[安装与两个工位的入口](README.md)、[视频与原始结果索引](artifacts/README.md)和[验收清单](docs/delivery.md)。CAD 源件归入 `assets/cad/`，网格保留在 `assets/ier220_workstation/`，冻结模型登记在 `config/learned_detector.json`。[MuJoCo 场景与独立工件](assets/ier220_workstation/README.md)可直接加载。未打包的观测、训练数据和逐步回放仍需本地实验盘。
 
 ## 2026-12-13 转台固定工件仿真
 
@@ -91,7 +91,7 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 
 ## 2026-11-24 阶段集成交付（数据集 / 规划与换夹 / 自适应工艺 / 可介入会话）
 
-当前离线与仿真主链已完成四路能力集成并通过全仓规定验证（**Ruff 两项通过、JS 语法检查通过、464 项单测通过、mixed 14 条路径、normal 0 条路径**）：
+当前离线与仿真主链已完成四路能力集成并通过全仓规定验证（**Ruff 两项通过、JS 语法检查通过、464 项单测通过**）：
 
 1. **程序化可介入执行引擎与控制面（`workstation_session.py`、`serve.py`、`web/`）**
    - 阶段状态机支持 `CREATED → DETECTED → PLANNED → EXECUTING → REINSPECTED → DONE / PAUSED / STOPPED_SAFETY / ABORTED`，支持在执行 trace 中途安全暂停/中止、退刀、审批/屏蔽区域、手动 ROI、调参（`feed_scale` / `normal_offset_mm` / `passes` / `dwell_scale`，且人工参数优先于自适应提案）、切段、切换夹持方案、补扫与跨进程断点重载。
@@ -131,7 +131,7 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 | 首轮 / 最终最大观测上界 mm | 0.435841 / 0.077113 |
 
 当前实现已通过两项 Ruff 检查及完整 `scripts/verify.sh`：
-368 项测试通过，mixed 入口为 14 条路径，normal 入口为 0 条路径。
+368 项测试通过。
 [规定验证记录](artifacts/results/functional_resume/verification_functional_01/required_checks.json)
 与完整验证日志（本地 `runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify_after_rss.log`）
 保存实际命令、退出码和结果。
@@ -227,9 +227,7 @@ MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
   flock runs/enterprise_offline_20261123/mujoco.lock bash scripts/verify.sh
 ```
 
-Git 当前没有初始提交，改动以本轮开始的
-`runs/enterprise_offline_20261123/baseline_source_hashes.json`
-和暂存文件为对照；继续工作时保留该快照、原 `results/`、历史运行和冻结权重。
+历史运行和冻结权重沿用原始版本。
 企业愿景指标尚待双方确认实物验收规程。曹公开合成数据和 CPU 后处理已复用，
 杨的同件原始点云、真实相机/装夹/TCP、力控去除率和表面质量仍待补。
 软件故障注入循环不代表 800 小时连续实机运行。
@@ -244,7 +242,7 @@ Git 当前没有初始提交，改动以本轮开始的
 以下 11/19 和团队先验章节保留各自历史口径。
 
 2026-11-19 的默认任务为公司 CAD 的 ESTUN iER220-2700 机械臂持
-097 工件到固定砂带加工。界面默认不再进入 FR5 历史演示。
+097 工件到固定砂带加工。
 当前闭环：固定相机六角扫描 → 缺陷识别/局部路径实时发布 → 携件逐段规划 →
 同曲线预检/连续积分 → 余料几何扫掠 → 回位复检/有限轮补磨。
 
@@ -283,7 +281,7 @@ schema 2 回放保留 1,618 帧、4 个共享余料状态，0 丢帧；
 MUJOCO_GL=egl .venv/bin/daiyi-serve --port 8848
 .venv/bin/python -m ruff check src tests
 .venv/bin/python -m ruff format --check src tests
-bash scripts/verify.sh
+flock runs/enterprise_offline_20261123/mujoco.lock bash scripts/verify.sh
 ```
 
 当前主要模块是 `workstation_model`、`workstation_tooling`、
@@ -303,34 +301,13 @@ CLI 产物可用 `.venv/bin/python -m daiyi_grinding.workstation_replay 运行�
 开发/调试种子为 7007、9101、9102，当前最终独立种子为 9201、9202；
 后续调试使用它们时须转为回归集，另选未观察的种子验证。
 
-以下为仍保留的历史实验和远端接口说明。
-
-主工程：`/home/dianrobot/daiyi_grinding/`。本工程为独立的戴屹视觉打磨项目，与 FR5 抓杯工程相互独立，不隶属其他项目目录，也不内置任何 VLA 模型或权重。源码以本机 `/home/dianrobot/daiyi_grinding/` 为准。
-
-## 职责范围
-
-| 内容 | 本机（`/home/dianrobot/daiyi_grinding/`） | 可选远端 GPU 机器 |
-| --- | --- | --- |
-| 编辑、Git、网页、RGB-D、ROI、标定和 MuJoCo | 本工程 `.venv` | 接收需要执行推理的源码 |
-| 外部 VLA 影子实验接口（`daiyi-vla`） | `prepare` 导出观测、`audit` 离线安全审计 | 需显式提供外部 `--model-root` 才可运行 `infer` |
-| 历史对照记录 | `results/vla/shadow_v1/` 仅作只读历史摘要 | — |
-
-本机安装和入口见 [README.md](README.md)。运行说明使用可编辑安装，网页子进程沿用启动网页的 Python 解释器。
-
 ## 毛刺与批缝实验交接
 
-2026-11-18 的复现、公开缺陷资料、算法比较、CAD 注入缺陷和选型结果见
-[实验报告](docs/defect_experiments_20261118.md)。完整输出保存在
-`runs/defect_study_20261118/`；生成器、算法参数、开发/留出种子和每项预测
-均随实验保存。原仿真基线、观测单帧候选、已配准 CAD 参考检测各有独立
-运行记录。新入口为 `daiyi-defect-study`、`daiyi-cad-defects`、
-`daiyi-cad-resolution` 和 `daiyi-cad-refinement`。重跑使用新的输出目录，
-参数根据开发集确定后再进行留出验证；本机 CPU/MuJoCo 即可运行，无需
-GPU 模型权重。
+[CAD 缺陷实验报告](docs/defect_experiments_20261118.md)记录算法比较、分辨率对照与公开样例。`daiyi-defect-study` 只评估 `cad_dataset`，数据生成和细缝复核入口为 `daiyi-cad-defects`、`daiyi-cad-resolution` 和 `daiyi-cad-refinement`。
 
 ## 定向同步（可选）
 
-如需将本工程代码与观测同步到独立 GPU 机器，请先在 `.gpu.env` 中填写专属于打磨工程的远端路径（勿与其它项目目录混用）：
+如需将本工程代码同步到独立 GPU 机器，请先在 `.gpu.env` 中填写专属于打磨工程的远端路径（勿与其它项目目录混用）：
 
 ```bash
 cp config/gpu.env.example .gpu.env
@@ -338,21 +315,4 @@ DAIYI_SYNC_DRY_RUN=1 bash scripts/sync_gpu.sh push-code
 bash scripts/sync_gpu.sh push-code
 ```
 
-`push-input RUN_ID` 只上传本机 `runs/vla/RUN_ID/` 下已准备的 NPZ、元数据和三路图像；`pull-output RUN_ID` 取回推理输出并保留本机输入文件，同步不使用 `--delete`。
-
-## 外部策略影子接口（`daiyi-vla`）
-
-本机生成观测和几何参考：
-
-```bash
-MUJOCO_GL=egl .venv/bin/daiyi-vla prepare \
-  --scene-seed 7 --case mixed --output runs/vla/host_001
-```
-
-若后续在外部环境接入独立训练或微调好的策略模型执行 `infer`，必须显式传入 `--model-root /path/to/model`（或环境变量 `DAIYI_HY_ROOT`）与 `--checkpoint`，再于本机运行审计（默认 `execution_allowed=False`）：
-
-```bash
-MUJOCO_GL=egl .venv/bin/daiyi-vla audit --output runs/vla/host_001
-```
-
-真机、力控与加工质量按 [真机计划](docs/fr5_real_robot_plan.md) 推进。
+同步范围为主包源码、项目配置、依赖清单和交接文档。不传输运行目录、权重或本地环境文件。

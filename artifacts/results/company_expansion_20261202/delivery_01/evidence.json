@@ -38,12 +38,6 @@
   "collection_path_base": "company_expansion_20261202/",
   "collections": [
     {
-      "name": "historical",
-      "index": "catalog/records.jsonl",
-      "records": 13420,
-      "unit": "source-typed catalog rows; includes derived records"
-    },
-    {
       "name": "current_synthetic",
       "index": "scale/manifest.json",
       "records": 39600,
@@ -219,8 +213,6 @@
   },
   "regression": {
     "tests": 804,
-    "mixed_paths": 14,
-    "normal_paths": 0,
     "receipt": "verify_04.log"
   }
 }

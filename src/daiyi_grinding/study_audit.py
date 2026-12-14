@@ -1,13 +1,10 @@
-"""Independently recompute saved defect experiments and execution evidence."""
+"""Independently recompute CAD detector and station evidence."""
 
 import argparse
 import ast
-import csv
 import hashlib
-import importlib.util
 import json
 import os
-import sys
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -19,14 +16,6 @@ import numpy as np
 DEFAULT_STUDY = (
     Path(__file__).resolve().parents[2] / "runs/defect_study_20261118"
 )
-OBSERVATION_KEYS = {
-    "rgb",
-    "depth",
-    "reference_depth",
-    "K",
-    "T_world_camera",
-    "inspection_bounds",
-}
 CAD_OBSERVATION_KEYS = {
     "rgb",
     "depth",
@@ -198,110 +187,6 @@ def compare_fields(expected, actual, names, context):
     return issues
 
 
-def audit_dataset(study):
-    """Check generation hashes, paired inputs and disjoint scene seeds."""
-    study = Path(study)
-    entries = read_json(study / "coupon_dataset/index.json")
-    protocol = read_json(study / "coupon_dataset/generation_protocol.json")
-    issues = []
-    identities = Counter(entry["id"] for entry in entries)
-    repeated_ids = sorted(key for key, count in identities.items() if count > 1)
-    if repeated_ids:
-        issues.append(f"Duplicate sample IDs: {repeated_ids}")
-    seeds_by_split = defaultdict(set)
-    observation_hash_splits = defaultdict(set)
-    depth_hash_splits = defaultdict(set)
-    reference_hash_splits = defaultdict(set)
-    target_counts = defaultdict(list)
-    for entry in entries:
-        sample = study / entry["sample"]
-        split = entry["split"]
-        seeds_by_split[split].add(entry["seed"])
-        if entry["seed"] not in protocol["splits"].get(split, []):
-            issues.append(f"{entry['id']}: seed outside recorded split")
-        if entry["case"] not in protocol["cases"]:
-            issues.append(f"{entry['id']}: undeclared scenario")
-        if entry["id"] != f"{split}/{entry['case']}_{entry['seed']}":
-            issues.append(f"{entry['id']}: inconsistent sample identity")
-        for basename, key in (
-            ("observation.npz", "observation_sha256"),
-            ("truth.npz", "truth_sha256"),
-        ):
-            if sha256(sample / basename) != entry[key]:
-                issues.append(f"{entry['id']}: {basename} hash changed")
-        observation_hash_splits[entry["observation_sha256"]].add(split)
-        with np.load(sample / "observation.npz", allow_pickle=False) as public:
-            unexpected = sorted(set(public.files) - OBSERVATION_KEYS)
-            if unexpected:
-                issues.append(
-                    f"{entry['id']}: unexpected detector inputs {unexpected}"
-                )
-            if not {"rgb", "depth", "K", "T_world_camera"}.issubset(
-                public.files
-            ):
-                issues.append(f"{entry['id']}: missing public observation")
-            depth_hash_splits[array_digest(public["depth"])].add(split)
-            reference_hash_splits[array_digest(public["reference_depth"])].add(
-                split
-            )
-            if public["depth"].shape != public["reference_depth"].shape:
-                issues.append(f"{entry['id']}: reference shape mismatch")
-            if np.array_equal(
-                public["depth"], public["reference_depth"], equal_nan=True
-            ):
-                issues.append(f"{entry['id']}: observed/reference copies equal")
-            observation_shape = public["depth"].shape
-        with np.load(sample / "truth.npz", allow_pickle=False) as evaluator:
-            truth = evaluator["truth"]
-            validate_masks(np.zeros(observation_shape, dtype=np.uint8), truth)
-            count = int(np.count_nonzero((truth == 1) | (truth == 2)))
-            target_counts[entry["case"]].append(count)
-            if entry["case"] == "normal" and count:
-                issues.append(f"{entry['id']}: normal has target labels")
-            if entry["case"] != "normal" and count == 0:
-                issues.append(f"{entry['id']}: defect scenario has no targets")
-    split_names = sorted(seeds_by_split)
-    for first_index, first in enumerate(split_names):
-        for second in split_names[first_index + 1 :]:
-            shared_seeds = seeds_by_split[first] & seeds_by_split[second]
-            if shared_seeds:
-                issues.append(f"Shared split seeds: {sorted(shared_seeds)}")
-    duplicate_cross_split = {}
-    for label, digests in (
-        ("observation_files", observation_hash_splits),
-        ("depth_arrays", depth_hash_splits),
-        ("reference_arrays", reference_hash_splits),
-    ):
-        duplicate_cross_split[label] = sum(
-            len(splits) > 1 for splits in digests.values()
-        )
-        if duplicate_cross_split[label]:
-            issues.append(f"Cross-split duplicate {label}")
-    for split, declared_seeds in protocol["splits"].items():
-        expected = {
-            f"{split}/{case}_{seed}"
-            for case in protocol["cases"]
-            for seed in declared_seeds
-        }
-        observed = {entry["id"] for entry in entries if entry["split"] == split}
-        if observed != expected:
-            issues.append(f"{split}: missing or additional sample pairs")
-    return {
-        "samples": len(entries),
-        "samples_per_split": dict(Counter(entry["split"] for entry in entries)),
-        "independent_base_seeds_per_split": {
-            split: len(seeds) for split, seeds in seeds_by_split.items()
-        },
-        "same_seed_cases_share_nominal_geometry": True,
-        "cross_split_duplicate_counts": duplicate_cross_split,
-        "target_pixels_by_case": {
-            case: {"minimum": min(counts), "maximum": max(counts)}
-            for case, counts in target_counts.items()
-        },
-        "issues": issues,
-    }
-
-
 def replay_prediction(method, observation, shape):
     """Re-run a detector with read-only public arrays and blocked label loads."""
     from .defect_study import predict
@@ -404,161 +289,6 @@ def pooled_summary(rows):
             }
         )
     return result
-
-
-def audit_coupon_split(study, split, replay=False):
-    """Verify every prediction, metric row, paired record and pooled total."""
-    study = Path(study)
-    comparison = study / "coupon_comparison" / split
-    recorded_summary = read_json(comparison / "summary.json")
-    protocol = read_json(comparison / "protocol.json")
-    methods = protocol["methods"]
-    entries = [
-        entry
-        for entry in read_json(study / "coupon_dataset/index.json")
-        if entry["split"] == split
-    ]
-    issues = []
-    rows = []
-    hashes_by_id = defaultdict(set)
-    snapshot = comparison / "source_snapshot"
-    for filename, digest in protocol["source_hashes"].items():
-        if sha256(snapshot / filename) != digest:
-            issues.append(f"{split}: frozen {filename} hash changed")
-    forbidden_imports = []
-    for filename in DETECTOR_FILES:
-        syntax = ast.parse((snapshot / filename).read_text())
-        for node in ast.walk(syntax):
-            modules = []
-            if isinstance(node, ast.ImportFrom):
-                modules = [node.module or ""]
-            elif isinstance(node, ast.Import):
-                modules = [alias.name for alias in node.names]
-            for module in modules:
-                if module.split(".")[-1] in {
-                    "evaluation",
-                    "geometry",
-                    "sim",
-                    "cad_defects",
-                }:
-                    forbidden_imports.append(f"{filename}: {module}")
-    if forbidden_imports:
-        issues.append(f"Detector imports labels/generator: {forbidden_imports}")
-    for entry in entries:
-        sample = study / entry["sample"]
-        with np.load(sample / "truth.npz", allow_pickle=False) as evaluator:
-            truth = evaluator["truth"].copy()
-            ideal_depth = evaluator["ideal_depth"].copy()
-            intrinsics = evaluator["K"].copy()
-            transform = evaluator["T_world_camera"].copy()
-        observation = None
-        if replay:
-            with np.load(
-                sample / "observation.npz", allow_pickle=False
-            ) as data:
-                observation = {name: data[name] for name in data.files}
-        for method in methods:
-            destination = (
-                comparison / method / f"{entry['case']}_{entry['seed']}"
-            )
-            recorded = read_json(destination / "metrics.json")
-            with np.load(
-                destination / "prediction.npz", allow_pickle=False
-            ) as data:
-                prediction = data["pred"]
-            independently = pixel_counts(prediction, truth)
-            detections = read_json(destination / "detections.json")
-            paths = read_json(destination / "paths.json")
-            independently.update(
-                id=entry["id"],
-                split=split,
-                case=entry["case"],
-                seed=entry["seed"],
-                method=method,
-                auto_regions=sum(
-                    detection["kind"] in ("seam", "burr")
-                    for detection in detections
-                ),
-                review_regions=sum(
-                    detection["kind"] == "review" for detection in detections
-                ),
-                path_count=len(paths),
-                defect_footprint_coverage_3mm=projected_coverage(
-                    truth, ideal_depth, intrinsics, transform, paths
-                ),
-            )
-            fields = tuple(independently.keys() - {"target_pixels"})
-            issues.extend(
-                compare_fields(
-                    independently, recorded, fields, f"{entry['id']} {method}"
-                )
-            )
-            if method == "threshold" and paths:
-                issues.append(f"{entry['id']}: threshold has undeclared paths")
-            if replay:
-                reproduced = replay_prediction(method, observation, truth.shape)
-                if not np.array_equal(reproduced, prediction):
-                    issues.append(f"{entry['id']} {method}: replay mismatch")
-            hashes_by_id[entry["id"]].add(sha256(sample / "observation.npz"))
-            rows.append(independently)
-    recorded_rows = [
-        json.loads(line)
-        for line in (comparison / "episodes.jsonl").read_text().splitlines()
-        if line.strip()
-    ]
-    keyed_rows = {(row["id"], row["method"]): row for row in recorded_rows}
-    expected_pairs = {
-        (entry["id"], method) for entry in entries for method in methods
-    }
-    if (
-        len(recorded_rows) != len(expected_pairs)
-        or set(keyed_rows) != expected_pairs
-    ):
-        issues.append(f"{split}: duplicate/missing/unpaired episode records")
-    for row in rows:
-        recorded = keyed_rows.get((row["id"], row["method"]), {})
-        issues.extend(
-            compare_fields(
-                row,
-                recorded,
-                tuple(row.keys() - {"target_pixels"}),
-                f"episodes {row['id']} {row['method']}",
-            )
-        )
-    summaries = pooled_summary(rows)
-    stored_groups = {
-        (row["method"], row["case"]): row for row in recorded_summary["summary"]
-    }
-    if len(stored_groups) != len(summaries):
-        issues.append(f"{split}: summary group count mismatch")
-    for row in summaries:
-        stored = stored_groups.get((row["method"], row["case"]), {})
-        compared_names = tuple(
-            row.keys() - {"selected_pixels", "wrong_type_pixels"}
-        )
-        issues.extend(
-            compare_fields(
-                row,
-                stored,
-                compared_names,
-                f"summary {split}/{row['method']}/{row['case']}",
-            )
-        )
-    if recorded_summary["completed"] != len(rows):
-        issues.append(f"{split}: completed record count mismatch")
-    return {
-        "split": split,
-        "samples": len(entries),
-        "methods": methods,
-        "recomputed_prediction_records": len(rows),
-        "paired_observations_per_sample": all(
-            len(hashes) == 1 for hashes in hashes_by_id.values()
-        ),
-        "prediction_replay_performed": replay,
-        "detector_forbidden_imports": forbidden_imports,
-        "summary": summaries,
-        "issues": issues,
-    }
 
 
 def audit_cad_dataset(dataset):
@@ -1318,326 +1048,13 @@ def audit_saved_station(directory, rerender=True):
     }
 
 
-def independent_selection(study, development_audit):
-    """Recompute the selected method without calling the selection code."""
-    study = Path(study)
-    selection = read_json(study / "selection.json")
-    by_method = defaultdict(dict)
-    for row in development_audit["summary"]:
-        by_method[row["method"]][row["case"]] = row
-    ranked = []
-    for method, cases in by_method.items():
-        normal = cases["normal"]
-        eligible = (
-            method not in ("threshold", "cad_reference")
-            and all(
-                row["normal_structure_selected_pixels"] == 0
-                for row in cases.values()
-            )
-            and normal["no_action_samples"] == normal["samples"]
-            and normal["review_samples"] == 0
-            and cases["coarse"]["unsupported_stump_selected_pixels"] == 0
-        )
-        ranked.append(
-            {
-                "method": method,
-                "eligible": eligible,
-                "thin_recall": cases["thin"]["recall"],
-                "thin_f1": cases["thin"]["f1"],
-                "mixed_f1": cases["mixed"]["f1"],
-                "reference_required": method == "cad_reference",
-            }
-        )
-    eligible = [row for row in ranked if row["eligible"]]
-    selected = (
-        max(
-            eligible,
-            key=lambda row: (
-                row["thin_f1"],
-                row["thin_recall"],
-                row["mixed_f1"],
-            ),
-        )["method"]
-        if eligible
-        else None
-    )
-    issues = []
-    if selection["chosen_on_split"] != "development":
-        issues.append("Selected method does not declare development split")
-    if selection["selected_observation_method"] != selected:
-        issues.append("Selected method differs from independent dev ranking")
-    recorded_ranked = {row["method"]: row for row in selection["ranked"]}
-    for row in ranked:
-        issues.extend(
-            compare_fields(
-                row,
-                recorded_ranked.get(row["method"], {}),
-                tuple(row),
-                f"selection {row['method']}",
-            )
-        )
-    holdout_protocol_path = study / "coupon_comparison/holdout/protocol.json"
-    created_before_holdout = None
-    if holdout_protocol_path.exists():
-        holdout = read_json(holdout_protocol_path)
-        evaluation_time = datetime.fromisoformat(
-            holdout["frozen_before_evaluation_utc"]
-        ).timestamp()
-        created_before_holdout = (
-            study / "selection.json"
-        ).stat().st_mtime <= evaluation_time
-        if not created_before_holdout:
-            issues.append("Selection file was modified after holdout started")
-        development = read_json(
-            study / "coupon_comparison/development/protocol.json"
-        )
-        for key in ("candidate_configurations", "reference_configuration"):
-            if development[key] != holdout[key]:
-                issues.append(f"Configs changed before holdout: {key}")
-        for filename in DETECTOR_FILES:
-            if (
-                development["source_hashes"][filename]
-                != holdout["source_hashes"][filename]
-            ):
-                issues.append(
-                    f"Detector source changed before holdout: {filename}"
-                )
-    return {
-        "recomputed_selected_observation_method": selected,
-        "ranked": ranked,
-        "selection_file_predates_holdout": created_before_holdout,
-        "chronology_evidence": "saved selection file mtime versus protocol UTC",
-        "issues": issues,
-    }
-
-
-def audit_default_detector(study):
-    """Compare current default seed-7 decisions to the frozen baseline."""
-    from .perception import detect
-
-    study = Path(study)
-    baseline_path = study / "frozen_baseline/src/daiyi_grinding/perception.py"
-    name = "_daiyi_frozen_perception_audit"
-    specification = importlib.util.spec_from_file_location(name, baseline_path)
-    baseline = importlib.util.module_from_spec(specification)
-    sys.modules[name] = baseline
-    specification.loader.exec_module(baseline)
-    with np.load(study / "reproduction/observation.npz") as data:
-        inputs = [data[key] for key in ("rgb", "depth", "K", "T_world_camera")]
-    expected, _ = baseline.detect(*inputs)
-    actual, _ = detect(*inputs)
-    matches = len(expected) == len(actual) and all(
-        first.summary() == second.summary()
-        and np.array_equal(first.pixels, second.pixels)
-        and np.array_equal(first.xyz, second.xyz)
-        for first, second in zip(expected, actual)
-    )
-    return {
-        "default_geometry_matches_frozen_seed7": bool(matches),
-        "detections": len(actual),
-        "reproduced_detection_metrics": read_json(
-            study / "reproduction/result.json"
-        )["perception"],
-        "issues": [] if matches else ["Default geometry decisions changed"],
-    }
-
-
-def audit_execution(run_directory, study):
-    """Verify saved feedback, planned commands, masks and all video frames."""
-    import imageio_ffmpeg
-    from PIL import Image
-
-    run_directory, study = Path(run_directory), Path(study)
-    result = read_json(run_directory / "result.json")
-    execution = read_json(run_directory / "execution.json")
-    issues = []
-    with (run_directory / "execution.csv").open() as stream:
-        feedback = list(csv.DictReader(stream))
-    if not feedback:
-        raise ValueError("Execution has no saved feedback")
-    times = np.array([float(row["time_s"]) for row in feedback])
-    actual = np.array(
-        [[float(row[f"actual_{axis}_m"]) for axis in "xyz"] for row in feedback]
-    )
-    target = np.array(
-        [[float(row[f"target_{axis}_m"]) for axis in "xyz"] for row in feedback]
-    )
-    saved_errors = np.array([float(row["error_mm"]) for row in feedback])
-    recomputed_errors = np.linalg.norm(actual - target, axis=1) * 1000
-    trace = np.array([row["phase"] == "trace" for row in feedback])
-    if not np.isfinite(np.column_stack((times, actual, target))).all():
-        issues.append("Execution feedback contains nonfinite values")
-    if not np.all(np.diff(times) > 0):
-        issues.append("Execution feedback timestamps are not increasing")
-    if not np.allclose(recomputed_errors, saved_errors, atol=1e-8, rtol=1e-8):
-        issues.append("Recorded error differs from actual-target distance")
-    if not trace.any():
-        issues.append("Execution has no trace feedback")
-        independently = {}
-    else:
-        independently = {
-            "tracking_trace_rms_mm": float(
-                np.sqrt(np.mean(recomputed_errors[trace] ** 2))
-            ),
-            "tracking_trace_p95_mm": float(
-                np.quantile(recomputed_errors[trace], 0.95)
-            ),
-            "tracking_trace_max_mm": float(recomputed_errors[trace].max()),
-        }
-        issues.extend(
-            compare_fields(
-                independently, execution, tuple(independently), "execution"
-            )
-        )
-    if result["execution"] != execution:
-        issues.append("Result execution differs from execution.json")
-    expected_feedback_end = (
-        execution["simulated_seconds"]
-        - (execution["simulation_steps"] % 5)
-        * execution["contact_sampling_ms"]
-        / 1000
-    )
-    if not np.isclose(times[-1], expected_feedback_end, atol=1e-8):
-        issues.append("Feedback end time differs from simulated duration")
-    with np.load(run_directory / "joint_commands.npz") as commands:
-        command_time = commands["time_s"]
-        if not np.all(np.diff(command_time) > 0):
-            issues.append("Planned command timestamps are not increasing")
-        if not all(np.isfinite(commands[key]).all() for key in commands.files):
-            issues.append("Planned commands contain nonfinite values")
-        if len(command_time) != result["planning"]["sample_count"]:
-            issues.append("Planned command count differs from result")
-    paths = read_json(run_directory / "paths.json")
-    length_mm = sum(
-        float(
-            np.linalg.norm(
-                np.diff(np.asarray(path["xyz"]), axis=0), axis=1
-            ).sum()
-        )
-        * 1000
-        for path in paths
-    )
-    issues.extend(
-        compare_fields(
-            {"path_count": len(paths), "path_length_mm": length_mm},
-            result,
-            ("path_count", "path_length_mm"),
-            "execution paths",
-        )
-    )
-    expected_gate = (
-        execution["unexpected_contact_count"] == 0
-        and execution["abrasive_contact_steps"] == 0
-        and execution["tracking_trace_p95_mm"] < 1.0
-        and execution["tracking_trace_max_mm"] < 2.0
-        and execution["tracking_trace_orientation_p95_deg"] < 1.0
-    )
-    if result["motion_gate_passed"] != expected_gate or not expected_gate:
-        issues.append("Execution motion gate is not passed consistently")
-    method, case, seed = result["method"], result["case"], result["seed"]
-    sample = study / "coupon_dataset/holdout" / f"{case}_{seed}"
-    comparison = study / "coupon_comparison/holdout" / method / f"{case}_{seed}"
-    if sample.exists() and comparison.exists():
-        if sha256(run_directory / "observation.npz") != sha256(
-            sample / "observation.npz"
-        ):
-            issues.append("Execution observation differs from paired sample")
-        with np.load(comparison / "prediction.npz") as predicted:
-            prediction = predicted["pred"]
-        with np.load(sample / "truth.npz") as evaluator:
-            independently_perception = pixel_counts(
-                prediction, evaluator["truth"]
-            )
-        issues.extend(
-            compare_fields(
-                independently_perception,
-                result["perception"],
-                (*COUNT_FIELDS, "precision", "recall", "f1"),
-                "execution perception",
-            )
-        )
-        if read_json(run_directory / "detections.json") != read_json(
-            comparison / "detections.json"
-        ):
-            issues.append(
-                "Execution detections differ from holdout predictions"
-            )
-    video = imageio_ffmpeg.read_frames(str(run_directory / "demo.mp4"))
-    metadata = next(video)
-    frame_count = 0
-    last_frame = None
-    for frame in video:
-        frame_count += 1
-        last_frame = frame
-    if not frame_count or last_frame is None:
-        issues.append("Execution video has no decoded frames")
-        last_frame_path = None
-    else:
-        width, height = metadata["size"]
-        last_frame_path = run_directory / "audited_last_frame.png"
-        Image.fromarray(
-            np.frombuffer(last_frame, dtype=np.uint8).reshape(height, width, 3)
-        ).save(last_frame_path)
-        video_duration = frame_count / metadata["fps"]
-        if abs(video_duration - execution["simulated_seconds"]) > 0.2:
-            issues.append("Decoded video duration differs from simulation")
-    return {
-        "run": str(run_directory),
-        "method": method,
-        "case": case,
-        "seed": seed,
-        "feedback_rows": len(feedback),
-        "trace_rows": int(trace.sum()),
-        "recomputed_tracking": independently,
-        "path_count": len(paths),
-        "path_length_mm": length_mm,
-        "video_fully_decoded_frames": frame_count,
-        "video_size": list(metadata["size"]),
-        "video_fps": metadata["fps"],
-        "last_frame": str(last_frame_path) if last_frame_path else None,
-        "motion_gate_passed": expected_gate,
-        "orientation_recomputed_from_feedback": False,
-        "orientation_note": "CSV contains XYZ and no actual rotations",
-        "issues": issues,
-    }
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--study", type=Path, default=DEFAULT_STUDY)
     parser.add_argument("--replay-predictions", action="store_true")
-    parser.add_argument("--execution", type=Path, action="append", default=[])
     parser.add_argument("--output", type=Path)
-    parser.add_argument("--cad-only", action="store_true")
     args = parser.parse_args()
-    dataset = audit_dataset(args.study) if not args.cad_only else None
-    splits = {}
-    if not args.cad_only:
-        for split in ("development", "holdout"):
-            if (
-                args.study / "coupon_comparison" / split / "summary.json"
-            ).exists():
-                splits[split] = audit_coupon_split(
-                    args.study, split, args.replay_predictions
-                )
-    selection = None
-    if "development" in splits and (args.study / "selection.json").exists():
-        selection = independent_selection(args.study, splits["development"])
-    default_detector = (
-        audit_default_detector(args.study) if not args.cad_only else None
-    )
-    executions = [audit_execution(path, args.study) for path in args.execution]
     issues = []
-    if dataset:
-        issues.extend(dataset["issues"])
-    if default_detector:
-        issues.extend(default_detector["issues"])
-    for audited in splits.values():
-        issues.extend(audited["issues"])
-    if selection:
-        issues.extend(selection["issues"])
-    for execution in executions:
-        issues.extend(execution["issues"])
     cad_splits = {}
     for split in ("development", "holdout"):
         if (args.study / "cad_comparison" / split / "summary.json").exists():
@@ -1698,24 +1115,14 @@ def main():
                 args.study, refinement
             )
             issues.extend(refinement_selection["issues"])
-    incomplete = (
-        (
-            not args.cad_only
-            and (set(splits) != {"development", "holdout"} or selection is None)
-        )
-        or set(cad_splits) != {"development", "holdout"}
-        or (refinement_requested and refinement_selection is None)
+    incomplete = set(cad_splits) != {"development", "holdout"} or (
+        refinement_requested and refinement_selection is None
     )
     audit = {
         "audited_utc": datetime.now(timezone.utc).isoformat(),
         "independent_auditor_sha256": sha256(Path(__file__)),
         "comparison_complete": not incomplete,
         "passed": not issues and not incomplete,
-        "dataset": dataset,
-        "default_detector": default_detector,
-        "splits": splits,
-        "selection": selection,
-        "executions": executions,
         "cad_splits": cad_splits,
         "station_captures": stations,
         "cad_refinement": refinement,
@@ -1726,7 +1133,6 @@ def main():
             "CAD reference assumes exact pose registration and an extra input",
             "Repeated seed cases share the same synthetic nominal workpiece",
             "Selection chronology verified from file metadata and protocol UTC",
-            "CSV cannot independently reconstruct orientation/contact events",
             "CAD label 3 represents all visible nominal surface",
             "Prior CAD observations lack acquisition-time hashes; replay and manifests verify current evidence",
             "Resolution pairs share physical scene states and are not independent workpieces",
@@ -1741,10 +1147,6 @@ def main():
                 "passed": audit["passed"],
                 "comparison_complete": audit["comparison_complete"],
                 "prediction_records": sum(
-                    split["recomputed_prediction_records"]
-                    for split in splits.values()
-                )
-                + sum(
                     split["comparison"]["recomputed_prediction_records"]
                     for split in cad_splits.values()
                 )

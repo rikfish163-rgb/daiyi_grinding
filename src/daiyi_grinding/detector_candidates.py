@@ -212,7 +212,7 @@ def detect_candidate(
         method: Candidate name from CANDIDATE_METHODS.
         roi: Optional permitted image-pixel polygon, applied after classification.
         inspection_bounds: Optional minimum/maximum XYZ inspection limits in
-            meters. The default is the original FR5 inspection volume.
+            meters. Pass the registered CAD bounds for the workpiece.
 
     Returns:
         A list of Detection objects and planning-compatible observation fields.

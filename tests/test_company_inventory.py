@@ -274,7 +274,7 @@ class CompanyInventoryTests(unittest.TestCase):
             self.assertEqual([p.parent.name for p in results], ["keep"])
             self.assertEqual(len(inv.exclusions), 3)
 
-    def test_history_resolves_cad_from_saved_scene_and_separates_legacy_runs(
+    def test_history_resolves_cad_from_saved_scene_and_skips_unidentified_runs(
         self,
     ):
         with tempfile.TemporaryDirectory() as tmp:
@@ -294,10 +294,7 @@ class CompanyInventoryTests(unittest.TestCase):
             self.assertEqual(
                 inv.records[0]["collection_id"], "historical_station_runs"
             )
-            self.assertIsNone(inv.records[1]["workpiece_id"])
-            self.assertEqual(
-                inv.records[1]["collection_id"], "legacy_other_runs"
-            )
+            self.assertEqual(len(inv.records), 1)
 
     def test_taught_views_share_a_mother_and_are_derived_simulation(self):
         with tempfile.TemporaryDirectory() as tmp:

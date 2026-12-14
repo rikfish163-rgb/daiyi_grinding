@@ -852,9 +852,11 @@ def _mujoco_lock(receipt):
 
 def _station_camera_scene(output, package):
     """Clone the asset scene and apply only declared inspection placement."""
-    from . import robot_model
     from .cad_defects import camera_axes
     from .calibration import PATTERN, SQUARE
+
+    def numbers(values):
+        return " ".join(map(str, values))
 
     camera = package.cell.config["camera"]
     root = ET.parse(package.source_scene).getroot()
@@ -870,20 +872,20 @@ def _station_camera_scene(output, package):
     quaternion = Rotation.from_matrix(loading).as_quat()[[3, 0, 1, 2]]
     for name in (package.fixture_body_name, package.body_name):
         body = root.find(f".//body[@name='{name}']")
-        body.set("pos", robot_model.s(package.loading_position))
-        body.set("quat", robot_model.s(quaternion))
-    robot_model.sub(
+        body.set("pos", numbers(package.loading_position))
+        body.set("quat", numbers(quaternion))
+    ET.SubElement(
         world,
         "camera",
         name="inspection",
-        pos=robot_model.s(camera["position_world_m"]),
+        pos=numbers(camera["position_world_m"]),
         xyaxes=camera_axes(
             camera["position_world_m"], camera["target_world_m"]
         ),
-        fovy=camera["fovy_deg"],
+        fovy=str(camera["fovy_deg"]),
     )
-    board = robot_model.sub(world, "body", name="alignment_board", mocap="true")
-    robot_model.sub(
+    board = ET.SubElement(world, "body", name="alignment_board", mocap="true")
+    ET.SubElement(
         board,
         "geom",
         name="alignment_board_back",
@@ -896,12 +898,12 @@ def _station_camera_scene(output, package):
     )
     for row in range(PATTERN[1] + 1):
         for column in range(PATTERN[0] + 1):
-            robot_model.sub(
+            ET.SubElement(
                 board,
                 "geom",
                 type="box",
-                size=robot_model.s([SQUARE / 2, SQUARE / 2, 0.0005]),
-                pos=robot_model.s(
+                size=numbers([SQUARE / 2, SQUARE / 2, 0.0005]),
+                pos=numbers(
                     [
                         (column - PATTERN[0] / 2) * SQUARE,
                         (row - PATTERN[1] / 2) * SQUARE,
@@ -914,7 +916,7 @@ def _station_camera_scene(output, package):
                 contype="0",
                 conaffinity="0",
             )
-    robot_model.sub(
+    ET.SubElement(
         board,
         "geom",
         name="alignment_board_marker",
@@ -957,7 +959,6 @@ def camera_experiment(output, cad_report, seed, poses, *, package=None):
     from scipy.spatial.transform import Rotation
 
     from .calibration import (
-        CalibrationRenderer,
         board_points,
         estimate_board_pose,
         inverse,
@@ -969,7 +970,7 @@ def camera_experiment(output, cad_report, seed, poses, *, package=None):
 
     package = package or load_workpiece_package("097")
 
-    class StationCalibration(CalibrationRenderer):
+    class StationCalibration:
         def __init__(self):
             scene, self.package, self.camera_config = _station_camera_scene(
                 output, package
@@ -996,6 +997,17 @@ def camera_experiment(output, cad_report, seed, poses, *, package=None):
             self.full_options.sitegroup[:] = 0
             self.full_options.geomgroup[3] = 0
             mujoco.mj_forward(self.model, self.data)
+
+        def close(self):
+            self.renderer.close()
+
+        def fk(self, joints):
+            self.data.qpos[:] = joints
+            mujoco.mj_forward(self.model, self.data)
+            return transform(
+                self.data.site_xmat[self.site].reshape(3, 3).copy(),
+                self.data.site_xpos[self.site].copy(),
+            )
 
         def ik(self, desired, seed):
             from .workstation_model import Workstation
@@ -1384,7 +1396,6 @@ def _source_files():
         "file_io.py",
         "workstation_runtime.py",
         "calibration.py",
-        "robot_model.py",
         "cad_defects.py",
         "workpiece_packages.py",
         "workstation_model.py",

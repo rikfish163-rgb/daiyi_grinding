@@ -1,6 +1,6 @@
 {
   "schema": "daiyi-existing-company-inventory-v1",
-  "record_count": 13420,
+  "record_count": 13313,
   "path_base": "repository_root",
   "records_jsonl": "records.jsonl",
   "records_csv": "records.csv",
@@ -13,7 +13,8 @@
     "new_company_expansion_excluded": true,
     "physical_force_records": 0,
     "unknown_counts": "null (CSV empty); never inferred from folders",
-    "count_policy": "Collections overlap; do not sum mother/seed/state/view/photo counts across collections. Derived/reproduction/fixture rows are searchable separately. seed_case is not an independent CAD."
+    "count_policy": "Collections overlap; do not sum mother/seed/state/view/photo counts across collections. Derived/reproduction/fixture rows are searchable separately. seed_case is not an independent CAD.",
+    "published_summary": "Filtered company inventory. Record digest uses retained JSONL rows in original order."
   },
   "collections": [
     {
@@ -984,100 +985,6 @@
         },
         "exact_duplicate_records": 0,
         "unique_rerun_groups": 56
-      }
-    },
-    {
-      "collection_id": "legacy_coupon",
-      "source": "synthetic_planar_coupon",
-      "role": "baseline",
-      "counts": {
-        "records": 70,
-        "available_records": 70,
-        "unique_seed_values": 10,
-        "unique_mother_id": null,
-        "unique_seed_case_id": 70,
-        "unique_defect_geometry_id": null,
-        "unique_state_id": null,
-        "unique_view_id": 70,
-        "unique_photo_id": null,
-        "unique_specimen_group_id": null,
-        "saved_station_observation_files": null,
-        "by_split": {
-          "development": 28,
-          "holdout": 42
-        },
-        "by_family": {
-          "null": 70
-        },
-        "by_workpiece": {
-          "null": 70
-        },
-        "by_case": {
-          "mixed": 10,
-          "seam": 10,
-          "burr": 10,
-          "normal": 10,
-          "thin": 10,
-          "coarse": 10,
-          "noisy": 10
-        },
-        "by_status": {
-          "available": 70
-        },
-        "by_modality": {
-          "backprojectable_depth": 70,
-          "depth": 70,
-          "rgb": 70,
-          "semantic": 70
-        },
-        "exact_duplicate_records": 0,
-        "unique_rerun_groups": null
-      }
-    },
-    {
-      "collection_id": "legacy_other_runs",
-      "source": "legacy_simulation_other_or_unidentified",
-      "role": "legacy",
-      "notes": "Saved observations from earlier FR5/coupon runs or unidentified cases; not counted as company main-station CAD runs.",
-      "counts": {
-        "records": 37,
-        "available_records": 37,
-        "unique_seed_values": 2,
-        "unique_mother_id": null,
-        "unique_seed_case_id": 7,
-        "unique_defect_geometry_id": null,
-        "unique_state_id": null,
-        "unique_view_id": null,
-        "unique_photo_id": null,
-        "unique_specimen_group_id": null,
-        "saved_station_observation_files": 37,
-        "by_split": {
-          "null": 37
-        },
-        "by_family": {
-          "null": 37
-        },
-        "by_workpiece": {
-          "null": 37
-        },
-        "by_case": {
-          "mixed": 17,
-          "normal": 15,
-          "thin": 3,
-          "coarse": 1,
-          "burr": 1
-        },
-        "by_status": {
-          "available": 37
-        },
-        "by_modality": {
-          "backprojectable_depth": 37,
-          "depth": 37,
-          "predicted_trajectory": 37,
-          "rgb": 37
-        },
-        "exact_duplicate_records": 0,
-        "unique_rerun_groups": 7
       }
     },
     {
@@ -38590,11 +38497,6 @@
       "bytes": 45122
     },
     {
-      "path": "runs/defect_study_20261118/coupon_dataset/index.json",
-      "sha256": "264363cdf8ab9dfa43d6a3495e3560bea24d809f59cc956c000ef54ba40dc9cd",
-      "bytes": 26908
-    },
-    {
       "path": "runs/learned_grinding_20261121/chips_01/manifest.json",
       "sha256": "f32272b721dfface89f48b94b78d52df03e8ae557ee408eb505b251a3d98bfe4",
       "bytes": 944060
@@ -38694,6 +38596,6 @@
       "notes": "Membership index reuses team_prior84 and synthetic_extension336 existing views."
     }
   },
-  "records_sha256": "66b8258fdd0519c8530be2f4e7a9282ad1f3026c323764bd04d13b4d1c79d9c7",
+  "records_sha256": "3152d18ac5b9d8df62d3288f8e700e1d694176c0b4c93f21783224d45595d814",
   "generator_sha256": "328f4daa4039ce2c5bfdc2ce271d6894cc0fd7815580c3afe980c278cf542603"
 }

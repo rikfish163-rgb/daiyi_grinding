@@ -16,11 +16,11 @@ from . import project
 from .cad_resolution import RESOLUTIONS, SPLITS
 from .defect_study import summarize
 from .evaluation import score
+from .file_io import write_json
 from .perception import detect, overlay
 from .planning import plan
 from .reference_detection import configuration as reference_configuration
 from .reference_detection import detect_reference
-from .run import write_json
 from .thin_reference import configuration as thin_configuration
 from .thin_reference import detect_thin_reference
 

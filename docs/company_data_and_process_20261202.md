@@ -11,7 +11,7 @@
 | 企业提供的底座 CAD | 097、021 两份，均已有仿真识别、加工及复检记录。 |
 | 公司样品照片 | 10 张照片记录了 3 件样品，分别为 3、2、5 张。杯壳约 Ø120 × 69 mm，方盘约 175 × 175 × 60 mm，侧腔壳体约 170 × 150 × 150 mm。依据照片和外廓建立 3 个名义模型，另生成 12 个同族形状变体。三维内部尺寸和虚拟夹具属研究假设。 |
 | 程序化铸件 | 8 个不同拓扑的研究模型，用于增加孔口、筋板、法兰、轮毂等正常结构的覆盖。 |
-| 历史图像与点云 | 旧版 7,080 条图像对应 10 个母 CAD、295 个母件与种子的组合、1,180 个缺陷实例，其中 552 条有保存的点云。历史目录共 37 个来源、13,420 条不同口径的记录。 |
+| 历史图像与点云 | 旧版 7,080 条图像对应 10 个母 CAD、295 个母件与种子的组合、1,180 个缺陷实例，其中 552 条有保存的点云。交付目录按保留范围汇总 35 个来源、13,313 条不同口径的记录。 |
 | 团队公开的 WeldGrind | 6 类几何、190 个基础几何、2,800 个加工状态。原单位为 mm，保留来源划分和重放样本标识。 |
 | 缸体专项资料 | EC06 和 ED01A 有刀具与转场的代理装配、采样轨迹及间隙结果。EC01A 出现在根线实验纪要中。三者都缺正式工件 CAD 与配对实测点云，未计入本批母 CAD。[原路线与间隙数值](simulation_optimization_20261202.md) |
 
@@ -157,7 +157,7 @@ run=runs/enterprise_offline_20261123/company_expansion_20261202
 
 规划回归曾在 12 秒段预算内只检查到部分轨迹。修复后，缺段会留下原拒绝原因，修改已准入段的工艺参数仍会报错。碰撞计算在夹爪定位工件后仍作一次完整的动力学与接触计算，省去定位前重复计算。对 993 个已保存命令位姿和 192 个补充位姿比较，两种计算得到的关节状态、几何位姿和接触对全部一致，均检出 62 个有非预期接触的探针位姿。另对 121 个逆解目标逐项核对，116 个解及 5 个拒绝结果完全一致。97101 工况的 846 条命令目标与时序一致，连续预检接触均为零。[逐位姿与接触对复核](../artifacts/results/company_expansion_20261202/planning_scratch_probe_02/results.json) · [逆解复核](../artifacts/results/company_expansion_20261202/planning_ik_comparison_01/results.json) · [命令与预算复核](../artifacts/results/company_expansion_20261202/planning_ik_comparison_01/command_receipt_comparison.json)
 
-项目规定的 `bash scripts/verify.sh` 完整通过，804 项测试耗时 898.274 秒。随后两个独立 CLI 工况给出混合件 14 段、正常件 0 段。运行使用 EGL、各数值库单线程、统一 MuJoCo 锁及 `python-fcl==0.7.0.10`。另对 193 个 Python 文件完成 Ruff 检查和格式检查。全仓测试与 CLI 回执（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/verify_04.log`） · Ruff 检查（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/final_lint.log`） · 格式检查（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/final_format.log`）
+项目规定的 `bash scripts/verify.sh` 完整通过，804 项测试耗时 898.274 秒。运行使用 EGL、各数值库单线程、统一 MuJoCo 锁及 `python-fcl==0.7.0.10`。另对 193 个 Python 文件完成 Ruff 检查和格式检查。全仓测试与 CLI 回执（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/verify_04.log`） · Ruff 检查（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/final_lint.log`） · 格式检查（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/final_format.log`）
 
 三套研究工装另外复核了 2,898 个首磨原命令位姿和 576 个附加位姿。3,474 个位姿的工件位置、几何与接触结果在优化前后逐项相同，复核使用保存命令，新增积分为 0 步。[三套工装逐包核验](../artifacts/results/company_expansion_20261202/company_scratch_equivalence.json)
 

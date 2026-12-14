@@ -111,7 +111,7 @@ class CastingGeometryTests(unittest.TestCase):
             "casting_curled",
         )
         with self.assertRaisesRegex(ValueError, "ESTUN"):
-            serve.validate({"case": "casting_curled", "scene": "fr5"})
+            serve.validate({"case": "casting_curled", "scene": "unknown"})
 
     def test_normal_control_has_no_added_geometry(self):
         self.assertEqual(

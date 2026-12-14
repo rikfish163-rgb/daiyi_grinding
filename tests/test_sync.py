@@ -1,4 +1,4 @@
-"""Verify source and run exchange use separate remote destinations."""
+"""Verify only project sources are synced to the configured destination."""
 
 import json
 import os
@@ -22,7 +22,7 @@ class SyncScopeTests(unittest.TestCase):
             project.ROOT / "scripts/sync_gpu.sh", scripts / "sync_gpu.sh"
         )
         (self.root / ".gpu.env").write_text(
-            "DAIYI_GPU_SSH=4090\nDAIYI_GPU_PROJECT=/home/hts/demo1/packages/daiyi_grinding\nDAIYI_GPU_RUNS=/home/data4/hts/demo1/fr5-learning/grinding/runs\n"
+            "DAIYI_GPU_SSH=4090\nDAIYI_GPU_PROJECT=/home/hts/demo1/packages/daiyi_grinding\n"
         )
         binary = self.root / "bin"
         binary.mkdir()
@@ -64,38 +64,13 @@ class SyncScopeTests(unittest.TestCase):
         for arguments in calls:
             self.assertNotIn("--delete", arguments)
             self.assertFalse(
-                any(
-                    "hy_vla_repro" in value or ".venv" in value
-                    for value in arguments
-                )
+                any(".venv" in value or "runs/" in value for value in arguments)
             )
 
-    def test_run_exchange_preserves_prepared_inputs(self):
-        run_id = "host_001"
-        local = self.root / "runs/vla" / run_id
-        local.mkdir(parents=True)
-        for name in (
-            "input.npz",
-            "input_manifest.json",
-            "baseline.json",
-            "reference_points.npz",
-        ):
-            (local / name).write_text("prepared input")
-        upload = self.invoke("push-input", run_id)[0]
-        self.assertEqual(
-            upload[-1],
-            "4090:/home/data4/hts/demo1/fr5-learning/grinding/runs/host_001/",
-        )
-        download = self.invoke("pull-output", run_id)[1]
-        for name in (
-            "input.npz",
-            "input_manifest.json",
-            "baseline.json",
-            "reference_points.npz",
-        ):
-            self.assertIn("--exclude=" + name, download)
-            self.assertEqual((local / name).read_text(), "prepared input")
-        self.assertNotIn("--delete", download)
+    def test_unsupported_operation_does_not_transfer_files(self):
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.invoke("push-input", "host_001")
+        self.assertFalse(self.calls.exists())
 
 
 if __name__ == "__main__":

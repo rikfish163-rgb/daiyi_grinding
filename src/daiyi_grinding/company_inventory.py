@@ -802,39 +802,7 @@ def shapes(inv, manifests):
             )
 
 
-def coupons_and_chips(inv, chip_manifests):
-    manifest = Path("runs/defect_study_20261118/coupon_dataset/index.json")
-    if (inv.root / manifest).is_file():
-        collection = inv.collection("legacy_coupon", "synthetic_planar_coupon")
-        for index, sample in enumerate(inv.manifest(manifest)):
-            folder = manifest.parent.parent / sample["sample"]
-            inv.add(
-                collection,
-                sample["id"],
-                {
-                    "observation": folder / "observation.npz",
-                    "labels": folder / "truth.npz",
-                },
-                {
-                    "rgb": ["observation"],
-                    "depth": ["observation"],
-                    "backprojectable_depth": ["observation"],
-                    "semantic": ["labels"],
-                },
-                seed_case_id=f"coupon:s{sample['seed']}:{sample['case']}",
-                view_id=f"coupon:{sample['id']}",
-                case=sample["case"],
-                seed=sample["seed"],
-                split=sample["split"],
-                units="m",
-                source_manifest=manifest.as_posix(),
-                source_entry=str(index),
-                expected_hashes={
-                    "observation": sample["observation_sha256"],
-                    "labels": sample["truth_sha256"],
-                },
-                notes="Analytic plane, not an independent company CAD or physical casting.",
-            )
+def training_chips(inv, chip_manifests):
     for manifest in chip_manifests:
         relative = Path(relative_path(inv.root, manifest))
         value = inv.manifest(relative)
@@ -878,12 +846,6 @@ def history(inv, results):
         "saved_workstation_metadata",
         "metadata_only",
         notes="Saved results/plans without local observations; no claim of a usable observation dataset.",
-    )
-    other = inv.collection(
-        "legacy_other_runs",
-        "legacy_simulation_other_or_unidentified",
-        "legacy",
-        notes="Saved observations from earlier FR5/coupon runs or unidentified cases; not counted as company main-station CAD runs.",
     )
     content_ids = {}
     for manifest in sorted(results):
@@ -934,12 +896,12 @@ def history(inv, results):
         synthetic_fixture = (value.get("workpiece_profile") or {}).get(
             "sha256"
         ) == "synthetic-profile" or "mujoco_fixture" in relative.parts
+        if not (synthetic_fixture or is_station or workpiece in {"097", "021"}):
+            continue
         selected = (
             fixture
             if synthetic_fixture
             else collection
-            if has_views and (is_station or workpiece in {"097", "021"})
-            else other
             if has_views
             else metadata_only
         )
@@ -1291,7 +1253,7 @@ def build_inventory(root=project.ROOT):
     weldgrind(inv)
     photographs(inv)
     shapes(inv, shape_manifests)
-    coupons_and_chips(inv, chip_manifests)
+    training_chips(inv, chip_manifests)
     history(inv, results)
     archives_and_missing(inv)
     training_memberships(inv)
