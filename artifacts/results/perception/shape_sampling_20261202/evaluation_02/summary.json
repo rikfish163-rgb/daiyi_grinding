@@ -1,0 +1,27 @@
+{
+  "schema": "daiyi-casting-shape-comparison-v1",
+  "status": "complete",
+  "sample_count": 40,
+  "c2m_evaluated": true,
+  "public_rgb_evaluated": true,
+  "continuous_samples": 20,
+  "interrupted_samples": 20,
+  "root_length_mm": 79.99160665621415,
+  "exposed_point_count_min": 814,
+  "exposed_point_count_max": 931,
+  "wall_time_s": 37.01748926599976,
+  "cpu_time_s": 36.767410765,
+  "peak_rss_kib": 346912,
+  "source_hashes_unchanged": true,
+  "common_body_control": {
+    "common_body_points": 10000,
+    "defect_only_fscore": 0.0,
+    "whole_cloud_fscore": 0.9150425450637066
+  },
+  "enterprise_realism_validated": false,
+  "generalization_validated": false,
+  "synthetic_training_real_testing": "not performed; matching real 3D reference absent",
+  "motion_acceptance": "not performed",
+  "post_grind_observation_acceptance": "not performed",
+  "enterprise_measured_acceptance": "not performed"
+}

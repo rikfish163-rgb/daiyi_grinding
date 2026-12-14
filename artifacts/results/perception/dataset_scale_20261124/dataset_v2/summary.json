@@ -1,0 +1,389 @@
+{
+  "schema": "daiyi-scaled-dataset-v2",
+  "elapsed_seconds": 498.71,
+  "total_samples": 7080,
+  "total_point_clouds": 552,
+  "image_size": [
+    384,
+    288
+  ],
+  "baseline_comparisons": {
+    "v1_total_views": 420,
+    "v1_train_views": 252,
+    "total_views_multiplier_vs_v1": 16.86,
+    "train_views_multiplier_vs_v1": 22.86,
+    "prev_multimaster_bundles": 30,
+    "bundles_multiplier_vs_prev": 236.0,
+    "point_clouds_multiplier_vs_prev": 18.4
+  },
+  "counts": {
+    "by_split": {
+      "train": 5760,
+      "val": 720,
+      "test": 600
+    },
+    "by_cad": {
+      "097": 1680,
+      "p01": 720,
+      "p02": 720,
+      "p03": 720,
+      "p04": 720,
+      "p05": 720,
+      "p06": 720,
+      "p07": 240,
+      "p08": 240,
+      "021": 600
+    },
+    "by_defect_kind": {
+      "flash": 1475,
+      "burr": 2950,
+      "casting_root": 1475,
+      "normal": 1180
+    },
+    "by_sample_kind": {
+      "overview": 1180,
+      "local_fov": 1180,
+      "oblique_fov": 1180,
+      "intermediate_state": 2360,
+      "normal_hard_negative": 1180
+    },
+    "by_regime": {
+      "grazing_noisy": 1416,
+      "nominal_clean": 1416,
+      "standard_shop": 1416,
+      "harsh_specular_oxide": 1416,
+      "high_drift_warped": 1416
+    }
+  },
+  "split_policy": {
+    "train_cads": [
+      "097",
+      "p01",
+      "p02",
+      "p03",
+      "p04",
+      "p05",
+      "p06"
+    ],
+    "val_unseen_cads": [
+      "p07",
+      "p08"
+    ],
+    "val_in_family_097_seeds": [
+      5001,
+      5002,
+      5003,
+      5004,
+      5005,
+      5006,
+      5007,
+      5008,
+      5009,
+      5010
+    ],
+    "test_unseen_real_cad": [
+      "021"
+    ],
+    "forbidden_historical_097_test_seeds": [
+      9601,
+      9602
+    ],
+    "zero_unseen_cad_leakage": true
+  },
+  "procedural_cads": [
+    {
+      "workpiece_id": "p01",
+      "package_id": "proc_flange_01",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p01_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p01.json",
+      "vertices": 10268,
+      "faces": 20548,
+      "extents_mm": [
+        337.79,
+        337.79,
+        108.0
+      ]
+    },
+    {
+      "workpiece_id": "p02",
+      "package_id": "proc_housing_02",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p02_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p02.json",
+      "vertices": 13160,
+      "faces": 26312,
+      "extents_mm": [
+        369.9,
+        279.73,
+        118.0
+      ]
+    },
+    {
+      "workpiece_id": "p03",
+      "package_id": "proc_bracket_03",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p03_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p03.json",
+      "vertices": 12020,
+      "faces": 23936,
+      "extents_mm": [
+        349.67,
+        269.58,
+        138.0
+      ]
+    },
+    {
+      "workpiece_id": "p04",
+      "package_id": "proc_manifold_04",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p04_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p04.json",
+      "vertices": 9486,
+      "faces": 18928,
+      "extents_mm": [
+        414.06,
+        213.11,
+        116.0
+      ]
+    },
+    {
+      "workpiece_id": "p05",
+      "package_id": "proc_hub_05",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p05_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p05.json",
+      "vertices": 11800,
+      "faces": 23620,
+      "extents_mm": [
+        347.87,
+        347.87,
+        108.0
+      ]
+    },
+    {
+      "workpiece_id": "p06",
+      "package_id": "proc_cover_06",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p06_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p06.json",
+      "vertices": 9370,
+      "faces": 18752,
+      "extents_mm": [
+        397.82,
+        267.83,
+        102.0
+      ]
+    },
+    {
+      "workpiece_id": "p07",
+      "package_id": "proc_yoke_07",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p07_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p07.json",
+      "vertices": 9406,
+      "faces": 18828,
+      "extents_mm": [
+        349.67,
+        277.79,
+        98.0
+      ]
+    },
+    {
+      "workpiece_id": "p08",
+      "package_id": "proc_valve_08",
+      "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p08_c0.stl",
+      "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/dataset_v2/procedural_cads/wp_p08.json",
+      "vertices": 8469,
+      "faces": 16936,
+      "extents_mm": [
+        369.9,
+        248.02,
+        118.0
+      ]
+    }
+  ],
+  "regimes": {
+    "nominal_clean": {
+      "base_depth_sigma_mm": 0.04,
+      "range_sigma_mm_per_m": 0.25,
+      "incidence_sigma_gain_mm": 0.6,
+      "incidence_power": 1.6,
+      "base_dropout": 0.004,
+      "incidence_dropout_gain": 0.22,
+      "grazing_angle_deg": 78.0,
+      "max_dropout": 0.95,
+      "edge_gradient_mm": 1.0,
+      "edge_band_px": 1,
+      "edge_flying_fraction": 0.15,
+      "specular_patches_per_m2": 40.0,
+      "specular_radius_mm": [
+        1.5,
+        5.0
+      ],
+      "specular_dropout": 0.85,
+      "oxide_patches_per_m2": 20.0,
+      "oxide_radius_mm": [
+        2.0,
+        7.0
+      ],
+      "oxide_dropout": 0.55,
+      "oxide_bias_mm": 0.1,
+      "registration_translation_mm": 0.05,
+      "registration_rotation_mrad": 0.2,
+      "normal_bias_mm": 0.03,
+      "normal_bias_pattern_mm": 0.02,
+      "frames_averaged": 1,
+      "calibrated_from_real_scans": false,
+      "cad_misalignment_translation_mm": 0.18,
+      "cad_misalignment_rotation_mrad": 0.45,
+      "warpage_amplitude_mm": 0.06,
+      "rgb_domain_randomization": true
+    },
+    "standard_shop": {
+      "base_depth_sigma_mm": 0.06,
+      "range_sigma_mm_per_m": 0.38,
+      "incidence_sigma_gain_mm": 0.95,
+      "incidence_power": 1.6,
+      "base_dropout": 0.004,
+      "incidence_dropout_gain": 0.22,
+      "grazing_angle_deg": 78.0,
+      "max_dropout": 0.95,
+      "edge_gradient_mm": 1.0,
+      "edge_band_px": 1,
+      "edge_flying_fraction": 0.28,
+      "specular_patches_per_m2": 120.0,
+      "specular_radius_mm": [
+        1.5,
+        5.0
+      ],
+      "specular_dropout": 0.85,
+      "oxide_patches_per_m2": 60.0,
+      "oxide_radius_mm": [
+        2.0,
+        7.0
+      ],
+      "oxide_dropout": 0.55,
+      "oxide_bias_mm": 0.1,
+      "registration_translation_mm": 0.08,
+      "registration_rotation_mrad": 0.3,
+      "normal_bias_mm": 0.03,
+      "normal_bias_pattern_mm": 0.02,
+      "frames_averaged": 1,
+      "calibrated_from_real_scans": false,
+      "cad_misalignment_translation_mm": 0.4,
+      "cad_misalignment_rotation_mrad": 1.0,
+      "warpage_amplitude_mm": 0.18,
+      "rgb_domain_randomization": true
+    },
+    "high_drift_warped": {
+      "base_depth_sigma_mm": 0.07,
+      "range_sigma_mm_per_m": 0.42,
+      "incidence_sigma_gain_mm": 1.05,
+      "incidence_power": 1.6,
+      "base_dropout": 0.004,
+      "incidence_dropout_gain": 0.22,
+      "grazing_angle_deg": 78.0,
+      "max_dropout": 0.95,
+      "edge_gradient_mm": 1.0,
+      "edge_band_px": 1,
+      "edge_flying_fraction": 0.32,
+      "specular_patches_per_m2": 110.0,
+      "specular_radius_mm": [
+        1.5,
+        5.0
+      ],
+      "specular_dropout": 0.85,
+      "oxide_patches_per_m2": 75.0,
+      "oxide_radius_mm": [
+        2.0,
+        7.0
+      ],
+      "oxide_dropout": 0.55,
+      "oxide_bias_mm": 0.1,
+      "registration_translation_mm": 0.08,
+      "registration_rotation_mrad": 0.35,
+      "normal_bias_mm": 0.03,
+      "normal_bias_pattern_mm": 0.02,
+      "frames_averaged": 1,
+      "calibrated_from_real_scans": false,
+      "cad_misalignment_translation_mm": 1.05,
+      "cad_misalignment_rotation_mrad": 2.2,
+      "warpage_amplitude_mm": 0.48,
+      "rgb_domain_randomization": true
+    },
+    "harsh_specular_oxide": {
+      "base_depth_sigma_mm": 0.08,
+      "range_sigma_mm_per_m": 0.45,
+      "incidence_sigma_gain_mm": 1.2,
+      "incidence_power": 1.6,
+      "base_dropout": 0.004,
+      "incidence_dropout_gain": 0.22,
+      "grazing_angle_deg": 78.0,
+      "max_dropout": 0.95,
+      "edge_gradient_mm": 1.0,
+      "edge_band_px": 1,
+      "edge_flying_fraction": 0.45,
+      "specular_patches_per_m2": 260.0,
+      "specular_radius_mm": [
+        1.5,
+        5.0
+      ],
+      "specular_dropout": 0.9,
+      "oxide_patches_per_m2": 150.0,
+      "oxide_radius_mm": [
+        2.0,
+        7.0
+      ],
+      "oxide_dropout": 0.65,
+      "oxide_bias_mm": 0.16,
+      "registration_translation_mm": 0.08,
+      "registration_rotation_mrad": 0.35,
+      "normal_bias_mm": 0.03,
+      "normal_bias_pattern_mm": 0.02,
+      "frames_averaged": 1,
+      "calibrated_from_real_scans": false,
+      "cad_misalignment_translation_mm": 0.45,
+      "cad_misalignment_rotation_mrad": 1.1,
+      "warpage_amplitude_mm": 0.22,
+      "rgb_domain_randomization": true
+    },
+    "grazing_noisy": {
+      "base_depth_sigma_mm": 0.11,
+      "range_sigma_mm_per_m": 0.55,
+      "incidence_sigma_gain_mm": 1.55,
+      "incidence_power": 1.6,
+      "base_dropout": 0.015,
+      "incidence_dropout_gain": 0.34,
+      "grazing_angle_deg": 78.0,
+      "max_dropout": 0.95,
+      "edge_gradient_mm": 1.0,
+      "edge_band_px": 1,
+      "edge_flying_fraction": 0.38,
+      "specular_patches_per_m2": 140.0,
+      "specular_radius_mm": [
+        1.5,
+        5.0
+      ],
+      "specular_dropout": 0.85,
+      "oxide_patches_per_m2": 80.0,
+      "oxide_radius_mm": [
+        2.0,
+        7.0
+      ],
+      "oxide_dropout": 0.55,
+      "oxide_bias_mm": 0.1,
+      "registration_translation_mm": 0.08,
+      "registration_rotation_mrad": 0.35,
+      "normal_bias_mm": 0.03,
+      "normal_bias_pattern_mm": 0.02,
+      "frames_averaged": 1,
+      "calibrated_from_real_scans": false,
+      "cad_misalignment_translation_mm": 0.55,
+      "cad_misalignment_rotation_mrad": 1.3,
+      "warpage_amplitude_mm": 0.28,
+      "rgb_domain_randomization": true
+    }
+  },
+  "preview_grid": "sample_preview_grid.png",
+  "scope": {
+    "offline_only": true,
+    "mujoco_used": false,
+    "real_scans_used": false,
+    "truth_used_for_control": false,
+    "labels_are_supervision_only": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "epochs": 5,
+  "optimizer_steps": 5400,
+  "elapsed_seconds": 818.0331457289999,
+  "epoch": 5,
+  "threshold": 0.65,
+  "min_area": 48,
+  "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+  "train_rows_seen_per_epoch": 21588,
+  "validation_rows": 2736,
+  "test_inputs_read_for_selection": false
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "samples": 14,
+  "views": 84,
+  "objects": 22,
+  "rooted_fragments": 38,
+  "root_points": 1838,
+  "visible_objects": 18,
+  "normal_false_pixels": 0,
+  "normal_predicted_paths": 0,
+  "root_max_independent_CAD_distance_mm": 0.0017328380346182115,
+  "source_hashes_match_current": true,
+  "actual_exported_STL_volumes_checked": true,
+  "public_labels_isolated": true,
+  "transforms_and_encoder_checked": true,
+  "shared_material_by_seed_checked": true,
+  "scope": "full saved development batch; geometry/export validation, not real casting or learned-model performance"
+}

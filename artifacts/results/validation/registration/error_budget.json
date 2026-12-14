@@ -1,0 +1,49 @@
+{
+  "method": "sum of independent 3D first-order perturbation vectors",
+  "samples": 20000,
+  "seed": 20261123,
+  "target_mm": 0.1,
+  "support_criterion": "P95 point-localization error <= 0.1 mm",
+  "criterion_scope": "offline diagnostic, not an agreed enterprise acceptance statistic; calibration offsets are sampled across independent setups, not averaged away by taking more camera frames",
+  "axis_convention": "translation/rotation sigmas are per axis; depth is axial, turntable angle is about Z, tilt about X/Y; lever vectors and first-order cross products are synthetic assumptions",
+  "assumptions": {
+    "depth_noise_sigma_mm": 0.06,
+    "camera_extrinsic_translation_sigma_mm": 0.05,
+    "camera_extrinsic_rotation_sigma_deg": 0.01,
+    "turntable_angle_sigma_deg": 0.01,
+    "turntable_axis_tilt_sigma_deg": 0.01,
+    "fixture_tcp_translation_sigma_mm": 0.05,
+    "fixture_tcp_rotation_sigma_deg": 0.01
+  },
+  "geometry_assumptions": {
+    "camera_to_point_distance_mm": 764.319,
+    "turntable_radius_mm": 270.0,
+    "turntable_axis_measurement_height_mm": 50.0,
+    "fixture_tcp_lever_arm_mm": 100.0
+  },
+  "provenance": {
+    "depth_noise": "config/workstation.json virtual sensor assumption; not an ALSON S1-M or S2-C measured specification",
+    "other_sigmas": "offline stress assumptions; no real extrinsic, turntable, fixture or TCP calibration is available",
+    "geometry": "camera distance derived from virtual workstation positions; turntable radius from the virtual config; remaining lever arms are explicit stress assumptions"
+  },
+  "analytic_rss_1sigma_mm": 0.24370753307435628,
+  "monte_carlo": {
+    "count": 20000,
+    "mean_mm": 0.22406565667528183,
+    "rms_mm": 0.24422227667356505,
+    "p95_mm": 0.3997524320665963,
+    "absolute_p95_mm": 0.3997524320665963,
+    "max_mm": 0.6881075722017962
+  },
+  "component_1sigma_mm": {
+    "depth_noise_mm": 0.06033684808472104,
+    "camera_extrinsic_translation_mm": 0.0866685689697146,
+    "camera_extrinsic_rotation_mm": 0.1879766380055996,
+    "turntable_angle_mm": 0.04707048485894038,
+    "turntable_axis_tilt_mm": 0.04884038019105579,
+    "fixture_tcp_translation_mm": 0.08683556942098569,
+    "fixture_tcp_rotation_mm": 0.024531922262567188
+  },
+  "p95_mm": 0.3997524320665963,
+  "supports_target": false
+}

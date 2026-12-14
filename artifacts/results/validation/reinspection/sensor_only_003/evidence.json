@@ -1,0 +1,203 @@
+{
+  "task": "sensor-only signed reinspection, supplementary coverage and stress audit",
+  "scope": {
+    "schema": "enterprise-reinspection-stress-v1",
+    "offline": true,
+    "sensor_array_only": true,
+    "mujoco_used": false,
+    "mujoco_lock_required": false,
+    "hardware_controlled": false,
+    "truth_used_for_release": false,
+    "tolerance_mm": 0.3
+  },
+  "commands": {
+    "suite": "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m daiyi_grinding.reinspection_stress --output runs/enterprise_offline_20261123/reinspection/sensor_only_003",
+    "old_quality_tests": "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m unittest tests.test_workstation_quality -v",
+    "new_stress_tests": "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m unittest tests.test_reinspection_stress -v",
+    "ruff": ".venv/bin/python -m ruff check src/daiyi_grinding/workstation_quality.py src/daiyi_grinding/reinspection_stress.py tests/test_reinspection_stress.py"
+  },
+  "inputs": {
+    "source_root": "/home/dianrobot/daiyi_grinding",
+    "files": [
+      {
+        "path": "src/daiyi_grinding/workstation_quality.py",
+        "sha256": "79fca3c6a9500a6ffcba6f8899ad0141c37154ea80c70d6bc9f2059d0c42266e",
+        "role": "implementation-or-test-source"
+      },
+      {
+        "path": "src/daiyi_grinding/reinspection_stress.py",
+        "sha256": "550c62f847c2827d80f7e4b1e1b8dad134658a625f0695ff3d3e8e3e085b91a1",
+        "role": "implementation-or-test-source"
+      },
+      {
+        "path": "tests/test_reinspection_stress.py",
+        "sha256": "3c38e3089885c502879a054e3058d023f0b47f782d01bc18679022b2266b9269",
+        "role": "implementation-or-test-source"
+      },
+      {
+        "path": "docs/reinspection_stress_20261123.md",
+        "sha256": "55e0ecec17fd781b54dc44e4366b110357f0715e2ead9f3f9bb8f9e8039b4de7",
+        "role": "implementation-or-test-source"
+      }
+    ],
+    "sensor_cases": [
+      {
+        "case": "nominal_signed",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/nominal_signed/input.npz",
+        "sha256": "41bc81cf58bef3a4be49f4ed9341ccd59100021d6559e20ba952a3d8bd257194",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "positive_near_line_uncertain",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/positive_near_line_uncertain/input.npz",
+        "sha256": "41ce7961626dc00db57708819ace34e78f49a9e81943801dc2e991e830b13f2a",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "positive_excess",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/positive_excess/input.npz",
+        "sha256": "a60a4b11e427e10c2668db0ba3abc09576c4d85f49130b36eb5fc965f982e4f4",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "negative_overgrind",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/negative_overgrind/input.npz",
+        "sha256": "bf99b75d7f09ac5c9691838209cf8c6afd60d2dc66d9b1b9f31ecab906f796ee",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "negative_near_line_uncertain",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/negative_near_line_uncertain/input.npz",
+        "sha256": "ddd9e2658d599a892be3193d9da848d937c35ef5b9625c361fec625d75531a98",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "noisy_near_line_uncertain",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/noisy_near_line_uncertain/input.npz",
+        "sha256": "907fb5fec057cc51802e8a6c33ddb5a93be58b5bee799a806e4cba1ef548d960",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "dropout_and_nan",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/dropout_and_nan/input.npz",
+        "sha256": "80131345adc5d72c82f6fce4b70a0a3979ae85a0dcfa651c74c5341fe32612fb",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "invalid_nan_noise",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/invalid_nan_noise/input.npz",
+        "sha256": "f369916dcaa68b52bcb58996bf2af4298c97c28f16634b7e4edb9472ff60fa35",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "backface_oblique_occlusion",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/backface_oblique_occlusion/input.npz",
+        "sha256": "6d5a6fe31e0531bb4fd8e5b470240bd86e7b2cb6635c8fda6f232d30b802de9e",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "registered_view_mismatch",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/registered_view_mismatch/input.npz",
+        "sha256": "4108c45b70e0ac22fd56ca5e8c28eecc9ae16a858fd1c9db393c032eed7d54e8",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "limited_roi",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/limited_roi/input.npz",
+        "sha256": "1c20ef12a3413709be73e00f635e8fa9ef6cd0581acd728fd026b7509a0c8e21",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      },
+      {
+        "case": "supplementary_coverage",
+        "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/supplementary_coverage/input.npz",
+        "sha256": "64c46c025cc9944823df15f57cf4b6f72cbb404efe54af06563b5f4ff5e26ba5",
+        "source": "synthetic sensor arrays; no MuJoCo or hardware"
+      }
+    ]
+  },
+  "metrics": {
+    "total_cases": 12,
+    "verified": 2,
+    "rejected": 10,
+    "needs_rework": 2,
+    "uncertain": 3,
+    "insufficient": 5,
+    "negative_rejections": 1,
+    "unexpected_failures": 0,
+    "all_expectations_met": true,
+    "tolerance_mm": 0.3
+  },
+  "failures": {
+    "expected_rejections": 10,
+    "unexpected_suite_failure_count": 0,
+    "unexpected_cases": []
+  },
+  "artifacts": [
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/summary.json",
+      "sha256": "a459aa873f5ee5b3a58d084aebe2252db5f248f1bbc70b85f6c503e84a577cdb"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/case_results.json",
+      "sha256": "c75ddb4c08c489ba271205559009f2ff1a0808f4e963d9b7fa733f74ec95a56a"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/report.md",
+      "sha256": "f5abed1d7fe2c31e0f9c7e900d2d03355b6f651a148597c10513377b2d2249f5"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/nominal_signed/case.json",
+      "sha256": "49bfd2b5dffc456bf049b88579cfeda1187f5c722ebec1c6f0f45fe2fda33fd8"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/positive_near_line_uncertain/case.json",
+      "sha256": "ccbd81d196ff8a32813c43f717e86bed9e1b2fa949bc08690dcc2d03d3f4aa0b"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/positive_excess/case.json",
+      "sha256": "0aceea37c6b383bad643f45c38f312973d00d54f08ad18ed3f041d8c3c9bd34b"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/negative_overgrind/case.json",
+      "sha256": "7b1e980c3f023770c015485d9c293154c99aa198f5e0299b53257242f0139682"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/negative_near_line_uncertain/case.json",
+      "sha256": "82ca49fabf0a8053c42412b50c061d185e5375a4be5a9104552103ab7cee2fd5"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/noisy_near_line_uncertain/case.json",
+      "sha256": "9d828de9d2032dd07e4b6ce0f31043326d19be755dd951abf57d30b45284f2f7"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/dropout_and_nan/case.json",
+      "sha256": "fa788e8f59cccfec838f3a537238525b464cb5ff538ba26b2da5b90d03d293f4"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/invalid_nan_noise/case.json",
+      "sha256": "cf2a84ffc64b55393c186bfbe43dcf9079f1affb1d088c115227d8f1361a4ef6"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/backface_oblique_occlusion/case.json",
+      "sha256": "0bf19ae11dd73ed1b8d711a235f08fc6ff6b97d89416a88431beae6aff2c99db"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/registered_view_mismatch/case.json",
+      "sha256": "8453eab5165c24d38e0ee02320308b23f67625e0995d3e41afb63154ad445adc"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/limited_roi/case.json",
+      "sha256": "bdb4d670bef68368bd89c2369d20b3ae886f4a8294e68c4e63278011d615dc79"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/reinspection/sensor_only_003/supplementary_coverage/case.json",
+      "sha256": "582d897d3a6276e169646266ae0a28358f353484ddb5aa6d16ffb6690b97a673"
+    }
+  ],
+  "real_data_pending": {
+    "independent_real_097_postgrind_sensor_scan": true,
+    "same_part_before_after_measurements": true,
+    "calibrated_camera_uncertainty": true,
+    "real_overgrind_and_near_tolerance_samples": true
+  }
+}

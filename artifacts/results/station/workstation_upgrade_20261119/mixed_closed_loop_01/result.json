@@ -1,0 +1,857 @@
+{
+  "schema_version": 2,
+  "scene": "workstation",
+  "robot": "ESTUN iER220-2700",
+  "seed": 7007,
+  "case": "mixed",
+  "roi": null,
+  "mode": "removal",
+  "planner": "segmented",
+  "views": "multi",
+  "width": 1024,
+  "height": 768,
+  "cad_workpiece": "097",
+  "components_separate": true,
+  "tool": {
+    "key": "belt",
+    "label": "固定砂带加工面 · 75 × 140 mm",
+    "geom": "abrasive_belt",
+    "contact_world_m": [
+      -1.2608838,
+      -0.0024748,
+      1.1165946
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.0005,
+      0.037596,
+      0.069995
+    ],
+    "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+    "real_process_calibrated": false
+  },
+  "operation": "robot grasps and carries workpiece to fixed tool",
+  "gripper_is_grinding_tool": false,
+  "fixture_loading_yaw_deg": 180,
+  "perception": {
+    "metrics": {
+      "tp": 2124,
+      "fp": 10,
+      "fn": 55,
+      "tn": 1267996,
+      "precision": 0.9953139643861293,
+      "recall": 0.9747590637907297,
+      "f1": 0.9849292835613263,
+      "iou": 0.970306075833714,
+      "accuracy": 0.9999488263520668,
+      "visible_defect_count": 5,
+      "matched_defect_count": 4,
+      "object_recall": 0.8,
+      "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+      "truth_used_for_inference": false
+    },
+    "view_count": 6,
+    "seconds": 4.109174130999236,
+    "prediction_revision": 5,
+    "camera_fixed": true,
+    "encoder_fusion": true,
+    "generated_defects": 5,
+    "active_defects_for_evaluation": 5,
+    "unobserved_defects": 0,
+    "auto_regions": 4
+  },
+  "path_count": 8,
+  "admitted_path_count": 5,
+  "path_length_mm": 161.13020869077286,
+  "coordinate_frame": "workpiece_097",
+  "clearance_mm": 0.08,
+  "preflight": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 2422,
+    "samples_per_command": 4,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "burr",
+        "view_index": 2,
+        "point_count": 5,
+        "status": "passed",
+        "roll_deg": 195,
+        "attempts": 257,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0274748,
+          1.1165946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00017516861562473854,
+            -0.0001155397659631241,
+            -0.9999999779832591
+          ],
+          [
+            -0.2589306422480761,
+            -0.9658959147428263,
+            6.624286724715711e-05
+          ],
+          [
+            -0.9658959011306316,
+            0.25893062494359587,
+            -0.00019911143602911394
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 2.5242604190007114,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "ESTUN 姿态不可达：位置 0.77 mm，姿态 24.63°",
+          "ESTUN 姿态不可达：位置 0.80 mm，姿态 24.43°",
+          "ESTUN 姿态不可达：位置 0.74 mm，姿态 24.82°"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 1,
+        "point_count": 23,
+        "status": "passed",
+        "roll_deg": 195,
+        "attempts": 262,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0024748,
+          1.0615946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00018498752726633927,
+            9.20341680311354e-05,
+            -0.9999999786546633
+          ],
+          [
+            -0.25873014139813877,
+            -0.9659496338982658,
+            -0.00013676222292155482
+          ],
+          [
+            -0.9659496258665429,
+            0.2587301611747622,
+            -0.00015487662093052745
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 2.586902072000157,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "ESTUN 姿态不可达：位置 0.98 mm，姿态 24.02°",
+          "ESTUN 姿态不可达：位置 1.00 mm，姿态 23.78°",
+          "ESTUN 姿态不可达：位置 0.96 mm，姿态 24.26°"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 1,
+        "point_count": 24,
+        "status": "passed",
+        "roll_deg": 195,
+        "attempts": 262,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0024748,
+          1.0615946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00018498752726633927,
+            9.20341680311354e-05,
+            -0.9999999786546633
+          ],
+          [
+            -0.25873014139813877,
+            -0.9659496338982658,
+            -0.00013676222292155482
+          ],
+          [
+            -0.9659496258665429,
+            0.2587301611747622,
+            -0.00015487662093052745
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 2.592730712000048,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "ESTUN 姿态不可达：位置 0.94 mm，姿态 24.02°",
+          "ESTUN 姿态不可达：位置 0.96 mm，姿态 23.79°",
+          "ESTUN 姿态不可达：位置 0.92 mm，姿态 24.25°"
+        ]
+      },
+      {
+        "segment_id": 4,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 1,
+        "point_count": 24,
+        "status": "passed",
+        "roll_deg": 195,
+        "attempts": 262,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0024748,
+          1.0615946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00018498752726633927,
+            9.20341680311354e-05,
+            -0.9999999786546633
+          ],
+          [
+            -0.25873014139813877,
+            -0.9659496338982658,
+            -0.00013676222292155482
+          ],
+          [
+            -0.9659496258665429,
+            0.2587301611747622,
+            -0.00015487662093052745
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 2.511100243000328,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "ESTUN 姿态不可达：位置 0.92 mm，姿态 23.98°",
+          "ESTUN 姿态不可达：位置 0.94 mm，姿态 23.76°",
+          "ESTUN 姿态不可达：位置 0.89 mm，姿态 24.20°"
+        ]
+      },
+      {
+        "segment_id": 5,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 1,
+        "point_count": 7,
+        "status": "passed",
+        "roll_deg": 30,
+        "attempts": 35,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0274748,
+          1.1715946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00018498752726642254,
+            9.203416803116315e-05,
+            -0.9999999786546633
+          ],
+          [
+            0.4999202853998005,
+            0.8660714050223322,
+            0.0001721871823186505
+          ],
+          [
+            0.8660714023828503,
+            -0.49992030658131464,
+            0.00011420266010259139
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 0.8419717260003381,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉"
+        ]
+      },
+      {
+        "segment_id": 6,
+        "detection_id": 3,
+        "kind": "burr",
+        "view_index": 1,
+        "point_count": 5,
+        "status": "blocked",
+        "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+        "coverage": 0,
+        "attempts": 360,
+        "seconds": 2.427591048000977,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "ESTUN 姿态不可达：位置 1.17 mm，姿态 22.36°",
+          "ESTUN 姿态不可达：位置 1.18 mm，姿态 22.08°",
+          "ESTUN 姿态不可达：位置 1.15 mm，姿态 22.63°",
+          "ESTUN 姿态不可达：位置 1.28 mm，姿态 21.12°"
+        ]
+      },
+      {
+        "segment_id": 7,
+        "detection_id": 4,
+        "kind": "seam",
+        "view_index": 3,
+        "point_count": 23,
+        "status": "blocked",
+        "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+        "coverage": 0,
+        "attempts": 360,
+        "seconds": 2.080151221000051,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "ESTUN 姿态不可达：位置 2.56 mm，姿态 2.39°",
+          "ESTUN 姿态不可达：位置 11.69 mm，姿态 14.76°",
+          "ESTUN 姿态不可达：位置 11.89 mm，姿态 15.48°",
+          "ESTUN 姿态不可达：位置 11.28 mm，姿态 13.69°"
+        ]
+      },
+      {
+        "segment_id": 8,
+        "detection_id": 4,
+        "kind": "seam",
+        "view_index": 3,
+        "point_count": 8,
+        "status": "blocked",
+        "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+        "coverage": 0,
+        "attempts": 360,
+        "seconds": 2.017219080000359,
+        "failure_reasons": [
+          "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "ESTUN 姿态不可达：位置 0.99 mm，姿态 1.01°",
+          "ESTUN 姿态不可达：位置 3.42 mm，姿态 3.69°",
+          "ESTUN 姿态不可达：位置 2.09 mm，姿态 1.95°",
+          "ESTUN 姿态不可达：位置 11.24 mm，姿态 15.70°"
+        ]
+      }
+    ],
+    "segment_count": 8,
+    "admitted_count": 5,
+    "blocked_count": 3,
+    "complete_segment_rate": 0.625,
+    "all_paths_passed": false,
+    "seconds": 20.9590019319985,
+    "duration_s": 219.50852880405026,
+    "sample_count": 2422,
+    "ik_max_mm": 2.773567372788136e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+    "orientation": {
+      "passed": true,
+      "per_segment": true,
+      "tool": "固定砂带加工面 · 75 × 140 mm"
+    }
+  },
+  "robot_executed": true,
+  "material_removal_simulated": true,
+  "prediction_revision": 11,
+  "detector": "full-CAD registered-reference detector, fixed-camera multi-view observations",
+  "detector_configuration": {
+    "support_mm": 0.16,
+    "seed_mm": 0.4,
+    "support_noise_multiplier": 2.5,
+    "seed_noise_multiplier": 4.0,
+    "minimum_pixels": 6,
+    "component_join_mm": 2.0,
+    "reference_jump_mm": 2.0,
+    "reference_guard_pixels": 1,
+    "closing_pixels": 1,
+    "seam_min_length_mm": 16.0,
+    "seam_max_width_mm": 4.5,
+    "seam_min_aspect": 4.0,
+    "burr_max_length_mm": 16.0,
+    "burr_max_width_mm": 12.0,
+    "review_height_mm": 5.0
+  },
+  "force_control_validated": false,
+  "camera": "fixed virtual 3D inspection camera",
+  "source_reuse": {
+    "repository": "https://github.com/CharlesH777/WeldGrind-V1",
+    "commit": "0e110bf14952cf89ef127342d6a10932d151fa62",
+    "available": true,
+    "module_sha256": {
+      "physical_trajectory_filter.py": "5084bbcc28e7dbd244ac7718b63358ccb503ae12df7999870ee01c963330fca1",
+      "background_surface.py": "71ad586dc012c2e4def0e2a34afb710b99428df7220a5aabd5309bf26b3a145c",
+      "pointcloud_surface.py": "1ca32aa4dd54e5ffd228ebec600c2dbdd19b0bb2cf5316e9bf6a285ebb884b05"
+    },
+    "reused": "original CPU physical_trajectory_filter, local plane/quadratic surface constraints and phase continuity",
+    "trained_trajectory_checkpoint_available": false,
+    "sam3_weights_available": false,
+    "reported_phase_accuracy_percent": 95.42,
+    "reported_parameter_count_million": 14.91,
+    "reported_scores_reproduced": false,
+    "score_scope": "95.42% is motion-phase accuracy; it is not defect detection accuracy"
+  },
+  "executions": [
+    {
+      "simulation_steps": 109955,
+      "simulated_seconds": 219.91000000038412,
+      "simulation_start_s": 13.256000000001096,
+      "tracking_trace_rms_mm": 0.18988202230263077,
+      "tracking_trace_p95_mm": 0.39630767455347254,
+      "tracking_trace_max_mm": 1.2405716027353135,
+      "tracking_trace_orientation_p95_deg": 0.024348713654665503,
+      "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+      "unexpected_contact_count": 0,
+      "unexpected_contacts": [],
+      "tool_contact_steps": 104,
+      "max_contact_force_n": 230.42428888112892,
+      "rigid_grasp_constraint": true,
+      "joint_positions_teleported_during_execution": false,
+      "material_removal_simulated": true,
+      "material_removal_model": "geometric swept-belt clipping of generated excess",
+      "tool": {
+        "key": "belt",
+        "label": "固定砂带加工面 · 75 × 140 mm",
+        "geom": "abrasive_belt",
+        "contact_world_m": [
+          -1.2608838,
+          -0.0024748,
+          1.1165946
+        ],
+        "normal_world": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "half_size_m": [
+          0.0005,
+          0.037596,
+          0.069995
+        ],
+        "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+        "real_process_calibrated": false
+      },
+      "force_control_validated": false,
+      "controller": "C1 joint interpolation, position servo, velocity feedforward and robot/held-payload gravity compensation; free-workpiece gravity remains active; imported approximate inertia",
+      "removal": {
+        "initial_peak_mm": 3.398181448915294,
+        "remaining_peak_mm": 3.398181448915294,
+        "modified_vertices": 525,
+        "vertex_completion_rate": 0.42493415276558383,
+        "residual_regions": [
+          {
+            "name": "added_defect_0",
+            "kind": "seam",
+            "region": "top_flange",
+            "remaining_peak_mm": 0.0,
+            "vertices_above_0_3mm": 0
+          },
+          {
+            "name": "added_defect_1",
+            "kind": "burr",
+            "region": "top_flange",
+            "remaining_peak_mm": 0.0,
+            "vertices_above_0_3mm": 0
+          },
+          {
+            "name": "added_defect_2",
+            "kind": "burr",
+            "region": "top_flange",
+            "remaining_peak_mm": 3.398181448915294,
+            "vertices_above_0_3mm": 361
+          },
+          {
+            "name": "added_defect_3",
+            "kind": "burr",
+            "region": "outer_wall",
+            "remaining_peak_mm": 2.097897033581366,
+            "vertices_above_0_3mm": 233
+          },
+          {
+            "name": "added_defect_4",
+            "kind": "seam",
+            "region": "outer_wall",
+            "remaining_peak_mm": 1.5130034729440336,
+            "vertices_above_0_3mm": 61
+          }
+        ],
+        "nominal_cad_modified": false,
+        "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+      }
+    }
+  ],
+  "reinspections": [
+    {
+      "metrics": {
+        "tp": 348,
+        "fp": 22,
+        "fn": 4,
+        "tn": 1269907,
+        "precision": 0.9405405405405406,
+        "recall": 0.9886363636363636,
+        "f1": 0.96398891966759,
+        "iou": 0.93048128342246,
+        "accuracy": 0.9999795320877821,
+        "visible_defect_count": 3,
+        "matched_defect_count": 2,
+        "object_recall": 0.6666666666666666,
+        "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+        "truth_used_for_inference": false
+      },
+      "view_count": 6,
+      "seconds": 4.12793657399925,
+      "prediction_revision": 11,
+      "camera_fixed": true,
+      "encoder_fusion": true,
+      "generated_defects": 5,
+      "active_defects_for_evaluation": 3,
+      "unobserved_defects": 0,
+      "remaining_regions": 2,
+      "remaining_paths": 3,
+      "revision": 11,
+      "pass_index": 0,
+      "source": "new fixed-camera RGB-D after actual integrated robot motion and stock update",
+      "followup_preflight": {
+        "passed": false,
+        "reason": "所有加工段均被安全门拒绝",
+        "rows": [
+          {
+            "segment_id": 1,
+            "detection_id": 1,
+            "kind": "burr",
+            "view_index": 1,
+            "point_count": 5,
+            "status": "blocked",
+            "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+            "coverage": 0,
+            "attempts": 360,
+            "seconds": 2.4334344220005732,
+            "failure_reasons": [
+              "工件/抓手/机械臂在加工姿态与障碍干涉",
+              "ESTUN 姿态不可达：位置 1.17 mm，姿态 22.35°",
+              "ESTUN 姿态不可达：位置 1.18 mm，姿态 22.08°",
+              "ESTUN 姿态不可达：位置 1.16 mm，姿态 22.62°",
+              "ESTUN 姿态不可达：位置 1.28 mm，姿态 21.11°"
+            ]
+          },
+          {
+            "segment_id": 2,
+            "detection_id": 2,
+            "kind": "seam",
+            "view_index": 3,
+            "point_count": 23,
+            "status": "blocked",
+            "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+            "coverage": 0,
+            "attempts": 360,
+            "seconds": 2.079602358999182,
+            "failure_reasons": [
+              "工件/抓手/机械臂在加工姿态与障碍干涉",
+              "ESTUN 姿态不可达：位置 2.56 mm，姿态 2.39°",
+              "ESTUN 姿态不可达：位置 11.68 mm，姿态 14.76°",
+              "ESTUN 姿态不可达：位置 11.89 mm，姿态 15.48°",
+              "ESTUN 姿态不可达：位置 11.28 mm，姿态 13.69°"
+            ]
+          },
+          {
+            "segment_id": 3,
+            "detection_id": 2,
+            "kind": "seam",
+            "view_index": 3,
+            "point_count": 8,
+            "status": "blocked",
+            "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+            "coverage": 0,
+            "attempts": 360,
+            "seconds": 2.0284258680003404,
+            "failure_reasons": [
+              "工件/抓手/机械臂在加工姿态与障碍干涉",
+              "ESTUN 姿态不可达：位置 0.99 mm，姿态 1.00°",
+              "ESTUN 姿态不可达：位置 3.42 mm，姿态 3.69°",
+              "ESTUN 姿态不可达：位置 2.09 mm，姿态 1.95°",
+              "ESTUN 姿态不可达：位置 11.24 mm，姿态 15.70°"
+            ]
+          }
+        ],
+        "segment_count": 3,
+        "admitted_count": 0,
+        "blocked_count": 3,
+        "complete_segment_rate": 0,
+        "all_paths_passed": false,
+        "seconds": 6.886530399999174,
+        "duration_s": 20.127600215632857,
+        "sample_count": 0,
+        "ik_max_mm": 1.300449503453087e-09,
+        "connecting_motion_repairs": 0,
+        "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+        "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+        "orientation": {
+          "passed": false,
+          "per_segment": true,
+          "tool": "固定砂带加工面 · 75 × 140 mm"
+        }
+      }
+    }
+  ],
+  "goal_complete": false,
+  "execution": {
+    "simulation_steps": 109955,
+    "simulated_seconds": 219.91000000038412,
+    "simulation_start_s": 13.256000000001096,
+    "tracking_trace_rms_mm": 0.18988202230263077,
+    "tracking_trace_p95_mm": 0.39630767455347254,
+    "tracking_trace_max_mm": 1.2405716027353135,
+    "tracking_trace_orientation_p95_deg": 0.024348713654665503,
+    "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+    "unexpected_contact_count": 0,
+    "unexpected_contacts": [],
+    "tool_contact_steps": 104,
+    "max_contact_force_n": 230.42428888112892,
+    "rigid_grasp_constraint": true,
+    "joint_positions_teleported_during_execution": false,
+    "material_removal_simulated": true,
+    "material_removal_model": "geometric swept-belt clipping of generated excess",
+    "tool": {
+      "key": "belt",
+      "label": "固定砂带加工面 · 75 × 140 mm",
+      "geom": "abrasive_belt",
+      "contact_world_m": [
+        -1.2608838,
+        -0.0024748,
+        1.1165946
+      ],
+      "normal_world": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "half_size_m": [
+        0.0005,
+        0.037596,
+        0.069995
+      ],
+      "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+      "real_process_calibrated": false
+    },
+    "force_control_validated": false,
+    "controller": "C1 joint interpolation, position servo, velocity feedforward and robot/held-payload gravity compensation; free-workpiece gravity remains active; imported approximate inertia",
+    "removal": {
+      "initial_peak_mm": 3.398181448915294,
+      "remaining_peak_mm": 3.398181448915294,
+      "modified_vertices": 525,
+      "vertex_completion_rate": 0.42493415276558383,
+      "residual_regions": [
+        {
+          "name": "added_defect_0",
+          "kind": "seam",
+          "region": "top_flange",
+          "remaining_peak_mm": 0.0,
+          "vertices_above_0_3mm": 0
+        },
+        {
+          "name": "added_defect_1",
+          "kind": "burr",
+          "region": "top_flange",
+          "remaining_peak_mm": 0.0,
+          "vertices_above_0_3mm": 0
+        },
+        {
+          "name": "added_defect_2",
+          "kind": "burr",
+          "region": "top_flange",
+          "remaining_peak_mm": 3.398181448915294,
+          "vertices_above_0_3mm": 361
+        },
+        {
+          "name": "added_defect_3",
+          "kind": "burr",
+          "region": "outer_wall",
+          "remaining_peak_mm": 2.097897033581366,
+          "vertices_above_0_3mm": 233
+        },
+        {
+          "name": "added_defect_4",
+          "kind": "seam",
+          "region": "outer_wall",
+          "remaining_peak_mm": 1.5130034729440336,
+          "vertices_above_0_3mm": 61
+        }
+      ],
+      "nominal_cad_modified": false,
+      "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+    }
+  },
+  "motion_gate_passed": true,
+  "reinspection": {
+    "metrics": {
+      "tp": 348,
+      "fp": 22,
+      "fn": 4,
+      "tn": 1269907,
+      "precision": 0.9405405405405406,
+      "recall": 0.9886363636363636,
+      "f1": 0.96398891966759,
+      "iou": 0.93048128342246,
+      "accuracy": 0.9999795320877821,
+      "visible_defect_count": 3,
+      "matched_defect_count": 2,
+      "object_recall": 0.6666666666666666,
+      "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+      "truth_used_for_inference": false
+    },
+    "view_count": 6,
+    "seconds": 4.12793657399925,
+    "prediction_revision": 11,
+    "camera_fixed": true,
+    "encoder_fusion": true,
+    "generated_defects": 5,
+    "active_defects_for_evaluation": 3,
+    "unobserved_defects": 0,
+    "remaining_regions": 2,
+    "remaining_paths": 3,
+    "revision": 11,
+    "pass_index": 0,
+    "source": "new fixed-camera RGB-D after actual integrated robot motion and stock update",
+    "followup_preflight": {
+      "passed": false,
+      "reason": "所有加工段均被安全门拒绝",
+      "rows": [
+        {
+          "segment_id": 1,
+          "detection_id": 1,
+          "kind": "burr",
+          "view_index": 1,
+          "point_count": 5,
+          "status": "blocked",
+          "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "coverage": 0,
+          "attempts": 360,
+          "seconds": 2.4334344220005732,
+          "failure_reasons": [
+            "工件/抓手/机械臂在加工姿态与障碍干涉",
+            "ESTUN 姿态不可达：位置 1.17 mm，姿态 22.35°",
+            "ESTUN 姿态不可达：位置 1.18 mm，姿态 22.08°",
+            "ESTUN 姿态不可达：位置 1.16 mm，姿态 22.62°",
+            "ESTUN 姿态不可达：位置 1.28 mm，姿态 21.11°"
+          ]
+        },
+        {
+          "segment_id": 2,
+          "detection_id": 2,
+          "kind": "seam",
+          "view_index": 3,
+          "point_count": 23,
+          "status": "blocked",
+          "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "coverage": 0,
+          "attempts": 360,
+          "seconds": 2.079602358999182,
+          "failure_reasons": [
+            "工件/抓手/机械臂在加工姿态与障碍干涉",
+            "ESTUN 姿态不可达：位置 2.56 mm，姿态 2.39°",
+            "ESTUN 姿态不可达：位置 11.68 mm，姿态 14.76°",
+            "ESTUN 姿态不可达：位置 11.89 mm，姿态 15.48°",
+            "ESTUN 姿态不可达：位置 11.28 mm，姿态 13.69°"
+          ]
+        },
+        {
+          "segment_id": 3,
+          "detection_id": 2,
+          "kind": "seam",
+          "view_index": 3,
+          "point_count": 8,
+          "status": "blocked",
+          "reason": "工件/抓手/机械臂在加工姿态与障碍干涉",
+          "coverage": 0,
+          "attempts": 360,
+          "seconds": 2.0284258680003404,
+          "failure_reasons": [
+            "工件/抓手/机械臂在加工姿态与障碍干涉",
+            "ESTUN 姿态不可达：位置 0.99 mm，姿态 1.00°",
+            "ESTUN 姿态不可达：位置 3.42 mm，姿态 3.69°",
+            "ESTUN 姿态不可达：位置 2.09 mm，姿态 1.95°",
+            "ESTUN 姿态不可达：位置 11.24 mm，姿态 15.70°"
+          ]
+        }
+      ],
+      "segment_count": 3,
+      "admitted_count": 0,
+      "blocked_count": 3,
+      "complete_segment_rate": 0,
+      "all_paths_passed": false,
+      "seconds": 6.886530399999174,
+      "duration_s": 20.127600215632857,
+      "sample_count": 0,
+      "ik_max_mm": 1.300449503453087e-09,
+      "connecting_motion_repairs": 0,
+      "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+      "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+      "orientation": {
+        "passed": false,
+        "per_segment": true,
+        "tool": "固定砂带加工面 · 75 × 140 mm"
+      }
+    }
+  },
+  "wall_seconds": 106.43853463200139,
+  "simulation_seconds": 257.42400000050105,
+  "final_stock": {
+    "initial_peak_mm": 3.398181448915294,
+    "remaining_peak_mm": 3.398181448915294,
+    "modified_vertices": 525,
+    "vertex_completion_rate": 0.42493415276558383,
+    "residual_regions": [
+      {
+        "name": "added_defect_0",
+        "kind": "seam",
+        "region": "top_flange",
+        "remaining_peak_mm": 0.0,
+        "vertices_above_0_3mm": 0
+      },
+      {
+        "name": "added_defect_1",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 0.0,
+        "vertices_above_0_3mm": 0
+      },
+      {
+        "name": "added_defect_2",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 3.398181448915294,
+        "vertices_above_0_3mm": 361
+      },
+      {
+        "name": "added_defect_3",
+        "kind": "burr",
+        "region": "outer_wall",
+        "remaining_peak_mm": 2.097897033581366,
+        "vertices_above_0_3mm": 233
+      },
+      {
+        "name": "added_defect_4",
+        "kind": "seam",
+        "region": "outer_wall",
+        "remaining_peak_mm": 1.5130034729440336,
+        "vertices_above_0_3mm": 61
+      }
+    ],
+    "nominal_cad_modified": false,
+    "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+  },
+  "task_status": "partial"
+}

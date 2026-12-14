@@ -1,0 +1,266 @@
+{
+  "90": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "60": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "120": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "30": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "150": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "0": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "180": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "ESTUN 姿态不可达：位置 0.70 mm，姿态 5.96°",
+          "ESTUN 姿态不可达：位置 0.70 mm，姿态 5.96°",
+          "ESTUN 姿态不可达：位置 0.70 mm，姿态 5.96°",
+          "ESTUN 姿态不可达：位置 0.70 mm，姿态 5.96°"
+        ]
+      }
+    ]
+  },
+  "210": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "ESTUN 姿态不可达：位置 3.06 mm，姿态 20.43°",
+          "ESTUN 姿态不可达：位置 3.06 mm，姿态 20.43°",
+          "ESTUN 姿态不可达：位置 3.06 mm，姿态 20.43°",
+          "ESTUN 姿态不可达：位置 3.06 mm，姿态 20.43°"
+        ]
+      }
+    ]
+  },
+  "240": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "ESTUN 姿态不可达：位置 2.45 mm，姿态 17.43°",
+          "ESTUN 姿态不可达：位置 2.45 mm，姿态 17.43°",
+          "ESTUN 姿态不可达：位置 2.45 mm，姿态 17.43°",
+          "ESTUN 姿态不可达：位置 2.45 mm，姿态 17.43°"
+        ]
+      }
+    ]
+  },
+  "270": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "300": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  },
+  "330": {
+    "passed": false,
+    "rows": [
+      {
+        "segment_id": 6,
+        "length_mm": 4.395574483618502,
+        "detection_id": 4,
+        "admitted": false,
+        "recipe": {
+          "offset_mm": 7.0,
+          "feed_mm_s": 24.0,
+          "spindle_rad_s": 0.0
+        },
+        "rejections": [
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉",
+          "目标姿态与整站障碍干涉"
+        ]
+      }
+    ]
+  }
+}

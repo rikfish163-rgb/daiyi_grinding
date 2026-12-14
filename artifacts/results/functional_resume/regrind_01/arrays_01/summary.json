@@ -1,0 +1,31 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_baseline_01",
+  "signed_limits_mm": {
+    "lower": -0.3,
+    "upper": 0.3
+  },
+  "motion_executed_by_replay": false,
+  "truth_used_for_control": false,
+  "cases": [
+    {
+      "case": "before_grinding",
+      "verified": 0,
+      "needs_rework": 5,
+      "uncertain": 0,
+      "positive_anchor_count": 0,
+      "path_count": 0,
+      "unmapped_anchor_count": 0,
+      "reason": "no_confirmed_positive_excess"
+    },
+    {
+      "case": "after_grinding",
+      "verified": 0,
+      "needs_rework": 3,
+      "uncertain": 2,
+      "positive_anchor_count": 0,
+      "path_count": 0,
+      "unmapped_anchor_count": 0,
+      "reason": "uncertain_reinspection"
+    }
+  ]
+}

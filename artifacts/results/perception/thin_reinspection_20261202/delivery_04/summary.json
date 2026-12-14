@@ -1,0 +1,631 @@
+{
+  "comparison": [
+    {
+      "label": "历史 s03 / 720 视角",
+      "source": "historical",
+      "family": "s03",
+      "baseline": {
+        "thin": {
+          "views": 720,
+          "pixels": 79626240,
+          "positive": 715483,
+          "predicted": 149012,
+          "tp": 19718,
+          "fp": 129294,
+          "fn": 695765,
+          "alarmed_views": 466,
+          "eligible": 718,
+          "visible_positive_views": 677,
+          "missed_positive_views": 543,
+          "visible_1": 105632,
+          "hit_1": 2407,
+          "visible_2": 137813,
+          "hit_2": 6365,
+          "visible_5": 472038,
+          "hit_5": 10946,
+          "recall": 0.02755900559482196,
+          "precision": 0.13232491342979089,
+          "f1": 0.045617383559187735,
+          "false_positive_pixel_fraction": 0.0016384838381413576,
+          "any_prediction_view_fraction": 0.6472222222222223
+        },
+        "normal": {
+          "views": 720,
+          "pixels": 79626240,
+          "positive": 0,
+          "predicted": 120625,
+          "tp": 0,
+          "fp": 120625,
+          "fn": 0,
+          "alarmed_views": 437,
+          "eligible": 718,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 0.001514890066390175,
+          "any_prediction_view_fraction": 0.6069444444444444
+        }
+      },
+      "selected": {
+        "thin": {
+          "views": 720,
+          "pixels": 79626240,
+          "positive": 715483,
+          "predicted": 300982,
+          "tp": 267792,
+          "fp": 33190,
+          "fn": 447691,
+          "alarmed_views": 283,
+          "eligible": 714,
+          "visible_positive_views": 677,
+          "missed_positive_views": 399,
+          "visible_1": 105632,
+          "hit_1": 14239,
+          "visible_2": 137813,
+          "hit_2": 90230,
+          "visible_5": 472038,
+          "hit_5": 163323,
+          "recall": 0.37428142946792586,
+          "precision": 0.8897276249078018,
+          "f1": 0.5269084523323478,
+          "false_positive_pixel_fraction": 0.00042060171847039813,
+          "any_prediction_view_fraction": 0.39305555555555555
+        },
+        "normal": {
+          "views": 720,
+          "pixels": 79626240,
+          "positive": 0,
+          "predicted": 155374,
+          "tp": 0,
+          "fp": 155374,
+          "fn": 0,
+          "alarmed_views": 189,
+          "eligible": 714,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 0.0019512914335776748,
+          "any_prediction_view_fraction": 0.2625
+        }
+      }
+    },
+    {
+      "label": "新 s03 / 171 视角",
+      "source": "independent",
+      "family": "s03",
+      "baseline": {
+        "thin": {
+          "views": 171,
+          "pixels": 18911232,
+          "positive": 165194,
+          "predicted": 25055,
+          "tp": 4082,
+          "fp": 20973,
+          "fn": 161112,
+          "alarmed_views": 95,
+          "eligible": 171,
+          "visible_positive_views": 169,
+          "missed_positive_views": 152,
+          "visible_1": 33385,
+          "hit_1": 1341,
+          "visible_2": 35210,
+          "hit_2": 349,
+          "visible_5": 96599,
+          "hit_5": 2392,
+          "recall": 0.02471034056927007,
+          "precision": 0.1629215725404111,
+          "f1": 0.04291218350687783,
+          "false_positive_pixel_fraction": 0.001118796409139894,
+          "any_prediction_view_fraction": 0.5555555555555556
+        },
+        "normal": {
+          "views": 171,
+          "pixels": 18911232,
+          "positive": 0,
+          "predicted": 17745,
+          "tp": 0,
+          "fp": 17745,
+          "fn": 0,
+          "alarmed_views": 95,
+          "eligible": 171,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 0.0009383312520305393,
+          "any_prediction_view_fraction": 0.5555555555555556
+        }
+      },
+      "selected": {
+        "thin": {
+          "views": 171,
+          "pixels": 18911232,
+          "positive": 165194,
+          "predicted": 133011,
+          "tp": 115528,
+          "fp": 17483,
+          "fn": 49666,
+          "alarmed_views": 127,
+          "eligible": 171,
+          "visible_positive_views": 169,
+          "missed_positive_views": 43,
+          "visible_1": 33385,
+          "hit_1": 9064,
+          "visible_2": 35210,
+          "hit_2": 19679,
+          "visible_5": 96599,
+          "hit_5": 86785,
+          "recall": 0.6993474339261716,
+          "precision": 0.8685597431791355,
+          "f1": 0.7748226890897202,
+          "false_positive_pixel_fraction": 0.0009326237362796341,
+          "any_prediction_view_fraction": 0.7426900584795322
+        },
+        "normal": {
+          "views": 171,
+          "pixels": 18911232,
+          "positive": 0,
+          "predicted": 7761,
+          "tp": 0,
+          "fp": 7761,
+          "fn": 0,
+          "alarmed_views": 11,
+          "eligible": 171,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 0.00041039103110786224,
+          "any_prediction_view_fraction": 0.06432748538011696
+        }
+      }
+    },
+    {
+      "label": "新三家族 / 495 视角",
+      "source": "independent",
+      "family": "all",
+      "baseline": {
+        "thin": {
+          "views": 495,
+          "pixels": 54743040,
+          "positive": 447611,
+          "predicted": 151032,
+          "tp": 87902,
+          "fp": 63130,
+          "fn": 359709,
+          "alarmed_views": 312,
+          "eligible": 495,
+          "visible_positive_views": 493,
+          "missed_positive_views": 344,
+          "visible_1": 89983,
+          "hit_1": 10088,
+          "visible_2": 102877,
+          "hit_2": 23227,
+          "visible_5": 254751,
+          "hit_5": 54587,
+          "recall": 0.19638033917843842,
+          "precision": 0.5820091106520473,
+          "f1": 0.2936708522441589,
+          "false_positive_pixel_fraction": 0.0011627129790244405,
+          "any_prediction_view_fraction": 0.6303030303030303
+        },
+        "normal": {
+          "views": 495,
+          "pixels": 54743040,
+          "positive": 0,
+          "predicted": 61074,
+          "tp": 0,
+          "fp": 61074,
+          "fn": 0,
+          "alarmed_views": 259,
+          "eligible": 495,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 0.0011156486742424242,
+          "any_prediction_view_fraction": 0.5232323232323233
+        }
+      },
+      "selected": {
+        "thin": {
+          "views": 495,
+          "pixels": 54743040,
+          "positive": 447611,
+          "predicted": 387948,
+          "tp": 345535,
+          "fp": 42413,
+          "fn": 102076,
+          "alarmed_views": 412,
+          "eligible": 495,
+          "visible_positive_views": 493,
+          "missed_positive_views": 82,
+          "visible_1": 89983,
+          "hit_1": 36761,
+          "visible_2": 102877,
+          "hit_2": 74598,
+          "visible_5": 254751,
+          "hit_5": 234176,
+          "recall": 0.7719537723603754,
+          "precision": 0.8906734923237135,
+          "f1": 0.8270750479619033,
+          "false_positive_pixel_fraction": 0.0007811523139452494,
+          "any_prediction_view_fraction": 0.8323232323232324
+        },
+        "normal": {
+          "views": 495,
+          "pixels": 54743040,
+          "positive": 0,
+          "predicted": 11030,
+          "tp": 0,
+          "fp": 11030,
+          "fn": 0,
+          "alarmed_views": 27,
+          "eligible": 495,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 0.000201486800879162,
+          "any_prediction_view_fraction": 0.05454545454545454
+        }
+      }
+    },
+    {
+      "label": "未见 q01 / 144 视角",
+      "source": "independent",
+      "family": "q01",
+      "baseline": {
+        "thin": {
+          "views": 144,
+          "pixels": 15925248,
+          "positive": 123272,
+          "predicted": 61817,
+          "tp": 51016,
+          "fp": 10801,
+          "fn": 72256,
+          "alarmed_views": 96,
+          "eligible": 144,
+          "visible_positive_views": 144,
+          "missed_positive_views": 80,
+          "visible_1": 16750,
+          "hit_1": 2055,
+          "visible_2": 30329,
+          "hit_2": 15575,
+          "visible_5": 76193,
+          "hit_5": 33386,
+          "recall": 0.4138490492569278,
+          "precision": 0.8252746008379572,
+          "f1": 0.5512591239889999,
+          "false_positive_pixel_fraction": 0.0006835221114118893,
+          "any_prediction_view_fraction": 0.6666666666666666
+        },
+        "normal": {
+          "views": 144,
+          "pixels": 15925248,
+          "positive": 0,
+          "predicted": 11164,
+          "tp": 0,
+          "fp": 11164,
+          "fn": 0,
+          "alarmed_views": 69,
+          "eligible": 144,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 0.000701025189686214,
+          "any_prediction_view_fraction": 0.4791666666666667
+        }
+      },
+      "selected": {
+        "thin": {
+          "views": 144,
+          "pixels": 15925248,
+          "positive": 123272,
+          "predicted": 111887,
+          "tp": 103126,
+          "fp": 8761,
+          "fn": 20146,
+          "alarmed_views": 128,
+          "eligible": 144,
+          "visible_positive_views": 144,
+          "missed_positive_views": 16,
+          "visible_1": 16750,
+          "hit_1": 4446,
+          "visible_2": 30329,
+          "hit_2": 25175,
+          "visible_5": 76193,
+          "hit_5": 73505,
+          "recall": 0.8365727821403076,
+          "precision": 0.9216977843717322,
+          "f1": 0.8770746601235759,
+          "false_positive_pixel_fraction": 0.000554424332754334,
+          "any_prediction_view_fraction": 0.8888888888888888
+        },
+        "normal": {
+          "views": 144,
+          "pixels": 15925248,
+          "positive": 0,
+          "predicted": 1388,
+          "tp": 0,
+          "fp": 1388,
+          "fn": 0,
+          "alarmed_views": 5,
+          "eligible": 144,
+          "visible_positive_views": 0,
+          "missed_positive_views": 0,
+          "visible_1": 0,
+          "hit_1": 0,
+          "visible_2": 0,
+          "hit_2": 0,
+          "visible_5": 0,
+          "hit_5": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0,
+          "false_positive_pixel_fraction": 8.715719843106996e-05,
+          "any_prediction_view_fraction": 0.034722222222222224
+        }
+      }
+    }
+  ],
+  "case_resampled_intervals": {
+    "s03": {
+      "baseline": {
+        "cases": 19,
+        "f1_percentile_95": [
+          0.011764180308719629,
+          0.0891591201979518
+        ],
+        "normal_alarm_case_count": null,
+        "views": 171
+      },
+      "selected": {
+        "cases": 19,
+        "f1_percentile_95": [
+          0.7086093349602948,
+          0.825668868759829
+        ],
+        "normal_alarm_case_count": null,
+        "views": 171
+      },
+      "baseline_normal": {
+        "cases": 19,
+        "f1_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "normal_alarm_case_count": 19,
+        "views": 171
+      },
+      "selected_normal": {
+        "cases": 19,
+        "f1_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "normal_alarm_case_count": 8,
+        "views": 171
+      }
+    },
+    "all": {
+      "baseline": {
+        "cases": 55,
+        "f1_percentile_95": [
+          0.23041430531620574,
+          0.35807643396074174
+        ],
+        "normal_alarm_case_count": null,
+        "views": 495
+      },
+      "selected": {
+        "cases": 55,
+        "f1_percentile_95": [
+          0.7964603018044563,
+          0.8512142978839361
+        ],
+        "normal_alarm_case_count": null,
+        "views": 495
+      },
+      "baseline_normal": {
+        "cases": 55,
+        "f1_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "normal_alarm_case_count": 55,
+        "views": 495
+      },
+      "selected_normal": {
+        "cases": 55,
+        "f1_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "normal_alarm_case_count": 21,
+        "views": 495
+      }
+    },
+    "q01": {
+      "baseline": {
+        "cases": 16,
+        "f1_percentile_95": [
+          0.4913237904244435,
+          0.6033090376551963
+        ],
+        "normal_alarm_case_count": null,
+        "views": 144
+      },
+      "selected": {
+        "cases": 16,
+        "f1_percentile_95": [
+          0.8633020222857248,
+          0.88774273766262
+        ],
+        "normal_alarm_case_count": null,
+        "views": 144
+      },
+      "baseline_normal": {
+        "cases": 16,
+        "f1_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "normal_alarm_case_count": 16,
+        "views": 144
+      },
+      "selected_normal": {
+        "cases": 16,
+        "f1_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "normal_alarm_case_count": 5,
+        "views": 144
+      }
+    }
+  },
+  "bootstrap": "4000 resamples of whole case IDs, not independent view draws; exploratory interval, no tuning",
+  "gallery_examples": [
+    {
+      "title": "s03 薄余量 / 有效局部视角",
+      "current": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/confirm_recaptures/cases/s03_confirm_s2095000020/s03_confirm_s2095000020_d03_local_fov_thin_stock.npz",
+      "label": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/confirm_recaptures/cases/s03_confirm_s2095000020/s03_confirm_s2095000020_d03_local_fov_thin_stock_labels.png",
+      "positive": 2968,
+      "selected_tp": 2885,
+      "selected_fp": 244,
+      "display_crop": [
+        81,
+        215,
+        105,
+        260
+      ]
+    },
+    {
+      "title": "同件另一个视角 / 明确漏检",
+      "current": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/confirm_recaptures/cases/s03_confirm_s2095000020/s03_confirm_s2095000020_d01_local_fov_thin_stock.npz",
+      "label": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/confirm_recaptures/cases/s03_confirm_s2095000020/s03_confirm_s2095000020_d01_local_fov_thin_stock_labels.png",
+      "positive": 1054,
+      "selected_tp": 0,
+      "selected_fp": 0,
+      "display_crop": [
+        88,
+        191,
+        33,
+        310
+      ]
+    },
+    {
+      "title": "同件磨净对照 / 保留误报",
+      "current": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/confirm_recaptures/cases/s03_confirm_s2095000020/s03_confirm_s2095000020_d01_local_fov_normal.npz",
+      "label": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/confirm_recaptures/cases/s03_confirm_s2095000020/s03_confirm_s2095000020_d01_local_fov_normal_labels.png",
+      "positive": 0,
+      "selected_tp": 0,
+      "selected_fp": 427,
+      "display_crop": [
+        123,
+        222,
+        0,
+        347
+      ]
+    },
+    {
+      "title": "另一渲染器 / 实际 0.16 mm",
+      "current": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/native_zoom/s03/h016/view_00_exp_0.npz",
+      "label": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/native_zoom/s03/h016/view_00_exp_0_labels.png",
+      "positive": 497,
+      "selected_tp": 367,
+      "selected_fp": 0,
+      "display_crop": [
+        259,
+        316,
+        350,
+        418
+      ]
+    },
+    {
+      "title": "另一渲染器 / 实际 0.06 mm，弱信号",
+      "current": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/native_zoom/s03/h006/view_00_exp_0.npz",
+      "label": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/native_zoom/s03/h006/view_00_exp_0_labels.png",
+      "positive": 185,
+      "selected_tp": 4,
+      "selected_fp": 0,
+      "display_crop": [
+        263,
+        312,
+        357,
+        412
+      ]
+    }
+  ],
+  "model": {
+    "completed": true,
+    "epochs": 5,
+    "optimizer_steps": 5400,
+    "elapsed_seconds": 818.0331457289999,
+    "epoch": 5,
+    "threshold": 0.65,
+    "min_area": 48,
+    "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+    "train_rows_seen_per_epoch": 21588,
+    "validation_rows": 2736,
+    "test_inputs_read_for_selection": false
+  },
+  "policy_sha256": "20485125a0d43da82c36471d4458dbfa0101ee86a8b27ed790307746ba7c38ce",
+  "independent_audit_sha256": "83076f560692f2fabdb9d0bb85c6d9cd7d0ebab79ae3bd627c03496d3fc09d17",
+  "height_sources_sha256": "28bc54498b4ae75366efc7238f07c0ebebe7f6589a5d6ce815b58f6cf439e1ac",
+  "physical_measurements": 0,
+  "robot_grinding_steps_added": 0
+}

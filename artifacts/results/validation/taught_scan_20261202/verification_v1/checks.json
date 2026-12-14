@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "name": "ruff_check",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src/daiyi_grinding/taught_scan",
+        "src/daiyi_grinding/workstation_model.py",
+        "src/daiyi_grinding/workstation_inspection.py",
+        "src/daiyi_grinding/workstation_session.py",
+        "tests/test_taught_scan.py"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.029454378000082215,
+      "log": "ruff_check.log"
+    },
+    {
+      "name": "ruff_format",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/daiyi_grinding/taught_scan",
+        "src/daiyi_grinding/workstation_model.py",
+        "src/daiyi_grinding/workstation_inspection.py",
+        "src/daiyi_grinding/workstation_session.py",
+        "tests/test_taught_scan.py"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.02923254800043651,
+      "log": "ruff_format.log"
+    },
+    {
+      "name": "related_tests",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "unittest",
+        "test_taught_scan",
+        "test_thin_reference",
+        "test_reinspection_acquisition",
+        "test_workstation.CurrentPerceptionTests",
+        "-v"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.9779232549990411,
+      "log": "related_tests.log"
+    },
+    {
+      "name": "cli_import",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "daiyi_grinding.taught_scan",
+        "--help"
+      ],
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "seconds": 0.23919661399850156,
+      "log": "cli_import.log"
+    },
+    {
+      "name": "compile",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "src/daiyi_grinding/taught_scan"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.03851290999955381,
+      "log": "compile.log"
+    }
+  ],
+  "full_verify_delegated_to_main": true,
+  "enterprise_measured": false
+}

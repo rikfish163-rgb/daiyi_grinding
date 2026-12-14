@@ -1,0 +1,14 @@
+{
+  "case": "normal",
+  "scope": "photo_approximation_research_simulation",
+  "physical_controller_used": false,
+  "truth_used_for_control": false,
+  "enterprise_acceptance_passed": false,
+  "executions": [],
+  "model_load_seconds": 12.158437855999978,
+  "stop_reason": "cad_tooling_audit",
+  "error": {
+    "type": "ValueError",
+    "message": "研究夹爪未与实际 CAD 外侧建立成对几何接触"
+  }
+}

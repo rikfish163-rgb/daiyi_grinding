@@ -1,0 +1,15 @@
+{
+  "seed": 9202,
+  "case": "casting_mixed",
+  "mode": "clearance",
+  "views": "multi",
+  "max_passes": 3,
+  "removal_rate_mm_s": 2.0,
+  "workpiece_id": "097",
+  "detector": "cad",
+  "precision": true,
+  "sensor_stress": false,
+  "dense_scan": false,
+  "camera_height_m": 1.16,
+  "output": "runs/enterprise_offline_20261123/precision_20261213_01/final_casting"
+}

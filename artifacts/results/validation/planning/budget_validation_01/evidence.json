@@ -1,0 +1,204 @@
+{
+  "schema": "planning_budget_validation_evidence/v1",
+  "created_at": "2026-11-23T19:21:10.020414+08:00",
+  "task": "Reject nonfinite, boolean and malformed planning budgets before bounded work begins",
+  "scope": "Budget input contracts and analytical software planning regression only.",
+  "commands": [
+    {
+      "phase": "expected_red",
+      "argv": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-B",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/run_budget_checks.py",
+        "--phase",
+        "red"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 1,
+      "elapsed_seconds": 0.4762529549989267,
+      "log": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/red_tests.log",
+        "sha256": "9bc898f65db8f7bdb0fb7480112ee3028737ca9f566fa116b3c5d44f37a42631",
+        "bytes": 72455
+      }
+    },
+    {
+      "phase": "green",
+      "argv": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-B",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/run_budget_checks.py",
+        "--phase",
+        "green"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "elapsed_seconds": 0.43735289799951715,
+      "log": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/green_tests.log",
+        "sha256": "dbc3b465531180e37c79740a5aebd8f611dc08b6ad973dd08016bf2dbdb6bda6",
+        "bytes": 4528
+      }
+    },
+    {
+      "phase": "ruff_check",
+      "argv": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-B",
+        "-m",
+        "ruff",
+        "check",
+        "src/daiyi_grinding/workstation_planning.py",
+        "src/daiyi_grinding/workstation_motion.py",
+        "tests/test_planning_stress.py"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "elapsed_seconds": 0.0444912979946821,
+      "log": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/ruff_check.log",
+        "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+      }
+    },
+    {
+      "phase": "ruff_format_check",
+      "argv": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-B",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/daiyi_grinding/workstation_planning.py",
+        "src/daiyi_grinding/workstation_motion.py",
+        "tests/test_planning_stress.py"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "elapsed_seconds": 0.030834504999802448,
+      "log": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/ruff_format_check.log",
+        "sha256": "eee76f865de5a9f2456950f710ae5d5f9b5bd0ea02aa54f614c5eed6642a0bfd"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_planning.py",
+      "sha256": "d782ba8e745292dc12b6040af13252e6544ed33aba8aaf0df00362d6465f023c",
+      "bytes": 21321
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_motion.py",
+      "sha256": "3a5dfc8283986f4d6eedb160730026764c7e7549bc934b22f699bcc207d600f6",
+      "bytes": 36296
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/tests/test_planning_stress.py",
+      "sha256": "539a4a306ff03611b51677b2520a80360070bf1a38c41ed6e6e961fb3253171d",
+      "bytes": 14930
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/docs/planning_stress_20261123.md",
+      "sha256": "43dadb8ef7449b2fa7451435903f51ab26d89da8c2f89bddc5f744be560e82c5",
+      "bytes": 15415
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/history_before.json",
+      "sha256": "6a2fe93e24eccb2ddb3c06777c121636082088810cb82cc64fa8583c240ec1e7",
+      "bytes": 116845
+    }
+  ],
+  "contracts": {
+    "seconds": "None preserves the original default; explicit values are finite nonboolean nonnegative real seconds.",
+    "call_limits": "None or nonboolean nonnegative integers; float values including 4.0 are rejected.",
+    "sample_budget": "Nonboolean nonnegative integer, validated even for empty commands, before curve or collision work.",
+    "compatibility": "Original positional APIs and valid defaults retained; no changes to thresholds, sampling spacing or trajectory generation."
+  },
+  "metrics": {
+    "new_budget_contract_methods": 11,
+    "existing_planning_pure_methods": 14,
+    "green_test_methods": 25,
+    "green_failures": 0,
+    "green_errors": 0,
+    "expected_red_failed_subtests": 78,
+    "expected_red_errors": 0,
+    "ruff_version": "ruff 0.17.5",
+    "ruff_checks_passed": 2,
+    "protected_historical_files_unchanged": 428,
+    "before_snapshots_unchanged": 4,
+    "mujoco_execution_attempts": 0,
+    "mujoco_library_imported": true,
+    "torch_loaded": false,
+    "physical_runs_for_this_repair": 0
+  },
+  "failures": [],
+  "artifacts": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/freeze_manifest.json",
+      "sha256": "fc0edd827a244302be39b4e38da01a37dfb020416890b5bc217ed54004d685c3",
+      "bytes": 10981
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/red_checks.json",
+      "sha256": "20242bee7436bf11934d36e00feb91d1014a05237e52b1a0fbf261d146371c5e",
+      "bytes": 1617
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/green_checks.json",
+      "sha256": "2af952eee96aaa1649ac0cfc9c790ad6b7060753d17635b1b0d75c0505c7dac4",
+      "bytes": 1620
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/ruff_checks.json",
+      "sha256": "37f0af7866707fa5de6c97004eef3ab2194122e5a100c482bd90d46e927a8a68",
+      "bytes": 2135
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/history_verification.json",
+      "sha256": "f95c429b0c505c697d1979b06f50dcd0ce3069fac63fb13e03ed65a216f384a5",
+      "bytes": 1279
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/owned_changes.patch",
+      "sha256": "9a3f4ef07aa3bd3f66b9a6f7979d75bca1669e8c9f80f30a49c1023b481d8712",
+      "bytes": 15066
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/run_budget_checks.py",
+      "sha256": "aa6ab365accb0dc532350c364d052a1a264be3c2254958e5aea2d538568f8732",
+      "bytes": 4241
+    }
+  ],
+  "history_preservation": {
+    "inventory": {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/history_before.json",
+      "sha256": "6a2fe93e24eccb2ddb3c06777c121636082088810cb82cc64fa8583c240ec1e7",
+      "bytes": 116845
+    },
+    "verification": {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/history_verification.json",
+      "sha256": "f95c429b0c505c697d1979b06f50dcd0ce3069fac63fb13e03ed65a216f384a5",
+      "bytes": 1279
+    },
+    "protected_file_count": 428,
+    "protected_roots": [
+      "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/evidence.json",
+      "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01",
+      "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01",
+      "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01",
+      "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02"
+    ],
+    "status": "preserved_history_from_original_source_revision",
+    "source_path_semantics": "Old freeze-manifest source paths now contain the budget repair. Old hashes and physical records remain historical and are not rebound to current source."
+  },
+  "real_data_pending": [],
+  "integration_pending": [
+    "Main thread freezes the integrated source before new physical simulation.",
+    "Main thread reruns the minimal MuJoCo fixture and thin/normal workstation chains in new directories."
+  ],
+  "freeze_status": {
+    "ready_for_parent_freeze": true,
+    "further_owned_source_edits_planned": false
+  }
+}

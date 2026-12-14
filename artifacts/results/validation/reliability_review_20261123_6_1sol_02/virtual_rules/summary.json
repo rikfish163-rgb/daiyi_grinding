@@ -1,0 +1,274 @@
+{
+  "case_count": 5,
+  "cases": [
+    {
+      "artifacts": [
+        {
+          "bytes": 10983,
+          "path": "virtual_rules/healthy/assessment.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "792db587efeffcd06dec4ac9066011523e1bd6a0ce42dfb010100896047d9764",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 212,
+          "path": "virtual_rules/healthy/input.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "6d057b6a219eee6100c33e6bfb4f2d9e028bad813a88dd225d40d18e94a8bd7a",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 966758,
+          "path": "virtual_rules/healthy/trace.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "e0bc704d27192b643675fcefc7858e0d365a052cab1473d87c8875c6d79ff1cc",
+          "source": "synthetic rule fixture"
+        }
+      ],
+      "case": "healthy",
+      "evaluation_input_failures": [],
+      "expected": "pass",
+      "expected_rejection_reasons": [],
+      "fault_rule_matched": true,
+      "match": true,
+      "measured": {
+        "boot_id": "virtual-boot-20261123",
+        "clock_kind": "virtual",
+        "complete": true,
+        "elapsed_hours": 800.0,
+        "failures": [],
+        "heartbeat_boot_ids_verified": true,
+        "heartbeat_count": 9601,
+        "maximum_gap_seconds": 300.0,
+        "scope": "synthetic virtual clock trace; not 800 wall hours"
+      },
+      "observed": "pass",
+      "real_800h_pending": true,
+      "reason": "synthetic virtual clock trace; not 800 wall hours"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 11826,
+          "path": "virtual_rules/health_fault/assessment.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "eafd3925ae9f53064287056c447e33b6ae6a5accba8dbd3dac351965cf1f5b56",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 212,
+          "path": "virtual_rules/health_fault/input.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "76647f98e5cd7e1a662d6fc6171de00f6ce152b1ee62ca28ef1d595ecf84d0c8",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 966805,
+          "path": "virtual_rules/health_fault/trace.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "6fb5c74c724dd848cf196bcef62b669d99785faf0c505b219e9dba488379d718",
+          "source": "synthetic rule fixture"
+        }
+      ],
+      "case": "health_fault",
+      "evaluation_input_failures": [],
+      "expected": "fail",
+      "expected_rejection_reasons": [
+        {
+          "code": "criterion_not_met",
+          "measured": {
+            "boot_id": "virtual-boot-20261123",
+            "clock_kind": "virtual",
+            "complete": true,
+            "elapsed_hours": 800.0,
+            "failures": [
+              {
+                "reason": "synthetic_injected_failure",
+                "t_s": 1440000.0
+              }
+            ],
+            "heartbeat_boot_ids_verified": true,
+            "heartbeat_count": 9601,
+            "maximum_gap_seconds": 300.0,
+            "scope": "synthetic virtual clock trace; not 800 wall hours"
+          },
+          "reason": "synthetic virtual clock trace; not 800 wall hours",
+          "role": "virtual_reliability",
+          "scope": "measured offline criterion; real status is evaluated separately"
+        }
+      ],
+      "fault_rule_matched": true,
+      "match": true,
+      "measured": {
+        "boot_id": "virtual-boot-20261123",
+        "clock_kind": "virtual",
+        "complete": true,
+        "elapsed_hours": 800.0,
+        "failures": [
+          {
+            "reason": "synthetic_injected_failure",
+            "t_s": 1440000.0
+          }
+        ],
+        "heartbeat_boot_ids_verified": true,
+        "heartbeat_count": 9601,
+        "maximum_gap_seconds": 300.0,
+        "scope": "synthetic virtual clock trace; not 800 wall hours"
+      },
+      "observed": "fail",
+      "real_800h_pending": true,
+      "reason": "synthetic virtual clock trace; not 800 wall hours"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 10950,
+          "path": "virtual_rules/clock_restart/assessment.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "63922cae79f1fe2d76fd7ae3761bf622d1faad7446c8618a9de4aaf4a087c7fc",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 212,
+          "path": "virtual_rules/clock_restart/input.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "4b8761301c07fbb929e483549f08e3873c78a3b7c157fddd780ab8251da43b11",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 966752,
+          "path": "virtual_rules/clock_restart/trace.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "9a5a3990aff9124366954f4390345dcf543b729b154156f75179722395c2f37a",
+          "source": "synthetic rule fixture"
+        }
+      ],
+      "case": "clock_restart",
+      "evaluation_input_failures": [],
+      "expected": "fail",
+      "expected_rejection_reasons": [
+        {
+          "code": "reliability_restart",
+          "reason": "同次启动时间回退或重复，不能拼接重启运行",
+          "role": "reliability_receipt",
+          "scope": "input rejected; no real acceptance inferred"
+        }
+      ],
+      "fault_rule_matched": true,
+      "match": true,
+      "measured": null,
+      "observed": "fail",
+      "real_800h_pending": true,
+      "reason": "输入已被拒绝；详见 failures"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 11601,
+          "path": "virtual_rules/heartbeat_gap/assessment.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "2ca87bfe5544bcce393311e048233a6cf6dee9702e7c3366d9b0a986b40b98ea",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 212,
+          "path": "virtual_rules/heartbeat_gap/input.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "8519f2a1bb50bf8b385f9b8972ecef7cf9175444b31e4e7e6e4256b21dddf281",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 961,
+          "path": "virtual_rules/heartbeat_gap/trace.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "0355d0569506867d2e70e4097b2a8bb2bbb6e33580d27a79fc85d824e46eeda8",
+          "source": "synthetic rule fixture"
+        }
+      ],
+      "case": "heartbeat_gap",
+      "evaluation_input_failures": [],
+      "expected": "fail",
+      "expected_rejection_reasons": [
+        {
+          "code": "criterion_not_met",
+          "measured": {
+            "boot_id": "virtual-boot-20261123",
+            "clock_kind": "virtual",
+            "complete": true,
+            "elapsed_hours": 800.0,
+            "failures": [],
+            "heartbeat_boot_ids_verified": true,
+            "heartbeat_count": 2,
+            "maximum_gap_seconds": 2880000.0,
+            "scope": "synthetic virtual clock trace; not 800 wall hours"
+          },
+          "reason": "synthetic virtual clock trace; not 800 wall hours",
+          "role": "virtual_reliability",
+          "scope": "measured offline criterion; real status is evaluated separately"
+        }
+      ],
+      "fault_rule_matched": true,
+      "match": true,
+      "measured": {
+        "boot_id": "virtual-boot-20261123",
+        "clock_kind": "virtual",
+        "complete": true,
+        "elapsed_hours": 800.0,
+        "failures": [],
+        "heartbeat_boot_ids_verified": true,
+        "heartbeat_count": 2,
+        "maximum_gap_seconds": 2880000.0,
+        "scope": "synthetic virtual clock trace; not 800 wall hours"
+      },
+      "observed": "fail",
+      "real_800h_pending": true,
+      "reason": "synthetic virtual clock trace; not 800 wall hours"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 10949,
+          "path": "virtual_rules/clock_mismatch/assessment.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "edc4b6f8f21d96124944e3c62b25bdde0a69f622515b06d3ec1bf170a248fa6f",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 212,
+          "path": "virtual_rules/clock_mismatch/input.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "dff94573ffae2c5068c0f6ceb314298f8dd6f034789877062bbeae4c87b1dc7e",
+          "source": "synthetic rule fixture"
+        },
+        {
+          "bytes": 966765,
+          "path": "virtual_rules/clock_mismatch/trace.json",
+          "role": "virtual_rule_evidence",
+          "sha256": "dcfadc5dcc84a92e5e1ee0c346764622350da9b99f6443fdc16f02d4ab33c521",
+          "source": "synthetic rule fixture"
+        }
+      ],
+      "case": "clock_mismatch",
+      "evaluation_input_failures": [],
+      "expected": "fail",
+      "expected_rejection_reasons": [
+        {
+          "code": "reliability_clock_mismatch",
+          "reason": "真实可靠性与虚拟可靠性时钟不能混用",
+          "role": "reliability_receipt",
+          "scope": "input rejected; no real acceptance inferred"
+        }
+      ],
+      "fault_rule_matched": true,
+      "match": true,
+      "measured": null,
+      "observed": "fail",
+      "real_800h_pending": true,
+      "reason": "输入已被拒绝；详见 failures"
+    }
+  ],
+  "matched": 5,
+  "real_800h_pending": true,
+  "schema": "daiyi-virtual-reliability-rule-checks-v1",
+  "scope": "constructed clocks and faults; not a physical soak or failure-rate estimate"
+}

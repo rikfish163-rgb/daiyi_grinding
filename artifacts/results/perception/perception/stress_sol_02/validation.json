@@ -1,0 +1,355 @@
+{
+  "schema": "enterprise-perception-final-validation-v1",
+  "status": "passed",
+  "frozen_source_files": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/perception_stress.py",
+      "sha256": "dbc08da5a7d0af3a52834ac5dd2b0386a8c36667adbcbd4d08f3f40a682a8331",
+      "role": "implementation"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/tests/test_perception_stress.py",
+      "sha256": "622b4110f18bf74d120962a5e78028e09a87cd4ad3791881fe445ad80fc332c9",
+      "role": "targeted_tests"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/docs/perception_stress_20261123.md",
+      "sha256": "def5081daff660caa1007136d5da006a5f7b857fea7dc795e6eae213b039785b",
+      "role": "branch_report"
+    }
+  ],
+  "python_api": "daiyi_grinding.perception_stress.run(output, seed=20261123)",
+  "default_cli": "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m daiyi_grinding.perception_stress --output <new_directory>",
+  "default_suite_exit_code": 0,
+  "regression_frames": 24,
+  "pressure_observations": 30,
+  "unexpected_suite_errors": [],
+  "targeted_tests_passed": 21,
+  "commands": [
+    {
+      "executed": "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m ruff check src/daiyi_grinding/perception_stress.py tests/test_perception_stress.py",
+      "name": "ruff_check",
+      "exit_code": 0,
+      "wall_seconds": 0.022385151001799386,
+      "log": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/checks_sol_02/ruff_check.log",
+        "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+      }
+    },
+    {
+      "executed": "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m ruff format --check src/daiyi_grinding/perception_stress.py tests/test_perception_stress.py",
+      "name": "ruff_format",
+      "exit_code": 0,
+      "wall_seconds": 0.018866494996473193,
+      "log": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/checks_sol_02/ruff_format.log",
+        "sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938"
+      }
+    },
+    {
+      "executed": "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m unittest tests.test_perception_stress -v",
+      "name": "unittest",
+      "exit_code": 0,
+      "wall_seconds": 3.7172238340062904,
+      "log": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/checks_sol_02/unittest.log",
+        "sha256": "5aaca2d6dd031ea3eac47db1dc6672f3be7328a3b28b507cd768788f404dfd3f"
+      }
+    }
+  ],
+  "ordinary_inputs_verified": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/manifest.json",
+      "sha256": "06309cebd14ecf8c4935e1ddbe2191331a00030fe3c43e36204bf5bfe91f2e84"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/config/learned_detector.json",
+      "sha256": "2b2b5300064629a220c1ee3149655d9abb9f8821f66d14c06f6f4d41dfba6c3c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/learned_grinding_20261121/training_01/model.pt",
+      "sha256": "972f7fad8177f47ce47097d8c6eb277c8ddd31d1fe29c0f99a76a9d7c098b1c9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/perception_stress.py",
+      "sha256": "dbc08da5a7d0af3a52834ac5dd2b0386a8c36667adbcbd4d08f3f40a682a8331"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/perception.py",
+      "sha256": "749ad14293a8a8b891c507c621ba8df05a013fd5f29ae8e3d392d4dfd5a80ea2"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/thin_reference.py",
+      "sha256": "90805101c444bcf23de8511789cd2c34f4540c7c0f9a8a709ab8ee9832af8316"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/learned_defects.py",
+      "sha256": "565cb3678e6dc02e8624d5684681fcd88e3871341a85bdb2011796234d2770fc"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/defect_network.py",
+      "sha256": "012a3e4a4d0987430fb6baf1625cf121da7f65f49baa48a73f1f215a31db3844"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_evaluation.py",
+      "sha256": "cbef947a32b048517c482e65eafa5edfaa5f8ccfb59e01332a625fe30a32c98d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_inspection.py",
+      "sha256": "9cde1704b2d381a75850f7174fe9034b31d5a12452967a251d757e95e1cdcc01"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/config/workstation.json",
+      "sha256": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/learned_grinding_20261121/split_plan.json",
+      "sha256": "985883788b0c3056c7d74267514c81f46482d9c298663761cfd46b159ec4afb0"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_097_c0.stl",
+      "sha256": "498209ebc02335ee07b9362ccb578f17913e488fd232fde41d5b015b47337d1f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/public/view_00.npz",
+      "sha256": "0f1e8671edae0dca892e84d971c0fa55393db20f58f8f7e8774f87a6f2510c4b"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/evaluator/view_00_labels.npz",
+      "sha256": "3a80c9e01a66b62427b7b6b0f878683dc68a76020d7f741ccad3b9d39ebd5833"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/public/view_01.npz",
+      "sha256": "a1c4777834e58a38b9be67be4183417c810a8af62aa1f3a92099d7d59e9071eb"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/evaluator/view_01_labels.npz",
+      "sha256": "b026ad761699507d673e623a398a41305eb32c10a7449053ff3e0080cf11ce9a"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/public/view_02.npz",
+      "sha256": "13c1279470c5b72801f9fff060763c5502a10ae549105b29223544c9c9556b8e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/evaluator/view_02_labels.npz",
+      "sha256": "f915ff1e142df5af62d534ff4db92643d92a80b03a0fd22fb3a41c8ca3d8983b"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/public/view_03.npz",
+      "sha256": "e68243fe83e8b2706852b7ca3abb1eaae57c0fe6e512e8c49886e0df910ea4a1"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/evaluator/view_03_labels.npz",
+      "sha256": "940fda2c1025545cadea193fcdabc09e5174493cd648f5b165336444017d345f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/public/view_04.npz",
+      "sha256": "0d34d1072a0d338a580108254b693bee3e62d38bb00f310b332fd58d085d1f00"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/evaluator/view_04_labels.npz",
+      "sha256": "c436fa6e92604e26697559cdbcca444e7394b07a0258642e8c875bd91f7ba240"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/public/view_05.npz",
+      "sha256": "624ff34a1353d79c248b704d61d4b5c0dcec09ded65d9b93ea350ed5eb58071c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_burr_seed9301/evaluator/view_05_labels.npz",
+      "sha256": "3ce3d417e8fbc95689477b4e62aed33d13a4f872209ecf6003c0e915e63565ad"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/public/view_00.npz",
+      "sha256": "ddc050766d8570de0e5b672306c80b9f775a06bed2d7aed67e7cfe0ff13f01cd"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/evaluator/view_00_labels.npz",
+      "sha256": "cffc103e2bf55d83868a6a44a832780053e1f79ac2d4e74405ec18044a7b98c7"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/public/view_01.npz",
+      "sha256": "cab403496937bc170859f22fd07aa4f10025d50cfaa20beec48ee3576557c309"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/evaluator/view_01_labels.npz",
+      "sha256": "01cf1a2e7175d6f73800ad476c0e1c5ff5ffc6e34bdc6e54c20f825013ae99b9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/public/view_02.npz",
+      "sha256": "9b1f49655246b8c7ec476b35d9820b991245c2475751fb7a8181813de391e47d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/evaluator/view_02_labels.npz",
+      "sha256": "18f46ad66da110164bea7b70152c466e9f0095e0bc442c8535e606954d7d2991"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/public/view_03.npz",
+      "sha256": "bd56e5bc6fbfb996ae655d11a4424cc64467d3ad398e55639b66a6d7747e914d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/evaluator/view_03_labels.npz",
+      "sha256": "1ae75d7c82e52d53cc7a3135ce50625b35945258d626dec146f7a8eea24f1edc"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/public/view_04.npz",
+      "sha256": "12954292897e21be92bd42203b6ec86a37f1af5a11a1e8dd0e4bcdd6231957ea"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/evaluator/view_04_labels.npz",
+      "sha256": "2d59d6ace1acea301587661fa559f26e2b5189b159189722830bb24b5ea8e500"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/public/view_05.npz",
+      "sha256": "f5d710889f1bae2d98bf4ef8ee8aa864f9a9a053e03e0d3bdd416b6536c9c58f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_flash_seed9301/evaluator/view_05_labels.npz",
+      "sha256": "7fca5d6e55100682abaa50175c125850c4893f6fc21b8d1f81d29cb6e09afb03"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/public/view_00.npz",
+      "sha256": "1b17439862bfd8c145aabf73e09a09b0f46f5e646392d71f273042a44e37a297"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/evaluator/view_00_labels.npz",
+      "sha256": "7af5b54728fa802d968d496a4e6ac1fc359f37963f897a3725c59aafd171e088"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/public/view_01.npz",
+      "sha256": "dfa06f4a0a73e6b2ed9e5ff9762b30b78e7620b4c9b0ae24c94d9ff799851774"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/evaluator/view_01_labels.npz",
+      "sha256": "774ba8f9468b736268ec4483f64d18f89d940a64d0c79640d5c6a934b232701b"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/public/view_02.npz",
+      "sha256": "c2439f246200f21e032eb76bf5e07eaf6c75a131097cbb5e745275f429da6172"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/evaluator/view_02_labels.npz",
+      "sha256": "07346b6788e2d3dfae87550e304c0ac323c8308d8f638fb1547afc88a1fc4d85"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/public/view_03.npz",
+      "sha256": "5748d28cd92c0e805bee0897c6d68c27b67a8bfac5d6ada052e0b79b2bb3d12c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/evaluator/view_03_labels.npz",
+      "sha256": "878eccdb37cafb31fc11e25b04560bd57c8bfa912a42256a2cd30e31a82222e1"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/public/view_04.npz",
+      "sha256": "7a7bd274584e8ad08aac762c44a9fe6b24bcd7471466a6126f9998c6dcfc42aa"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/evaluator/view_04_labels.npz",
+      "sha256": "4fb90677c43e3725e3847c7e8c0fe3e147aad8e54068ce4c0f0ec0dfc8698d64"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/public/view_05.npz",
+      "sha256": "61cb8b475471e03cf52d8fb126dd3886e981605e175b957b305f1fda236353f3"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_mixed_seed9301/evaluator/view_05_labels.npz",
+      "sha256": "f59d01ad3cb5af11d50619547f514482963baf5d2295ff7ace29af559c8872ec"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/public/view_00.npz",
+      "sha256": "c0c4f6e41496da917881bf60dd81183365eb41c14fbec6ff63b35d175ae84624"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/evaluator/view_00_labels.npz",
+      "sha256": "5ba4a4459aed86013ac294050a7d26da5d0e6e6cac7c93ab7e353d54122604cf"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/public/view_01.npz",
+      "sha256": "084acb30aabd61da7569a99b80fd05ebd633c668b6cdaa603d5b5ef538b76615"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/evaluator/view_01_labels.npz",
+      "sha256": "ab969bead2d8088f8e18e37d3093de851eae06b84442274bd87fe53dc4eaeef9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/public/view_02.npz",
+      "sha256": "e09a2cf958bacf61074a24c48679fc5ca1c528e51cf556acbdfc9496ca2e18cf"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/evaluator/view_02_labels.npz",
+      "sha256": "f45960e4f077b6516b7b3a3203cddf36a3f4f362bc9c0eb7e824e9e37ebf1eb4"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/public/view_03.npz",
+      "sha256": "799b22e05409c4afb666c57e866801e0b07177d0a01191953084c42d68b7d975"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/evaluator/view_03_labels.npz",
+      "sha256": "6cbaa3670caa08725dcfc3e21f7d7d8d9d6f5f24b78c809975298c6dce7eace3"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/public/view_04.npz",
+      "sha256": "db667293ccb20bf9f5a26d24bce2b35eee29565c98f8e384cd7642383d155650"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/evaluator/view_04_labels.npz",
+      "sha256": "8c67e0c9ce5d14558214a533c3b6912cd9ef884f594dc9f847ec11e602f132e5"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/public/view_05.npz",
+      "sha256": "0dffb276111de5f0c4b99b82301bdb94330e5241ea092f8f0057d25b5ee6baaf"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_final_02/casting_normal_seed9301/evaluator/view_05_labels.npz",
+      "sha256": "3bab957f98b28dfb1a7b3c37ad9bcf3732dee3d0f4438ec2ea0b8fb096e35444"
+    }
+  ],
+  "initial_artifacts_verified": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/comparison.json",
+      "sha256": "eb74824ace5c45ef5ea3fa25020fec9cc6828e2a5e34f6d81cfa95708d7f91a6"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/perturbations.json",
+      "sha256": "79b2812ef3d1fed938f0a10dd1a7e1cda01cfe441710bd8980cdffef7b19b20a"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/annotation_todo.json",
+      "sha256": "d3458775d72ccefcd314302f4ee200fb3c9b8f68f410d5c371bd0700eefa3b6d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/resources.json",
+      "sha256": "c14c024f9f5799caa568fbd2d021a7be812b01b56dba901c73b5866efdee55d9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/candidate_source_parity.json",
+      "sha256": "54d7a5a83cf174d8767b25240f0ea433df4f6696e1de6b475ee0b1faa9dc5d16"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/summary.json",
+      "sha256": "07b5f2edeeefdb337db6187bfa1d23278e9861f5c7b5cdaef7df98312b675e10"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/report.md",
+      "sha256": "c36bc85eed16a8073e3b5042ab431627fedc4956c8a16eece49f5757e7b7c72a"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/comparison.html",
+      "sha256": "3403a43e0826269113e7203f0ab9963753320d30a5929d493b5dd91ca8a32d0e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/annotation_crop.png",
+      "sha256": "a6348fa8dd4750d19e94e1c7aeeb6593ca5aa3ca658be0967bdece6c40509d1c"
+    }
+  ],
+  "suite_summary": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_02/summary.json",
+    "sha256": "07b5f2edeeefdb337db6187bfa1d23278e9861f5c7b5cdaef7df98312b675e10"
+  },
+  "historical_failed_suite": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/perception/stress_sol_01/evidence.json",
+    "sha256": "a9b1c2d2754fb845861f2c54a53996689cf0cd74855408d7d294c421e73af2d5",
+    "exit_code": 1,
+    "failures": 54,
+    "reason": "RGB-D filename enumeration also selected point-cloud interface files; corrected and rerun"
+  }
+}

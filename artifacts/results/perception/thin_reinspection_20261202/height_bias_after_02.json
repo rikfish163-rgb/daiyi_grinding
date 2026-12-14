@@ -1,0 +1,98 @@
+{
+  "source": "native_corrected/s02/normal; only public RGB-D and biased CAD reference",
+  "rows": [
+    {
+      "view": 0,
+      "candidate_pixels_before_confirmation": 0,
+      "median_positive_height_mm": null,
+      "registration_residual_mad_mm": 0.018,
+      "bias_coefficients": [
+        0.1395420121195113,
+        -0.09014240511329547,
+        -0.08830314109229959,
+        0.9803666529340606,
+        1.4219550277550717,
+        -0.1996459688238278
+      ]
+    },
+    {
+      "view": 1,
+      "candidate_pixels_before_confirmation": 0,
+      "median_positive_height_mm": null,
+      "registration_residual_mad_mm": 0.018,
+      "bias_coefficients": [
+        0.1596775570813008,
+        -0.08517912782872422,
+        -0.0957482990934652,
+        0.9912405092926705,
+        1.3754159588243096,
+        -0.15859671585468152
+      ]
+    },
+    {
+      "view": 2,
+      "candidate_pixels_before_confirmation": 0,
+      "median_positive_height_mm": null,
+      "registration_residual_mad_mm": 0.018,
+      "bias_coefficients": [
+        0.17856108715505067,
+        -0.05169760317782979,
+        -0.09936425996514275,
+        1.0675258777022962,
+        1.3317818978742455,
+        -0.1672952931026113
+      ]
+    },
+    {
+      "view": 3,
+      "candidate_pixels_before_confirmation": 0,
+      "median_positive_height_mm": null,
+      "registration_residual_mad_mm": 0.018,
+      "bias_coefficients": [
+        0.14222947917502976,
+        -0.07554557277798449,
+        -0.09181645161779464,
+        1.0144256829554643,
+        1.4165287755619784,
+        -0.19369731798791665
+      ]
+    },
+    {
+      "view": 4,
+      "candidate_pixels_before_confirmation": 0,
+      "median_positive_height_mm": null,
+      "registration_residual_mad_mm": 0.018,
+      "bias_coefficients": [
+        0.17271369908883896,
+        -0.07838639826005889,
+        -0.09474343414437379,
+        1.0060146985886032,
+        1.349136641589081,
+        -0.18712230658246426
+      ]
+    },
+    {
+      "view": 5,
+      "candidate_pixels_before_confirmation": 0,
+      "median_positive_height_mm": null,
+      "registration_residual_mad_mm": 0.018,
+      "bias_coefficients": [
+        0.16642722814965089,
+        -0.053791358424579355,
+        -0.09835168858400538,
+        1.0632508433141168,
+        1.3579060192904582,
+        -0.15393441926203968
+      ]
+    }
+  ],
+  "confirmed_candidate_pixels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "known_control": "normal, no planted stock"
+}

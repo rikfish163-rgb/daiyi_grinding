@@ -1,0 +1,13 @@
+{
+  "case_count": 9,
+  "run_count": 9,
+  "converged_rate_count": 8,
+  "max_abs_rate_error": 0.7259624330304517,
+  "mean_rate_error": -0.12901893010643078,
+  "mean_passes": 3.7777777777777777,
+  "released_count": 8,
+  "false_release_count": 0,
+  "bias_case_count": 4,
+  "bias_calibrated_correct": 4,
+  "bias_naive_wrong": 4
+}

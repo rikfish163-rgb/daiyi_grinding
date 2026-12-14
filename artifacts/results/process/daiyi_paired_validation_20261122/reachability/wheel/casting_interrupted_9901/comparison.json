@@ -1,0 +1,176 @@
+{
+  "variant": "wheel",
+  "episode": "casting_interrupted_9901",
+  "path_sha256": "b782e9e451c706823dbc8776e0bcd71b4e20dbe76fedf94b13882b7e8595effa",
+  "tool": {
+    "key": "wheel",
+    "label": "固定主轴磨轮 · Ø45 × 18 mm",
+    "geom": "abrasive_wheel",
+    "contact_world_m": [
+      -1.642,
+      -1.125,
+      1.156
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.009,
+      0.0225,
+      0.0225
+    ],
+    "geometry_source": "supplied stiff_spindle_c8.stl; configured front abrasive face",
+    "real_process_calibrated": false
+  },
+  "baseline_admitted": 0,
+  "baseline_search_seconds": 12,
+  "search_seconds": 24,
+  "grip_transform": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.421
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.09
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "loading_rotation": [
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "preflight": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 814,
+    "samples_per_command": 4,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 9,
+        "status": "blocked",
+        "reason": "ESTUN 姿态不可达：位置 0.20 mm，姿态 2.16°",
+        "coverage": 0,
+        "attempts": 384,
+        "seconds": 3.2088642269955017,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（22.815 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（6.983 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（23.068 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（12.991 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（23.064 mm）"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 9,
+        "status": "blocked",
+        "reason": "ESTUN 姿态不可达：位置 0.13 mm，姿态 1.43°",
+        "coverage": 0,
+        "attempts": 384,
+        "seconds": 3.2414801819977583,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（12.113 mm）",
+          "加工姿态干涉：gripper_proxy_17 / spindle_proxy_21（22.879 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（18.122 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（2.290 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（14.736 mm）"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 3,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 7,
+        "status": "passed",
+        "roll_deg": 105,
+        "attempts": 60,
+        "tool_contact_world": [
+          -1.642,
+          -1.125,
+          1.137
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.00018995090307843965,
+            -0.00010514639394121339,
+            -0.9999999764314452
+          ],
+          [
+            0.9658985896343166,
+            -0.25892062515135583,
+            -0.00015624874301412017
+          ],
+          [
+            -0.25892060261997896,
+            -0.9658985965490723,
+            0.00015074296018605104
+          ]
+        ],
+        "tool": "wheel",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 1.7233837019957718,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_8 / spindle_proxy_21（2.976 mm）",
+          "加工姿态干涉：gripper_proxy_17 / spindle_proxy_21（1.131 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（5.350 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_21（1.174 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（1.926 mm）"
+        ]
+      }
+    ],
+    "segment_count": 3,
+    "admitted_count": 1,
+    "blocked_count": 2,
+    "complete_segment_rate": 0.3333333333333333,
+    "all_paths_passed": false,
+    "seconds": 9.93777388700255,
+    "duration_s": 111.48129414383934,
+    "sample_count": 814,
+    "ik_max_mm": 3.703647967757226e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  }
+}

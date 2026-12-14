@@ -1,0 +1,442 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/burr_9903_geometric_01",
+  "task_status": "complete",
+  "motion_gate_passed": true,
+  "observational_release": true,
+  "geometric_goal_complete": true,
+  "controller_stopping": {
+    "source": "observed normal excess, motion safety, path availability and pass budget",
+    "truth_used_for_control": false,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3,
+    "reason": "observed_regions_verified"
+  },
+  "removal": {
+    "initial_peak_mm": 3.0080987726149866,
+    "remaining_peak_mm": 0.005753278839115694,
+    "modified_vertices": 1015,
+    "vertex_completion_rate": 1.0,
+    "residual_regions": [
+      {
+        "name": "added_defect_0",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 0.005753278839115694,
+        "vertices_above_0_3mm": 0
+      },
+      {
+        "name": "added_defect_1",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 0.002251264367258976,
+        "vertices_above_0_3mm": 0
+      },
+      {
+        "name": "added_defect_2",
+        "kind": "burr",
+        "region": "outer_wall",
+        "remaining_peak_mm": 0.0034349775757523807,
+        "vertices_above_0_3mm": 0
+      }
+    ],
+    "nominal_cad_modified": false,
+    "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+  },
+  "per_detection_trace": [
+    {
+      "detection_id": 1,
+      "surface_tracking_p95_mm": 0.06026780713683316
+    },
+    {
+      "detection_id": 2,
+      "surface_tracking_p95_mm": 0.08871702218315998
+    },
+    {
+      "detection_id": 4,
+      "surface_tracking_p95_mm": 0.3925851806837089
+    }
+  ],
+  "signed_limits_mm": {
+    "lower": -0.3,
+    "upper": 0.3
+  },
+  "signed_regions": [
+    {
+      "id": 1,
+      "kind": "burr",
+      "status": "verified",
+      "status_reason": "signed_interval_within_limits",
+      "positive_excess": false,
+      "overgrind": false,
+      "negative_limit_risk": false,
+      "observations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anchors": 91,
+      "observed_anchors": 91,
+      "anchor_coverage": 1.0,
+      "peak_mm": 0.044717093024633184,
+      "trough_mm": -0.037067798338050795,
+      "signed_peak_mm": 0.044717093024633184,
+      "lower_peak_mm": -0.06861511984121543,
+      "upper_peak_mm": 0.0780709014025894
+    },
+    {
+      "id": 2,
+      "kind": "burr",
+      "status": "verified",
+      "status_reason": "signed_interval_within_limits",
+      "positive_excess": false,
+      "overgrind": false,
+      "negative_limit_risk": false,
+      "observations": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anchors": 82,
+      "observed_anchors": 82,
+      "anchor_coverage": 1.0,
+      "peak_mm": 0.03857213991791994,
+      "trough_mm": -0.040631438477550984,
+      "signed_peak_mm": -0.040631438477550984,
+      "lower_peak_mm": -0.07904386167876179,
+      "upper_peak_mm": 0.0759880966744161
+    },
+    {
+      "id": 3,
+      "kind": "review",
+      "status": "verified",
+      "status_reason": "signed_interval_within_limits",
+      "positive_excess": false,
+      "overgrind": false,
+      "negative_limit_risk": false,
+      "observations": [
+        3
+      ],
+      "anchors": 36,
+      "observed_anchors": 36,
+      "anchor_coverage": 1.0,
+      "peak_mm": 0.022790293433195583,
+      "trough_mm": -0.027029391503362123,
+      "signed_peak_mm": -0.027029391503362123,
+      "lower_peak_mm": -0.05341358455005417,
+      "upper_peak_mm": 0.04932097641106013
+    },
+    {
+      "id": 4,
+      "kind": "burr",
+      "status": "verified",
+      "status_reason": "signed_interval_within_limits",
+      "positive_excess": false,
+      "overgrind": false,
+      "negative_limit_risk": false,
+      "observations": [
+        3
+      ],
+      "anchors": 46,
+      "observed_anchors": 46,
+      "anchor_coverage": 1.0,
+      "peak_mm": 0.02817775413221268,
+      "trough_mm": -0.026704039856958486,
+      "signed_peak_mm": 0.02817775413221268,
+      "lower_peak_mm": -0.053250190856757,
+      "upper_peak_mm": 0.05475691444963558
+    }
+  ],
+  "invalid_observations": [],
+  "review_footprints": {
+    "regions": [
+      {
+        "review_region_id": 3,
+        "admitted_detection_id": 4,
+        "review_anchors": 36,
+        "anchors_in_planned_footprint": 36,
+        "trace_commands": 4,
+        "all_command_minimum_edge_margin_mm": 29.071348786744256,
+        "worst_anchor_best_edge_margin_mm": 32.26097864886227,
+        "normal_plane_gap_range_mm": [
+          0.07911262128246221,
+          0.07939393732070421
+        ],
+        "nearest_nominal_path_max_distance_mm": 9.029419955965748,
+        "nearest_nominal_path_max_normal_gap_mm": 0.0008843734476472655
+      }
+    ],
+    "scope": "planned command poses and registered CAD anchors; actual post-processing signed intervals are reported separately"
+  },
+  "original_side_visibility": {
+    "mesh": "added_defect_2.stl",
+    "mesh_state": "original excess before processing",
+    "vertex_count": 441,
+    "center_workpiece_mm": [
+      -201.316592644672,
+      122.14024643711493,
+      207.68469099014524
+    ],
+    "bounds_workpiece_mm": [
+      [
+        -205.14489710330963,
+        121.13097310066223,
+        203.89656722545624
+      ],
+      [
+        -197.54581153392792,
+        123.97679686546326,
+        211.49583160877228
+      ]
+    ],
+    "views": [
+      {
+        "index": 0,
+        "in_frame_vertices": 441,
+        "vertices_ahead_of_cad_by_0_1mm": 0,
+        "vertices_behind_cad_by_0_1mm": 441,
+        "projected_bounds_px": [
+          [
+            254.25436629362122,
+            346.2916623390205
+          ],
+          [
+            263.91520279697755,
+            352.5328342570142
+          ]
+        ],
+        "cad_depth_gap_min_median_max_mm": [
+          224.43861254154885,
+          229.9359669379477,
+          234.87650454215137
+        ],
+        "center_ray_cad_hit": {
+          "point_mm": [
+            -149.11951642377676,
+            -52.13122300811346,
+            361.00000143051153
+          ],
+          "face": 31102,
+          "distance_m": 0.6796719733077539,
+          "normal": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "target_behind_hit_mm": 237.90894107627602
+        }
+      },
+      {
+        "index": 1,
+        "in_frame_vertices": 441,
+        "vertices_ahead_of_cad_by_0_1mm": 0,
+        "vertices_behind_cad_by_0_1mm": 441,
+        "projected_bounds_px": [
+          [
+            204.83795826181444,
+            550.8375901730714
+          ],
+          [
+            214.08550136362828,
+            564.1498592525928
+          ]
+        ],
+        "cad_depth_gap_min_median_max_mm": [
+          13.002435122952072,
+          14.767621211008164,
+          18.691258138949117
+        ],
+        "center_ray_cad_hit": {
+          "point_mm": [
+            -207.1602896759117,
+            113.70078428629438,
+            220.25030555225277
+          ],
+          "face": 21888,
+          "distance_m": 0.7473191687871383,
+          "normal": [
+            -0.06474397596504418,
+            -0.997808595774908,
+            0.013646383181783704
+          ],
+          "target_behind_hit_mm": 16.22553498999335
+        }
+      },
+      {
+        "index": 2,
+        "in_frame_vertices": 441,
+        "vertices_ahead_of_cad_by_0_1mm": 333,
+        "vertices_behind_cad_by_0_1mm": 96,
+        "projected_bounds_px": [
+          [
+            477.13754386695035,
+            686.9069633738997
+          ],
+          [
+            484.03247768857534,
+            701.4795325168091
+          ]
+        ],
+        "cad_depth_gap_min_median_max_mm": [
+          -13.545291985192387,
+          -2.291360078420901,
+          2.1697059953457165
+        ],
+        "center_ray_cad_hit": {
+          "point_mm": [
+            -199.79940662041133,
+            121.29694678714284,
+            204.42238759752905
+          ],
+          "face": 42720,
+          "distance_m": 0.6735039520210745,
+          "normal": [
+            0.0348961282079424,
+            0.9992934085363495,
+            -0.013962230906964688
+          ],
+          "target_behind_hit_mm": -3.695352643162675
+        }
+      },
+      {
+        "index": 3,
+        "in_frame_vertices": 441,
+        "vertices_ahead_of_cad_by_0_1mm": 306,
+        "vertices_behind_cad_by_0_1mm": 94,
+        "projected_bounds_px": [
+          [
+            740.4463430975263,
+            540.3184007340764
+          ],
+          [
+            752.0992165269274,
+            546.8095805552039
+          ]
+        ],
+        "cad_depth_gap_min_median_max_mm": [
+          -4.493318265644808,
+          -0.762354977029478,
+          0.5604019950071759
+        ],
+        "center_ray_cad_hit": {
+          "point_mm": [
+            -201.66800681654902,
+            121.39335873789125,
+            206.65246924284077
+          ],
+          "face": 42720,
+          "distance_m": 0.7584501331673834,
+          "normal": [
+            0.0348961282079424,
+            0.9992934085363495,
+            -0.013962230906964688
+          ],
+          "target_behind_hit_mm": -1.3216712492355454
+        }
+      },
+      {
+        "index": 4,
+        "in_frame_vertices": 441,
+        "vertices_ahead_of_cad_by_0_1mm": 0,
+        "vertices_behind_cad_by_0_1mm": 441,
+        "projected_bounds_px": [
+          [
+            691.7655987620905,
+            334.7889545375863
+          ],
+          [
+            696.667586770557,
+            345.4795377491021
+          ]
+        ],
+        "cad_depth_gap_min_median_max_mm": [
+          226.17190679244825,
+          231.97939297082505,
+          237.82734606717415
+        ],
+        "center_ray_cad_hit": {
+          "point_mm": [
+            -25.62242322379904,
+            161.77498473632815,
+            361.0000014305115
+          ],
+          "face": 31094,
+          "distance_m": 0.6757233680954964,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "target_behind_hit_mm": 236.5268231384411
+        }
+      },
+      {
+        "index": 5,
+        "in_frame_vertices": 441,
+        "vertices_ahead_of_cad_by_0_1mm": 0,
+        "vertices_behind_cad_by_0_1mm": 441,
+        "projected_bounds_px": [
+          [
+            475.0041926694663,
+            263.7934790847796
+          ],
+          [
+            479.41883940417586,
+            273.63705744765275
+          ]
+        ],
+        "cad_depth_gap_min_median_max_mm": [
+          22.821589922744746,
+          29.606807244604184,
+          37.170314286043116
+        ],
+        "center_ray_cad_hit": {
+          "point_mm": [
+            -180.95650665686068,
+            110.20800567018124,
+            225.4512577558281
+          ],
+          "face": 21907,
+          "distance_m": 0.9535973279120438,
+          "normal": [
+            -0.20618652678017896,
+            -0.9784067369400994,
+            0.014400461261837371
+          ],
+          "target_behind_hit_mm": 29.53916664008327
+        }
+      }
+    ],
+    "lower_fixed_camera_geometry": {
+      "camera_workpiece_m": [
+        -6.568231738390828e-06,
+        0.5499999999619787,
+        0.6
+      ],
+      "center_ray_cad_hit": {
+        "point_mm": [
+          -201.66573138460203,
+          121.39819488926933,
+          207.0042853668167
+        ],
+        "face": 42720,
+        "distance_m": 0.6154766909600594,
+        "normal": [
+          0.0348961282079424,
+          0.9992934085363495,
+          -0.013962230906964688
+        ],
+        "target_behind_hit_mm": -1.065593811748644
+      },
+      "scope": "CPU nominal CAD ray analysis; not a captured observation"
+    },
+    "depth_gap_convention": "positive means the original excess vertex is behind saved CAD depth at its nearest projected pixel; subpixel differences are not a visibility classification at CAD edges",
+    "truth_used_for_control": false
+  },
+  "truth_used_for_control": false
+}

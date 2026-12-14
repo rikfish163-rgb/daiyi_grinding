@@ -1,0 +1,49 @@
+{
+  "command": [
+    "flock",
+    "runs/enterprise_offline_20261123/mujoco.lock",
+    ".venv/bin/python",
+    "-m",
+    "daiyi_grinding.workstation_run",
+    "--workpiece-profile",
+    "097_thin_seam",
+    "--seed",
+    "120483",
+    "--grasp-setup",
+    "original",
+    "--camera-setup",
+    "original",
+    "--detector",
+    "geometric",
+    "--views",
+    "multi",
+    "--tool",
+    "belt",
+    "--casting-profile",
+    "research_casting_v1",
+    "--mode",
+    "removal",
+    "--max-passes",
+    "3",
+    "--removal-rate-mm-s",
+    "0.009",
+    "--realtime-factor",
+    "0",
+    "--output",
+    "runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03"
+  ],
+  "environment": {
+    "MUJOCO_GL": "egl",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "returncode": 0,
+  "seconds": 209.9135635709972,
+  "image_size": [
+    1024,
+    768
+  ],
+  "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03.log",
+  "result": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03/result.json"
+}

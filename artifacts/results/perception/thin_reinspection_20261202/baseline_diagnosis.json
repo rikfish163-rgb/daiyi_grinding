@@ -1,0 +1,173 @@
+{
+  "historical_thin_baseline": {
+    "021/family/021": {
+      "tp": 187526,
+      "fp": 105885,
+      "fn": 663229,
+      "recall": 0.22042303600919183
+    },
+    "021/sample_kind/overview": {
+      "tp": 65,
+      "fp": 5321,
+      "fn": 34462,
+      "recall": 0.001882584643901874
+    },
+    "021/regime/standard_shop": {
+      "tp": 34417,
+      "fp": 18468,
+      "fn": 125846,
+      "recall": 0.21475324934638687
+    },
+    "021/draft/[0.0, 0.0, 1.0]": {
+      "tp": 187526,
+      "fp": 105885,
+      "fn": 663229,
+      "recall": 0.22042303600919183
+    },
+    "021/sample_kind/local_fov": {
+      "tp": 158580,
+      "fp": 69756,
+      "fn": 470234,
+      "recall": 0.25218904159258543
+    },
+    "021/regime/high_drift_warped": {
+      "tp": 39619,
+      "fp": 27926,
+      "fn": 131641,
+      "recall": 0.2313383160107439
+    },
+    "021/sample_kind/oblique_fov": {
+      "tp": 28881,
+      "fp": 30808,
+      "fn": 158533,
+      "recall": 0.1541026817633688
+    },
+    "021/regime/harsh_specular_oxide": {
+      "tp": 40702,
+      "fp": 22557,
+      "fn": 138280,
+      "recall": 0.22740834273837593
+    },
+    "021/regime/grazing_noisy": {
+      "tp": 27396,
+      "fp": 14340,
+      "fn": 137499,
+      "recall": 0.1661420904211771
+    },
+    "021/regime/nominal_clean": {
+      "tp": 45392,
+      "fp": 22594,
+      "fn": 129963,
+      "recall": 0.2588577457158336
+    },
+    "s03/family/s03": {
+      "tp": 19718,
+      "fp": 129294,
+      "fn": 695765,
+      "recall": 0.02755900559482196
+    },
+    "s03/sample_kind/overview": {
+      "tp": 111,
+      "fp": 4474,
+      "fn": 14613,
+      "recall": 0.007538712306438468
+    },
+    "s03/regime/standard_shop": {
+      "tp": 4580,
+      "fp": 30014,
+      "fn": 135951,
+      "recall": 0.03259067394382734
+    },
+    "s03/draft/[1.0, 0.0, 0.0]": {
+      "tp": 16634,
+      "fp": 87612,
+      "fn": 439038,
+      "recall": 0.036504327674292035
+    },
+    "s03/sample_kind/local_fov": {
+      "tp": 12672,
+      "fp": 66626,
+      "fn": 551560,
+      "recall": 0.022458846715535455
+    },
+    "s03/regime/high_drift_warped": {
+      "tp": 2964,
+      "fp": 28422,
+      "fn": 136101,
+      "recall": 0.021313774134397584
+    },
+    "s03/sample_kind/oblique_fov": {
+      "tp": 6935,
+      "fp": 58194,
+      "fn": 129592,
+      "recall": 0.050795813282354406
+    },
+    "s03/regime/harsh_specular_oxide": {
+      "tp": 3021,
+      "fp": 18234,
+      "fn": 141133,
+      "recall": 0.020956754581905462
+    },
+    "s03/regime/grazing_noisy": {
+      "tp": 5100,
+      "fp": 23104,
+      "fn": 132423,
+      "recall": 0.03708470583102463
+    },
+    "s03/regime/nominal_clean": {
+      "tp": 4053,
+      "fp": 29520,
+      "fn": 150157,
+      "recall": 0.02628234226055379
+    },
+    "s03/draft/[0.0, 1.0, 0.0]": {
+      "tp": 3084,
+      "fp": 41682,
+      "fn": 256727,
+      "recall": 0.011870167159973981
+    }
+  },
+  "validation_same_camera_normal_pixels_depth_abs_change_mm": {
+    "shared_draw": {
+      "n": 1627865,
+      "fraction_bitwise_equal_zero": 0.3011834519447251,
+      "p25_p50_p75_p95": [
+        0.0,
+        0.0010207295417785645,
+        0.0045299530029296875,
+        0.011742115020751953
+      ]
+    },
+    "independent_draw": {
+      "n": 1627865,
+      "fraction_bitwise_equal_zero": 1.658614197123226e-05,
+      "p25_p50_p75_p95": [
+        0.1658797264099121,
+        0.38198381662368774,
+        0.8016079664230347,
+        2.4022982120513916
+      ]
+    }
+  },
+  "thin_positive_face_residual_mm": {
+    "n": 27186,
+    "fraction_bitwise_equal_zero": 0.0,
+    "p25_p50_p75_p95": [
+      0.1066666692495346,
+      0.1599999964237213,
+      0.1599999964237213,
+      0.1599999964237213
+    ]
+  },
+  "thin_pixel_sigma_mm": {
+    "n": 27186,
+    "fraction_bitwise_equal_zero": 0.0,
+    "p25_p50_p75_p95": [
+      0.2895064279437065,
+      0.4650283753871918,
+      0.8237510919570923,
+      1.788203865289688
+    ]
+  },
+  "scope": "matched existing validation camera positions only; semantic and residual labels used in this diagnostic, never in predictors"
+}

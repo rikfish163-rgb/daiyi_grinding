@@ -1,0 +1,5480 @@
+{
+  "seed": 9501,
+  "case": "casting_interrupted",
+  "workpiece_id": "097",
+  "source_input": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/p0b_planning_02/interrupted_9501_paths.json",
+  "source_input_sha256": "dbf9fc944eab5ced6fcc10ad19850f64bfffe021794c8b234d084b4f715c2e73",
+  "operations_input_sha256": "5f1750cc1fa9568613392bd39fc3142cd83a650abec777b7e3b47eeef02f900b",
+  "workpiece_package": {
+    "workpiece_id": "097",
+    "coordinate_frame": "workpiece_097",
+    "package_path": "/home/dianrobot/daiyi_grinding/config/workpieces/wp_097.json",
+    "cad_path": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_097_c0.stl",
+    "source_scene": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/scene.xml",
+    "bounds_m": [
+      [
+        -0.2429907322,
+        -0.1850510687,
+        0.0715000033
+      ],
+      [
+        0.1874998212,
+        0.1850515604,
+        0.3700000048
+      ]
+    ],
+    "fixture_id": "6102152210_simulation",
+    "grasp_setups": [
+      "original",
+      "opposite_simulation",
+      "clock_90_simulation",
+      "clock_270_simulation"
+    ],
+    "cell_package_path": "/home/dianrobot/daiyi_grinding/config/workstation.json",
+    "real_grasp_calibrated": false,
+    "physical_changeover_validated": false
+  },
+  "workpiece_package_sha256": "80f25df63d1acd8ca53240fee77b7c8093b22abb18ad1e9c3c677801727e9f57",
+  "rate_mm_s": null,
+  "unlimited_geometric_sweep": true,
+  "rate_calibrated": false,
+  "max_regrind_rounds": 2,
+  "executed_regrind_rounds": 0,
+  "original_denominator_mm": 28.859763209740095,
+  "original_registered_anchor_count": 25,
+  "physical_controller_used": false,
+  "truth_used_for_control": false,
+  "enterprise_acceptance_passed": false,
+  "whole_workpiece_observational_release": false,
+  "station_creation_count": 1,
+  "continuous_workpiece_state": true,
+  "executions": [
+    {
+      "prefix": "round_00_operation_01_",
+      "tool": "belt",
+      "grasp_setup": "clock_270_simulation",
+      "head_selection": {
+        "before": {
+          "station_identity": 130027645154992,
+          "model_identity": 130027645012912,
+          "data_identity": 130027648819248,
+          "workpiece_body_id": 10,
+          "qpos_sha256": "4460a6c447092209cd6d407083237dcc51799693721b9ad2b27eb19eb5c04ded",
+          "qvel_sha256": "34016e02c4e30cad68171771e240635341586ac2f5cae010ebd76769b59db6c7",
+          "mesh_vertices_sha256": "944804246c3abece43c20b31693a7cd09f3de047f60acbdda39142b38be7d9a3",
+          "simulation_time_s": 13.256000000001096,
+          "tool": "belt",
+          "grasp_setup": "original",
+          "fixture_attached": true,
+          "grasp_attached": false
+        },
+        "after": {
+          "station_identity": 130027645154992,
+          "model_identity": 130027645012912,
+          "data_identity": 130027648819248,
+          "workpiece_body_id": 10,
+          "qpos_sha256": "4460a6c447092209cd6d407083237dcc51799693721b9ad2b27eb19eb5c04ded",
+          "qvel_sha256": "34016e02c4e30cad68171771e240635341586ac2f5cae010ebd76769b59db6c7",
+          "mesh_vertices_sha256": "944804246c3abece43c20b31693a7cd09f3de047f60acbdda39142b38be7d9a3",
+          "simulation_time_s": 13.256000000001096,
+          "tool": "belt",
+          "grasp_setup": "original",
+          "fixture_attached": true,
+          "grasp_attached": false
+        },
+        "integrated_state_unchanged": true,
+        "scene_sha256": "bf337dcfacccc21813c455a28c9842b45dbeb406fde19d6b64ce76d7f457d892",
+        "collision_model_sha256": "6ebd641a94be69ac23665b80c72a7342734191aa854a76df7738d77e1e2d7c0e",
+        "selected_tool": {
+          "key": "belt",
+          "label": "固定砂带加工面 · 75 × 140 mm",
+          "geom": "abrasive_belt",
+          "contact_world_m": [
+            -1.2608838,
+            -0.0024748,
+            1.1165946
+          ],
+          "normal_world": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "half_size_m": [
+            0.0005,
+            0.037596,
+            0.069995
+          ],
+          "geometry_source": "functional abrasive layer on the supplied CAD backing plate",
+          "real_process_calibrated": false
+        },
+        "new_motion_binding_required": true,
+        "stock_audit_used_for_control": false
+      },
+      "completed_regrasp_checkpoint": {
+        "checkpoint_verified": true,
+        "from_grasp_setup": "original",
+        "to_grasp_setup": "clock_270_simulation",
+        "position_error_mm": 1.5695999833336103e-05,
+        "orientation_error_deg": 0.0012241184257335384,
+        "turntable_encoder_deg": 270.00122291811914,
+        "fixture_attached": true,
+        "grasp_attached": false,
+        "joint_positions_teleported": false,
+        "workpiece_pose_teleported": false,
+        "physical_grasp_validated": false
+      },
+      "preflight": {
+        "passed": true,
+        "contact_count": 0,
+        "unexpected_contacts": [],
+        "checked_commands": 1364,
+        "samples_per_command": 4,
+        "sampling_policy": "bounded_joint",
+        "max_samples_per_command": 7,
+        "checked_interpolated_samples": 6908,
+        "joint_step_bound_rad": 0.012,
+        "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification",
+        "rows": [
+          {
+            "segment_id": 3,
+            "detection_id": 3,
+            "kind": "seam",
+            "view_index": 5,
+            "point_count": 9,
+            "status": "passed",
+            "roll_deg": 105,
+            "attempts": 39,
+            "tool_contact_world": [
+              -1.2608838,
+              0.0301212,
+              1.1165946
+            ],
+            "workpiece_rotation_world": [
+              [
+                -0.00017863658715597253,
+                6.174781297701992e-05,
+                -0.9999999821380885
+              ],
+              [
+                0.9659417905457786,
+                -0.25875938965284545,
+                -0.0001885303746202438
+              ],
+              [
+                -0.2587593966722464,
+                -0.9659418069706345,
+                -1.342089876721353e-05
+              ]
+            ],
+            "tool": "belt",
+            "grasp_setup": "clock_270_simulation",
+            "surface_normal_world": [
+              -1.0,
+              6.636111841951908e-17,
+              -1.1730857395147514e-16
+            ],
+            "normal_deviation_deg": 0.0,
+            "belt_edge_margin_mm": 5,
+            "coverage": 1.0,
+            "coverage_ratio": 1.0,
+            "requested_material_allowance_mm": 0.08,
+            "material_allowance_mm": 0.08,
+            "nominal_tool_penetration_mm": 0.0,
+            "tool_clearance_adjustments": 0,
+            "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+            "seconds": 2.2550255860005564,
+            "failure_reasons": [
+              "加工姿态干涉：wp_proxy_759 / belt_front_proxy_95（0.637 mm）",
+              "加工姿态干涉：rob_link4_col / belt_front_proxy_609（17.278 mm）",
+              "加工姿态干涉：rob_link4_col / rob_link6_col（6.603 mm）",
+              "ESTUN 姿态不可达：位置 1.20 mm，姿态 22.20°",
+              "ESTUN 姿态不可达：位置 4.56 mm，姿态 36.72°"
+            ],
+            "budget": {
+              "seconds_limit": 12,
+              "elapsed_seconds": 2.255019459000323,
+              "call_limits": {
+                "ik": null,
+                "collision": null
+              },
+              "calls": {
+                "ik": 293,
+                "collision": 4238
+              },
+              "exhausted": false,
+              "enforcement": "checkpoints before and after bounded underlying calls"
+            },
+            "source_segment_id": 3,
+            "source_interval_mm": [
+              0.0,
+              10.44817096148729
+            ],
+            "source_length_mm": 10.44817096148729,
+            "source_coverage_ratio": 1.0,
+            "source_interval": {
+              "start_mm": 0.0,
+              "end_mm": 10.44817096148729
+            }
+          },
+          {
+            "segment_id": 6,
+            "detection_id": 2,
+            "kind": "seam",
+            "view_index": 5,
+            "point_count": 6,
+            "status": "passed",
+            "roll_deg": 285,
+            "attempts": 69,
+            "tool_contact_world": [
+              -1.2608838,
+              -0.0350708,
+              1.1165946
+            ],
+            "workpiece_rotation_world": [
+              [
+                -0.00023876053160137856,
+                0.0001106711176102615,
+                -0.9999999653726555
+              ],
+              [
+                -0.9659544366346025,
+                0.2587121163150833,
+                0.00025926376282309205
+              ],
+              [
+                0.25871213604958004,
+                0.9659544650881193,
+                4.51330146398754e-05
+              ]
+            ],
+            "tool": "belt",
+            "grasp_setup": "clock_270_simulation",
+            "surface_normal_world": [
+              -0.9999999999999999,
+              1.5386757539669995e-16,
+              5.1715081070950204e-17
+            ],
+            "normal_deviation_deg": 8.537736462515939e-07,
+            "belt_edge_margin_mm": 5,
+            "coverage": 1.0,
+            "coverage_ratio": 1.0,
+            "requested_material_allowance_mm": 0.265,
+            "material_allowance_mm": 0.265,
+            "nominal_tool_penetration_mm": 0.0,
+            "tool_clearance_adjustments": 0,
+            "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+            "seconds": 5.481914254000003,
+            "failure_reasons": [
+              "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_667（2.727 mm）",
+              "加工姿态干涉：rob_link4_col / belt_front_proxy_609（11.813 mm）",
+              "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_667（11.492 mm）",
+              "加工姿态干涉：wp_proxy_759 / belt_front_proxy_95（0.453 mm）",
+              "加工姿态干涉：rob_link4_col / rob_link6_col（6.753 mm）"
+            ],
+            "budget": {
+              "seconds_limit": 12,
+              "elapsed_seconds": 5.481918861998565,
+              "call_limits": {
+                "ik": null,
+                "collision": null
+              },
+              "calls": {
+                "ik": 600,
+                "collision": 12446
+              },
+              "exhausted": false,
+              "enforcement": "checkpoints before and after bounded underlying calls"
+            },
+            "source_segment_id": 2,
+            "source_interval_mm": [
+              0.0,
+              6.1801664060783414
+            ],
+            "source_length_mm": 9.360332812156683,
+            "source_coverage_ratio": 0.6602507122451761,
+            "source_interval": {
+              "start_mm": 0.0,
+              "end_mm": 6.1801664060783414
+            }
+          }
+        ],
+        "segment_count": 2,
+        "admitted_count": 2,
+        "blocked_count": 0,
+        "complete_segment_rate": 1.0,
+        "all_paths_passed": true,
+        "seconds": 13.31848200099921,
+        "duration_s": 163.49881810224747,
+        "sample_count": 1364,
+        "motion_binding": {
+          "schema_version": 1,
+          "workpiece_id": "097",
+          "grasp_setup": "clock_270_simulation",
+          "frames": {
+            "gripper_from_workpiece": [
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.421
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -0.09
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0,
+                0.31
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "workpiece_from_gripper": [
+              [
+                -0.0,
+                -0.0,
+                -1.0,
+                0.31
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.09
+              ],
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.421
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "loading_rotation": [
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "joint_limits": {
+            "lower": [
+              -3.13659,
+              -1.0422,
+              -3.13659,
+              -4.35832,
+              -2.17666,
+              -6.27819
+            ],
+            "upper": [
+              3.13659,
+              1.3912600000000002,
+              1.3912600000000002,
+              4.35832,
+              2.17666,
+              6.27819
+            ]
+          },
+          "tool": {
+            "key": "belt",
+            "geom": "abrasive_belt"
+          },
+          "scene_sha256": "bf337dcfacccc21813c455a28c9842b45dbeb406fde19d6b64ce76d7f457d892",
+          "collision_model_sha256": "6ebd641a94be69ac23665b80c72a7342734191aa854a76df7738d77e1e2d7c0e",
+          "source_hashes": {
+            "workstation_motion.py": "db7b1d7ba26131ddfc4169ba52304f4b1267c4124486a1b12e536b0f1cb38ebc",
+            "workstation_planning.py": "4f2a84a05e7cab5893e7d954075b75031d30501aa4a09e60b6aaef18edc130d2",
+            "workstation_transfers.py": "f46bd20c5ba082399b835e4a8f9190431c3843218ab3b63456d34246e697df86",
+            "workstation_model.py": "1a5830da0fbca5f84f6029280ddb1e807f8c08619126bbfc12b4dc2497e563b5",
+            "workstation_tooling.py": "46d33740f4694cc0bdded5a5422bacfd8e5c1202213ce5f39b20e54471c6da66",
+            "workpiece_packages.py": "5deb46d01ebdd4f58388a075232dab0abb331c2a6119112066abb637407c1cd3",
+            "workstation.json": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866",
+            "wp_097.json": "80f25df63d1acd8ca53240fee77b7c8093b22abb18ad1e9c3c677801727e9f57"
+          },
+          "sha256": "8ca26473ba532a2bb450c08eb5524daae5860306932028965da43e2561fc6af3"
+        },
+        "ik_max_mm": 4.415517142988248e-09,
+        "connecting_motion_repairs": 2,
+        "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+        "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+        "admitted_rows": [
+          {
+            "segment_id": 3,
+            "source_segment_id": 3,
+            "split_from": null,
+            "source_interval_mm": [
+              0.0,
+              10.44817096148729
+            ],
+            "source_interval": {
+              "start_mm": 0.0,
+              "end_mm": 10.44817096148729
+            },
+            "source_coverage_ratio": 1.0,
+            "grasp_setup": "clock_270_simulation",
+            "detection_id": 3,
+            "status": "passed",
+            "coverage": 1.0,
+            "command_count": 24,
+            "command_sha256": "c6bcac41fedaf1f130d4df2756068caf246ea4efd5b576674694511aaa6af3f2"
+          },
+          {
+            "segment_id": 6,
+            "source_segment_id": 2,
+            "split_from": 2,
+            "source_interval_mm": [
+              0.0,
+              6.1801664060783414
+            ],
+            "source_interval": {
+              "start_mm": 0.0,
+              "end_mm": 6.1801664060783414
+            },
+            "source_coverage_ratio": 0.6602507122451761,
+            "grasp_setup": "clock_270_simulation",
+            "detection_id": 2,
+            "status": "passed",
+            "coverage": 1.0,
+            "command_count": 21,
+            "command_sha256": "8df047bd3d487418ee77ce00bf5a138680c1338a6c39e6a776d550e25887a542"
+          }
+        ],
+        "grasp_setup": "clock_270_simulation",
+        "regrasp_checkpoints": [],
+        "complete_source_segment_count": 2,
+        "source_coverage_ratio": 1.0,
+        "admitted_subsegment_count": 1,
+        "subsegment_admission_rate": 1.0,
+        "admitted_subsegment_coverage_ratio": 1.0,
+        "split_overlap_mm": 3,
+        "split_max_depth": 3,
+        "split_cycle_policy": "independent verified grasp/approach/trace/retract/return cycle per repaired subsegment"
+      },
+      "all_requested_paths_passed": true,
+      "admitted_paths": [
+        {
+          "detection_id": 3,
+          "kind": "seam",
+          "xyz": [
+            [
+              0.08567690710708573,
+              -0.1404664214272068,
+              0.36116847249733863
+            ],
+            [
+              0.08563058197117739,
+              -0.13928034069479378,
+              0.36116856632349187
+            ],
+            [
+              0.08567332108213185,
+              -0.13802692774916533,
+              0.36116862971803587
+            ],
+            [
+              0.08583800227525012,
+              -0.13670616844884823,
+              0.3611686761820671
+            ],
+            [
+              0.08614128127885796,
+              -0.1353548739961306,
+              0.36116871796397476
+            ],
+            [
+              0.08659345223231382,
+              -0.13403498789657722,
+              0.36116867276973363
+            ],
+            [
+              0.0871778386824274,
+              -0.13280939954071344,
+              0.36116861278443135
+            ],
+            [
+              0.08786531456182269,
+              -0.1317070678511462,
+              0.36116848288040637
+            ],
+            [
+              0.08860029313733844,
+              -0.13070956143079715,
+              0.3611686013721594
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.08567690710708573,
+              -0.1404664214272068,
+              0.36116847249733863
+            ],
+            [
+              0.08563058197117739,
+              -0.13928034069479378,
+              0.36116856632349187
+            ],
+            [
+              0.08567332108213185,
+              -0.13802692774916533,
+              0.36116862971803587
+            ],
+            [
+              0.08583800227525012,
+              -0.13670616844884823,
+              0.3611686761820671
+            ],
+            [
+              0.08614128127885796,
+              -0.1353548739961306,
+              0.36116871796397476
+            ],
+            [
+              0.08659345223231382,
+              -0.13403498789657722,
+              0.36116867276973363
+            ],
+            [
+              0.0871778386824274,
+              -0.13280939954071344,
+              0.36116861278443135
+            ],
+            [
+              0.08786531456182269,
+              -0.1317070678511462,
+              0.36116848288040637
+            ],
+            [
+              0.08860029313733844,
+              -0.13070956143079715,
+              0.3611686013721594
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.08567738201112873,
+              -0.14046658558331,
+              0.36382696503841283
+            ],
+            [
+              0.08544753074224427,
+              -0.13953141702574143,
+              0.36447952601825134
+            ],
+            [
+              0.08557985015102854,
+              -0.1381987708834086,
+              0.364651022090191
+            ],
+            [
+              0.08582878403535388,
+              -0.1368132481907133,
+              0.3648338639073731
+            ],
+            [
+              0.08601688666927614,
+              -0.1353643261493565,
+              0.3650050383725825
+            ],
+            [
+              0.08655887275099734,
+              -0.13388885263435535,
+              0.3646106683933257
+            ],
+            [
+              0.08702484063034865,
+              -0.13258047408845358,
+              0.3645254413177256
+            ],
+            [
+              0.08796705301574433,
+              -0.13140380927251297,
+              0.36380396444319996
+            ],
+            [
+              0.0886007018274148,
+              -0.130709702699273,
+              0.3634564309571527
+            ]
+          ],
+          "normal": [
+            0.00017863658715602663,
+            -6.174781297696662e-05,
+            0.9999999821380886
+          ],
+          "normal_height_mm": 3.4086464568315287,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 10,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 9,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 8,
+            "surface_cloud": {
+              "input_points": 1181,
+              "roi_points": 94,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 94,
+              "statistical_outliers_removed": 0,
+              "retained_points": 94,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.16506736736751865,
+            "correction_max_mm": 0.3198744034758242,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 44,
+            "converged": true,
+            "primal_residual_mm": 2.8721848177536616e-06,
+            "dual_residual_mm": 0.00018885736700797884,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 9,
+              "step_rms_mm": 1.341312346761555,
+              "step_max_mm": 1.5718700702896764,
+              "step_p95_mm": 1.5493273187346412,
+              "step_within_phase_rms_mm": 1.341312346761555,
+              "second_difference_rms_mm": 0.3864466695163936,
+              "second_difference_max_mm": 0.5727939253144473,
+              "second_difference_p95_mm": 0.5622862168758641,
+              "second_difference_within_phase_rms_mm": 0.3864466695163936,
+              "third_difference_rms_mm": 0.5247552020586346,
+              "third_difference_max_mm": 0.8597994548258919,
+              "third_difference_p95_mm": 0.7832395221306462,
+              "third_difference_within_phase_rms_mm": 0.5247552020586346
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 9,
+              "step_rms_mm": 1.3078803026012076,
+              "step_max_mm": 1.3951909858167721,
+              "step_p95_mm": 1.3915925328151517,
+              "step_within_phase_rms_mm": 1.3078803026012076,
+              "second_difference_rms_mm": 0.1417271012180585,
+              "second_difference_max_mm": 0.16239766716195375,
+              "second_difference_p95_mm": 0.16188383947985766,
+              "second_difference_within_phase_rms_mm": 0.1417271012180585,
+              "third_difference_rms_mm": 0.051649673098165566,
+              "third_difference_max_mm": 0.06506288893967241,
+              "third_difference_p95_mm": 0.06449543121813131,
+              "third_difference_within_phase_rms_mm": 0.051649673098165566
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 9,
+                "step_rms_mm": 1.3078803026012076,
+                "step_max_mm": 1.3951909858167721,
+                "step_p95_mm": 1.3915925328151517,
+                "step_within_phase_rms_mm": 1.3078803026012076,
+                "second_difference_rms_mm": 0.1417271012180585,
+                "second_difference_max_mm": 0.16239766716195375,
+                "second_difference_p95_mm": 0.16188383947985766,
+                "second_difference_within_phase_rms_mm": 0.1417271012180585,
+                "third_difference_rms_mm": 0.051649673098165566,
+                "third_difference_max_mm": 0.06506288893967241,
+                "third_difference_p95_mm": 0.06449543121813131,
+                "third_difference_within_phase_rms_mm": 0.051649673098165566
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1181,
+              "roi_points": 94,
+              "nonroi_points": 1087,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "annulus_width_mm": 2.5809215424229928,
+              "annulus_gap_mm": 0.25,
+              "annulus_candidate_points": 168,
+              "roi_tangent_radius_mm": 5.1618430848459855,
+              "reason": "degenerate_annulus_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 8,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "view_index": 5,
+          "segment_id": 3,
+          "source_segment_id": 3,
+          "source_length_mm": 10.44817096148729,
+          "source_interval_mm": [
+            0.0,
+            10.44817096148729
+          ],
+          "coverage_ratio": 1.0,
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 10.44817096148729
+          },
+          "source_coverage_ratio": 1.0,
+          "grasp_setup": "clock_270_simulation"
+        },
+        {
+          "detection_id": 2,
+          "kind": "seam",
+          "xyz": [
+            [
+              0.09126651914021376,
+              -0.1235558701124299,
+              0.3611696163629878
+            ],
+            [
+              0.09183064895527189,
+              -0.12270927500768171,
+              0.36116955460825706
+            ],
+            [
+              0.09250329499584903,
+              -0.12174114141660229,
+              0.3611694158335039
+            ],
+            [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            [
+              0.09485763106642567,
+              -0.11852729411387845,
+              0.3611691512527227
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09126651914021376,
+              -0.1235558701124299,
+              0.3611696163629878
+            ],
+            [
+              0.09183064895527189,
+              -0.12270927500768171,
+              0.36116955460825706
+            ],
+            [
+              0.09250329499584903,
+              -0.12174114141660229,
+              0.3611694158335039
+            ],
+            [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            [
+              0.09485763106642567,
+              -0.11852729411387845,
+              0.3611691512527227
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.09126717394722268,
+              -0.12355617363086743,
+              0.36391214244905895
+            ],
+            [
+              0.09161396946501088,
+              -0.12298393362219548,
+              0.36379789745422886
+            ],
+            [
+              0.09228595325924388,
+              -0.12189797177557742,
+              0.3636608010450086
+            ],
+            [
+              0.09319069942118394,
+              -0.12076243628723175,
+              0.3629367129521106
+            ],
+            [
+              0.09435405851596546,
+              -0.11940285145705289,
+              0.36244090444010796
+            ],
+            [
+              0.09494708334781424,
+              -0.11842942030753563,
+              0.3624209594540685
+            ]
+          ],
+          "normal": [
+            0.00023876053160121582,
+            -0.00011067111761020617,
+            0.9999999653726556
+          ],
+          "normal_height_mm": 1.9497814898570611,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.265,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 10,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 8,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 7,
+            "surface_cloud": {
+              "input_points": 1067,
+              "roi_points": 52,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 52,
+              "statistical_outliers_removed": 0,
+              "retained_points": 52,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.16877882421951665,
+            "correction_max_mm": 0.3499999999999943,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 31,
+            "converged": true,
+            "primal_residual_mm": 7.230941350864116e-05,
+            "dual_residual_mm": 0.0001863151161283347,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.38007778943523,
+              "step_max_mm": 1.7894137378150228,
+              "step_p95_mm": 1.7225758783637128,
+              "step_within_phase_rms_mm": 1.38007778943523,
+              "second_difference_rms_mm": 0.3983199475770639,
+              "second_difference_max_mm": 0.6079954713729231,
+              "second_difference_p95_mm": 0.5681366698947914,
+              "second_difference_within_phase_rms_mm": 0.3983199475770639,
+              "third_difference_rms_mm": 0.5489371125314425,
+              "third_difference_max_mm": 0.7765397935263425,
+              "third_difference_p95_mm": 0.739325964370975,
+              "third_difference_within_phase_rms_mm": 0.5489371125314425
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.3470337734534499,
+              "step_max_mm": 1.4811352252826469,
+              "step_p95_mm": 1.4753559400088854,
+              "step_within_phase_rms_mm": 1.3470337734534499,
+              "second_difference_rms_mm": 0.10744607553835132,
+              "second_difference_max_mm": 0.16531847097346908,
+              "second_difference_p95_mm": 0.16472226755640723,
+              "second_difference_within_phase_rms_mm": 0.10744607553835132,
+              "third_difference_rms_mm": 0.05049370313026193,
+              "third_difference_max_mm": 0.08458386083655299,
+              "third_difference_p95_mm": 0.07838625452119827,
+              "third_difference_within_phase_rms_mm": 0.05049370313026193
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 8,
+                "step_rms_mm": 1.3470337734534499,
+                "step_max_mm": 1.4811352252826469,
+                "step_p95_mm": 1.4753559400088854,
+                "step_within_phase_rms_mm": 1.3470337734534499,
+                "second_difference_rms_mm": 0.10744607553835132,
+                "second_difference_max_mm": 0.16531847097346908,
+                "second_difference_p95_mm": 0.16472226755640723,
+                "second_difference_within_phase_rms_mm": 0.10744607553835132,
+                "third_difference_rms_mm": 0.05049370313026193,
+                "third_difference_max_mm": 0.08458386083655299,
+                "third_difference_p95_mm": 0.07838625452119827,
+                "third_difference_within_phase_rms_mm": 0.05049370313026193
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1067,
+              "roi_points": 52,
+              "nonroi_points": 1015,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "annulus_width_mm": 2.6234193949175566,
+              "annulus_gap_mm": 0.25,
+              "annulus_candidate_points": 166,
+              "roi_tangent_radius_mm": 5.246838789835113,
+              "reason": "degenerate_annulus_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 7,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "view_index": 5,
+          "segment_id": 6,
+          "split_from": 2,
+          "source_segment_id": 2,
+          "source_interval_mm": [
+            0.0,
+            6.1801664060783414
+          ],
+          "source_length_mm": 9.360332812156683,
+          "coverage_ratio": 0.6602507122451761,
+          "overlap_mm": 0.0,
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 6.1801664060783414
+          },
+          "source_coverage_ratio": 0.6602507122451761,
+          "grasp_setup": "clock_270_simulation"
+        }
+      ],
+      "continuous_state_before_motion": {
+        "station_identity": 130027645154992,
+        "model_identity": 130027645012912,
+        "data_identity": 130027648819248,
+        "workpiece_body_id": 10,
+        "qpos_sha256": "a78ace2f88f393ccd91c03553434d0da1c3ad7df2e39b9fe6a09f5a9e3256232",
+        "qvel_sha256": "7fc224d4d0de752fc424ea583e8844022fdde5468deaff86f904287f6c8a5019",
+        "mesh_vertices_sha256": "944804246c3abece43c20b31693a7cd09f3de047f60acbdda39142b38be7d9a3",
+        "simulation_time_s": 16.320000000001833,
+        "tool": "belt",
+        "grasp_setup": "clock_270_simulation",
+        "fixture_attached": true,
+        "grasp_attached": false
+      },
+      "removal_identity": 130027609292192,
+      "execution": {
+        "simulation_steps": 81950,
+        "simulated_seconds": 163.90000000013058,
+        "simulation_start_s": 16.320000000001833,
+        "tracking_trace_rms_mm": 0.057934826306417636,
+        "tracking_trace_p95_mm": 0.07558536986494145,
+        "tracking_trace_max_mm": 0.09485268275728839,
+        "tracking_trace_orientation_p95_deg": 0.008999248462149462,
+        "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+        "unexpected_contact_count": 0,
+        "unexpected_contacts": [],
+        "tool_contact_steps": 3,
+        "contact_duration_s": 0.006,
+        "stock_engagement_duration_s": 0.81,
+        "phase_duration_s": {
+          "grasp": 8.102,
+          "lift": 7.1240000000000006,
+          "transfer": 57.644,
+          "approach": 7.2,
+          "trace": 2.492,
+          "retract": 4.5,
+          "return": 63.32,
+          "release": 8.742,
+          "home": 4.776
+        },
+        "segment_phase_timing": [
+          {
+            "segment_id": 0,
+            "phase": "grasp",
+            "duration_s": 8.102,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "lift",
+            "duration_s": 7.1240000000000006,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "transfer",
+            "duration_s": 57.644,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 3,
+            "phase": "approach",
+            "duration_s": 3.6,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.31
+          },
+          {
+            "segment_id": 3,
+            "phase": "trace",
+            "duration_s": 1.566,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.19
+          },
+          {
+            "segment_id": 3,
+            "phase": "retract",
+            "duration_s": 2.25,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "return",
+            "duration_s": 63.32,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 6,
+            "phase": "approach",
+            "duration_s": 3.6,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.06
+          },
+          {
+            "segment_id": 6,
+            "phase": "trace",
+            "duration_s": 0.926,
+            "tool_contact_duration_s": 0.006,
+            "stock_engagement_duration_s": 0.25
+          },
+          {
+            "segment_id": 6,
+            "phase": "retract",
+            "duration_s": 2.25,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "release",
+            "duration_s": 8.742,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "home",
+            "duration_s": 4.776,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          }
+        ],
+        "stock_engagement_sample_interval_s": 0.01,
+        "max_contact_force_n": 91.16467835887788,
+        "interrupted": false,
+        "last_phase": "home",
+        "rigid_grasp_constraint": true,
+        "joint_positions_teleported_during_execution": false,
+        "material_removal_simulated": true,
+        "material_removal_model": "geometric swept-belt clipping of generated excess",
+        "tool": {
+          "key": "belt",
+          "label": "固定砂带加工面 · 75 × 140 mm",
+          "geom": "abrasive_belt",
+          "contact_world_m": [
+            -1.2608838,
+            -0.0024748,
+            1.1165946
+          ],
+          "normal_world": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "half_size_m": [
+            0.0005,
+            0.037596,
+            0.069995
+          ],
+          "geometry_source": "functional abrasive layer on the supplied CAD backing plate",
+          "real_process_calibrated": false
+        },
+        "force_control_validated": false,
+        "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+        "surface_tracking_p95_mm": 0.1105498267981206,
+        "surface_tracking_max_mm": 0.1399623955006942,
+        "grasp_surface_deflection_p95_mm": 0.00028930176586873627,
+        "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+        "removal": {
+          "initial_peak_mm": 4.9916208132061435,
+          "remaining_peak_mm": 3.410041398308694,
+          "modified_vertices": 305,
+          "vertex_completion_rate": 0.6709844559585493,
+          "residual_regions": [
+            {
+              "name": "added_defect_0",
+              "kind": "seam",
+              "region": "top_flange",
+              "remaining_peak_mm": 3.410041398308694,
+              "vertices_above_0_3mm": 127
+            }
+          ],
+          "nominal_cad_modified": false,
+          "rate_mm_s": null,
+          "rate_calibrated": false,
+          "scope": "generated excess removed inside the actual swept tool footprint along CAD surface normals; a configured synthetic rate limits depth per engaged second; vertex statistics do not measure material volume, force or surface finish"
+        }
+      },
+      "continuous_state_after_motion": {
+        "station_identity": 130027645154992,
+        "model_identity": 130027645012912,
+        "data_identity": 130027648819248,
+        "workpiece_body_id": 10,
+        "qpos_sha256": "6e811bc70d07365b95f181c09fac5ed466df7899a0884de66877c6863d65bd2b",
+        "qvel_sha256": "2ce5822a1051722bc1f841e4de25ce710ad016e36ebb609e83c8ec60983fd9c5",
+        "mesh_vertices_sha256": "e37d36665a9ad462c77ccf5ea5b256873220aa51e04ea8584c696d22003c2e4b",
+        "simulation_time_s": 180.22000000013242,
+        "tool": "belt",
+        "grasp_setup": "clock_270_simulation",
+        "fixture_attached": true,
+        "grasp_attached": false
+      },
+      "motion_gate_passed": true,
+      "status": "completed"
+    },
+    {
+      "prefix": "round_00_operation_02_",
+      "tool": "wheel",
+      "grasp_setup": "original",
+      "head_selection": {
+        "before": {
+          "station_identity": 130027645154992,
+          "model_identity": 130027645012912,
+          "data_identity": 130027648819248,
+          "workpiece_body_id": 10,
+          "qpos_sha256": "ffc5833ea6820afd5d7a461c4c1b24d3e1fdb7cae57fb34e9940cdfb1f423f0d",
+          "qvel_sha256": "171364e848def234227682cc7edab0fe8180895015dc8ee0ef7ef3d8aca61510",
+          "mesh_vertices_sha256": "e37d36665a9ad462c77ccf5ea5b256873220aa51e04ea8584c696d22003c2e4b",
+          "simulation_time_s": 201.6640000002348,
+          "tool": "belt",
+          "grasp_setup": "clock_270_simulation",
+          "fixture_attached": true,
+          "grasp_attached": false
+        },
+        "after": {
+          "station_identity": 130027645154992,
+          "model_identity": 130027645012912,
+          "data_identity": 130027648819248,
+          "workpiece_body_id": 10,
+          "qpos_sha256": "ffc5833ea6820afd5d7a461c4c1b24d3e1fdb7cae57fb34e9940cdfb1f423f0d",
+          "qvel_sha256": "171364e848def234227682cc7edab0fe8180895015dc8ee0ef7ef3d8aca61510",
+          "mesh_vertices_sha256": "e37d36665a9ad462c77ccf5ea5b256873220aa51e04ea8584c696d22003c2e4b",
+          "simulation_time_s": 201.6640000002348,
+          "tool": "wheel",
+          "grasp_setup": "clock_270_simulation",
+          "fixture_attached": true,
+          "grasp_attached": false
+        },
+        "integrated_state_unchanged": true,
+        "scene_sha256": "bf337dcfacccc21813c455a28c9842b45dbeb406fde19d6b64ce76d7f457d892",
+        "collision_model_sha256": "21df9e3b6d110abb40a9048144cb558ceae93054e0027611634f85ebdff0af5e",
+        "selected_tool": {
+          "key": "wheel",
+          "label": "固定主轴磨轮 · Ø45 × 18 mm",
+          "geom": "abrasive_wheel",
+          "contact_world_m": [
+            -1.642,
+            -1.125,
+            1.156
+          ],
+          "normal_world": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "half_size_m": [
+            0.009,
+            0.0225,
+            0.0225
+          ],
+          "geometry_source": "supplied stiff_spindle_c8.stl; configured front abrasive face",
+          "real_process_calibrated": false
+        },
+        "new_motion_binding_required": true,
+        "stock_audit_used_for_control": false
+      },
+      "completed_regrasp_checkpoint": {
+        "checkpoint_verified": true,
+        "from_grasp_setup": "clock_270_simulation",
+        "to_grasp_setup": "original",
+        "position_error_mm": 1.5696000166265436e-05,
+        "orientation_error_deg": 1.9342409031746125e-05,
+        "turntable_encoder_deg": 359.9999820244654,
+        "fixture_attached": true,
+        "grasp_attached": false,
+        "joint_positions_teleported": false,
+        "workpiece_pose_teleported": false,
+        "physical_grasp_validated": false
+      },
+      "preflight": {
+        "passed": true,
+        "contact_count": 0,
+        "unexpected_contacts": [],
+        "checked_commands": 1202,
+        "samples_per_command": 4,
+        "sampling_policy": "bounded_joint",
+        "max_samples_per_command": 6,
+        "checked_interpolated_samples": 6128,
+        "joint_step_bound_rad": 0.012,
+        "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification",
+        "rows": [
+          {
+            "segment_id": 1,
+            "detection_id": 1,
+            "kind": "seam",
+            "view_index": 5,
+            "point_count": 8,
+            "status": "passed",
+            "roll_deg": 45,
+            "attempts": 25,
+            "tool_contact_world": [
+              -1.642,
+              -1.125,
+              1.1735
+            ],
+            "workpiece_rotation_world": [
+              [
+                -0.00017158729390953642,
+                7.41969898360173e-05,
+                -0.9999999825263035
+              ],
+              [
+                0.7070543036361215,
+                0.7071592514907655,
+                -6.885244801579926e-05
+              ],
+              [
+                0.7071592340254349,
+                -0.7070543030954745,
+                -0.0001738008433067595
+              ]
+            ],
+            "tool": "wheel",
+            "grasp_setup": "original",
+            "surface_normal_world": [
+              -1.0,
+              -2.87530784030561e-17,
+              1.0387801911454646e-16
+            ],
+            "normal_deviation_deg": 0.0,
+            "belt_edge_margin_mm": 5,
+            "coverage": 1.0,
+            "coverage_ratio": 1.0,
+            "requested_material_allowance_mm": 0.08,
+            "material_allowance_mm": 0.08,
+            "nominal_tool_penetration_mm": 0.0,
+            "tool_clearance_adjustments": 0,
+            "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+            "seconds": 2.0807103230035864,
+            "failure_reasons": [
+              "加工姿态干涉：wp_proxy_795 / spindle_proxy_23（0.426 mm）",
+              "加工姿态干涉：wp_proxy_795 / spindle_proxy_23（0.423 mm）",
+              "加工姿态干涉：wp_proxy_795 / spindle_proxy_23（0.431 mm）",
+              "加工姿态干涉：wp_proxy_795 / spindle_proxy_23（0.422 mm）",
+              "加工姿态干涉：wp_proxy_795 / spindle_proxy_23（0.428 mm）"
+            ],
+            "budget": {
+              "seconds_limit": 12,
+              "elapsed_seconds": 2.080697630997747,
+              "call_limits": {
+                "ik": null,
+                "collision": null
+              },
+              "calls": {
+                "ik": 395,
+                "collision": 3910
+              },
+              "exhausted": false,
+              "enforcement": "checkpoints before and after bounded underlying calls"
+            },
+            "source_segment_id": 1,
+            "source_interval_mm": [
+              0.0,
+              9.05125943609612
+            ],
+            "source_length_mm": 9.05125943609612,
+            "source_coverage_ratio": 1.0,
+            "source_interval": {
+              "start_mm": 0.0,
+              "end_mm": 9.05125943609612
+            }
+          },
+          {
+            "segment_id": 7,
+            "detection_id": 2,
+            "kind": "seam",
+            "view_index": 5,
+            "point_count": 6,
+            "status": "passed",
+            "roll_deg": 60,
+            "attempts": 26,
+            "tool_contact_world": [
+              -1.642,
+              -1.125,
+              1.1735
+            ],
+            "workpiece_rotation_world": [
+              [
+                -0.00023876053160137856,
+                0.00011067111761015047,
+                -0.9999999653726557
+              ],
+              [
+                0.8659700382374738,
+                0.5000958607597148,
+                -0.00015141330410095577
+              ],
+              [
+                0.5000958266856437,
+                -0.8659700444027518,
+                -0.00021524102551523372
+              ]
+            ],
+            "tool": "wheel",
+            "grasp_setup": "original",
+            "surface_normal_world": [
+              -1.0000000000000002,
+              -1.2640543846327475e-16,
+              1.758834076130247e-17
+            ],
+            "normal_deviation_deg": 0.0,
+            "belt_edge_margin_mm": 5,
+            "coverage": 1.0,
+            "coverage_ratio": 1.0,
+            "requested_material_allowance_mm": 0.08,
+            "material_allowance_mm": 0.098,
+            "nominal_tool_penetration_mm": 0.016130683806908918,
+            "tool_clearance_adjustments": 2,
+            "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+            "seconds": 5.096437527005037,
+            "failure_reasons": [
+              "加工姿态干涉：gripper_proxy_18 / spindle_proxy_21（10.816 mm）",
+              "加工姿态干涉：gripper_proxy_18 / spindle_proxy_21（11.020 mm）",
+              "加工姿态干涉：gripper_proxy_18 / spindle_proxy_21（11.019 mm）",
+              "加工姿态干涉：gripper_proxy_18 / spindle_proxy_21（10.984 mm）",
+              "加工姿态干涉：gripper_proxy_18 / spindle_proxy_21（10.887 mm）"
+            ],
+            "budget": {
+              "seconds_limit": 12,
+              "elapsed_seconds": 5.096440916000574,
+              "call_limits": {
+                "ik": null,
+                "collision": null
+              },
+              "calls": {
+                "ik": 754,
+                "collision": 11461
+              },
+              "exhausted": false,
+              "enforcement": "checkpoints before and after bounded underlying calls"
+            },
+            "source_segment_id": 2,
+            "source_interval_mm": [
+              3.1801664060783414,
+              9.360332812156683
+            ],
+            "source_length_mm": 9.360332812156683,
+            "source_coverage_ratio": 0.6602507122451761,
+            "source_interval": {
+              "start_mm": 3.1801664060783414,
+              "end_mm": 9.360332812156683
+            }
+          }
+        ],
+        "segment_count": 2,
+        "admitted_count": 2,
+        "blocked_count": 0,
+        "complete_segment_rate": 1.0,
+        "all_paths_passed": true,
+        "seconds": 12.264213672999176,
+        "duration_s": 171.78471206743794,
+        "sample_count": 1202,
+        "motion_binding": {
+          "schema_version": 1,
+          "workpiece_id": "097",
+          "grasp_setup": "original",
+          "frames": {
+            "gripper_from_workpiece": [
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.421
+              ],
+              [
+                1.0,
+                0.0,
+                0.0,
+                -0.09
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.31
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "workpiece_from_gripper": [
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.09
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.31
+              ],
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.421
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "loading_rotation": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "joint_limits": {
+            "lower": [
+              -3.13659,
+              -1.0422,
+              -3.13659,
+              -4.35832,
+              -2.17666,
+              -6.27819
+            ],
+            "upper": [
+              3.13659,
+              1.3912600000000002,
+              1.3912600000000002,
+              4.35832,
+              2.17666,
+              6.27819
+            ]
+          },
+          "tool": {
+            "key": "wheel",
+            "geom": "abrasive_wheel"
+          },
+          "scene_sha256": "bf337dcfacccc21813c455a28c9842b45dbeb406fde19d6b64ce76d7f457d892",
+          "collision_model_sha256": "21df9e3b6d110abb40a9048144cb558ceae93054e0027611634f85ebdff0af5e",
+          "source_hashes": {
+            "workstation_motion.py": "db7b1d7ba26131ddfc4169ba52304f4b1267c4124486a1b12e536b0f1cb38ebc",
+            "workstation_planning.py": "4f2a84a05e7cab5893e7d954075b75031d30501aa4a09e60b6aaef18edc130d2",
+            "workstation_transfers.py": "f46bd20c5ba082399b835e4a8f9190431c3843218ab3b63456d34246e697df86",
+            "workstation_model.py": "1a5830da0fbca5f84f6029280ddb1e807f8c08619126bbfc12b4dc2497e563b5",
+            "workstation_tooling.py": "46d33740f4694cc0bdded5a5422bacfd8e5c1202213ce5f39b20e54471c6da66",
+            "workpiece_packages.py": "5deb46d01ebdd4f58388a075232dab0abb331c2a6119112066abb637407c1cd3",
+            "workstation.json": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866",
+            "wp_097.json": "80f25df63d1acd8ca53240fee77b7c8093b22abb18ad1e9c3c677801727e9f57"
+          },
+          "sha256": "4172d80cdc59ab199ebbc0eda6137a53e681783bbc2d6e454fdeefe3437861aa"
+        },
+        "ik_max_mm": 2.8350295367896267e-09,
+        "connecting_motion_repairs": 0,
+        "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+        "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+        "admitted_rows": [
+          {
+            "segment_id": 1,
+            "source_segment_id": 1,
+            "split_from": null,
+            "source_interval_mm": [
+              0.0,
+              9.05125943609612
+            ],
+            "source_interval": {
+              "start_mm": 0.0,
+              "end_mm": 9.05125943609612
+            },
+            "source_coverage_ratio": 1.0,
+            "grasp_setup": "original",
+            "detection_id": 1,
+            "status": "passed",
+            "coverage": 1.0,
+            "command_count": 23,
+            "command_sha256": "cd8b43961b9ea4377d5b74dcc647d6ab7da45d8bbb4a78774ad83ae12757ae0d"
+          },
+          {
+            "segment_id": 7,
+            "source_segment_id": 2,
+            "split_from": 2,
+            "source_interval_mm": [
+              3.1801664060783414,
+              9.360332812156683
+            ],
+            "source_interval": {
+              "start_mm": 3.1801664060783414,
+              "end_mm": 9.360332812156683
+            },
+            "source_coverage_ratio": 0.6602507122451761,
+            "grasp_setup": "original",
+            "detection_id": 2,
+            "status": "passed",
+            "coverage": 1.0,
+            "command_count": 21,
+            "command_sha256": "fece785f88c027855bd69344932b9d87384b29c30a8db2fb65e56f69581dd31f"
+          }
+        ],
+        "grasp_setup": "original",
+        "regrasp_checkpoints": [],
+        "complete_source_segment_count": 2,
+        "source_coverage_ratio": 1.0,
+        "admitted_subsegment_count": 1,
+        "subsegment_admission_rate": 1.0,
+        "admitted_subsegment_coverage_ratio": 1.0,
+        "split_overlap_mm": 3,
+        "split_max_depth": 3,
+        "split_cycle_policy": "independent verified grasp/approach/trace/retract/return cycle per repaired subsegment"
+      },
+      "all_requested_paths_passed": true,
+      "admitted_paths": [
+        {
+          "detection_id": 1,
+          "kind": "seam",
+          "xyz": [
+            [
+              0.10180271022660908,
+              -0.10938960208182039,
+              0.3611687379438788
+            ],
+            [
+              0.10243626638699918,
+              -0.10829913007494557,
+              0.36116884915917846
+            ],
+            [
+              0.1031543498196368,
+              -0.10721126219793722,
+              0.3611689330391882
+            ],
+            [
+              0.1039850555065335,
+              -0.10617985914882003,
+              0.36116886856377006
+            ],
+            [
+              0.10493291769054201,
+              -0.10524059293142306,
+              0.36116872647268206
+            ],
+            [
+              0.10595768513901732,
+              -0.10440781454660145,
+              0.36116860717673915
+            ],
+            [
+              0.10700162948054583,
+              -0.10366924138891448,
+              0.36116849018470304
+            ],
+            [
+              0.10803228029879493,
+              -0.10300053260576533,
+              0.36116835417647836
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.10180271022660908,
+              -0.10938960208182039,
+              0.3611687379438788
+            ],
+            [
+              0.10243626638699918,
+              -0.10829913007494557,
+              0.36116884915917846
+            ],
+            [
+              0.1031543498196368,
+              -0.10721126219793722,
+              0.3611689330391882
+            ],
+            [
+              0.1039850555065335,
+              -0.10617985914882003,
+              0.36116886856377006
+            ],
+            [
+              0.10493291769054201,
+              -0.10524059293142306,
+              0.36116872647268206
+            ],
+            [
+              0.10595768513901732,
+              -0.10440781454660145,
+              0.36116860717673915
+            ],
+            [
+              0.10700162948054583,
+              -0.10366924138891448,
+              0.36116849018470304
+            ],
+            [
+              0.10803228029879493,
+              -0.10300053260576533,
+              0.36116835417647836
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.10180288923271814,
+              -0.10938967948682021,
+              0.3622119743156133
+            ],
+            [
+              0.10225070440472733,
+              -0.10856729017220092,
+              0.3623812451433187
+            ],
+            [
+              0.10304543944525507,
+              -0.10710442207331568,
+              0.36310129198191843
+            ],
+            [
+              0.10378227867272556,
+              -0.10609609500070656,
+              0.3633982438192026
+            ],
+            [
+              0.10485592839052242,
+              -0.10512454471923359,
+              0.36340357374434723
+            ],
+            [
+              0.10607699908095403,
+              -0.10434903114696259,
+              0.36294159621069283
+            ],
+            [
+              0.10720488289481932,
+              -0.10351772394000697,
+              0.36275699579511395
+            ],
+            [
+              0.10803247837502569,
+              -0.10300061825697962,
+              0.3623227300208828
+            ]
+          ],
+          "normal": [
+            0.0001715872939095533,
+            -7.41969898360966e-05,
+            0.9999999825263035
+          ],
+          "normal_height_mm": 1.835507553849378,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 10,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 8,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 8,
+            "surface_cloud": {
+              "input_points": 1059,
+              "roi_points": 48,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 48,
+              "statistical_outliers_removed": 0,
+              "retained_points": 48,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.15307982662886502,
+            "correction_max_mm": 0.3261473575104103,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 43,
+            "converged": true,
+            "primal_residual_mm": 4.197803431524147e-06,
+            "dual_residual_mm": 0.0001826447719970975,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.326266595020869,
+              "step_max_mm": 1.6647963290884806,
+              "step_p95_mm": 1.599750019347423,
+              "step_within_phase_rms_mm": 1.326266595020869,
+              "second_difference_rms_mm": 0.43132587777885817,
+              "second_difference_max_mm": 0.7283908664325003,
+              "second_difference_p95_mm": 0.6608519826363731,
+              "second_difference_within_phase_rms_mm": 0.43132587777885817,
+              "third_difference_rms_mm": 0.6411990729827333,
+              "third_difference_max_mm": 1.1674618302329565,
+              "third_difference_p95_mm": 1.0489147323816586,
+              "third_difference_within_phase_rms_mm": 0.6411990729827333
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.2935301501084853,
+              "step_max_mm": 1.33441513964284,
+              "step_p95_mm": 1.331391211146703,
+              "step_within_phase_rms_mm": 1.2935301501084853,
+              "second_difference_rms_mm": 0.11313174217521484,
+              "second_difference_max_mm": 0.14904645130650288,
+              "second_difference_p95_mm": 0.14462353227040825,
+              "second_difference_within_phase_rms_mm": 0.11313174217521484,
+              "third_difference_rms_mm": 0.04886655581393763,
+              "third_difference_max_mm": 0.060747880286900896,
+              "third_difference_p95_mm": 0.06040241670466885,
+              "third_difference_within_phase_rms_mm": 0.04886655581393763
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 8,
+                "step_rms_mm": 1.2935301501084853,
+                "step_max_mm": 1.33441513964284,
+                "step_p95_mm": 1.331391211146703,
+                "step_within_phase_rms_mm": 1.2935301501084853,
+                "second_difference_rms_mm": 0.11313174217521484,
+                "second_difference_max_mm": 0.14904645130650288,
+                "second_difference_p95_mm": 0.14462353227040825,
+                "second_difference_within_phase_rms_mm": 0.11313174217521484,
+                "third_difference_rms_mm": 0.04886655581393763,
+                "third_difference_max_mm": 0.060747880286900896,
+                "third_difference_p95_mm": 0.06040241670466885,
+                "third_difference_within_phase_rms_mm": 0.04886655581393763
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1059,
+              "roi_points": 48,
+              "nonroi_points": 1011,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "annulus_width_mm": 2.335758374629936,
+              "annulus_gap_mm": 0.25,
+              "annulus_candidate_points": 142,
+              "roi_tangent_radius_mm": 4.671516749259872,
+              "reason": "degenerate_annulus_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 8,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "view_index": 5,
+          "segment_id": 1,
+          "source_segment_id": 1,
+          "source_length_mm": 9.05125943609612,
+          "source_interval_mm": [
+            0.0,
+            9.05125943609612
+          ],
+          "coverage_ratio": 1.0,
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 9.05125943609612
+          },
+          "source_coverage_ratio": 1.0,
+          "grasp_setup": "original"
+        },
+        {
+          "detection_id": 2,
+          "kind": "seam",
+          "xyz": [
+            [
+              0.09308034494038306,
+              -0.12094414877041348,
+              0.3611693037223226
+            ],
+            [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            [
+              0.09503142299228662,
+              -0.11829129196432205,
+              0.3611691363302819
+            ],
+            [
+              0.09590533191669912,
+              -0.11711939186770928,
+              0.3611690794148588
+            ],
+            [
+              0.09677155856724996,
+              -0.11598763776255508,
+              0.36116904389637905
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09308034494038306,
+              -0.12094414877041348,
+              0.3611693037223226
+            ],
+            [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            [
+              0.09503142299228662,
+              -0.11829129196432205,
+              0.3611691363302819
+            ],
+            [
+              0.09590533191669912,
+              -0.11711939186770928,
+              0.3611690794148588
+            ],
+            [
+              0.09677155856724996,
+              -0.11598763776255508,
+              0.36116904389637905
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.09294913781710205,
+              -0.12106561720757796,
+              0.3631300399741805
+            ],
+            [
+              0.09319069942118394,
+              -0.12076243628723175,
+              0.3629367129521106
+            ],
+            [
+              0.09435405851596546,
+              -0.11940285145705289,
+              0.36244090444010796
+            ],
+            [
+              0.0950933810283692,
+              -0.11818927737977601,
+              0.3624160390779905
+            ],
+            [
+              0.09594462645006237,
+              -0.11687410412226178,
+              0.36240307260976157
+            ],
+            [
+              0.09677185838516889,
+              -0.11598777673520665,
+              0.362424770320353
+            ]
+          ],
+          "normal": [
+            0.00023876053160121582,
+            -0.00011067111761020617,
+            0.9999999653726556
+          ],
+          "normal_height_mm": 1.9497814898570611,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.098,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 10,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 8,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 7,
+            "surface_cloud": {
+              "input_points": 1067,
+              "roi_points": 52,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 52,
+              "statistical_outliers_removed": 0,
+              "retained_points": 52,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.16877882421951665,
+            "correction_max_mm": 0.3499999999999943,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 31,
+            "converged": true,
+            "primal_residual_mm": 7.230941350864116e-05,
+            "dual_residual_mm": 0.0001863151161283347,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.38007778943523,
+              "step_max_mm": 1.7894137378150228,
+              "step_p95_mm": 1.7225758783637128,
+              "step_within_phase_rms_mm": 1.38007778943523,
+              "second_difference_rms_mm": 0.3983199475770639,
+              "second_difference_max_mm": 0.6079954713729231,
+              "second_difference_p95_mm": 0.5681366698947914,
+              "second_difference_within_phase_rms_mm": 0.3983199475770639,
+              "third_difference_rms_mm": 0.5489371125314425,
+              "third_difference_max_mm": 0.7765397935263425,
+              "third_difference_p95_mm": 0.739325964370975,
+              "third_difference_within_phase_rms_mm": 0.5489371125314425
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.3470337734534499,
+              "step_max_mm": 1.4811352252826469,
+              "step_p95_mm": 1.4753559400088854,
+              "step_within_phase_rms_mm": 1.3470337734534499,
+              "second_difference_rms_mm": 0.10744607553835132,
+              "second_difference_max_mm": 0.16531847097346908,
+              "second_difference_p95_mm": 0.16472226755640723,
+              "second_difference_within_phase_rms_mm": 0.10744607553835132,
+              "third_difference_rms_mm": 0.05049370313026193,
+              "third_difference_max_mm": 0.08458386083655299,
+              "third_difference_p95_mm": 0.07838625452119827,
+              "third_difference_within_phase_rms_mm": 0.05049370313026193
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 8,
+                "step_rms_mm": 1.3470337734534499,
+                "step_max_mm": 1.4811352252826469,
+                "step_p95_mm": 1.4753559400088854,
+                "step_within_phase_rms_mm": 1.3470337734534499,
+                "second_difference_rms_mm": 0.10744607553835132,
+                "second_difference_max_mm": 0.16531847097346908,
+                "second_difference_p95_mm": 0.16472226755640723,
+                "second_difference_within_phase_rms_mm": 0.10744607553835132,
+                "third_difference_rms_mm": 0.05049370313026193,
+                "third_difference_max_mm": 0.08458386083655299,
+                "third_difference_p95_mm": 0.07838625452119827,
+                "third_difference_within_phase_rms_mm": 0.05049370313026193
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1067,
+              "roi_points": 52,
+              "nonroi_points": 1015,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "annulus_width_mm": 2.6234193949175566,
+              "annulus_gap_mm": 0.25,
+              "annulus_candidate_points": 166,
+              "roi_tangent_radius_mm": 5.246838789835113,
+              "reason": "degenerate_annulus_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 7,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "view_index": 5,
+          "segment_id": 7,
+          "split_from": 2,
+          "source_segment_id": 2,
+          "source_interval_mm": [
+            3.1801664060783414,
+            9.360332812156683
+          ],
+          "source_length_mm": 9.360332812156683,
+          "coverage_ratio": 0.6602507122451761,
+          "overlap_mm": 3.0,
+          "source_interval": {
+            "start_mm": 3.1801664060783414,
+            "end_mm": 9.360332812156683
+          },
+          "source_coverage_ratio": 0.6602507122451761,
+          "grasp_setup": "original"
+        }
+      ],
+      "continuous_state_before_motion": {
+        "station_identity": 130027645154992,
+        "model_identity": 130027645012912,
+        "data_identity": 130027648819248,
+        "workpiece_body_id": 10,
+        "qpos_sha256": "782b3c12cf9aeafbc68a1fb40713c307f245b9fc72021a86019c0b77a6119202",
+        "qvel_sha256": "7e0ad69bef8c626da3fe6af27b13e59bec5d611c1feb1584a7d5201f41cfd803",
+        "mesh_vertices_sha256": "e37d36665a9ad462c77ccf5ea5b256873220aa51e04ea8584c696d22003c2e4b",
+        "simulation_time_s": 202.1640000002372,
+        "tool": "wheel",
+        "grasp_setup": "original",
+        "fixture_attached": true,
+        "grasp_attached": false
+      },
+      "removal_identity": 130027609292192,
+      "execution": {
+        "simulation_steps": 86093,
+        "simulated_seconds": 172.18600000082216,
+        "simulation_start_s": 202.1640000002372,
+        "tracking_trace_rms_mm": 0.24816744986379627,
+        "tracking_trace_p95_mm": 0.5810985165449121,
+        "tracking_trace_max_mm": 0.6667471911380374,
+        "tracking_trace_orientation_p95_deg": 0.015207499867718624,
+        "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+        "unexpected_contact_count": 0,
+        "unexpected_contacts": [],
+        "tool_contact_steps": 2,
+        "contact_duration_s": 0.004,
+        "stock_engagement_duration_s": 0.38,
+        "phase_duration_s": {
+          "grasp": 8.1,
+          "lift": 7.126,
+          "transfer": 64.626,
+          "approach": 7.2,
+          "trace": 2.38,
+          "retract": 4.5,
+          "return": 64.736,
+          "release": 8.742,
+          "home": 4.776
+        },
+        "segment_phase_timing": [
+          {
+            "segment_id": 0,
+            "phase": "grasp",
+            "duration_s": 8.1,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "lift",
+            "duration_s": 7.126,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "transfer",
+            "duration_s": 64.626,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 1,
+            "phase": "approach",
+            "duration_s": 3.6,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.23
+          },
+          {
+            "segment_id": 1,
+            "phase": "trace",
+            "duration_s": 1.358,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.15
+          },
+          {
+            "segment_id": 1,
+            "phase": "retract",
+            "duration_s": 2.25,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "return",
+            "duration_s": 64.736,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 7,
+            "phase": "approach",
+            "duration_s": 3.6,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 7,
+            "phase": "trace",
+            "duration_s": 1.022,
+            "tool_contact_duration_s": 0.004,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 7,
+            "phase": "retract",
+            "duration_s": 2.25,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "release",
+            "duration_s": 8.742,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          },
+          {
+            "segment_id": 0,
+            "phase": "home",
+            "duration_s": 4.776,
+            "tool_contact_duration_s": 0.0,
+            "stock_engagement_duration_s": 0.0
+          }
+        ],
+        "stock_engagement_sample_interval_s": 0.01,
+        "max_contact_force_n": 1535.2465825016368,
+        "interrupted": false,
+        "last_phase": "home",
+        "rigid_grasp_constraint": true,
+        "joint_positions_teleported_during_execution": false,
+        "material_removal_simulated": true,
+        "material_removal_model": "geometric swept-wheel clipping of generated excess",
+        "tool": {
+          "key": "wheel",
+          "label": "固定主轴磨轮 · Ø45 × 18 mm",
+          "geom": "abrasive_wheel",
+          "contact_world_m": [
+            -1.642,
+            -1.125,
+            1.156
+          ],
+          "normal_world": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "half_size_m": [
+            0.009,
+            0.0225,
+            0.0225
+          ],
+          "geometry_source": "supplied stiff_spindle_c8.stl; configured front abrasive face",
+          "real_process_calibrated": false
+        },
+        "force_control_validated": false,
+        "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+        "surface_tracking_p95_mm": 0.5631873209209467,
+        "surface_tracking_max_mm": 0.6509443781237549,
+        "grasp_surface_deflection_p95_mm": 0.0003934652735550092,
+        "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+        "removal": {
+          "initial_peak_mm": 4.9916208132061435,
+          "remaining_peak_mm": 0.16054146684246762,
+          "modified_vertices": 445,
+          "vertex_completion_rate": 1.0,
+          "residual_regions": [
+            {
+              "name": "added_defect_0",
+              "kind": "seam",
+              "region": "top_flange",
+              "remaining_peak_mm": 0.16054146684246762,
+              "vertices_above_0_3mm": 0
+            }
+          ],
+          "nominal_cad_modified": false,
+          "rate_mm_s": null,
+          "rate_calibrated": false,
+          "scope": "generated excess removed inside the actual swept tool footprint along CAD surface normals; a configured synthetic rate limits depth per engaged second; vertex statistics do not measure material volume, force or surface finish"
+        }
+      },
+      "continuous_state_after_motion": {
+        "station_identity": 130027645154992,
+        "model_identity": 130027645012912,
+        "data_identity": 130027648819248,
+        "workpiece_body_id": 10,
+        "qpos_sha256": "dd136a7880b242520ffbf1805428d4819aaa3a799e54133a9e8d7f2295070a23",
+        "qvel_sha256": "f0c65ef476eca661229193fb64981275f3d94810bb779e80c06f928db48edb72",
+        "mesh_vertices_sha256": "326ff4f6b583d54de665836ddbbeb88589561b024b083ba2bccd5bf0241586e0",
+        "simulation_time_s": 374.35000000105936,
+        "tool": "wheel",
+        "grasp_setup": "original",
+        "fixture_attached": true,
+        "grasp_attached": false
+      },
+      "motion_gate_passed": true,
+      "status": "completed"
+    }
+  ],
+  "executed_source_coverage": {
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "length_mm": 9.05125943609612,
+        "covered_mm": 9.05125943609612,
+        "coverage_ratio": 1.0,
+        "intervals_mm": [
+          [
+            0.0,
+            9.05125943609612
+          ]
+        ]
+      },
+      {
+        "source_segment_id": 2,
+        "length_mm": 9.360332812156683,
+        "covered_mm": 9.360332812156683,
+        "coverage_ratio": 1.0,
+        "intervals_mm": [
+          [
+            0.0,
+            6.1801664060783414
+          ],
+          [
+            3.1801664060783414,
+            9.360332812156683
+          ]
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "length_mm": 10.448170961487293,
+        "covered_mm": 10.44817096148729,
+        "coverage_ratio": 0.9999999999999998,
+        "intervals_mm": [
+          [
+            0.0,
+            10.44817096148729
+          ]
+        ]
+      }
+    ],
+    "complete_source_segment_count": 3,
+    "source_coverage_ratio": 1.0
+  },
+  "simulation_motion_passed": true,
+  "registered_source_regions_verified": true,
+  "command": [
+    "runs/enterprise_offline_20261123/coverage9501_20261202/execute_multihead.py",
+    "--operations",
+    "runs/enterprise_offline_20261123/coverage9501_20261202/multihead_operations.json",
+    "--unlimited-sweep",
+    "--output",
+    "runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_unlimited_01"
+  ],
+  "initial_continuous_state": {
+    "station_identity": 130027645154992,
+    "model_identity": 130027645012912,
+    "data_identity": 130027648819248,
+    "workpiece_body_id": 10,
+    "qpos_sha256": "b4158f76f733e31564ed61154e66e05981327e60fc56282d869a4a3c1682963b",
+    "qvel_sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa",
+    "mesh_vertices_sha256": "944804246c3abece43c20b31693a7cd09f3de047f60acbdda39142b38be7d9a3",
+    "simulation_time_s": 0.0,
+    "tool": "belt",
+    "grasp_setup": "original",
+    "fixture_attached": true,
+    "grasp_attached": false
+  },
+  "removal_identity": 130027609292192,
+  "final_original_source_anchors": {
+    "original_source_segment_count": 3,
+    "original_anchor_count": 25,
+    "signed_limits_mm": {
+      "lower": -0.3,
+      "upper": 0.3
+    },
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "registered_anchor_count": 8,
+        "observed_anchor_count": 8,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.10180271022660908,
+              -0.10938960208182039,
+              0.3611687379438788
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.10207187847462626,
+              0.15258289565168093
+            ],
+            "estimate_mm": 0.0992103565519159,
+            "strongest_positive_estimate_mm": 0.0992103565519159,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.261159235986746,
+            "nominal_xyz_m": [
+              0.10243626638699918,
+              -0.10829913007494557,
+              0.36116884915917846
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08927736394654844,
+              0.11991289145715285
+            ],
+            "estimate_mm": 0.06654035872946783,
+            "strongest_positive_estimate_mm": 0.06654035872946783,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.5646546679277726,
+            "nominal_xyz_m": [
+              0.1031543498196368,
+              -0.10721126219793722,
+              0.3611689330391882
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.1001745725822645,
+              0.1584225874179826
+            ],
+            "estimate_mm": 0.10505005787633757,
+            "strongest_positive_estimate_mm": 0.10505005787633757,
+            "observation_count": 53,
+            "positive_observation_count": 8,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.8889900454390207,
+            "nominal_xyz_m": [
+              0.1039850555065335,
+              -0.10617985914882003,
+              0.36116886856377006
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.10293529081419936,
+              0.11394338006875879
+            ],
+            "estimate_mm": 0.06057085689919374,
+            "strongest_positive_estimate_mm": 0.06057085689919374,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 5.223405185943082,
+            "nominal_xyz_m": [
+              0.10493291769054201,
+              -0.10524059293142306,
+              0.36116872647268206
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09702356486592559,
+              0.08570556892428872
+            ],
+            "estimate_mm": 0.028971488352090773,
+            "strongest_positive_estimate_mm": 0.028971488352090773,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.543885468231388,
+            "nominal_xyz_m": [
+              0.10595768513901732,
+              -0.10440781454660145,
+              0.36116860717673915
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09195106795935426,
+              0.10523757791925785
+            ],
+            "estimate_mm": 0.048978022009824755,
+            "strongest_positive_estimate_mm": 0.048978022009824755,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.822677910792814,
+            "nominal_xyz_m": [
+              0.10700162948054583,
+              -0.10366924138891448,
+              0.36116849018470304
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09914502609674819,
+              0.11956701419628835
+            ],
+            "estimate_mm": 0.05115846256971101,
+            "strongest_positive_estimate_mm": 0.05115846256971101,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.05125943609612,
+            "nominal_xyz_m": [
+              0.10803228029879493,
+              -0.10300053260576533,
+              0.36116835417647836
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08080086068860472,
+              0.16232946645741442
+            ],
+            "estimate_mm": 0.11059329261855769,
+            "strongest_positive_estimate_mm": 0.11059329261855769,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          }
+        ]
+      },
+      {
+        "source_segment_id": 2,
+        "registered_anchor_count": 8,
+        "observed_anchor_count": 8,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.09126651914021376,
+              -0.1235558701124299,
+              0.3611696163629878
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.10155455323502124,
+              0.1056751344359117
+            ],
+            "estimate_mm": 0.05223461393355869,
+            "strongest_positive_estimate_mm": 0.05223461393355869,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.0173326513165497,
+            "nominal_xyz_m": [
+              0.09183064895527189,
+              -0.12270927500768171,
+              0.36116955460825706
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.1326696051013413,
+              0.09217612415330607
+            ],
+            "estimate_mm": 0.028978072626803995,
+            "strongest_positive_estimate_mm": 0.028978072626803995,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.196203028134485,
+            "nominal_xyz_m": [
+              0.09250329499584903,
+              -0.12174114141660229,
+              0.3611694158335039
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08096386037512118,
+              0.10397005488778407
+            ],
+            "estimate_mm": 0.03399524922818313,
+            "strongest_positive_estimate_mm": 0.03399524922818313,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.538570064784721,
+            "nominal_xyz_m": [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.07600898384842537,
+              0.13284403466216477
+            ],
+            "estimate_mm": 0.07349100395495084,
+            "strongest_positive_estimate_mm": 0.07349100395495084,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 1
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 4.9921193046217125,
+            "nominal_xyz_m": [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09301092874626814,
+              0.11535109466670887
+            ],
+            "estimate_mm": 0.0519295524317902,
+            "strongest_positive_estimate_mm": 0.0519295524317902,
+            "observation_count": 53,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.473254529877959,
+            "nominal_xyz_m": [
+              0.09503142299228662,
+              -0.11829129196432205,
+              0.3611691363302819
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.05746853432002445,
+              0.25501681463799575
+            ],
+            "estimate_mm": 0.1888188774700101,
+            "strongest_positive_estimate_mm": 0.1888188774700101,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.93512547077807,
+            "nominal_xyz_m": [
+              0.09590533191669912,
+              -0.11711939186770928,
+              0.3611690794148588
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.07093661693729476,
+              0.19469726357922448
+            ],
+            "estimate_mm": 0.14365420733645604,
+            "strongest_positive_estimate_mm": 0.14365420733645604,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.360332812156683,
+            "nominal_xyz_m": [
+              0.09677155856724996,
+              -0.11598763776255508,
+              0.36116904389637905
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.0924729707402563,
+              0.22044179949415768
+            ],
+            "estimate_mm": 0.16932978519597014,
+            "strongest_positive_estimate_mm": 0.16932978519597014,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          }
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "registered_anchor_count": 9,
+        "observed_anchor_count": 9,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.08567690710708573,
+              -0.1404664214272068,
+              0.36116847249733863
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.11373309683548427,
+              0.10082415020349225
+            ],
+            "estimate_mm": 0.029287216909257913,
+            "strongest_positive_estimate_mm": 0.027661532754812906,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.18698505922429,
+            "nominal_xyz_m": [
+              0.08563058197117739,
+              -0.13928034069479378,
+              0.36116856632349187
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09209383949337284,
+              0.08344641764660407
+            ],
+            "estimate_mm": 0.023127801167894983,
+            "strongest_positive_estimate_mm": 0.016749694393269187,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.441126457908276,
+            "nominal_xyz_m": [
+              0.08567332108213185,
+              -0.13802692774916533,
+              0.36116862971803587
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.07263997286504584,
+              0.10215279712430239
+            ],
+            "estimate_mm": 0.03536213581830231,
+            "strongest_positive_estimate_mm": 0.02719908787561763,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.7721129442784056,
+            "nominal_xyz_m": [
+              0.08583800227525012,
+              -0.13670616844884823,
+              0.3611686761820671
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.11730060051391109,
+              0.09594378987176683
+            ],
+            "estimate_mm": 0.029613923421011833,
+            "strongest_positive_estimate_mm": 0.029613923421011833,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 5.157022635818072,
+            "nominal_xyz_m": [
+              0.08614128127885796,
+              -0.1353548739961306,
+              0.36116871796397476
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09089391615346194,
+              0.074897683303708
+            ],
+            "estimate_mm": 0.008567825404414626,
+            "strongest_positive_estimate_mm": 0.008567825404414626,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.552213622380826,
+            "nominal_xyz_m": [
+              0.08659345223231382,
+              -0.13403498789657722,
+              0.36116867276973363
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09830308502570934,
+              0.07543405118055024
+            ],
+            "estimate_mm": 0.022061266479885044,
+            "strongest_positive_estimate_mm": 0.022061266479885044,
+            "observation_count": 53,
+            "positive_observation_count": 8,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.909996500717224,
+            "nominal_xyz_m": [
+              0.0871778386824274,
+              -0.13280939954071344,
+              0.36116861278443135
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08053734114066703,
+              0.11423924007030323
+            ],
+            "estimate_mm": 0.05163776829461262,
+            "strongest_positive_estimate_mm": 0.05163776829461262,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.209134005159907,
+            "nominal_xyz_m": [
+              0.08786531456182269,
+              -0.1317070678511462,
+              0.36116848288040637
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.07912164198133877,
+              0.08647282737677177
+            ],
+            "estimate_mm": 0.023796849508417126,
+            "strongest_positive_estimate_mm": 0.023796849508417126,
+            "observation_count": 53,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 8,
+            "source_arc_mm": 10.44817096148729,
+            "nominal_xyz_m": [
+              0.08860029313733844,
+              -0.13070956143079715,
+              0.3611686013721594
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08970014341978176,
+              0.08826001314489483
+            ],
+            "estimate_mm": 0.01754259110812928,
+            "strongest_positive_estimate_mm": 0.005904630509874334,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          }
+        ]
+      }
+    ],
+    "truth_used_for_decision": false
+  },
+  "final_quality": {
+    "scan": {
+      "metrics": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 243,
+        "tn": 1276520,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0,
+        "accuracy": 0.9998096749357555,
+        "visible_defect_count": 1,
+        "matched_defect_count": 0,
+        "object_recall": 0.0,
+        "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+        "truth_used_for_inference": false
+      },
+      "view_count": 6,
+      "supplementary_view_deg": null,
+      "seconds": 11.100927886000136,
+      "prediction_revision": 5,
+      "camera_fixed": true,
+      "encoder_fusion": true,
+      "review_path_guard": {
+        "blocked_paths": [],
+        "blocked_paths_count": 0,
+        "protected_observations": []
+      },
+      "generated_defects": 1,
+      "active_defects_for_evaluation": 1,
+      "unobserved_defects": 0,
+      "learned_detector": null,
+      "region_reinspection": {
+        "regions": [
+          {
+            "id": 1,
+            "kind": "seam",
+            "status": "verified",
+            "status_reason": "signed_interval_within_limits",
+            "positive_excess": false,
+            "overgrind": false,
+            "negative_limit_risk": false,
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 8,
+            "observed_anchors": 8,
+            "anchor_coverage": 1.0,
+            "peak_mm": 0.11059329261855769,
+            "trough_mm": -0.045356303230590825,
+            "signed_peak_mm": 0.11059329261855769,
+            "lower_peak_mm": -0.10293529081419936,
+            "upper_peak_mm": 0.16232946645741442,
+            "anchor_bounds_mm": [
+              [
+                -0.10207187847462626,
+                0.15258289565168093
+              ],
+              [
+                -0.08927736394654844,
+                0.11991289145715285
+              ],
+              [
+                -0.1001745725822645,
+                0.1584225874179826
+              ],
+              [
+                -0.10293529081419936,
+                0.11394338006875879
+              ],
+              [
+                -0.09702356486592559,
+                0.08570556892428872
+              ],
+              [
+                -0.09195106795935426,
+                0.10523757791925785
+              ],
+              [
+                -0.09914502609674819,
+                0.11956701419628835
+              ],
+              [
+                -0.08080086068860472,
+                0.16232946645741442
+              ]
+            ],
+            "anchor_estimates_mm": [
+              0.0992103565519159,
+              0.06654035872946783,
+              0.10505005787633757,
+              0.06057085689919374,
+              0.028971488352090773,
+              0.048978022009824755,
+              0.05115846256971101,
+              0.11059329261855769
+            ],
+            "anchor_observation_counts": [
+              54,
+              54,
+              53,
+              54,
+              54,
+              54,
+              54,
+              54
+            ],
+            "anchor_positive_lower_mm": [
+              0.04583781745215088,
+              0.013167826001782804,
+              0.051677528334692545,
+              0.007198333729628685,
+              -0.024401028445394306,
+              -0.002689222871761189,
+              -0.01725008905686632,
+              0.05885711877970094
+            ],
+            "anchor_positive_estimates_mm": [
+              0.0992103565519159,
+              0.06654035872946783,
+              0.10505005787633757,
+              0.06057085689919374,
+              0.028971488352090773,
+              0.048978022009824755,
+              0.05115846256971101,
+              0.11059329261855769
+            ],
+            "anchor_positive_observation_counts": [
+              9,
+              9,
+              8,
+              9,
+              9,
+              9,
+              9,
+              9
+            ],
+            "anchor_positive_view_indices": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              3,
+              0,
+              3
+            ],
+            "points_m": [
+              [
+                0.10180271022660908,
+                -0.10938960208182039,
+                0.3611687379438788
+              ],
+              [
+                0.10243626638699918,
+                -0.10829913007494557,
+                0.36116884915917846
+              ],
+              [
+                0.1031543498196368,
+                -0.10721126219793722,
+                0.3611689330391882
+              ],
+              [
+                0.1039850555065335,
+                -0.10617985914882003,
+                0.36116886856377006
+              ],
+              [
+                0.10493291769054201,
+                -0.10524059293142306,
+                0.36116872647268206
+              ],
+              [
+                0.10595768513901732,
+                -0.10440781454660145,
+                0.36116860717673915
+              ],
+              [
+                0.10700162948054583,
+                -0.10366924138891448,
+                0.36116849018470304
+              ],
+              [
+                0.10803228029879493,
+                -0.10300053260576533,
+                0.36116835417647836
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "kind": "seam",
+            "status": "verified",
+            "status_reason": "signed_interval_within_limits",
+            "positive_excess": false,
+            "overgrind": false,
+            "negative_limit_risk": false,
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 8,
+            "observed_anchors": 8,
+            "anchor_coverage": 1.0,
+            "peak_mm": 0.1888188774700101,
+            "trough_mm": -0.06653983475027092,
+            "signed_peak_mm": 0.1888188774700101,
+            "lower_peak_mm": -0.1326696051013413,
+            "upper_peak_mm": 0.25501681463799575,
+            "anchor_bounds_mm": [
+              [
+                -0.10155455323502124,
+                0.1056751344359117
+              ],
+              [
+                -0.1326696051013413,
+                0.09217612415330607
+              ],
+              [
+                -0.08096386037512118,
+                0.10397005488778407
+              ],
+              [
+                -0.07600898384842537,
+                0.13284403466216477
+              ],
+              [
+                -0.09301092874626814,
+                0.11535109466670887
+              ],
+              [
+                -0.05746853432002445,
+                0.25501681463799575
+              ],
+              [
+                -0.07093661693729476,
+                0.19469726357922448
+              ],
+              [
+                -0.0924729707402563,
+                0.22044179949415768
+              ]
+            ],
+            "anchor_estimates_mm": [
+              0.05223461393355869,
+              0.028978072626803995,
+              0.03399524922818313,
+              0.07349100395495084,
+              0.0519295524317902,
+              0.1888188774700101,
+              0.14365420733645604,
+              0.16932978519597014
+            ],
+            "anchor_observation_counts": [
+              54,
+              54,
+              54,
+              54,
+              53,
+              54,
+              54,
+              54
+            ],
+            "anchor_positive_lower_mm": [
+              -0.0012059065687943238,
+              -0.03421997889969809,
+              -0.035979556431417814,
+              0.014137973247736906,
+              -0.011491989803128468,
+              0.12262094030202444,
+              0.09261115109368759,
+              0.1182177708977826
+            ],
+            "anchor_positive_estimates_mm": [
+              0.05223461393355869,
+              0.028978072626803995,
+              0.03399524922818313,
+              0.07349100395495084,
+              0.0519295524317902,
+              0.1888188774700101,
+              0.14365420733645604,
+              0.16932978519597014
+            ],
+            "anchor_positive_observation_counts": [
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9
+            ],
+            "anchor_positive_view_indices": [
+              2,
+              4,
+              0,
+              1,
+              4,
+              5,
+              3,
+              3
+            ],
+            "points_m": [
+              [
+                0.09126651914021376,
+                -0.1235558701124299,
+                0.3611696163629878
+              ],
+              [
+                0.09183064895527189,
+                -0.12270927500768171,
+                0.36116955460825706
+              ],
+              [
+                0.09250329499584903,
+                -0.12174114141660229,
+                0.3611694158335039
+              ],
+              [
+                0.09329053244940345,
+                -0.12065384825033412,
+                0.36116926288639467
+              ],
+              [
+                0.09415315696116706,
+                -0.11948394041562256,
+                0.3611692117415691
+              ],
+              [
+                0.09503142299228662,
+                -0.11829129196432205,
+                0.3611691363302819
+              ],
+              [
+                0.09590533191669912,
+                -0.11711939186770928,
+                0.3611690794148588
+              ],
+              [
+                0.09677155856724996,
+                -0.11598763776255508,
+                0.36116904389637905
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "kind": "seam",
+            "status": "verified",
+            "status_reason": "signed_interval_within_limits",
+            "positive_excess": false,
+            "overgrind": false,
+            "negative_limit_risk": false,
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 9,
+            "observed_anchors": 9,
+            "anchor_coverage": 1.0,
+            "peak_mm": 0.05163776829461262,
+            "trough_mm": -0.05484815501243257,
+            "signed_peak_mm": -0.05484815501243257,
+            "lower_peak_mm": -0.11730060051391109,
+            "upper_peak_mm": 0.11423924007030323,
+            "anchor_bounds_mm": [
+              [
+                -0.11373309683548427,
+                0.10082415020349225
+              ],
+              [
+                -0.09209383949337284,
+                0.08344641764660407
+              ],
+              [
+                -0.07263997286504584,
+                0.10215279712430239
+              ],
+              [
+                -0.11730060051391109,
+                0.09594378987176683
+              ],
+              [
+                -0.09089391615346194,
+                0.074897683303708
+              ],
+              [
+                -0.09830308502570934,
+                0.07543405118055024
+              ],
+              [
+                -0.08053734114066703,
+                0.11423924007030323
+              ],
+              [
+                -0.07912164198133877,
+                0.08647282737677177
+              ],
+              [
+                -0.08970014341978176,
+                0.08826001314489483
+              ]
+            ],
+            "anchor_estimates_mm": [
+              0.029287216909257913,
+              0.023127801167894983,
+              0.03536213581830231,
+              0.029613923421011833,
+              0.008567825404414626,
+              0.022061266479885044,
+              0.05163776829461262,
+              0.023796849508417126,
+              0.01754259110812928
+            ],
+            "anchor_observation_counts": [
+              54,
+              54,
+              54,
+              54,
+              54,
+              53,
+              54,
+              53,
+              54
+            ],
+            "anchor_positive_lower_mm": [
+              -0.025562583752921673,
+              -0.03654876785958154,
+              -0.022882997289931484,
+              -0.03671594302974315,
+              -0.05776203249487874,
+              -0.031311518220780155,
+              -0.010963703481077995,
+              -0.03887912835993752,
+              -0.04746813089348921
+            ],
+            "anchor_positive_estimates_mm": [
+              0.027661532754812906,
+              0.016749694393269187,
+              0.02719908787561763,
+              0.029613923421011833,
+              0.008567825404414626,
+              0.022061266479885044,
+              0.05163776829461262,
+              0.023796849508417126,
+              0.005904630509874334
+            ],
+            "anchor_positive_observation_counts": [
+              9,
+              9,
+              9,
+              9,
+              9,
+              8,
+              9,
+              9,
+              9
+            ],
+            "anchor_positive_view_indices": [
+              2,
+              2,
+              3,
+              5,
+              5,
+              2,
+              4,
+              4,
+              2
+            ],
+            "points_m": [
+              [
+                0.08567690710708573,
+                -0.1404664214272068,
+                0.36116847249733863
+              ],
+              [
+                0.08563058197117739,
+                -0.13928034069479378,
+                0.36116856632349187
+              ],
+              [
+                0.08567332108213185,
+                -0.13802692774916533,
+                0.36116862971803587
+              ],
+              [
+                0.08583800227525012,
+                -0.13670616844884823,
+                0.3611686761820671
+              ],
+              [
+                0.08614128127885796,
+                -0.1353548739961306,
+                0.36116871796397476
+              ],
+              [
+                0.08659345223231382,
+                -0.13403498789657722,
+                0.36116867276973363
+              ],
+              [
+                0.0871778386824274,
+                -0.13280939954071344,
+                0.36116861278443135
+              ],
+              [
+                0.08786531456182269,
+                -0.1317070678511462,
+                0.36116848288040637
+              ],
+              [
+                0.08860029313733844,
+                -0.13070956143079715,
+                0.3611686013721594
+              ]
+            ]
+          }
+        ],
+        "verified": 3,
+        "needs_rework": 0,
+        "uncertain": 0,
+        "overgrind": 0,
+        "negative_limit_risk": 0,
+        "automatic_regrind_allowed": true,
+        "insufficient": 0,
+        "coverage_scope": "limited_view_or_roi",
+        "signed_limits_mm": {
+          "lower": -0.3,
+          "upper": 0.3
+        },
+        "uncertainty_model": {
+          "sigma_multiplier": 2,
+          "source": "reported effective camera-depth noise projected onto each CAD normal",
+          "cross_view_fusion": "extreme interval envelope",
+          "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+          "calibrated": false
+        },
+        "invalid_observations": [],
+        "truth_used_for_decision": false,
+        "local_baseline": {
+          "baseline": [
+            {
+              "height_mm": -0.026039298065610998,
+              "sigma_mm": 0.03297420064662581,
+              "side": -1,
+              "point_m": [
+                0.1477335710399761,
+                -0.07256336773303323,
+                0.3609997737949386
+              ]
+            },
+            {
+              "height_mm": 0.017294589164799444,
+              "sigma_mm": 0.0332337194625625,
+              "side": -1,
+              "point_m": [
+                0.15661320306673235,
+                -0.08013198912087682,
+                0.3609997445864376
+              ]
+            },
+            {
+              "height_mm": 0.01542213328717745,
+              "sigma_mm": 0.03345698853850759,
+              "side": -1,
+              "point_m": [
+                0.15204412972633793,
+                -0.08591095117167014,
+                0.360999819576166
+              ]
+            },
+            {
+              "height_mm": -0.013626141458225525,
+              "sigma_mm": 0.033531584659864534,
+              "side": -1,
+              "point_m": [
+                0.16514708039329068,
+                -0.08856409733047871,
+                0.36099969365958245
+              ]
+            },
+            {
+              "height_mm": -0.0019819181810665303,
+              "sigma_mm": 0.03203623992520543,
+              "side": -1,
+              "point_m": [
+                0.14705038450368293,
+                -0.09060607212002753,
+                0.36100057376310685
+              ]
+            },
+            {
+              "height_mm": -0.04678514406175856,
+              "sigma_mm": 0.03398115228629219,
+              "side": -1,
+              "point_m": [
+                0.1534824183581194,
+                -0.10911683008550577,
+                0.369999785603212
+              ]
+            },
+            {
+              "height_mm": -0.008289206316179097,
+              "sigma_mm": 0.03416716504403738,
+              "side": -1,
+              "point_m": [
+                0.16095930108518508,
+                -0.11419733491646061,
+                0.3699998524094558
+              ]
+            },
+            {
+              "height_mm": -0.0030032991836510163,
+              "sigma_mm": 0.034386826196842545,
+              "side": -1,
+              "point_m": [
+                0.1507591917432556,
+                -0.1192504872178578,
+                0.3699999885456126
+              ]
+            },
+            {
+              "height_mm": 0.034142025635180984,
+              "sigma_mm": 0.03457728353276917,
+              "side": -1,
+              "point_m": [
+                0.16200609479618053,
+                -0.12441149168927834,
+                0.36999961425186356
+              ]
+            },
+            {
+              "height_mm": -0.01790647842832562,
+              "sigma_mm": 0.0346518620434787,
+              "side": -1,
+              "point_m": [
+                0.14243482939923194,
+                -0.12523680112466917,
+                0.36999989325522475
+              ]
+            },
+            {
+              "height_mm": -0.0064723258242246305,
+              "sigma_mm": 0.03487345154862779,
+              "side": -1,
+              "point_m": [
+                0.13757652748351146,
+                -0.13040726157711624,
+                0.36999949527867343
+              ]
+            },
+            {
+              "height_mm": -0.04023406592652066,
+              "sigma_mm": 0.034950524916085246,
+              "side": -1,
+              "point_m": [
+                0.14484414048828428,
+                -0.13256801023856724,
+                0.36999947040049663
+              ]
+            },
+            {
+              "height_mm": -0.04074461948707485,
+              "sigma_mm": 0.0350249602497063,
+              "side": -1,
+              "point_m": [
+                0.15334567311648897,
+                -0.13478418353445315,
+                0.3699996566468758
+              ]
+            },
+            {
+              "height_mm": -0.032953937657484896,
+              "sigma_mm": 0.03528113780524538,
+              "side": -1,
+              "point_m": [
+                0.1338515166517395,
+                -0.13997279338874563,
+                0.3699995246253464
+              ]
+            },
+            {
+              "height_mm": 0.04383034991282777,
+              "sigma_mm": 0.03532037419875079,
+              "side": -1,
+              "point_m": [
+                0.14058655701345493,
+                -0.14119128561267041,
+                0.36999943489369536
+              ]
+            },
+            {
+              "height_mm": 0.040574324312115224,
+              "sigma_mm": 0.03535787464427033,
+              "side": -1,
+              "point_m": [
+                0.14918678621465012,
+                -0.14250292486836147,
+                0.36999935649296484
+              ]
+            },
+            {
+              "height_mm": 0.036956166372310376,
+              "sigma_mm": 0.03546661509210109,
+              "side": -1,
+              "point_m": [
+                0.12866678959256286,
+                -0.144068965242239,
+                0.3700000701240556
+              ]
+            },
+            {
+              "height_mm": -0.018549094236115365,
+              "sigma_mm": 0.03572768942825606,
+              "side": -1,
+              "point_m": [
+                0.1337738312475665,
+                -0.15035608722017757,
+                0.36999995180554013
+              ]
+            },
+            {
+              "height_mm": -0.024858461716154634,
+              "sigma_mm": 0.035952193004495044,
+              "side": -1,
+              "point_m": [
+                0.14205292632150246,
+                -0.15587384857412556,
+                0.36999952677922815
+              ]
+            },
+            {
+              "height_mm": -0.016503450919108868,
+              "sigma_mm": 0.03599224679237821,
+              "side": -1,
+              "point_m": [
+                0.12649803786724587,
+                -0.15592560997184235,
+                0.37000015447094853
+              ]
+            },
+            {
+              "height_mm": -0.026406040478050574,
+              "sigma_mm": 0.03610039588393747,
+              "side": -1,
+              "point_m": [
+                0.1358580514387561,
+                -0.1589213849327853,
+                0.36999989473928835
+              ]
+            },
+            {
+              "height_mm": -0.008112562943957544,
+              "sigma_mm": 0.03615033639733443,
+              "side": -1,
+              "point_m": [
+                0.1203738869217526,
+                -0.15896918602326532,
+                0.3699998598272983
+              ]
+            },
+            {
+              "height_mm": 0.022515429796128205,
+              "sigma_mm": 0.03625235904213258,
+              "side": -1,
+              "point_m": [
+                0.12971416650745354,
+                -0.1619436993975436,
+                0.3700000775457424
+              ]
+            },
+            {
+              "height_mm": -0.02274352935399259,
+              "sigma_mm": 0.03654824154598335,
+              "side": -1,
+              "point_m": [
+                0.127879467820643,
+                -0.16843811871426378,
+                0.36999941933496755
+              ]
+            },
+            {
+              "height_mm": 0.027393744461088703,
+              "sigma_mm": 0.023597470636981976,
+              "side": 1,
+              "point_m": [
+                0.11848608344675098,
+                -0.04597702395159353,
+                0.3546079155381561
+              ]
+            },
+            {
+              "height_mm": 0.006015423096703283,
+              "sigma_mm": 0.02680528582920845,
+              "side": 1,
+              "point_m": [
+                0.12178219023093269,
+                -0.0505233074407459,
+                0.35748824015293534
+              ]
+            },
+            {
+              "height_mm": -0.019398006591590522,
+              "sigma_mm": 0.03117207621497888,
+              "side": 1,
+              "point_m": [
+                0.12900160233713046,
+                -0.05644329830276529,
+                0.3604823270753275
+              ]
+            },
+            {
+              "height_mm": -0.0830931760716175,
+              "sigma_mm": 0.0325261742608894,
+              "side": 1,
+              "point_m": [
+                0.13754362488615862,
+                -0.059579463951472234,
+                0.36099988784577036
+              ]
+            },
+            {
+              "height_mm": 0.016088957803726694,
+              "sigma_mm": 0.03274906320456183,
+              "side": 1,
+              "point_m": [
+                0.1385301889085741,
+                -0.06590480485102362,
+                0.36099989113858194
+              ]
+            },
+            {
+              "height_mm": -0.010042281031458213,
+              "sigma_mm": 0.03233839023734283,
+              "side": 1,
+              "point_m": [
+                0.1292180920247382,
+                -0.06747506783077306,
+                0.3609745929779576
+              ]
+            },
+            {
+              "height_mm": 0.038802618336102414,
+              "sigma_mm": 0.020907186493001245,
+              "side": 1,
+              "point_m": [
+                0.11121105898704495,
+                -0.06159179438487228,
+                0.3546523308279449
+              ]
+            },
+            {
+              "height_mm": 0.004613353604938694,
+              "sigma_mm": 0.015091840091734213,
+              "side": 1,
+              "point_m": [
+                0.10578456416523452,
+                -0.06245582365182073,
+                0.3509699235280675
+              ]
+            },
+            {
+              "height_mm": 0.006188634866798913,
+              "sigma_mm": 0.024294141519132253,
+              "side": 1,
+              "point_m": [
+                0.045630576968467854,
+                -0.12756884165625942,
+                0.35909094881723924
+              ]
+            },
+            {
+              "height_mm": -0.027248661958626737,
+              "sigma_mm": 0.01933147735532352,
+              "side": 1,
+              "point_m": [
+                0.03523809331767075,
+                -0.12906272394022406,
+                0.35841564111336277
+              ]
+            },
+            {
+              "height_mm": -0.03646609891979577,
+              "sigma_mm": 0.03033483543005785,
+              "side": 1,
+              "point_m": [
+                0.03857938830128069,
+                -0.1356637124288147,
+                0.3605321358693863
+              ]
+            },
+            {
+              "height_mm": -0.014362389303090157,
+              "sigma_mm": 0.030281398531854922,
+              "side": 1,
+              "point_m": [
+                0.025699952633187577,
+                -0.13844877140299416,
+                0.36048302003329724
+              ]
+            },
+            {
+              "height_mm": -0.03359702361350123,
+              "sigma_mm": 0.036063309289438045,
+              "side": 1,
+              "point_m": [
+                0.03979986575945208,
+                -0.14482427895524874,
+                0.360999548286183
+              ]
+            },
+            {
+              "height_mm": -0.003953527697341434,
+              "sigma_mm": 0.03621331382003529,
+              "side": 1,
+              "point_m": [
+                0.033927610462133814,
+                -0.14793759906953785,
+                0.3609999288044725
+              ]
+            },
+            {
+              "height_mm": 0.010751259046885137,
+              "sigma_mm": 0.03632415261880292,
+              "side": 1,
+              "point_m": [
+                0.0449631646723223,
+                -0.1510400891397503,
+                0.36099981828665045
+              ]
+            },
+            {
+              "height_mm": 4.429225980689677e-05,
+              "sigma_mm": 0.03651353081524581,
+              "side": 1,
+              "point_m": [
+                0.030998175536176842,
+                -0.15452895616575357,
+                0.3610000160086476
+              ]
+            },
+            {
+              "height_mm": 0.03269734179154115,
+              "sigma_mm": 0.03662356565047911,
+              "side": 1,
+              "point_m": [
+                0.048127690191366444,
+                -0.1579006832468372,
+                0.36100007641412957
+              ]
+            },
+            {
+              "height_mm": 0.039575524069815154,
+              "sigma_mm": 0.036657484526233,
+              "side": 1,
+              "point_m": [
+                0.036336738362982,
+                -0.15812994717343587,
+                0.3610000193095736
+              ]
+            },
+            {
+              "height_mm": -0.0010291272922820327,
+              "sigma_mm": 0.03688648325469965,
+              "side": 1,
+              "point_m": [
+                0.03046851930552198,
+                -0.16277474673818143,
+                0.3610004221498763
+              ]
+            },
+            {
+              "height_mm": -0.03567097359626245,
+              "sigma_mm": 0.03703569104910634,
+              "side": 1,
+              "point_m": [
+                0.05224308700759546,
+                -0.1671459363450596,
+                0.36100042905389473
+              ]
+            },
+            {
+              "height_mm": -0.018033137422602884,
+              "sigma_mm": 0.03707258858448758,
+              "side": 1,
+              "point_m": [
+                0.04484860299198806,
+                -0.16758080384628898,
+                0.3610003411090525
+              ]
+            },
+            {
+              "height_mm": -0.03475266180668935,
+              "sigma_mm": 0.03711049657540321,
+              "side": 1,
+              "point_m": [
+                0.03625010853925061,
+                -0.16795275725150904,
+                0.3610002832465022
+              ]
+            },
+            {
+              "height_mm": 0.002305063097996618,
+              "sigma_mm": 0.037259638242225966,
+              "side": 1,
+              "point_m": [
+                0.06090587130048441,
+                -0.17243160575839328,
+                0.3610003374944071
+              ]
+            },
+            {
+              "height_mm": -0.016875137940642073,
+              "sigma_mm": 0.037296191977938466,
+              "side": 1,
+              "point_m": [
+                0.054153436069382714,
+                -0.1728894325663402,
+                0.36100020951905093
+              ]
+            }
+          ],
+          "protected": [],
+          "source": "untouched outside-band bilateral nominal anchors from observed depth frames",
+          "frame": "workpiece_097"
+        },
+        "observational_release": false,
+        "independent_geometric_signals": [],
+        "local_regrind": {
+          "source": "current repeated signed measurements at registered CAD anchors",
+          "truth_used_for_control": false,
+          "requires_fresh_motion_plan": true,
+          "source_trace_count": 3,
+          "positive_anchor_count": 0,
+          "unmapped_anchors": [],
+          "path_count": 0,
+          "reason": "no_confirmed_positive_excess",
+          "review_blocked_paths": [],
+          "duplicate_trace_count": 0,
+          "candidate_path_count": 0
+        }
+      }
+    },
+    "registered_quality": {
+      "regions": [
+        {
+          "id": 1,
+          "kind": "seam",
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "positive_excess": false,
+          "overgrind": false,
+          "negative_limit_risk": false,
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 8,
+          "observed_anchors": 8,
+          "anchor_coverage": 1.0,
+          "peak_mm": 0.11059329261855769,
+          "trough_mm": -0.045356303230590825,
+          "signed_peak_mm": 0.11059329261855769,
+          "lower_peak_mm": -0.10293529081419936,
+          "upper_peak_mm": 0.16232946645741442,
+          "anchor_bounds_mm": [
+            [
+              -0.10207187847462626,
+              0.15258289565168093
+            ],
+            [
+              -0.08927736394654844,
+              0.11991289145715285
+            ],
+            [
+              -0.1001745725822645,
+              0.1584225874179826
+            ],
+            [
+              -0.10293529081419936,
+              0.11394338006875879
+            ],
+            [
+              -0.09702356486592559,
+              0.08570556892428872
+            ],
+            [
+              -0.09195106795935426,
+              0.10523757791925785
+            ],
+            [
+              -0.09914502609674819,
+              0.11956701419628835
+            ],
+            [
+              -0.08080086068860472,
+              0.16232946645741442
+            ]
+          ],
+          "anchor_estimates_mm": [
+            0.0992103565519159,
+            0.06654035872946783,
+            0.10505005787633757,
+            0.06057085689919374,
+            0.028971488352090773,
+            0.048978022009824755,
+            0.05115846256971101,
+            0.11059329261855769
+          ],
+          "anchor_observation_counts": [
+            54,
+            54,
+            53,
+            54,
+            54,
+            54,
+            54,
+            54
+          ],
+          "anchor_positive_lower_mm": [
+            0.04583781745215088,
+            0.013167826001782804,
+            0.051677528334692545,
+            0.007198333729628685,
+            -0.024401028445394306,
+            -0.002689222871761189,
+            -0.01725008905686632,
+            0.05885711877970094
+          ],
+          "anchor_positive_estimates_mm": [
+            0.0992103565519159,
+            0.06654035872946783,
+            0.10505005787633757,
+            0.06057085689919374,
+            0.028971488352090773,
+            0.048978022009824755,
+            0.05115846256971101,
+            0.11059329261855769
+          ],
+          "anchor_positive_observation_counts": [
+            9,
+            9,
+            8,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "anchor_positive_view_indices": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            0,
+            3
+          ],
+          "points_m": [
+            [
+              0.10180271022660908,
+              -0.10938960208182039,
+              0.3611687379438788
+            ],
+            [
+              0.10243626638699918,
+              -0.10829913007494557,
+              0.36116884915917846
+            ],
+            [
+              0.1031543498196368,
+              -0.10721126219793722,
+              0.3611689330391882
+            ],
+            [
+              0.1039850555065335,
+              -0.10617985914882003,
+              0.36116886856377006
+            ],
+            [
+              0.10493291769054201,
+              -0.10524059293142306,
+              0.36116872647268206
+            ],
+            [
+              0.10595768513901732,
+              -0.10440781454660145,
+              0.36116860717673915
+            ],
+            [
+              0.10700162948054583,
+              -0.10366924138891448,
+              0.36116849018470304
+            ],
+            [
+              0.10803228029879493,
+              -0.10300053260576533,
+              0.36116835417647836
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "kind": "seam",
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "positive_excess": false,
+          "overgrind": false,
+          "negative_limit_risk": false,
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 8,
+          "observed_anchors": 8,
+          "anchor_coverage": 1.0,
+          "peak_mm": 0.1888188774700101,
+          "trough_mm": -0.06653983475027092,
+          "signed_peak_mm": 0.1888188774700101,
+          "lower_peak_mm": -0.1326696051013413,
+          "upper_peak_mm": 0.25501681463799575,
+          "anchor_bounds_mm": [
+            [
+              -0.10155455323502124,
+              0.1056751344359117
+            ],
+            [
+              -0.1326696051013413,
+              0.09217612415330607
+            ],
+            [
+              -0.08096386037512118,
+              0.10397005488778407
+            ],
+            [
+              -0.07600898384842537,
+              0.13284403466216477
+            ],
+            [
+              -0.09301092874626814,
+              0.11535109466670887
+            ],
+            [
+              -0.05746853432002445,
+              0.25501681463799575
+            ],
+            [
+              -0.07093661693729476,
+              0.19469726357922448
+            ],
+            [
+              -0.0924729707402563,
+              0.22044179949415768
+            ]
+          ],
+          "anchor_estimates_mm": [
+            0.05223461393355869,
+            0.028978072626803995,
+            0.03399524922818313,
+            0.07349100395495084,
+            0.0519295524317902,
+            0.1888188774700101,
+            0.14365420733645604,
+            0.16932978519597014
+          ],
+          "anchor_observation_counts": [
+            54,
+            54,
+            54,
+            54,
+            53,
+            54,
+            54,
+            54
+          ],
+          "anchor_positive_lower_mm": [
+            -0.0012059065687943238,
+            -0.03421997889969809,
+            -0.035979556431417814,
+            0.014137973247736906,
+            -0.011491989803128468,
+            0.12262094030202444,
+            0.09261115109368759,
+            0.1182177708977826
+          ],
+          "anchor_positive_estimates_mm": [
+            0.05223461393355869,
+            0.028978072626803995,
+            0.03399524922818313,
+            0.07349100395495084,
+            0.0519295524317902,
+            0.1888188774700101,
+            0.14365420733645604,
+            0.16932978519597014
+          ],
+          "anchor_positive_observation_counts": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "anchor_positive_view_indices": [
+            2,
+            4,
+            0,
+            1,
+            4,
+            5,
+            3,
+            3
+          ],
+          "points_m": [
+            [
+              0.09126651914021376,
+              -0.1235558701124299,
+              0.3611696163629878
+            ],
+            [
+              0.09183064895527189,
+              -0.12270927500768171,
+              0.36116955460825706
+            ],
+            [
+              0.09250329499584903,
+              -0.12174114141660229,
+              0.3611694158335039
+            ],
+            [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            [
+              0.09503142299228662,
+              -0.11829129196432205,
+              0.3611691363302819
+            ],
+            [
+              0.09590533191669912,
+              -0.11711939186770928,
+              0.3611690794148588
+            ],
+            [
+              0.09677155856724996,
+              -0.11598763776255508,
+              0.36116904389637905
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "kind": "seam",
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "positive_excess": false,
+          "overgrind": false,
+          "negative_limit_risk": false,
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 9,
+          "observed_anchors": 9,
+          "anchor_coverage": 1.0,
+          "peak_mm": 0.05163776829461262,
+          "trough_mm": -0.05484815501243257,
+          "signed_peak_mm": -0.05484815501243257,
+          "lower_peak_mm": -0.11730060051391109,
+          "upper_peak_mm": 0.11423924007030323,
+          "anchor_bounds_mm": [
+            [
+              -0.11373309683548427,
+              0.10082415020349225
+            ],
+            [
+              -0.09209383949337284,
+              0.08344641764660407
+            ],
+            [
+              -0.07263997286504584,
+              0.10215279712430239
+            ],
+            [
+              -0.11730060051391109,
+              0.09594378987176683
+            ],
+            [
+              -0.09089391615346194,
+              0.074897683303708
+            ],
+            [
+              -0.09830308502570934,
+              0.07543405118055024
+            ],
+            [
+              -0.08053734114066703,
+              0.11423924007030323
+            ],
+            [
+              -0.07912164198133877,
+              0.08647282737677177
+            ],
+            [
+              -0.08970014341978176,
+              0.08826001314489483
+            ]
+          ],
+          "anchor_estimates_mm": [
+            0.029287216909257913,
+            0.023127801167894983,
+            0.03536213581830231,
+            0.029613923421011833,
+            0.008567825404414626,
+            0.022061266479885044,
+            0.05163776829461262,
+            0.023796849508417126,
+            0.01754259110812928
+          ],
+          "anchor_observation_counts": [
+            54,
+            54,
+            54,
+            54,
+            54,
+            53,
+            54,
+            53,
+            54
+          ],
+          "anchor_positive_lower_mm": [
+            -0.025562583752921673,
+            -0.03654876785958154,
+            -0.022882997289931484,
+            -0.03671594302974315,
+            -0.05776203249487874,
+            -0.031311518220780155,
+            -0.010963703481077995,
+            -0.03887912835993752,
+            -0.04746813089348921
+          ],
+          "anchor_positive_estimates_mm": [
+            0.027661532754812906,
+            0.016749694393269187,
+            0.02719908787561763,
+            0.029613923421011833,
+            0.008567825404414626,
+            0.022061266479885044,
+            0.05163776829461262,
+            0.023796849508417126,
+            0.005904630509874334
+          ],
+          "anchor_positive_observation_counts": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            8,
+            9,
+            9,
+            9
+          ],
+          "anchor_positive_view_indices": [
+            2,
+            2,
+            3,
+            5,
+            5,
+            2,
+            4,
+            4,
+            2
+          ],
+          "points_m": [
+            [
+              0.08567690710708573,
+              -0.1404664214272068,
+              0.36116847249733863
+            ],
+            [
+              0.08563058197117739,
+              -0.13928034069479378,
+              0.36116856632349187
+            ],
+            [
+              0.08567332108213185,
+              -0.13802692774916533,
+              0.36116862971803587
+            ],
+            [
+              0.08583800227525012,
+              -0.13670616844884823,
+              0.3611686761820671
+            ],
+            [
+              0.08614128127885796,
+              -0.1353548739961306,
+              0.36116871796397476
+            ],
+            [
+              0.08659345223231382,
+              -0.13403498789657722,
+              0.36116867276973363
+            ],
+            [
+              0.0871778386824274,
+              -0.13280939954071344,
+              0.36116861278443135
+            ],
+            [
+              0.08786531456182269,
+              -0.1317070678511462,
+              0.36116848288040637
+            ],
+            [
+              0.08860029313733844,
+              -0.13070956143079715,
+              0.3611686013721594
+            ]
+          ]
+        }
+      ],
+      "verified": 3,
+      "needs_rework": 0,
+      "uncertain": 0,
+      "overgrind": 0,
+      "negative_limit_risk": 0,
+      "automatic_regrind_allowed": true,
+      "insufficient": 0,
+      "coverage_scope": "limited_view_or_roi",
+      "signed_limits_mm": {
+        "lower": -0.3,
+        "upper": 0.3
+      },
+      "uncertainty_model": {
+        "sigma_multiplier": 2,
+        "source": "reported effective camera-depth noise projected onto each CAD normal",
+        "cross_view_fusion": "extreme interval envelope",
+        "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+        "calibrated": false
+      },
+      "invalid_observations": [],
+      "truth_used_for_decision": false,
+      "local_baseline": {
+        "baseline": [
+          {
+            "height_mm": -0.026039298065610998,
+            "sigma_mm": 0.03297420064662581,
+            "side": -1,
+            "point_m": [
+              0.1477335710399761,
+              -0.07256336773303323,
+              0.3609997737949386
+            ]
+          },
+          {
+            "height_mm": 0.017294589164799444,
+            "sigma_mm": 0.0332337194625625,
+            "side": -1,
+            "point_m": [
+              0.15661320306673235,
+              -0.08013198912087682,
+              0.3609997445864376
+            ]
+          },
+          {
+            "height_mm": 0.01542213328717745,
+            "sigma_mm": 0.03345698853850759,
+            "side": -1,
+            "point_m": [
+              0.15204412972633793,
+              -0.08591095117167014,
+              0.360999819576166
+            ]
+          },
+          {
+            "height_mm": -0.013626141458225525,
+            "sigma_mm": 0.033531584659864534,
+            "side": -1,
+            "point_m": [
+              0.16514708039329068,
+              -0.08856409733047871,
+              0.36099969365958245
+            ]
+          },
+          {
+            "height_mm": -0.0019819181810665303,
+            "sigma_mm": 0.03203623992520543,
+            "side": -1,
+            "point_m": [
+              0.14705038450368293,
+              -0.09060607212002753,
+              0.36100057376310685
+            ]
+          },
+          {
+            "height_mm": -0.04678514406175856,
+            "sigma_mm": 0.03398115228629219,
+            "side": -1,
+            "point_m": [
+              0.1534824183581194,
+              -0.10911683008550577,
+              0.369999785603212
+            ]
+          },
+          {
+            "height_mm": -0.008289206316179097,
+            "sigma_mm": 0.03416716504403738,
+            "side": -1,
+            "point_m": [
+              0.16095930108518508,
+              -0.11419733491646061,
+              0.3699998524094558
+            ]
+          },
+          {
+            "height_mm": -0.0030032991836510163,
+            "sigma_mm": 0.034386826196842545,
+            "side": -1,
+            "point_m": [
+              0.1507591917432556,
+              -0.1192504872178578,
+              0.3699999885456126
+            ]
+          },
+          {
+            "height_mm": 0.034142025635180984,
+            "sigma_mm": 0.03457728353276917,
+            "side": -1,
+            "point_m": [
+              0.16200609479618053,
+              -0.12441149168927834,
+              0.36999961425186356
+            ]
+          },
+          {
+            "height_mm": -0.01790647842832562,
+            "sigma_mm": 0.0346518620434787,
+            "side": -1,
+            "point_m": [
+              0.14243482939923194,
+              -0.12523680112466917,
+              0.36999989325522475
+            ]
+          },
+          {
+            "height_mm": -0.0064723258242246305,
+            "sigma_mm": 0.03487345154862779,
+            "side": -1,
+            "point_m": [
+              0.13757652748351146,
+              -0.13040726157711624,
+              0.36999949527867343
+            ]
+          },
+          {
+            "height_mm": -0.04023406592652066,
+            "sigma_mm": 0.034950524916085246,
+            "side": -1,
+            "point_m": [
+              0.14484414048828428,
+              -0.13256801023856724,
+              0.36999947040049663
+            ]
+          },
+          {
+            "height_mm": -0.04074461948707485,
+            "sigma_mm": 0.0350249602497063,
+            "side": -1,
+            "point_m": [
+              0.15334567311648897,
+              -0.13478418353445315,
+              0.3699996566468758
+            ]
+          },
+          {
+            "height_mm": -0.032953937657484896,
+            "sigma_mm": 0.03528113780524538,
+            "side": -1,
+            "point_m": [
+              0.1338515166517395,
+              -0.13997279338874563,
+              0.3699995246253464
+            ]
+          },
+          {
+            "height_mm": 0.04383034991282777,
+            "sigma_mm": 0.03532037419875079,
+            "side": -1,
+            "point_m": [
+              0.14058655701345493,
+              -0.14119128561267041,
+              0.36999943489369536
+            ]
+          },
+          {
+            "height_mm": 0.040574324312115224,
+            "sigma_mm": 0.03535787464427033,
+            "side": -1,
+            "point_m": [
+              0.14918678621465012,
+              -0.14250292486836147,
+              0.36999935649296484
+            ]
+          },
+          {
+            "height_mm": 0.036956166372310376,
+            "sigma_mm": 0.03546661509210109,
+            "side": -1,
+            "point_m": [
+              0.12866678959256286,
+              -0.144068965242239,
+              0.3700000701240556
+            ]
+          },
+          {
+            "height_mm": -0.018549094236115365,
+            "sigma_mm": 0.03572768942825606,
+            "side": -1,
+            "point_m": [
+              0.1337738312475665,
+              -0.15035608722017757,
+              0.36999995180554013
+            ]
+          },
+          {
+            "height_mm": -0.024858461716154634,
+            "sigma_mm": 0.035952193004495044,
+            "side": -1,
+            "point_m": [
+              0.14205292632150246,
+              -0.15587384857412556,
+              0.36999952677922815
+            ]
+          },
+          {
+            "height_mm": -0.016503450919108868,
+            "sigma_mm": 0.03599224679237821,
+            "side": -1,
+            "point_m": [
+              0.12649803786724587,
+              -0.15592560997184235,
+              0.37000015447094853
+            ]
+          },
+          {
+            "height_mm": -0.026406040478050574,
+            "sigma_mm": 0.03610039588393747,
+            "side": -1,
+            "point_m": [
+              0.1358580514387561,
+              -0.1589213849327853,
+              0.36999989473928835
+            ]
+          },
+          {
+            "height_mm": -0.008112562943957544,
+            "sigma_mm": 0.03615033639733443,
+            "side": -1,
+            "point_m": [
+              0.1203738869217526,
+              -0.15896918602326532,
+              0.3699998598272983
+            ]
+          },
+          {
+            "height_mm": 0.022515429796128205,
+            "sigma_mm": 0.03625235904213258,
+            "side": -1,
+            "point_m": [
+              0.12971416650745354,
+              -0.1619436993975436,
+              0.3700000775457424
+            ]
+          },
+          {
+            "height_mm": -0.02274352935399259,
+            "sigma_mm": 0.03654824154598335,
+            "side": -1,
+            "point_m": [
+              0.127879467820643,
+              -0.16843811871426378,
+              0.36999941933496755
+            ]
+          },
+          {
+            "height_mm": 0.027393744461088703,
+            "sigma_mm": 0.023597470636981976,
+            "side": 1,
+            "point_m": [
+              0.11848608344675098,
+              -0.04597702395159353,
+              0.3546079155381561
+            ]
+          },
+          {
+            "height_mm": 0.006015423096703283,
+            "sigma_mm": 0.02680528582920845,
+            "side": 1,
+            "point_m": [
+              0.12178219023093269,
+              -0.0505233074407459,
+              0.35748824015293534
+            ]
+          },
+          {
+            "height_mm": -0.019398006591590522,
+            "sigma_mm": 0.03117207621497888,
+            "side": 1,
+            "point_m": [
+              0.12900160233713046,
+              -0.05644329830276529,
+              0.3604823270753275
+            ]
+          },
+          {
+            "height_mm": -0.0830931760716175,
+            "sigma_mm": 0.0325261742608894,
+            "side": 1,
+            "point_m": [
+              0.13754362488615862,
+              -0.059579463951472234,
+              0.36099988784577036
+            ]
+          },
+          {
+            "height_mm": 0.016088957803726694,
+            "sigma_mm": 0.03274906320456183,
+            "side": 1,
+            "point_m": [
+              0.1385301889085741,
+              -0.06590480485102362,
+              0.36099989113858194
+            ]
+          },
+          {
+            "height_mm": -0.010042281031458213,
+            "sigma_mm": 0.03233839023734283,
+            "side": 1,
+            "point_m": [
+              0.1292180920247382,
+              -0.06747506783077306,
+              0.3609745929779576
+            ]
+          },
+          {
+            "height_mm": 0.038802618336102414,
+            "sigma_mm": 0.020907186493001245,
+            "side": 1,
+            "point_m": [
+              0.11121105898704495,
+              -0.06159179438487228,
+              0.3546523308279449
+            ]
+          },
+          {
+            "height_mm": 0.004613353604938694,
+            "sigma_mm": 0.015091840091734213,
+            "side": 1,
+            "point_m": [
+              0.10578456416523452,
+              -0.06245582365182073,
+              0.3509699235280675
+            ]
+          },
+          {
+            "height_mm": 0.006188634866798913,
+            "sigma_mm": 0.024294141519132253,
+            "side": 1,
+            "point_m": [
+              0.045630576968467854,
+              -0.12756884165625942,
+              0.35909094881723924
+            ]
+          },
+          {
+            "height_mm": -0.027248661958626737,
+            "sigma_mm": 0.01933147735532352,
+            "side": 1,
+            "point_m": [
+              0.03523809331767075,
+              -0.12906272394022406,
+              0.35841564111336277
+            ]
+          },
+          {
+            "height_mm": -0.03646609891979577,
+            "sigma_mm": 0.03033483543005785,
+            "side": 1,
+            "point_m": [
+              0.03857938830128069,
+              -0.1356637124288147,
+              0.3605321358693863
+            ]
+          },
+          {
+            "height_mm": -0.014362389303090157,
+            "sigma_mm": 0.030281398531854922,
+            "side": 1,
+            "point_m": [
+              0.025699952633187577,
+              -0.13844877140299416,
+              0.36048302003329724
+            ]
+          },
+          {
+            "height_mm": -0.03359702361350123,
+            "sigma_mm": 0.036063309289438045,
+            "side": 1,
+            "point_m": [
+              0.03979986575945208,
+              -0.14482427895524874,
+              0.360999548286183
+            ]
+          },
+          {
+            "height_mm": -0.003953527697341434,
+            "sigma_mm": 0.03621331382003529,
+            "side": 1,
+            "point_m": [
+              0.033927610462133814,
+              -0.14793759906953785,
+              0.3609999288044725
+            ]
+          },
+          {
+            "height_mm": 0.010751259046885137,
+            "sigma_mm": 0.03632415261880292,
+            "side": 1,
+            "point_m": [
+              0.0449631646723223,
+              -0.1510400891397503,
+              0.36099981828665045
+            ]
+          },
+          {
+            "height_mm": 4.429225980689677e-05,
+            "sigma_mm": 0.03651353081524581,
+            "side": 1,
+            "point_m": [
+              0.030998175536176842,
+              -0.15452895616575357,
+              0.3610000160086476
+            ]
+          },
+          {
+            "height_mm": 0.03269734179154115,
+            "sigma_mm": 0.03662356565047911,
+            "side": 1,
+            "point_m": [
+              0.048127690191366444,
+              -0.1579006832468372,
+              0.36100007641412957
+            ]
+          },
+          {
+            "height_mm": 0.039575524069815154,
+            "sigma_mm": 0.036657484526233,
+            "side": 1,
+            "point_m": [
+              0.036336738362982,
+              -0.15812994717343587,
+              0.3610000193095736
+            ]
+          },
+          {
+            "height_mm": -0.0010291272922820327,
+            "sigma_mm": 0.03688648325469965,
+            "side": 1,
+            "point_m": [
+              0.03046851930552198,
+              -0.16277474673818143,
+              0.3610004221498763
+            ]
+          },
+          {
+            "height_mm": -0.03567097359626245,
+            "sigma_mm": 0.03703569104910634,
+            "side": 1,
+            "point_m": [
+              0.05224308700759546,
+              -0.1671459363450596,
+              0.36100042905389473
+            ]
+          },
+          {
+            "height_mm": -0.018033137422602884,
+            "sigma_mm": 0.03707258858448758,
+            "side": 1,
+            "point_m": [
+              0.04484860299198806,
+              -0.16758080384628898,
+              0.3610003411090525
+            ]
+          },
+          {
+            "height_mm": -0.03475266180668935,
+            "sigma_mm": 0.03711049657540321,
+            "side": 1,
+            "point_m": [
+              0.03625010853925061,
+              -0.16795275725150904,
+              0.3610002832465022
+            ]
+          },
+          {
+            "height_mm": 0.002305063097996618,
+            "sigma_mm": 0.037259638242225966,
+            "side": 1,
+            "point_m": [
+              0.06090587130048441,
+              -0.17243160575839328,
+              0.3610003374944071
+            ]
+          },
+          {
+            "height_mm": -0.016875137940642073,
+            "sigma_mm": 0.037296191977938466,
+            "side": 1,
+            "point_m": [
+              0.054153436069382714,
+              -0.1728894325663402,
+              0.36100020951905093
+            ]
+          }
+        ],
+        "protected": [],
+        "source": "untouched outside-band bilateral nominal anchors from observed depth frames",
+        "frame": "workpiece_097"
+      },
+      "observational_release": false
+    },
+    "observational_release": false,
+    "scope": "the original three registered source paths"
+  },
+  "complete_original_source_coverage": true,
+  "registered_region_observational_release": false,
+  "final_continuous_state": {
+    "station_identity": 130027645154992,
+    "model_identity": 130027645012912,
+    "data_identity": 130027648819248,
+    "workpiece_body_id": 10,
+    "qpos_sha256": "e06a4b2ab0805109c805ed5d01814296b4ec1901840f72116cf6dc28387f73bb",
+    "qvel_sha256": "2c2ee13e71fc59c63ca623b011102acae69d23bc279c1af788f15f0c45018c5c",
+    "mesh_vertices_sha256": "326ff4f6b583d54de665836ddbbeb88589561b024b083ba2bccd5bf0241586e0",
+    "simulation_time_s": 398.6080000011752,
+    "tool": "wheel",
+    "grasp_setup": "original",
+    "fixture_attached": true,
+    "grasp_attached": false
+  }
+}

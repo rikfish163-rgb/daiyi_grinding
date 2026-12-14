@@ -1,0 +1,589 @@
+{
+  "case": "normal",
+  "scope": "offline_simulation",
+  "physical_controller_used": false,
+  "truth_used_for_control": false,
+  "enterprise_acceptance_passed": false,
+  "executions": [],
+  "initial_quality": {
+    "regions": [
+      {
+        "id": 1,
+        "kind": "burr",
+        "status": "verified",
+        "status_reason": "signed_interval_within_limits",
+        "positive_excess": false,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": 3,
+        "observed_anchors": 3,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.012922706532692008,
+        "trough_mm": -0.009877056672713547,
+        "signed_peak_mm": 0.012922706532692008,
+        "lower_peak_mm": -0.030037022288293812,
+        "upper_peak_mm": 0.02684802764300788,
+        "anchor_bounds_mm": [
+          [
+            -0.028664651087150515,
+            0.024369588635532197
+          ],
+          [
+            -0.030037022288293812,
+            0.024473353743447744
+          ],
+          [
+            -0.028708090559127156,
+            0.02684802764300788
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.003936834130358058,
+          0.006615504777041092,
+          0.012922706532692008
+        ],
+        "anchor_observation_counts": [
+          149,
+          150,
+          149
+        ],
+        "anchor_positive_lower_mm": [
+          -0.011008159009154238,
+          -0.008626797409725637,
+          -0.001002614577623866
+        ],
+        "anchor_positive_estimates_mm": [
+          0.002068489346307434,
+          0.005279241554911884,
+          0.012922706532692008
+        ],
+        "anchor_positive_observation_counts": [
+          25,
+          25,
+          24
+        ],
+        "anchor_positive_view_indices": [
+          5,
+          4,
+          4
+        ],
+        "points_m": [
+          [
+            -0.205,
+            0.089,
+            0.361
+          ],
+          [
+            -0.204,
+            0.089,
+            0.361
+          ],
+          [
+            -0.203,
+            0.089,
+            0.361
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "kind": "normal",
+        "status": "verified",
+        "status_reason": "signed_interval_within_limits",
+        "positive_excess": false,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": 2,
+        "observed_anchors": 2,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.009442121569891437,
+        "trough_mm": -0.005680099842031439,
+        "signed_peak_mm": 0.009442121569891437,
+        "lower_peak_mm": -0.02162695706009202,
+        "upper_peak_mm": 0.028292494322852902,
+        "anchor_bounds_mm": [
+          [
+            -0.020660397220151786,
+            0.02712103170077615
+          ],
+          [
+            -0.02162695706009202,
+            0.028292494322852902
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.009442121569891437,
+          0.007426427619583453
+        ],
+        "anchor_observation_counts": [
+          149,
+          150
+        ],
+        "anchor_positive_lower_mm": [
+          -0.008236788560993274,
+          -0.010055158381620358
+        ],
+        "anchor_positive_estimates_mm": [
+          0.009442121569891437,
+          0.004653189384473677
+        ],
+        "anchor_positive_observation_counts": [
+          25,
+          25
+        ],
+        "anchor_positive_view_indices": [
+          3,
+          0
+        ],
+        "points_m": [
+          [
+            -0.204,
+            0.08000000000000002,
+            0.361
+          ],
+          [
+            -0.204,
+            0.098,
+            0.361
+          ]
+        ]
+      }
+    ],
+    "verified": 2,
+    "needs_rework": 0,
+    "uncertain": 0,
+    "overgrind": 0,
+    "negative_limit_risk": 0,
+    "automatic_regrind_allowed": true,
+    "insufficient": 0,
+    "coverage_scope": "six_view",
+    "signed_limits_mm": {
+      "lower": -0.3,
+      "upper": 0.3
+    },
+    "uncertainty_model": {
+      "sigma_multiplier": 2,
+      "source": "reported effective camera-depth noise projected onto each CAD normal",
+      "cross_view_fusion": "extreme interval envelope",
+      "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+      "calibrated": false
+    },
+    "invalid_observations": [],
+    "truth_used_for_decision": false,
+    "observational_release": true,
+    "independent_geometric_signals": [],
+    "source": "fresh RGB-D samples at unchanged registered CAD points",
+    "coordinate_frame": "workpiece_021",
+    "enterprise_acceptance_passed": false
+  },
+  "initial_views": [
+    {
+      "index": 0,
+      "encoder_angle_deg": 0.0,
+      "simulation_time_s": 0.5000000000000003,
+      "acquisition_seed": 20276393,
+      "depth_frame_count": 25,
+      "observation": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/cad021_20261202/validation_01/normal/before_view_00_observation.npz",
+        "sha256": "16203a446a73b76c62b5113568f61f65fc90e3ba5ac85b54d89c8a0940e56858"
+      }
+    },
+    {
+      "index": 1,
+      "encoder_angle_deg": 59.99930628108302,
+      "simulation_time_s": 2.6259999999999324,
+      "acquisition_seed": 20277384,
+      "depth_frame_count": 25,
+      "observation": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/cad021_20261202/validation_01/normal/before_view_01_observation.npz",
+        "sha256": "3cfcb48938b015a1b9742f69b26fc7605f0dd0a44c4255eab26943106b8da8cc"
+      }
+    },
+    {
+      "index": 2,
+      "encoder_angle_deg": 119.99930611768387,
+      "simulation_time_s": 4.751999999999699,
+      "acquisition_seed": 20278375,
+      "depth_frame_count": 25,
+      "observation": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/cad021_20261202/validation_01/normal/before_view_02_observation.npz",
+        "sha256": "911516cda1f44eac26962debdb9510b9e505d27325613eb9336d1a7bad78ff86"
+      }
+    },
+    {
+      "index": 3,
+      "encoder_angle_deg": 179.99930611764526,
+      "simulation_time_s": 6.8779999999994645,
+      "acquisition_seed": 20279366,
+      "depth_frame_count": 25,
+      "observation": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/cad021_20261202/validation_01/normal/before_view_03_observation.npz",
+        "sha256": "21204768a95c24d5b05ad293f0fa0b06975eae64db0780d9eebc8e5c937d1595"
+      }
+    },
+    {
+      "index": 4,
+      "encoder_angle_deg": 239.99930611764515,
+      "simulation_time_s": 9.003999999999676,
+      "acquisition_seed": 20280357,
+      "depth_frame_count": 25,
+      "observation": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/cad021_20261202/validation_01/normal/before_view_04_observation.npz",
+        "sha256": "38c97172bf753b63d2ff43d6cad94f36c83045969c910d3bc34e5b1b2c393ce4"
+      }
+    },
+    {
+      "index": 5,
+      "encoder_angle_deg": 299.99930611764523,
+      "simulation_time_s": 11.130000000000386,
+      "acquisition_seed": 20281348,
+      "depth_frame_count": 25,
+      "observation": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/cad021_20261202/validation_01/normal/before_view_05_observation.npz",
+        "sha256": "b834fc02707b894f39e42b6b8fd264c57fbdb221d62c7d5e950e9998716b068a"
+      }
+    }
+  ],
+  "maximum_regrinds": 2,
+  "stop_reason": "normal_control_no_machining",
+  "final_quality": {
+    "regions": [
+      {
+        "id": 1,
+        "kind": "burr",
+        "status": "verified",
+        "status_reason": "signed_interval_within_limits",
+        "positive_excess": false,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": 3,
+        "observed_anchors": 3,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.012922706532692008,
+        "trough_mm": -0.009877056672713547,
+        "signed_peak_mm": 0.012922706532692008,
+        "lower_peak_mm": -0.030037022288293812,
+        "upper_peak_mm": 0.02684802764300788,
+        "anchor_bounds_mm": [
+          [
+            -0.028664651087150515,
+            0.024369588635532197
+          ],
+          [
+            -0.030037022288293812,
+            0.024473353743447744
+          ],
+          [
+            -0.028708090559127156,
+            0.02684802764300788
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.003936834130358058,
+          0.006615504777041092,
+          0.012922706532692008
+        ],
+        "anchor_observation_counts": [
+          149,
+          150,
+          149
+        ],
+        "anchor_positive_lower_mm": [
+          -0.011008159009154238,
+          -0.008626797409725637,
+          -0.001002614577623866
+        ],
+        "anchor_positive_estimates_mm": [
+          0.002068489346307434,
+          0.005279241554911884,
+          0.012922706532692008
+        ],
+        "anchor_positive_observation_counts": [
+          25,
+          25,
+          24
+        ],
+        "anchor_positive_view_indices": [
+          5,
+          4,
+          4
+        ],
+        "points_m": [
+          [
+            -0.205,
+            0.089,
+            0.361
+          ],
+          [
+            -0.204,
+            0.089,
+            0.361
+          ],
+          [
+            -0.203,
+            0.089,
+            0.361
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "kind": "normal",
+        "status": "verified",
+        "status_reason": "signed_interval_within_limits",
+        "positive_excess": false,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": 2,
+        "observed_anchors": 2,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.009442121569891437,
+        "trough_mm": -0.005680099842031439,
+        "signed_peak_mm": 0.009442121569891437,
+        "lower_peak_mm": -0.02162695706009202,
+        "upper_peak_mm": 0.028292494322852902,
+        "anchor_bounds_mm": [
+          [
+            -0.020660397220151786,
+            0.02712103170077615
+          ],
+          [
+            -0.02162695706009202,
+            0.028292494322852902
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.009442121569891437,
+          0.007426427619583453
+        ],
+        "anchor_observation_counts": [
+          149,
+          150
+        ],
+        "anchor_positive_lower_mm": [
+          -0.008236788560993274,
+          -0.010055158381620358
+        ],
+        "anchor_positive_estimates_mm": [
+          0.009442121569891437,
+          0.004653189384473677
+        ],
+        "anchor_positive_observation_counts": [
+          25,
+          25
+        ],
+        "anchor_positive_view_indices": [
+          3,
+          0
+        ],
+        "points_m": [
+          [
+            -0.204,
+            0.08000000000000002,
+            0.361
+          ],
+          [
+            -0.204,
+            0.098,
+            0.361
+          ]
+        ]
+      }
+    ],
+    "verified": 2,
+    "needs_rework": 0,
+    "uncertain": 0,
+    "overgrind": 0,
+    "negative_limit_risk": 0,
+    "automatic_regrind_allowed": true,
+    "insufficient": 0,
+    "coverage_scope": "six_view",
+    "signed_limits_mm": {
+      "lower": -0.3,
+      "upper": 0.3
+    },
+    "uncertainty_model": {
+      "sigma_multiplier": 2,
+      "source": "reported effective camera-depth noise projected onto each CAD normal",
+      "cross_view_fusion": "extreme interval envelope",
+      "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+      "calibrated": false
+    },
+    "invalid_observations": [],
+    "truth_used_for_decision": false,
+    "observational_release": true,
+    "independent_geometric_signals": [],
+    "source": "fresh RGB-D samples at unchanged registered CAD points",
+    "coordinate_frame": "workpiece_021",
+    "enterprise_acceptance_passed": false
+  },
+  "simulation_steps": 0,
+  "robot_grinding_motion_executed": false,
+  "observational_release": true,
+  "same_registered_points": true,
+  "nominal_cad_modified": false,
+  "payload_audit": {
+    "package": {
+      "workpiece_id": "021",
+      "coordinate_frame": "workpiece_021",
+      "package_path": "/home/dianrobot/daiyi_grinding/config/workpieces/wp_021.json",
+      "cad_path": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_021_c0.stl",
+      "source_scene": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/scene_workpiece_021.xml",
+      "bounds_m": [
+        [
+          -0.2430001795,
+          -0.1849997491,
+          0.0817999989
+        ],
+        [
+          0.1874998212,
+          0.1850002408,
+          0.3700000048
+        ]
+      ],
+      "fixture_id": "6102152210_021_simulation",
+      "grasp_setups": [
+        "original",
+        "opposite_simulation"
+      ],
+      "cell_package_path": "/home/dianrobot/daiyi_grinding/config/workstation.json",
+      "real_grasp_calibrated": false,
+      "physical_changeover_validated": false
+    },
+    "actual_stl_bounds_m": [
+      [
+        -0.24300017952919006,
+        -0.1849997490644455,
+        0.08179999887943268
+      ],
+      [
+        0.18749982118606567,
+        0.1850002408027649,
+        0.3700000047683716
+      ]
+    ],
+    "compiled_visual_bounds_m": [
+      [
+        -0.24300018389829114,
+        -0.18499975520875445,
+        0.08179999198855539
+      ],
+      [
+        0.18749981937887028,
+        0.1850002387268223,
+        0.37000001158612483
+      ]
+    ],
+    "nominal_point_distance_mm": [
+      1.4305114870438729e-06,
+      1.4305114870438729e-06,
+      1.4305114870438729e-06,
+      1.430511487043873e-06,
+      1.430511487043873e-06
+    ],
+    "nominal_normals": [
+      [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0
+      ]
+    ],
+    "cad_watertight": false,
+    "cad_volume_used_for_payload_inference": false,
+    "mass_kg": 65.0,
+    "center_of_mass_workpiece_m": [
+      -0.02,
+      0.0,
+      0.2
+    ],
+    "principal_inertia_kg_m2": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "body_frame_inertia_kg_m2": [
+      [
+        1.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.5
+      ]
+    ],
+    "aabb_inertia_upper_bounds_kg_m2": [
+      4.103130896691278,
+      5.110890309934328,
+      5.45702099586358
+    ],
+    "finite_positive_geometric_checks_passed": true,
+    "payload_source": "unchanged supplied 021 scene assumptions",
+    "payload_measured": false,
+    "physical_grasp_validated": false,
+    "datum_marker_z_m": 0.071,
+    "datum_marker_below_stl_mm": 10.799998879432685,
+    "datum_marker_used_as_material_surface": false
+  },
+  "removal": null,
+  "normal_control_passed": true,
+  "simulation_validation_passed": true
+}

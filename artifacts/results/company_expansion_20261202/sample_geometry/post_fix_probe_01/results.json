@@ -1,0 +1,1709 @@
+{
+  "pipeline_source_sha256": {
+    "dataset_pipeline.py": "85c206ea64ebf943ff33dacc1861e7bab2c10e9e26fb5075e7e8c8f9370faa9f",
+    "scaled_dataset.py": "192934bf3da420f260d68c6988019da248d379a8e653e097a0b51b8f1f4148bd",
+    "sample_castings.py": "82822d66a93c7802f3974320c592a8f59946ba3e3934135ad21390a84c188cdc"
+  },
+  "directions": [
+    {
+      "label": "z",
+      "requested_draft_direction": [
+        0,
+        0,
+        1
+      ],
+      "actual_draft_direction": [
+        0,
+        0,
+        1
+      ],
+      "feature_summary": {
+        "workpiece_id": "s03",
+        "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads/wp_s03_c0.stl",
+        "cad_sha256": "0f5be0783f2a975b3bb886316d46ac505e9cfa155447dec2e0fc58d5814d7e2f",
+        "draft_direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "heightmap_spacing_mm": 1.5,
+        "support_normal_dot": 0.5,
+        "sharp_angle_deg": 35.0,
+        "features": {
+          "parting_candidate": {
+            "count": 13,
+            "total_length_mm": 1532.9389300939636,
+            "max_length_mm": 738.9777027368546
+          },
+          "sharp_edge": {
+            "count": 79,
+            "total_length_mm": 2333.060072953905,
+            "max_length_mm": 389.3288611101655
+          },
+          "hole_rim": {
+            "count": 2,
+            "total_length_mm": 184.97056245803833,
+            "max_length_mm": 92.48528122901917
+          },
+          "flat_surface": {
+            "count": 5,
+            "total_length_mm": 10.0,
+            "max_length_mm": 2.0
+          },
+          "gate_root_zone": {
+            "count": 1,
+            "scores": [
+              0.313474359181076
+            ]
+          }
+        }
+      },
+      "single_kind_probes": [
+        {
+          "kind": "flash",
+          "success": false,
+          "error": "Could not construct a supported flash on CAD s03: The selected ridge root is far from the nominal CAD"
+        },
+        {
+          "kind": "burr",
+          "success": true,
+          "record": {
+            "kind": "burr",
+            "style": "asymmetric_lobed",
+            "peak_height_mm": 2.9348747640251296,
+            "volume_mm3": 83.17096163960662,
+            "root_curve_count": 1,
+            "root_length_mm": 19.69986020625092,
+            "parameters": {
+              "footprint_diameter_mm": 6.268931734918089,
+              "plateau_fraction": 0.0,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 83.17096163960662,
+              "root_max_cad_distance_mm": 1.0842021724855044e-15,
+              "exact_support_max_mm": 2.7877281524847983e-14,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 2.9348747640251296
+            },
+            "review_envelope_exceeded": true
+          }
+        },
+        {
+          "kind": "casting_root",
+          "success": true,
+          "record": {
+            "kind": "casting_root",
+            "style": "gate_stub",
+            "peak_height_mm": 4.247782938382338,
+            "volume_mm3": 218.19795124919057,
+            "root_curve_count": 1,
+            "root_length_mm": 24.306323743161922,
+            "parameters": {
+              "footprint_diameter_mm": 7.733194694244347,
+              "plateau_fraction": 0.55,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 218.19795124919057,
+              "root_max_cad_distance_mm": 2.7755575615628914e-14,
+              "exact_support_max_mm": 2.7972416050126014e-14,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 4.247782938382338
+            },
+            "review_envelope_exceeded": true
+          }
+        }
+      ],
+      "joint_probes": [
+        {
+          "seed": 20261202,
+          "success": false,
+          "error": "Could not construct a supported flash on CAD s03: The selected ridge root is far from the nominal CAD"
+        },
+        {
+          "seed": 17,
+          "success": false,
+          "error": "Could not construct a supported flash on CAD s03: The selected sheet root is far from the nominal CAD"
+        },
+        {
+          "seed": 31,
+          "success": false,
+          "error": "Could not construct a supported flash on CAD s03: The selected sheet root is far from the nominal CAD"
+        }
+      ]
+    },
+    {
+      "label": "large_y",
+      "requested_draft_direction": [
+        0,
+        1,
+        0
+      ],
+      "actual_draft_direction": [
+        0,
+        1,
+        0
+      ],
+      "feature_summary": {
+        "workpiece_id": "s03",
+        "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads/wp_s03_c0.stl",
+        "cad_sha256": "0f5be0783f2a975b3bb886316d46ac505e9cfa155447dec2e0fc58d5814d7e2f",
+        "draft_direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "heightmap_spacing_mm": 1.5,
+        "support_normal_dot": 0.5,
+        "sharp_angle_deg": 35.0,
+        "features": {
+          "parting_candidate": {
+            "count": 21,
+            "total_length_mm": 1680.2199103637734,
+            "max_length_mm": 724.4041088819504
+          },
+          "sharp_edge": {
+            "count": 79,
+            "total_length_mm": 2333.060072953905,
+            "max_length_mm": 389.3288611101655
+          },
+          "hole_rim": {
+            "count": 1,
+            "total_length_mm": 135.63960921764374,
+            "max_length_mm": 135.63960921764374
+          },
+          "flat_surface": {
+            "count": 0,
+            "total_length_mm": 0.0,
+            "max_length_mm": 0.0
+          },
+          "gate_root_zone": {
+            "count": 2,
+            "scores": [
+              1.1338342532400871,
+              1.085330532765726
+            ]
+          }
+        }
+      },
+      "single_kind_probes": [
+        {
+          "kind": "flash",
+          "success": true,
+          "record": {
+            "kind": "flash",
+            "style": "thin_curled_sheet",
+            "peak_height_mm": 3.35727592035992,
+            "volume_mm3": 83.0661120836833,
+            "root_curve_count": 1,
+            "root_length_mm": 46.100112818107924,
+            "parameters": {
+              "thickness_mm": [
+                0.3480312776182034,
+                0.5298876333994682
+              ],
+              "sheet_arc_mm": [
+                4.140175978881517,
+                5.607330988915292
+              ],
+              "bend_radians": [
+                1.63610378430067,
+                2.054123903350702
+              ],
+              "free_edge_notches": 0,
+              "root_embedding_mm": 0.08,
+              "root_snap_mm": 1.3877787807814457e-14
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 83.0661120836833,
+              "root_max_cad_distance_mm": 0.0,
+              "exact_support_max_mm": 0.062221301719522955,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 3.3500058802729837
+            },
+            "review_envelope_exceeded": true
+          },
+          "visible_defect_pixels": 131,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 9182,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                -0.951477875965872,
+                -0.22813322621498658,
+                -0.20650685858879989,
+                0.07164540633257462
+              ],
+              [
+                0.30771716160700696,
+                -0.7054001030774311,
+                -0.63853022092214,
+                0.143163501991819
+              ],
+              [
+                0.0,
+                -0.6710930827203417,
+                0.7413731006213462,
+                -0.0784066686553801
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              0.07164540633257462,
+              0.143163501991819,
+              -0.0784066686553801
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        },
+        {
+          "kind": "burr",
+          "success": true,
+          "record": {
+            "kind": "burr",
+            "style": "asymmetric_lobed",
+            "peak_height_mm": 0.8282053626009364,
+            "volume_mm3": 22.475290364901092,
+            "root_curve_count": 1,
+            "root_length_mm": 13.483291067644045,
+            "parameters": {
+              "footprint_diameter_mm": 4.246782763861737,
+              "plateau_fraction": 0.0,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 22.475290364901092,
+              "root_max_cad_distance_mm": 1.3877787807814457e-14,
+              "exact_support_max_mm": 1.3877787807814457e-14,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 0.8282053626009364
+            },
+            "review_envelope_exceeded": false
+          },
+          "visible_defect_pixels": 1794,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 5105,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                -0.6884823269916097,
+                -0.27120072512451765,
+                -0.6726382773171282,
+                -0.030945293168788128
+              ],
+              [
+                0.7252531181733851,
+                -0.2574506770626551,
+                -0.6385350917997868,
+                0.09885855548603781
+              ],
+              [
+                0.0,
+                -0.92745313389514,
+                0.37393941277710174,
+                0.057704859338282705
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              -0.030945293168788128,
+              0.09885855548603781,
+              0.057704859338282705
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        },
+        {
+          "kind": "casting_root",
+          "success": true,
+          "record": {
+            "kind": "casting_root",
+            "style": "gate_stub",
+            "peak_height_mm": 3.9045879536545636,
+            "volume_mm3": 262.10103438160695,
+            "root_curve_count": 1,
+            "root_length_mm": 33.95979486244111,
+            "parameters": {
+              "footprint_diameter_mm": 10.859229252191685,
+              "plateau_fraction": 0.55,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 262.10103438160695,
+              "root_max_cad_distance_mm": 3.122502256758253e-14,
+              "exact_support_max_mm": 6.938893903907228e-15,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 3.9045879536545636
+            },
+            "review_envelope_exceeded": true
+          },
+          "visible_defect_pixels": 5348,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 10805,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                0.007112310795815594,
+                0.9199212736915411,
+                -0.3920386017280398,
+                -0.00972265142903151
+              ],
+              [
+                0.999974707197709,
+                -0.0065429314952494926,
+                0.0027883709051608058,
+                0.051630010611614194
+              ],
+              [
+                -0.0,
+                -0.3920485177336874,
+                -0.9199445416669522,
+                0.18465605868333157
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              -0.00972265142903151,
+              0.051630010611614194,
+              0.18465605868333157
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        }
+      ],
+      "joint_probes": [
+        {
+          "seed": 20261202,
+          "success": true,
+          "records": [
+            {
+              "kind": "flash",
+              "style": "thin_curled_sheet",
+              "peak_height_mm": 3.35727592035992,
+              "volume_mm3": 83.0661120836833,
+              "root_curve_count": 1,
+              "root_length_mm": 46.100112818107924,
+              "parameters": {
+                "thickness_mm": [
+                  0.3480312776182034,
+                  0.5298876333994682
+                ],
+                "sheet_arc_mm": [
+                  4.140175978881517,
+                  5.607330988915292
+                ],
+                "bend_radians": [
+                  1.63610378430067,
+                  2.054123903350702
+                ],
+                "free_edge_notches": 0,
+                "root_embedding_mm": 0.08,
+                "root_snap_mm": 1.3877787807814457e-14
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 83.0661120836833,
+                "root_max_cad_distance_mm": 0.0,
+                "exact_support_max_mm": 0.062221301719522955,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.3500058802729837
+              },
+              "review_envelope_exceeded": true
+            },
+            {
+              "kind": "burr",
+              "style": "asymmetric_lobed",
+              "peak_height_mm": 0.8282053626009364,
+              "volume_mm3": 22.475290364901092,
+              "root_curve_count": 1,
+              "root_length_mm": 13.483291067644045,
+              "parameters": {
+                "footprint_diameter_mm": 4.246782763861737,
+                "plateau_fraction": 0.0,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 22.475290364901092,
+                "root_max_cad_distance_mm": 1.3877787807814457e-14,
+                "exact_support_max_mm": 1.3877787807814457e-14,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 0.8282053626009364
+              },
+              "review_envelope_exceeded": false
+            },
+            {
+              "kind": "casting_root",
+              "style": "gate_stub",
+              "peak_height_mm": 3.9045879536545636,
+              "volume_mm3": 262.10103438160695,
+              "root_curve_count": 1,
+              "root_length_mm": 33.95979486244111,
+              "parameters": {
+                "footprint_diameter_mm": 10.859229252191685,
+                "plateau_fraction": 0.55,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 262.10103438160695,
+                "root_max_cad_distance_mm": 3.122502256758253e-14,
+                "exact_support_max_mm": 6.938893903907228e-15,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.9045879536545636
+              },
+              "review_envelope_exceeded": true
+            }
+          ]
+        },
+        {
+          "seed": 17,
+          "success": true,
+          "records": [
+            {
+              "kind": "flash",
+              "style": "thin_curled_sheet",
+              "peak_height_mm": 2.7415132935347812,
+              "volume_mm3": 42.11051761396012,
+              "root_curve_count": 1,
+              "root_length_mm": 31.032385501924633,
+              "parameters": {
+                "thickness_mm": [
+                  0.28381396432225314,
+                  0.40307416185599754
+                ],
+                "sheet_arc_mm": [
+                  4.55919665849253,
+                  5.161442381575433
+                ],
+                "bend_radians": [
+                  1.8359802540743764,
+                  2.194400823957085
+                ],
+                "free_edge_notches": 0,
+                "root_embedding_mm": 0.08,
+                "root_snap_mm": 1.3877787807814457e-14
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 42.11051761396012,
+                "root_max_cad_distance_mm": 0.0,
+                "exact_support_max_mm": 0.062221301719522955,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 2.714741400686746
+              },
+              "review_envelope_exceeded": true
+            },
+            {
+              "kind": "burr",
+              "style": "asymmetric_lobed",
+              "peak_height_mm": 2.1000850618403915,
+              "volume_mm3": 47.43484382461105,
+              "root_curve_count": 1,
+              "root_length_mm": 17.051444584120006,
+              "parameters": {
+                "footprint_diameter_mm": 5.33214813603945,
+                "plateau_fraction": 0.0,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 47.43484382461105,
+                "root_max_cad_distance_mm": 1.3877787807814457e-14,
+                "exact_support_max_mm": 6.938893903907228e-15,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 2.1000850618403915
+              },
+              "review_envelope_exceeded": true
+            },
+            {
+              "kind": "casting_root",
+              "style": "gate_stub",
+              "peak_height_mm": 3.630769805596927,
+              "volume_mm3": 250.72937495917532,
+              "root_curve_count": 1,
+              "root_length_mm": 31.010060208039583,
+              "parameters": {
+                "footprint_diameter_mm": 11.487612661299101,
+                "plateau_fraction": 0.55,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 250.72937495917532,
+                "root_max_cad_distance_mm": 4.553649124439119e-15,
+                "exact_support_max_mm": 8.673617379884035e-16,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.630769805596927
+              },
+              "review_envelope_exceeded": true
+            }
+          ]
+        },
+        {
+          "seed": 31,
+          "success": true,
+          "records": [
+            {
+              "kind": "flash",
+              "style": "variable_ridge",
+              "peak_height_mm": 1.6534530855822982,
+              "volume_mm3": 19.753043840320537,
+              "root_curve_count": 1,
+              "root_length_mm": 47.92609057124355,
+              "parameters": {
+                "height_range_mm": [
+                  0.9713567068270521,
+                  1.6534530855822982
+                ],
+                "half_width_mm": [
+                  0.44537020110217174,
+                  0.6635054200394204
+                ],
+                "interrupted_gap_fraction": 0.0,
+                "root_embedding_mm": 0.08,
+                "root_snap_mm": 1.3877787807814457e-14
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 19.753043840320537,
+                "root_max_cad_distance_mm": 0.0,
+                "exact_support_max_mm": 0.062221301719522955,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 1.653172455623332
+              },
+              "review_envelope_exceeded": false
+            },
+            {
+              "kind": "burr",
+              "style": "asymmetric_lobed",
+              "peak_height_mm": 0.8640598148345057,
+              "volume_mm3": 33.521807085453965,
+              "root_curve_count": 1,
+              "root_length_mm": 26.36918828853395,
+              "parameters": {
+                "footprint_diameter_mm": 7.205165725796832,
+                "plateau_fraction": 0.0,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 33.521807085453965,
+                "root_max_cad_distance_mm": 1.3877787807814457e-14,
+                "exact_support_max_mm": 1.4304896245381993e-14,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 0.8640598148345057
+              },
+              "review_envelope_exceeded": false
+            },
+            {
+              "kind": "casting_root",
+              "style": "gate_stub",
+              "peak_height_mm": 3.10788195748778,
+              "volume_mm3": 123.96226077286494,
+              "root_curve_count": 1,
+              "root_length_mm": 22.07103612615169,
+              "parameters": {
+                "footprint_diameter_mm": 7.406036937381387,
+                "plateau_fraction": 0.55,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 123.96226077286494,
+                "root_max_cad_distance_mm": 1.4304896245381993e-14,
+                "exact_support_max_mm": 0.013317646451058152,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.10788195748778
+              },
+              "review_envelope_exceeded": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "small_y",
+      "requested_draft_direction": [
+        0,
+        -1,
+        0
+      ],
+      "actual_draft_direction": [
+        0,
+        -1,
+        0
+      ],
+      "feature_summary": {
+        "workpiece_id": "s03",
+        "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads/wp_s03_c0.stl",
+        "cad_sha256": "0f5be0783f2a975b3bb886316d46ac505e9cfa155447dec2e0fc58d5814d7e2f",
+        "draft_direction": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "heightmap_spacing_mm": 1.5,
+        "support_normal_dot": 0.5,
+        "sharp_angle_deg": 35.0,
+        "features": {
+          "parting_candidate": {
+            "count": 15,
+            "total_length_mm": 1729.0596327906746,
+            "max_length_mm": 614.7975073456764
+          },
+          "sharp_edge": {
+            "count": 79,
+            "total_length_mm": 2333.060072953905,
+            "max_length_mm": 389.3288611101655
+          },
+          "hole_rim": {
+            "count": 1,
+            "total_length_mm": 124.51828891038895,
+            "max_length_mm": 124.51828891038895
+          },
+          "flat_surface": {
+            "count": 1,
+            "total_length_mm": 2.0,
+            "max_length_mm": 2.0
+          },
+          "gate_root_zone": {
+            "count": 1,
+            "scores": [
+              1.2
+            ]
+          }
+        }
+      },
+      "single_kind_probes": [
+        {
+          "kind": "flash",
+          "success": true,
+          "record": {
+            "kind": "flash",
+            "style": "interrupted",
+            "peak_height_mm": 1.4999213953540382,
+            "volume_mm3": 19.146250284242704,
+            "root_curve_count": 1,
+            "root_length_mm": 62.858460082104926,
+            "parameters": {
+              "height_range_mm": [
+                0.7936476685674854,
+                1.4999213953540382
+              ],
+              "half_width_mm": [
+                0.4431286892150088,
+                0.7650282656347667
+              ],
+              "interrupted_gap_fraction": 0.2375,
+              "root_embedding_mm": 0.08,
+              "root_snap_mm": 0.136281006512029
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 19.146250284242704,
+              "root_max_cad_distance_mm": 3.2526065174565133e-16,
+              "exact_support_max_mm": 0.052486664369841285,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 1.4989004300607338
+            },
+            "review_envelope_exceeded": false
+          },
+          "visible_defect_pixels": 105,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 6477,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                0.9537861622267547,
+                0.2232124905827684,
+                0.20116694756494286,
+                0.01944034568584621
+              ],
+              [
+                -0.3004862005895761,
+                0.7085083585745193,
+                0.6385326531081097,
+                -0.171281836251912
+              ],
+              [
+                0.0,
+                -0.6694715004224437,
+                0.7428377414497206,
+                -0.11070526755619257
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              0.01944034568584621,
+              -0.171281836251912,
+              -0.11070526755619257
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        },
+        {
+          "kind": "burr",
+          "success": true,
+          "record": {
+            "kind": "burr",
+            "style": "asymmetric_lobed",
+            "peak_height_mm": 1.1017465855100899,
+            "volume_mm3": 26.043853757546586,
+            "root_curve_count": 1,
+            "root_length_mm": 16.059276023259258,
+            "parameters": {
+              "footprint_diameter_mm": 6.224842767924619,
+              "plateau_fraction": 0.0,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 26.043853757546586,
+              "root_max_cad_distance_mm": 1.3877787807814457e-14,
+              "exact_support_max_mm": 0.04060134034385848,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 1.1017465855100899
+            },
+            "review_envelope_exceeded": false
+          },
+          "visible_defect_pixels": 2630,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 6263,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                0.9513736241104661,
+                0.22835271906367186,
+                -0.20674443896546593,
+                0.052606367784705385
+              ],
+              [
+                0.3080393275978207,
+                -0.7052630441874188,
+                0.6385262807093984,
+                -0.11265824337603614
+              ],
+              [
+                -0.0,
+                -0.671162479731788,
+                -0.741310276335272,
+                0.04553492255325866
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              0.052606367784705385,
+              -0.11265824337603614,
+              0.04553492255325866
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        },
+        {
+          "kind": "casting_root",
+          "success": true,
+          "record": {
+            "kind": "casting_root",
+            "style": "gate_stub",
+            "peak_height_mm": 2.8600467433594496,
+            "volume_mm3": 129.49265851142596,
+            "root_curve_count": 1,
+            "root_length_mm": 26.722146034068658,
+            "parameters": {
+              "footprint_diameter_mm": 10.395226939474536,
+              "plateau_fraction": 0.55,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 129.49265851142596,
+              "root_max_cad_distance_mm": 1.3877787807814457e-14,
+              "exact_support_max_mm": 0.040322061368572304,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 2.8600467433594496
+            },
+            "review_envelope_exceeded": true
+          },
+          "visible_defect_pixels": 3693,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 6551,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                0.9514764616071035,
+                0.22813716467589595,
+                -0.20650902426109471,
+                0.05343527923281156
+              ],
+              [
+                0.3077215348454285,
+                -0.7054012073478494,
+                0.6385268934544341,
+                -0.11840781368465672
+              ],
+              [
+                -0.0,
+                -0.6710905831300569,
+                -0.7413753632500613,
+                0.05287246422129435
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              0.05343527923281156,
+              -0.11840781368465672,
+              0.05287246422129435
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        }
+      ],
+      "joint_probes": [
+        {
+          "seed": 20261202,
+          "success": false,
+          "error": "Could not construct a supported burr on CAD s03: Exact root projection leaves the nominal CAD"
+        },
+        {
+          "seed": 17,
+          "success": false,
+          "error": "Could not construct a supported burr on CAD s03: overlaps an already generated defect"
+        },
+        {
+          "seed": 31,
+          "success": false,
+          "error": "Could not construct a supported flash on CAD s03: Exact root projection leaves the nominal CAD"
+        }
+      ]
+    },
+    {
+      "label": "x",
+      "requested_draft_direction": [
+        1,
+        0,
+        0
+      ],
+      "actual_draft_direction": [
+        1,
+        0,
+        0
+      ],
+      "feature_summary": {
+        "workpiece_id": "s03",
+        "mesh_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads/wp_s03_c0.stl",
+        "cad_sha256": "0f5be0783f2a975b3bb886316d46ac505e9cfa155447dec2e0fc58d5814d7e2f",
+        "draft_direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "heightmap_spacing_mm": 1.5,
+        "support_normal_dot": 0.5,
+        "sharp_angle_deg": 35.0,
+        "features": {
+          "parting_candidate": {
+            "count": 14,
+            "total_length_mm": 1850.790670473177,
+            "max_length_mm": 847.6173119544983
+          },
+          "sharp_edge": {
+            "count": 79,
+            "total_length_mm": 2333.060072953905,
+            "max_length_mm": 389.3288611101655
+          },
+          "hole_rim": {
+            "count": 0,
+            "total_length_mm": 0.0,
+            "max_length_mm": 0.0
+          },
+          "flat_surface": {
+            "count": 0,
+            "total_length_mm": 0.0,
+            "max_length_mm": 0.0
+          },
+          "gate_root_zone": {
+            "count": 1,
+            "scores": [
+              1.1197422957082734
+            ]
+          }
+        }
+      },
+      "single_kind_probes": [
+        {
+          "kind": "flash",
+          "success": true,
+          "record": {
+            "kind": "flash",
+            "style": "thin_curled_sheet",
+            "peak_height_mm": 3.361649795081439,
+            "volume_mm3": 119.92281319722451,
+            "root_curve_count": 1,
+            "root_length_mm": 67.05690374925969,
+            "parameters": {
+              "thickness_mm": [
+                0.33480593210016435,
+                0.5383770703083847
+              ],
+              "sheet_arc_mm": [
+                4.098627641020439,
+                5.643803649614419
+              ],
+              "bend_radians": [
+                1.6123656981081553,
+                2.077135645332829
+              ],
+              "free_edge_notches": 0,
+              "root_embedding_mm": 0.08,
+              "root_snap_mm": 1.8646948402034624e-05
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 119.92281319722451,
+              "root_max_cad_distance_mm": 0.0,
+              "exact_support_max_mm": 3.315978520210054e-05,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 3.355004772357448
+            },
+            "review_envelope_exceeded": true
+          },
+          "visible_defect_pixels": 155,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 6235,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                0.6557327243437706,
+                0.7165196432005858,
+                0.2379373764930634,
+                0.04606700267184743
+              ],
+              [
+                -0.7549931087266272,
+                0.6223174387302537,
+                0.20665529566773813,
+                -0.005728015198764338
+              ],
+              [
+                0.0,
+                -0.3151517195890292,
+                0.9490413023889307,
+                -0.14628593162687317
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              0.04606700267184743,
+              -0.005728015198764338,
+              -0.14628593162687317
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        },
+        {
+          "kind": "burr",
+          "success": true,
+          "record": {
+            "kind": "burr",
+            "style": "asymmetric_lobed",
+            "peak_height_mm": 1.3326712030069663,
+            "volume_mm3": 23.988329998563206,
+            "root_curve_count": 1,
+            "root_length_mm": 37.302924199314376,
+            "parameters": {
+              "footprint_diameter_mm": 5.288334347086981,
+              "plateau_fraction": 0.0,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 23.988329998563206,
+              "root_max_cad_distance_mm": 0.0,
+              "exact_support_max_mm": 0.05394890329901316,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 1.3326712030069663
+            },
+            "review_envelope_exceeded": false
+          },
+          "visible_defect_pixels": 2402,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 3817,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                0.7568299940635117,
+                -0.13956080973722063,
+                -0.6385382842643941,
+                -0.012790642389686552
+              ],
+              [
+                0.6536117808652357,
+                0.16160021881046466,
+                0.7393760945517409,
+                0.019443691000436795
+              ],
+              [
+                -0.0,
+                -0.9769381503789794,
+                0.21352248203432525,
+                0.04845758847931056
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              -0.012790642389686552,
+              0.019443691000436795,
+              0.04845758847931056
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        },
+        {
+          "kind": "casting_root",
+          "success": true,
+          "record": {
+            "kind": "casting_root",
+            "style": "gate_stub",
+            "peak_height_mm": 3.9045879536545636,
+            "volume_mm3": 259.08150258411075,
+            "root_curve_count": 1,
+            "root_length_mm": 31.86382605494084,
+            "parameters": {
+              "footprint_diameter_mm": 10.859229252191685,
+              "plateau_fraction": 0.55,
+              "root_embedding_mm": 0.08
+            },
+            "geometry_validation": {
+              "watertight": true,
+              "winding_consistent": true,
+              "positive_volume": true,
+              "positive_volume_mm3": 259.08150258411075,
+              "root_max_cad_distance_mm": 1.3877787807814457e-14,
+              "exact_support_max_mm": 6.938893903907228e-15,
+              "exact_support_samples": 24,
+              "chart_height_min_mm": 0.0,
+              "chart_height_max_mm": 3.9045879536545636
+            },
+            "review_envelope_exceeded": true
+          },
+          "visible_defect_pixels": 4993,
+          "visible_instances": [
+            1
+          ],
+          "surface_pixels": 5814,
+          "camera": {
+            "width": 128,
+            "height": 96,
+            "K": [
+              [
+                238.85125168440817,
+                0.0,
+                63.5
+              ],
+              [
+                0.0,
+                238.85125168440817,
+                47.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "T_camera_workpiece": [
+              [
+                -0.8699258684258345,
+                0.2725319257764882,
+                -0.41104176536711745,
+                0.007512225399076245
+              ],
+              [
+                0.4931825052083232,
+                0.48071975323766103,
+                -0.7250376096476407,
+                -0.02643449549662035
+              ],
+              [
+                0.0,
+                -0.8334475798031218,
+                -0.5525985267084224,
+                0.14813356874926653
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "position_m": [
+              0.007512225399076245,
+              -0.02643449549662035,
+              0.14813356874926653
+            ],
+            "fov_deg": 30.0,
+            "convention": "+Z optical axis, image rows along +Y"
+          }
+        }
+      ],
+      "joint_probes": [
+        {
+          "seed": 20261202,
+          "success": true,
+          "records": [
+            {
+              "kind": "flash",
+              "style": "thin_curled_sheet",
+              "peak_height_mm": 3.361649795081439,
+              "volume_mm3": 119.92281319722451,
+              "root_curve_count": 1,
+              "root_length_mm": 67.05690374925969,
+              "parameters": {
+                "thickness_mm": [
+                  0.33480593210016435,
+                  0.5383770703083847
+                ],
+                "sheet_arc_mm": [
+                  4.098627641020439,
+                  5.643803649614419
+                ],
+                "bend_radians": [
+                  1.6123656981081553,
+                  2.077135645332829
+                ],
+                "free_edge_notches": 0,
+                "root_embedding_mm": 0.08,
+                "root_snap_mm": 1.8646948402034624e-05
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 119.92281319722451,
+                "root_max_cad_distance_mm": 0.0,
+                "exact_support_max_mm": 3.315978520210054e-05,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.355004772357448
+              },
+              "review_envelope_exceeded": true
+            },
+            {
+              "kind": "burr",
+              "style": "asymmetric_lobed",
+              "peak_height_mm": 1.3326712030069663,
+              "volume_mm3": 23.988329998563206,
+              "root_curve_count": 1,
+              "root_length_mm": 37.302924199314376,
+              "parameters": {
+                "footprint_diameter_mm": 5.288334347086981,
+                "plateau_fraction": 0.0,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 23.988329998563206,
+                "root_max_cad_distance_mm": 0.0,
+                "exact_support_max_mm": 0.05394890329901316,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 1.3326712030069663
+              },
+              "review_envelope_exceeded": false
+            },
+            {
+              "kind": "casting_root",
+              "style": "gate_stub",
+              "peak_height_mm": 3.9045879536545636,
+              "volume_mm3": 259.08150258411075,
+              "root_curve_count": 1,
+              "root_length_mm": 31.86382605494084,
+              "parameters": {
+                "footprint_diameter_mm": 10.859229252191685,
+                "plateau_fraction": 0.55,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 259.08150258411075,
+                "root_max_cad_distance_mm": 1.3877787807814457e-14,
+                "exact_support_max_mm": 6.938893903907228e-15,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.9045879536545636
+              },
+              "review_envelope_exceeded": true
+            }
+          ]
+        },
+        {
+          "seed": 17,
+          "success": true,
+          "records": [
+            {
+              "kind": "flash",
+              "style": "variable_ridge",
+              "peak_height_mm": 1.658489849783461,
+              "volume_mm3": 52.91816541340704,
+              "root_curve_count": 1,
+              "root_length_mm": 49.89082983331774,
+              "parameters": {
+                "height_range_mm": [
+                  0.8263453067004034,
+                  1.658489849783461
+                ],
+                "half_width_mm": [
+                  0.5226517562245376,
+                  0.7436416417563353
+                ],
+                "interrupted_gap_fraction": 0.0,
+                "root_embedding_mm": 0.08,
+                "root_snap_mm": 2.220446049250313e-13
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 52.91816541340704,
+                "root_max_cad_distance_mm": 0.0,
+                "exact_support_max_mm": 1.0341467473678147e-05,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 1.6577478023280865
+              },
+              "review_envelope_exceeded": false
+            },
+            {
+              "kind": "burr",
+              "style": "asymmetric_lobed",
+              "peak_height_mm": 3.0889537821153015,
+              "volume_mm3": 50.61474262669847,
+              "root_curve_count": 1,
+              "root_length_mm": 15.163269857303032,
+              "parameters": {
+                "footprint_diameter_mm": 4.658715008128018,
+                "plateau_fraction": 0.0,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 50.61474262669847,
+                "root_max_cad_distance_mm": 6.938893903907228e-15,
+                "exact_support_max_mm": 0.058770814839625984,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.0889537821153015
+              },
+              "review_envelope_exceeded": true
+            },
+            {
+              "kind": "casting_root",
+              "style": "gate_stub",
+              "peak_height_mm": 3.630769805596927,
+              "volume_mm3": 254.4228542117563,
+              "root_curve_count": 1,
+              "root_length_mm": 31.740831371708378,
+              "parameters": {
+                "footprint_diameter_mm": 11.487612661299101,
+                "plateau_fraction": 0.55,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 254.4228542117563,
+                "root_max_cad_distance_mm": 1.3877787807814457e-14,
+                "exact_support_max_mm": 0.009859433791241146,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.630769805596927
+              },
+              "review_envelope_exceeded": true
+            }
+          ]
+        },
+        {
+          "seed": 31,
+          "success": true,
+          "records": [
+            {
+              "kind": "flash",
+              "style": "thin_curled_sheet",
+              "peak_height_mm": 3.4161664317351397,
+              "volume_mm3": 85.42001679915593,
+              "root_curve_count": 1,
+              "root_length_mm": 56.24552813369604,
+              "parameters": {
+                "thickness_mm": [
+                  0.2890823977289333,
+                  0.43911639607175285
+                ],
+                "sheet_arc_mm": [
+                  4.500991530634933,
+                  5.656831254236492
+                ],
+                "bend_radians": [
+                  1.6584983596243585,
+                  2.059647087534308
+                ],
+                "free_edge_notches": 0,
+                "root_embedding_mm": 0.08,
+                "root_snap_mm": 2.0816681711721685e-13
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 85.42001679915593,
+                "root_max_cad_distance_mm": 0.0,
+                "exact_support_max_mm": 1.0341467473678147e-05,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 3.3981789985889375
+              },
+              "review_envelope_exceeded": true
+            },
+            {
+              "kind": "burr",
+              "style": "asymmetric_lobed",
+              "peak_height_mm": 1.6845924895789557,
+              "volume_mm3": 29.24623397190833,
+              "root_curve_count": 1,
+              "root_length_mm": 13.582285520391409,
+              "parameters": {
+                "footprint_diameter_mm": 4.704494239191881,
+                "plateau_fraction": 0.0,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 29.24623397190833,
+                "root_max_cad_distance_mm": 1.3877787807814457e-14,
+                "exact_support_max_mm": 7.757919228897728e-15,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 1.6845924895789557
+              },
+              "review_envelope_exceeded": false
+            },
+            {
+              "kind": "casting_root",
+              "style": "gate_stub",
+              "peak_height_mm": 4.1395452065930645,
+              "volume_mm3": 268.7348236021963,
+              "root_curve_count": 1,
+              "root_length_mm": 31.280841409339157,
+              "parameters": {
+                "footprint_diameter_mm": 10.622060090355808,
+                "plateau_fraction": 0.55,
+                "root_embedding_mm": 0.08
+              },
+              "geometry_validation": {
+                "watertight": true,
+                "winding_consistent": true,
+                "positive_volume": true,
+                "positive_volume_mm3": 268.7348236021963,
+                "root_max_cad_distance_mm": 1.3877787807814457e-14,
+                "exact_support_max_mm": 6.938893903907228e-15,
+                "exact_support_samples": 24,
+                "chart_height_min_mm": 0.0,
+                "chart_height_max_mm": 4.1395452065930645
+              },
+              "review_envelope_exceeded": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

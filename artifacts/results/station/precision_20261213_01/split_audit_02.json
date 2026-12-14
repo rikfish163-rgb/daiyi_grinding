@@ -1,0 +1,578 @@
+[
+  {
+    "case": "burr",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "burr",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "burr",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "burr",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "burr",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "burr",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_burr",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_burr",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_burr",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_burr",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_burr",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_burr",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_curled",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_curled",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_curled",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_curled",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_curled",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_curled",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_flash",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_flash",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_flash",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_flash",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_flash",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_flash",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_interrupted",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_interrupted",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_interrupted",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_interrupted",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_interrupted",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_interrupted",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_mixed",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_mixed",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_mixed",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_mixed",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_mixed",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_mixed",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_normal",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_normal",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_normal",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_normal",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_normal",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_normal",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_torn",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_torn",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_torn",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_torn",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_torn",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "casting_torn",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "coarse",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "coarse",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "coarse",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "coarse",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "coarse",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "coarse",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "mixed",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "mixed",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "mixed",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "mixed",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "mixed",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "mixed",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "noisy",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "noisy",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "noisy",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "noisy",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "noisy",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "noisy",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "normal",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "normal",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "normal",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "normal",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "normal",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "normal",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "seam",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "seam",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "seam",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "seam",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "seam",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "seam",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "thin",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "thin",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "thin",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "thin",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "thin",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "thin",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "new_mixed",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "new_mixed",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "new_mixed",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "new_mixed",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "new_mixed",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "new_mixed",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 0,
+    "correct": 0
+  },
+  {
+    "case": "swap_021",
+    "view": "scan_00_view_00_observation",
+    "split_pixels": 26,
+    "correct": 26
+  },
+  {
+    "case": "swap_021",
+    "view": "scan_00_view_01_observation",
+    "split_pixels": 40,
+    "correct": 40
+  },
+  {
+    "case": "swap_021",
+    "view": "scan_00_view_02_observation",
+    "split_pixels": 45,
+    "correct": 45
+  },
+  {
+    "case": "swap_021",
+    "view": "scan_00_view_03_observation",
+    "split_pixels": 33,
+    "correct": 33
+  },
+  {
+    "case": "swap_021",
+    "view": "scan_00_view_04_observation",
+    "split_pixels": 22,
+    "correct": 22
+  },
+  {
+    "case": "swap_021",
+    "view": "scan_00_view_05_observation",
+    "split_pixels": 25,
+    "correct": 25
+  }
+]

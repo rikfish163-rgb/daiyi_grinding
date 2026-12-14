@@ -1,0 +1,770 @@
+{
+  "refine_02": {
+    "path_points": 124,
+    "camera_views": [
+      1,
+      2,
+      3
+    ],
+    "bias_frame": "optical camera, common to all table orientations",
+    "scope": "fixed nominal path samples, no re-detection or servo simulation",
+    "trials": [
+      {
+        "rotation_deg": [
+          0.01,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10651147599356188,
+        "displacement_max_mm": 0.10710452578944184,
+        "normal_p95_mm": 0.07753428448731214
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.01,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10584308118356558,
+        "displacement_max_mm": 0.10669537478227582,
+        "normal_p95_mm": 0.06380123871360309
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.01
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.02427100045167622,
+        "displacement_max_mm": 0.02785872408987531,
+        "normal_p95_mm": 0.01872351380337831
+      },
+      {
+        "rotation_deg": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.5325573637451809,
+        "displacement_max_mm": 0.5355226126342639,
+        "normal_p95_mm": 0.3877438735134881
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.05,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.529215389797026,
+        "displacement_max_mm": 0.5334768576607465,
+        "normal_p95_mm": 0.3188976827436001
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.05
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.1213549985616699,
+        "displacement_max_mm": 0.13929361620624375,
+        "normal_p95_mm": 0.09362172762287962
+      },
+      {
+        "rotation_deg": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 1.0651146260989546,
+        "displacement_max_mm": 1.0710451233126164,
+        "normal_p95_mm": 0.7756686975243081
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 1.0584306788388986,
+        "displacement_max_mm": 1.066953613755042,
+        "normal_p95_mm": 0.6375239427508069
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.24270997401906136,
+        "displacement_max_mm": 0.27858720589295766,
+        "normal_p95_mm": 0.18725380898108668
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000286,
+        "displacement_max_mm": 0.10000000000000286,
+        "normal_p95_mm": 0.05159948513766934
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000286,
+        "displacement_max_mm": 0.10000000000000286,
+        "normal_p95_mm": 0.08577994189721792
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "displacement_p95_mm": 0.09999999999998899,
+        "displacement_max_mm": 0.09999999999998899,
+        "normal_p95_mm": 0.07467697248363983
+      }
+    ]
+  },
+  "stress_01": {
+    "path_points": 123,
+    "camera_views": [
+      1,
+      2,
+      3
+    ],
+    "bias_frame": "optical camera, common to all table orientations",
+    "scope": "fixed nominal path samples, no re-detection or servo simulation",
+    "trials": [
+      {
+        "rotation_deg": [
+          0.01,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10651107809960428,
+        "displacement_max_mm": 0.10710452577312718,
+        "normal_p95_mm": 0.07753723387555021
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.01,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10584621709567367,
+        "displacement_max_mm": 0.10669537476561528,
+        "normal_p95_mm": 0.06381751495002518
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.01
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.024224620289521142,
+        "displacement_max_mm": 0.027724089635612174,
+        "normal_p95_mm": 0.018720628758858132
+      },
+      {
+        "rotation_deg": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.5325553742754461,
+        "displacement_max_mm": 0.5355226125526791,
+        "normal_p95_mm": 0.38775862043495973
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.05,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.5292310693570857,
+        "displacement_max_mm": 0.533476857577461,
+        "normal_p95_mm": 0.3189790824371629
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.05
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.1211230977579905,
+        "displacement_max_mm": 0.13862044395545542,
+        "normal_p95_mm": 0.09360731255736429
+      },
+      {
+        "rotation_deg": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 1.0651106471598464,
+        "displacement_max_mm": 1.0710451231493991,
+        "normal_p95_mm": 0.775698191311023
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 1.0584620379560459,
+        "displacement_max_mm": 1.0669536135884454,
+        "normal_p95_mm": 0.6376867883796699
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.24224617245585742,
+        "displacement_max_mm": 0.2772408615195291,
+        "normal_p95_mm": 0.18722500424934363
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000286,
+        "displacement_max_mm": 0.10000000000000286,
+        "normal_p95_mm": 0.051606867240243375
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000286,
+        "displacement_max_mm": 0.10000000000000286,
+        "normal_p95_mm": 0.08577993843002527
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "displacement_p95_mm": 0.09999999999998899,
+        "displacement_max_mm": 0.09999999999998899,
+        "normal_p95_mm": 0.0746769113306079
+      }
+    ]
+  },
+  "holdout_021": {
+    "path_points": 62,
+    "camera_views": [
+      2
+    ],
+    "bias_frame": "optical camera, common to all table orientations",
+    "scope": "fixed nominal path samples, no re-detection or servo simulation",
+    "trials": [
+      {
+        "rotation_deg": [
+          0.01,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.08347611690388054,
+        "displacement_max_mm": 0.08396150583873224,
+        "normal_p95_mm": 0.0724099512148544
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.01,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.08366671219763423,
+        "displacement_max_mm": 0.08417214208088522,
+        "normal_p95_mm": 0.003007320032394263
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.01
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.006073639829467029,
+        "displacement_max_mm": 0.006514300024263801,
+        "normal_p95_mm": 0.00502891814744402
+      },
+      {
+        "rotation_deg": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.4173805718052612,
+        "displacement_max_mm": 0.41980751640559855,
+        "normal_p95_mm": 0.3621222132249702
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.05,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.4183335482449836,
+        "displacement_max_mm": 0.4208606975842652,
+        "normal_p95_mm": 0.014961721932558469
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.05
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.030368198222260133,
+        "displacement_max_mm": 0.03257149912912438,
+        "normal_p95_mm": 0.025142213167980057
+      },
+      {
+        "rotation_deg": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.8347610641471545,
+        "displacement_max_mm": 0.8396149528857727,
+        "normal_p95_mm": 0.7244254038385621
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.8366670168451568,
+        "displacement_max_mm": 0.8417213150425984,
+        "normal_p95_mm": 0.029736241481209267
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.060736390662843434,
+        "displacement_max_mm": 0.06514299205709514,
+        "normal_p95_mm": 0.050278470925550205
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000286,
+        "displacement_max_mm": 0.10000000000000286,
+        "normal_p95_mm": 1.0237727407682742e-05
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000026,
+        "displacement_max_mm": 0.10000000000000113,
+        "normal_p95_mm": 0.08578026816969062
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "displacement_p95_mm": 0.09999999999998899,
+        "displacement_max_mm": 0.09999999999998899,
+        "normal_p95_mm": 0.05140783058527535
+      }
+    ]
+  },
+  "split_02": {
+    "path_points": 124,
+    "camera_views": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bias_frame": "optical camera, common to all table orientations",
+    "scope": "fixed nominal path samples, no re-detection or servo simulation",
+    "trials": [
+      {
+        "rotation_deg": [
+          0.01,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.09862766652391679,
+        "displacement_max_mm": 0.09914801178158725,
+        "normal_p95_mm": 0.07694280661214693
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.01,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.09824524812836392,
+        "displacement_max_mm": 0.09866383805919206,
+        "normal_p95_mm": 0.05512647879060071
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.01
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.020796881497359334,
+        "displacement_max_mm": 0.021455725172606,
+        "normal_p95_mm": 0.017562692027076377
+      },
+      {
+        "rotation_deg": [
+          0.05,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.4931383175977296,
+        "displacement_max_mm": 0.4957400438068355,
+        "normal_p95_mm": 0.3847864840023871
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.05,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.4912262256782431,
+        "displacement_max_mm": 0.4933191752685917,
+        "normal_p95_mm": 0.27573950064706665
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.05
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10398440431924592,
+        "displacement_max_mm": 0.1072786225951431,
+        "normal_p95_mm": 0.08781891295930055
+      },
+      {
+        "rotation_deg": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.9862765413088815,
+        "displacement_max_mm": 0.991479993231756,
+        "normal_p95_mm": 0.769753919514579
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.9824523578339498,
+        "displacement_max_mm": 0.9866382566161787,
+        "normal_p95_mm": 0.551746641999622
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.2079687888413341,
+        "displacement_max_mm": 0.21455722476594472,
+        "normal_p95_mm": 0.1756514178497773
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000286,
+        "displacement_max_mm": 0.10000000000000286,
+        "normal_p95_mm": 0.05239128351965534
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "displacement_p95_mm": 0.10000000000000286,
+        "displacement_max_mm": 0.10000000000000286,
+        "normal_p95_mm": 0.08577952872309466
+      },
+      {
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shift_mm": [
+          0.0,
+          0.0,
+          0.1
+        ],
+        "displacement_p95_mm": 0.09999999999998899,
+        "displacement_max_mm": 0.09999999999998899,
+        "normal_p95_mm": 0.07425585629469142
+      }
+    ]
+  }
+}

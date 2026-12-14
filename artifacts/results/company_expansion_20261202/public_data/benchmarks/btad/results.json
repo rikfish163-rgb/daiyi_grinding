@@ -1,0 +1,89 @@
+{
+  "dataset": "btad",
+  "outcomes": [
+    {
+      "images": 70,
+      "positive": 49,
+      "negative": 21,
+      "tp": 36,
+      "fp": 1,
+      "fn": 13,
+      "tn": 20,
+      "accuracy": 0.8,
+      "precision": 0.972972972972973,
+      "recall": 0.7346938775510204,
+      "f1": 0.8372093023255814,
+      "auroc": 0.8969873663751214,
+      "average_precision": 0.9607604630514177,
+      "threshold": 1.330659375650953,
+      "category": "01",
+      "train_images": 365,
+      "validation_images": 35
+    },
+    {
+      "images": 230,
+      "positive": 200,
+      "negative": 30,
+      "tp": 85,
+      "fp": 0,
+      "fn": 115,
+      "tn": 30,
+      "accuracy": 0.5,
+      "precision": 1.0,
+      "recall": 0.425,
+      "f1": 0.5964912280701754,
+      "auroc": 0.7705,
+      "average_precision": 0.9620131879683738,
+      "threshold": 3.6432106720223865,
+      "category": "02",
+      "train_images": 355,
+      "validation_images": 44
+    },
+    {
+      "images": 441,
+      "positive": 41,
+      "negative": 400,
+      "tp": 22,
+      "fp": 3,
+      "fn": 19,
+      "tn": 397,
+      "accuracy": 0.9501133786848073,
+      "precision": 0.88,
+      "recall": 0.5365853658536586,
+      "f1": 0.6666666666666666,
+      "auroc": 0.9551219512195122,
+      "average_precision": 0.7586955730832723,
+      "threshold": 2.966971845029107,
+      "category": "03",
+      "train_images": 905,
+      "validation_images": 95
+    }
+  ],
+  "split_roles": {
+    "test": 741,
+    "train": 1625,
+    "validation": 174
+  },
+  "duplicate_match_edges": 0,
+  "splits_sha256": "123e424703910b21203936a14b3562be36fc656aba79d09a2337d43ccd2160a5",
+  "predictions_sha256": "2e3e87197b1e0642530d571940a296cd890a55a202ad38a6f512b5448248f78e",
+  "source_sha256": "aaf3eecfdf6807ee7679137c5b1e6effd8583b8fcf30480e3c0306e1d469786e",
+  "elapsed_seconds": 48.621199551000245,
+  "runtime": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "numpy": "2.5.5"
+  },
+  "scope": {
+    "labels": "original_author_image_labels",
+    "real_image_holdout": true,
+    "synthetic_training_real_test": false,
+    "same_specimen_disjointness": "unknown",
+    "arbitrary_crop_disjointness": "unknown",
+    "no_detected_image_family_overlap": true,
+    "burr_segmentation": false,
+    "millimetre_geometry": false,
+    "enterprise_three_paired_measurements": false,
+    "commercial_eligible_data": true
+  }
+}

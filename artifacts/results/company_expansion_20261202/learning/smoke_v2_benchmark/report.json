@@ -1,0 +1,1215 @@
+{
+  "schema": "daiyi-company-independent-evaluation-v1",
+  "dataset_root": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/learning/smoke_v2_inputs",
+  "source_index": {
+    "index_files": {
+      "manifest.json": "9143e921baea7cc69ac693a787828b13658010d51113918414a94ac1c7aefd09"
+    },
+    "rows_sha256": "f7d90d68b318669d19c5f937ce51c0296d71714fba2ac8bb1b93d79681f94213"
+  },
+  "split_audit": {
+    "passed": true,
+    "strict_company_families": false,
+    "splits": {
+      "train": {
+        "views": 4,
+        "families": [
+          "p01",
+          "p02"
+        ],
+        "by_family": {
+          "p01": 2,
+          "p02": 2
+        },
+        "by_kind": {
+          "local_fov": 2,
+          "normal_hard_negative": 2
+        },
+        "seeds": [
+          3001
+        ]
+      },
+      "val": {
+        "views": 4,
+        "families": [
+          "p07",
+          "p08"
+        ],
+        "by_family": {
+          "p07": 2,
+          "p08": 2
+        },
+        "by_kind": {
+          "local_fov": 2,
+          "normal_hard_negative": 2
+        },
+        "seeds": [
+          4001
+        ]
+      },
+      "test": {
+        "views": 2,
+        "families": [
+          "021"
+        ],
+        "by_family": {
+          "021": 2
+        },
+        "by_kind": {
+          "local_fov": 1,
+          "normal_hard_negative": 1
+        },
+        "seeds": [
+          6001
+        ]
+      }
+    },
+    "metadata_sha256": "3ec50c9ffcac420ebb6654b50b9f4c0ae059a2f75b03b1f080f0d309de41c0e3",
+    "test_labels_read_for_audit": false,
+    "policy": "disjoint mother IDs and CAD hashes; mother/seed/pose/intermediate groups remain within one split"
+  },
+  "test_views": 2,
+  "scope": "historical v2 input smoke only; 4 train / 4 val / 2 test views; not current company independent test",
+  "root_definition": "predicted footprint morphological skeleton lifted to registered nominal CAD; visible supervised roots sampled at <=1 mm; 3 mm symmetric nearest-point support; missing predictions count as misses; distance capped at 30 mm includes misses",
+  "historical_reference_policy": "historical frozen models have previous 021 test feedback; their 021 results are historical references, not independent model selection evidence",
+  "models": {
+    "fresh_company": {
+      "metadata": {
+        "implementation": "trained RGB-D DefectUNet",
+        "checkpoint": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/learning/smoke_v2_fit/model.pt",
+        "checkpoint_sha256": "ca578bb8656076183ec7e6bab1830c67a4a603da567d2496074f62c5e1f5386c",
+        "feature_version": "rgbd_registered_v1",
+        "features": [
+          "red",
+          "green",
+          "blue",
+          "signed_registered_depth_residual",
+          "local_median_residual",
+          "local_residual_spread",
+          "normal_x_magnitude",
+          "normal_y_magnitude",
+          "normal_z_magnitude",
+          "nominal_depth",
+          "measured_depth_valid"
+        ],
+        "model_config": {
+          "channels": 11,
+          "width": 4,
+          "classes": 3
+        },
+        "probability_threshold": 0.45,
+        "registered_nominal_depth_required": true,
+        "trained_on_real_scans": false,
+        "truth_used_for_inference": false,
+        "reference_status": "independent current test"
+      },
+      "seconds": 0.25,
+      "metrics": {
+        "all": {
+          "views": 2,
+          "pixels": 221184,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 9419,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 4684,
+          "foreground": {
+            "tp": 907,
+            "fp": 20470,
+            "fn": 3987,
+            "precision": 0.04242877859381578,
+            "recall": 0.18532897425418882,
+            "f1": 0.06904952228693235,
+            "iou": 0.035759343952058036
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 630,
+              "fp": 5603,
+              "fn": 4264,
+              "precision": 0.10107492379271618,
+              "recall": 0.12872905598692277,
+              "f1": 0.11323806956052844,
+              "iou": 0.06001714775650186
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 15144,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            }
+          },
+          "macro_class_f1": 0.05661903478026422,
+          "confusion": [
+            [
+              195820,
+              5603,
+              14867
+            ],
+            [
+              3987,
+              630,
+              277
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.08516890914351852,
+          "normal_valid_surface_false_positive_pixel_rate": 0.06786242067746516,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 14769,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "family:021": {
+          "views": 2,
+          "pixels": 221184,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 9419,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 4684,
+          "foreground": {
+            "tp": 907,
+            "fp": 20470,
+            "fn": 3987,
+            "precision": 0.04242877859381578,
+            "recall": 0.18532897425418882,
+            "f1": 0.06904952228693235,
+            "iou": 0.035759343952058036
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 630,
+              "fp": 5603,
+              "fn": 4264,
+              "precision": 0.10107492379271618,
+              "recall": 0.12872905598692277,
+              "f1": 0.11323806956052844,
+              "iou": 0.06001714775650186
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 15144,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            }
+          },
+          "macro_class_f1": 0.05661903478026422,
+          "confusion": [
+            [
+              195820,
+              5603,
+              14867
+            ],
+            [
+              3987,
+              630,
+              277
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.08516890914351852,
+          "normal_valid_surface_false_positive_pixel_rate": 0.06786242067746516,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 14769,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "kind:local_fov": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 0,
+          "normal_false_positive_views": 0,
+          "normal_false_positive_pixels": 0,
+          "normal_pixels": 0,
+          "normal_valid_surface_pixels": 0,
+          "normal_valid_surface_false_positive_pixels": 0,
+          "foreground": {
+            "tp": 907,
+            "fp": 11051,
+            "fn": 3987,
+            "precision": 0.0758488041478508,
+            "recall": 0.18532897425418882,
+            "f1": 0.10764300973178258,
+            "iou": 0.05688303543430542
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 630,
+              "fp": 2844,
+              "fn": 4264,
+              "precision": 0.18134715025906736,
+              "recall": 0.12872905598692277,
+              "f1": 0.1505736137667304,
+              "iou": 0.08141638666322047
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 8484,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            }
+          },
+          "macro_class_f1": 0.0752868068833652,
+          "confusion": [
+            [
+              94647,
+              2844,
+              8207
+            ],
+            [
+              3987,
+              630,
+              277
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": null,
+          "normal_false_positive_pixel_rate": null,
+          "normal_valid_surface_false_positive_pixel_rate": null,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 8108,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "regime:nominal_clean": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 0,
+          "normal_false_positive_views": 0,
+          "normal_false_positive_pixels": 0,
+          "normal_pixels": 0,
+          "normal_valid_surface_pixels": 0,
+          "normal_valid_surface_false_positive_pixels": 0,
+          "foreground": {
+            "tp": 907,
+            "fp": 11051,
+            "fn": 3987,
+            "precision": 0.0758488041478508,
+            "recall": 0.18532897425418882,
+            "f1": 0.10764300973178258,
+            "iou": 0.05688303543430542
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 630,
+              "fp": 2844,
+              "fn": 4264,
+              "precision": 0.18134715025906736,
+              "recall": 0.12872905598692277,
+              "f1": 0.1505736137667304,
+              "iou": 0.08141638666322047
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 8484,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            }
+          },
+          "macro_class_f1": 0.0752868068833652,
+          "confusion": [
+            [
+              94647,
+              2844,
+              8207
+            ],
+            [
+              3987,
+              630,
+              277
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": null,
+          "normal_false_positive_pixel_rate": null,
+          "normal_valid_surface_false_positive_pixel_rate": null,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 8108,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "state:none": {
+          "views": 2,
+          "pixels": 221184,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 9419,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 4684,
+          "foreground": {
+            "tp": 907,
+            "fp": 20470,
+            "fn": 3987,
+            "precision": 0.04242877859381578,
+            "recall": 0.18532897425418882,
+            "f1": 0.06904952228693235,
+            "iou": 0.035759343952058036
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 630,
+              "fp": 5603,
+              "fn": 4264,
+              "precision": 0.10107492379271618,
+              "recall": 0.12872905598692277,
+              "f1": 0.11323806956052844,
+              "iou": 0.06001714775650186
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 15144,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            }
+          },
+          "macro_class_f1": 0.05661903478026422,
+          "confusion": [
+            [
+              195820,
+              5603,
+              14867
+            ],
+            [
+              3987,
+              630,
+              277
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.08516890914351852,
+          "normal_valid_surface_false_positive_pixel_rate": 0.06786242067746516,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 14769,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "kind:normal_hard_negative": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 0,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 9419,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 4684,
+          "foreground": {
+            "tp": 0,
+            "fp": 9419,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "iou": 0.0
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 2759,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 6660,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            }
+          },
+          "macro_class_f1": 0.0,
+          "confusion": [
+            [
+              101173,
+              2759,
+              6660
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.08516890914351852,
+          "normal_valid_surface_false_positive_pixel_rate": 0.06786242067746516,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 6661,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 0,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "regime:harsh_specular_oxide": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 0,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 9419,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 4684,
+          "foreground": {
+            "tp": 0,
+            "fp": 9419,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "iou": 0.0
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 2759,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 6660,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            }
+          },
+          "macro_class_f1": 0.0,
+          "confusion": [
+            [
+              101173,
+              2759,
+              6660
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.08516890914351852,
+          "normal_valid_surface_false_positive_pixel_rate": 0.06786242067746516,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 6661,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 0,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        }
+      }
+    },
+    "geometry_fixed": {
+      "metadata": {
+        "kind": "fixed geometric registered median residual > 0.8 mm, connected area >= 6 pixels",
+        "subtype_metrics_supported": false,
+        "truth_used_for_inference": false,
+        "test_used_for_selection": false,
+        "reference_status": "independent current test"
+      },
+      "seconds": 0.06,
+      "metrics": {
+        "all": {
+          "views": 2,
+          "pixels": 221184,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 294,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 294,
+          "foreground": {
+            "tp": 4767,
+            "fp": 294,
+            "fn": 127,
+            "precision": 0.941908713692946,
+            "recall": 0.9740498569677156,
+            "f1": 0.9577096936212959,
+            "iou": 0.9188511950655358
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 4767,
+              "fp": 294,
+              "fn": 127,
+              "precision": 0.941908713692946,
+              "recall": 0.9740498569677156,
+              "f1": 0.9577096936212959,
+              "iou": 0.9188511950655358
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null
+            }
+          },
+          "macro_class_f1": 0.47885484681064794,
+          "confusion": [
+            [
+              215996,
+              294,
+              0
+            ],
+            [
+              127,
+              4767,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.002658420138888889,
+          "normal_valid_surface_false_positive_pixel_rate": 0.004259511460114166,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 1411,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "family:021": {
+          "views": 2,
+          "pixels": 221184,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 294,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 294,
+          "foreground": {
+            "tp": 4767,
+            "fp": 294,
+            "fn": 127,
+            "precision": 0.941908713692946,
+            "recall": 0.9740498569677156,
+            "f1": 0.9577096936212959,
+            "iou": 0.9188511950655358
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 4767,
+              "fp": 294,
+              "fn": 127,
+              "precision": 0.941908713692946,
+              "recall": 0.9740498569677156,
+              "f1": 0.9577096936212959,
+              "iou": 0.9188511950655358
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null
+            }
+          },
+          "macro_class_f1": 0.47885484681064794,
+          "confusion": [
+            [
+              215996,
+              294,
+              0
+            ],
+            [
+              127,
+              4767,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.002658420138888889,
+          "normal_valid_surface_false_positive_pixel_rate": 0.004259511460114166,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 1411,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "kind:local_fov": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 0,
+          "normal_false_positive_views": 0,
+          "normal_false_positive_pixels": 0,
+          "normal_pixels": 0,
+          "normal_valid_surface_pixels": 0,
+          "normal_valid_surface_false_positive_pixels": 0,
+          "foreground": {
+            "tp": 4767,
+            "fp": 0,
+            "fn": 127,
+            "precision": 1.0,
+            "recall": 0.9740498569677156,
+            "f1": 0.986854362902391,
+            "iou": 0.9740498569677156
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 4767,
+              "fp": 0,
+              "fn": 127,
+              "precision": 1.0,
+              "recall": 0.9740498569677156,
+              "f1": 0.986854362902391,
+              "iou": 0.9740498569677156
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null
+            }
+          },
+          "macro_class_f1": 0.4934271814511955,
+          "confusion": [
+            [
+              105698,
+              0,
+              0
+            ],
+            [
+              127,
+              4767,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": null,
+          "normal_false_positive_pixel_rate": null,
+          "normal_valid_surface_false_positive_pixel_rate": null,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 1195,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "regime:nominal_clean": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 0,
+          "normal_false_positive_views": 0,
+          "normal_false_positive_pixels": 0,
+          "normal_pixels": 0,
+          "normal_valid_surface_pixels": 0,
+          "normal_valid_surface_false_positive_pixels": 0,
+          "foreground": {
+            "tp": 4767,
+            "fp": 0,
+            "fn": 127,
+            "precision": 1.0,
+            "recall": 0.9740498569677156,
+            "f1": 0.986854362902391,
+            "iou": 0.9740498569677156
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 4767,
+              "fp": 0,
+              "fn": 127,
+              "precision": 1.0,
+              "recall": 0.9740498569677156,
+              "f1": 0.986854362902391,
+              "iou": 0.9740498569677156
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null
+            }
+          },
+          "macro_class_f1": 0.4934271814511955,
+          "confusion": [
+            [
+              105698,
+              0,
+              0
+            ],
+            [
+              127,
+              4767,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": null,
+          "normal_false_positive_pixel_rate": null,
+          "normal_valid_surface_false_positive_pixel_rate": null,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 1195,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "state:none": {
+          "views": 2,
+          "pixels": 221184,
+          "positive_views": 1,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 294,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 294,
+          "foreground": {
+            "tp": 4767,
+            "fp": 294,
+            "fn": 127,
+            "precision": 0.941908713692946,
+            "recall": 0.9740498569677156,
+            "f1": 0.9577096936212959,
+            "iou": 0.9188511950655358
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 4767,
+              "fp": 294,
+              "fn": 127,
+              "precision": 0.941908713692946,
+              "recall": 0.9740498569677156,
+              "f1": 0.9577096936212959,
+              "iou": 0.9188511950655358
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null
+            }
+          },
+          "macro_class_f1": 0.47885484681064794,
+          "confusion": [
+            [
+              215996,
+              294,
+              0
+            ],
+            [
+              127,
+              4767,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.002658420138888889,
+          "normal_valid_surface_false_positive_pixel_rate": 0.004259511460114166,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 1411,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 62,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "kind:normal_hard_negative": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 0,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 294,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 294,
+          "foreground": {
+            "tp": 0,
+            "fp": 294,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "iou": 0.0
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 294,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null
+            }
+          },
+          "macro_class_f1": 0.0,
+          "confusion": [
+            [
+              110298,
+              294,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.002658420138888889,
+          "normal_valid_surface_false_positive_pixel_rate": 0.004259511460114166,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 216,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 0,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        },
+        "regime:harsh_specular_oxide": {
+          "views": 1,
+          "pixels": 110592,
+          "positive_views": 0,
+          "empty_prediction_views": 0,
+          "empty_positive_prediction_views": 0,
+          "normal_views": 1,
+          "normal_false_positive_views": 1,
+          "normal_false_positive_pixels": 294,
+          "normal_pixels": 110592,
+          "normal_valid_surface_pixels": 69022,
+          "normal_valid_surface_false_positive_pixels": 294,
+          "foreground": {
+            "tp": 0,
+            "fp": 294,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "iou": 0.0
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 294,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null
+            }
+          },
+          "macro_class_f1": 0.0,
+          "confusion": [
+            [
+              110298,
+              294,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "normal_false_positive_view_rate": 1.0,
+          "normal_false_positive_pixel_rate": 0.002658420138888889,
+          "normal_valid_surface_false_positive_pixel_rate": 0.004259511460114166,
+          "root": {
+            "truth_points": 0,
+            "predicted_points": 216,
+            "matched_truth_points": 0,
+            "matched_predicted_points": 0,
+            "truth_distance_capped_sum_mm": 0.0,
+            "truth_distance_within_3mm_sum_mm": 0.0,
+            "empty_prediction_with_truth_views": 0,
+            "raw_truth_points": 0,
+            "tolerance_mm": 3.0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0,
+            "truth_distance_capped_mean_mm": null
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "initialization_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+  "optimizer": "AdamW and OneCycleLR",
+  "lr": 0.00035,
+  "epochs": 3,
+  "width": 16,
+  "tile": 192,
+  "batch": 20,
+  "fixed_train_cases_per_family": 12,
+  "variable_training": "all successful train cases, earlier scan either rough or independently recaptured same thin geometry",
+  "late_only_selection": "p07/p08 validation; compare the fine-tuned candidate and base temporal model after independently selecting their late-prior thresholds/areas on the same validation search. Prefer smaller normal-target excess then larger mean macro F1. Publish both held-out scores.",
+  "early_model_unchanged": true
+}

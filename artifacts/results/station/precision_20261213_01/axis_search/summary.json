@@ -1,0 +1,1776 @@
+[
+  {
+    "seed": 131201,
+    "tilt": 0,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 7.2067192346013
+      },
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 15.049049663242355
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 9.630260686195978
+      },
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 15.059254511253819
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 14.04429604861722
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.87828436625502
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 13.608368396831754
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.807261009166293
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 14.082516595187544
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.884153371029717
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 6.723829707800811
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 0.8951846183790766
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 16.7987578602633
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 0.9780508383876543
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 21.571542037256464
+      },
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 16.35557500125354
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 8,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 18.735526145384906
+      },
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 15.986979991297403
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 46.12056299599777
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 46.12056299599777
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 13.034487748197732
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.704421594715162
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.061573445307433
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.507825879003097
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 13.117575972112173
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.719950645242005
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 8.206960490394108
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 14.270316732505638
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 27.434064622020248
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 14.277803588134919
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 10.936822596193977
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 11.707711797886127
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 16,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 20.50049754737729
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 20.50049754737729
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link5_col",
+          "loading_pallet_col"
+        ],
+        "penetration_mm": 9.227203183396842
+      },
+      {
+        "pair": [
+          "rob_link5_col",
+          "loading_pallet_col"
+        ],
+        "penetration_mm": 8.824433017914302
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "loading_base_col"
+        ],
+        "penetration_mm": 54.68321497990457
+      },
+      {
+        "pair": [
+          "rob_link5_col",
+          "loading_base_col"
+        ],
+        "penetration_mm": 24.890271927617267
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 10.438752088897443
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.123669318249624
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 7.077888050088846
+      },
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 12.188215468996844
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 11.477094850431264
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 26.304465850702957
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 13.18847315643623
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 14.27927754319746
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 33.265848753108
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 50.83925901896015
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 24,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 36.86023581146529
+      },
+      {
+        "pair": [
+          "rob_link5_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 31.859475804393718
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link5_col",
+          "loading_pallet_col"
+        ],
+        "penetration_mm": 57.74433439056885
+      },
+      {
+        "pair": [
+          "rob_link5_col",
+          "loading_pallet_col"
+        ],
+        "penetration_mm": 54.71595393306299
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "loading_base_col"
+        ],
+        "penetration_mm": 127.86629649298598
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "loading_base_col"
+        ],
+        "penetration_mm": 127.17398244495459
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 8.77152718753887
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 11.662281734133545
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 13.319489818189755
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 13.663936445919127
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 11.90767284238064
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 44.8886911287306
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 29.486047897056224
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_467"
+        ],
+        "penetration_mm": 30.715511219587665
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 44.72920547480102
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 44.75201195520375
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 32,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 40.76091337810045
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 10.89146295759913
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 0,
+    "status": "ik",
+    "contacts": []
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 45,
+    "status": "ik",
+    "contacts": []
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 7.092385081179631
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 11.132667983298148
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 19.470478999921216
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 19.519854334915074
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 7.639240803979749
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 54.472997425815265
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 16.5312349697445
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 13.081653947499023
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 23.356420470204398
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 23.316725596784803
+      }
+    ]
+  },
+  {
+    "seed": 131201,
+    "tilt": 40,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 42.609237318793156
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "fix_plate_col"
+        ],
+        "penetration_mm": 39.97447886617732
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 0,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_467"
+        ],
+        "penetration_mm": 1.7975341676895955
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_468"
+        ],
+        "penetration_mm": 0.6954670911027883
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 1.5730269007405877
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_467"
+        ],
+        "penetration_mm": 1.5135648845950154
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 24.6601376248634
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 33.359710206159676
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 21.48866581115496
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 46.047814419574856
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 22.23437440072745
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 63.95638904100652
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_467"
+        ],
+        "penetration_mm": 0.7109837873301876
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_468"
+        ],
+        "penetration_mm": 2.942482085019247
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 1.8969968097357688
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 1.9088333333366003
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 12.55220133807882
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 13.29365717373023
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 8,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 14.937840309234756
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 14.875337888730916
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 1.5088141263967099
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 29.45390355395043
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 11.932043888885733
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 13.88074547407121
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 8.37426422173116
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 35.31571915435336
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 10.055337832639864
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 58.02974134218936
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_470"
+        ],
+        "penetration_mm": 6.619594499154959
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_471"
+        ],
+        "penetration_mm": 1.7981387580412769
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_467"
+        ],
+        "penetration_mm": 21.93103130916515
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_468"
+        ],
+        "penetration_mm": 32.54149413815734
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 15.34229053161862
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 0.6369457590588712
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 16,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 29.7520157375618
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 28.2432762496447
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 1.4823160392426264
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 27.10545276192214
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 1.6252033484727826
+      },
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 24.513466701586683
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 25.63382362710414
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 25.11799537052386
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 50.372401573815196
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_486"
+        ],
+        "penetration_mm": 6.66544384107266
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_470"
+        ],
+        "penetration_mm": 4.169293689754107
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_470"
+        ],
+        "penetration_mm": 4.168504145490945
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 37.68036098588175
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 7.461833172397653
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 66.13146738179506
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 65.06386278200308
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 24,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 43.09942564719178
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_467"
+        ],
+        "penetration_mm": 25.418679318739894
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 1.4891886430143448
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 26.16855737813109
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 23.38613131503902
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 23.629602423007118
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 16.92735226703753
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 16.975128350444454
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 44.41536722128871
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_488"
+        ],
+        "penetration_mm": 8.518367710555095
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 23.13140054640924
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_487"
+        ],
+        "penetration_mm": 2.6512636340670728
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 52.8066504587392
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 13.81637623709217
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 100.44745978955818
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 66.03037452707514
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 32,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 43.898320150331685
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_467"
+        ],
+        "penetration_mm": 8.02597722606332
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 0,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 1.5286760803964643
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 26.681641614166818
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 45,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_shaft",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 22.277231783341186
+      },
+      {
+        "pair": [
+          "head_abrasive",
+          "wp_proxy_480"
+        ],
+        "penetration_mm": 23.381757473063974
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 90,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 6.654039946702024
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 6.866719839952866
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 135,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 37.613095769767725
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_490"
+        ],
+        "penetration_mm": 9.298343639796379
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 180,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_481"
+        ],
+        "penetration_mm": 12.188109421407471
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_489"
+        ],
+        "penetration_mm": 15.19998236171003
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 225,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 31.323137324677646
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_469"
+        ],
+        "penetration_mm": 0.7377751842490944
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 270,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 81.0921382311907
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_housing"
+        ],
+        "penetration_mm": 52.728584842127255
+      }
+    ]
+  },
+  {
+    "seed": 121317,
+    "tilt": 40,
+    "heading": 315,
+    "status": "contact",
+    "contacts": [
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 31.69706963007055
+      },
+      {
+        "pair": [
+          "head_motor",
+          "wp_proxy_466"
+        ],
+        "penetration_mm": 31.684044828226774
+      }
+    ]
+  }
+]

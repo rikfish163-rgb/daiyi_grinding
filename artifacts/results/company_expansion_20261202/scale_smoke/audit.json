@@ -1,0 +1,12 @@
+{
+  "schema": "daiyi-company-paired-dataset-v1",
+  "mode": "full",
+  "record_files_checked": 468,
+  "unique_geometry_instances": 13,
+  "point_count_from_manifest": 26638944,
+  "zero_group_leakage": true,
+  "errors": [],
+  "passed": true,
+  "physical_validation": false,
+  "reachability_reviewed": false
+}

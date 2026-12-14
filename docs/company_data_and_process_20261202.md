@@ -2,7 +2,7 @@
 
 公司需要从工件图像识别批缝、毛刺和铸造残根，输出工件坐标系下的磨削轨迹，并保留人工微调。11 月 24 日组会确定先跑通一类工件、再扩到三类。11 月 26 日要求机器人携相机示教采集，并向企业索取同一简单铸件的 3–5 件带飞边样品、对应点云和完好 CAD。两个会议索引截至 12 月 2 日最近一次均为 11 月 26 日。[公司需求草稿](https://hustdian.feishu.cn/wiki/TJ5Rwkla8i9zNgkV2zKchYuAn7g) · [11 月 24 日组会](https://hustdian.feishu.cn/wiki/FOvpw3eCIiZpGskI1dWcfFtCnse) · [11 月 26 日组会](https://hustdian.feishu.cn/wiki/Re44wG2sIikWJkkqMC0cjnuwnRE)
 
-三件照片近似工件均完成了预登记区域的仿真磨削与同点复检。未给定缺陷位置时，三件均检出目标，两件获准加工。生产批共有 39,600 条带点云的 RGB-D 观测，按来源族留出的测试集有 6,480 条。公司沟通摘要仅列输入、输出、演示结果及现场所需资料。[公司输入输出摘要](../runs/enterprise_offline_20261123/company_expansion_20261202/公司输入输出摘要.md) · [全部数据与工序入口](../runs/enterprise_offline_20261123/company_expansion_20261202/README.md)
+三件照片近似工件均完成了预登记区域的仿真磨削与同点复检。未给定缺陷位置时，三件均检出目标，两件获准加工。生产批共有 39,600 条带点云的 RGB-D 观测，按来源族留出的测试集有 6,480 条。公司沟通摘要仅列输入、输出、演示结果及现场所需资料。公司输入输出摘要（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/公司输入输出摘要.md`） · 全部数据与工序入口（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/README.md`）
 
 ## 工件和数据口径
 
@@ -15,11 +15,11 @@
 | 团队公开的 WeldGrind | 6 类几何、190 个基础几何、2,800 个加工状态。原单位为 mm，保留来源划分和重放样本标识。 |
 | 缸体专项资料 | EC06 和 ED01A 有刀具与转场的代理装配、采样轨迹及间隙结果。EC01A 出现在根线实验纪要中。三者都缺正式工件 CAD 与配对实测点云，未计入本批母 CAD。[原路线与间隙数值](simulation_optimization_20261202.md) |
 
-不同收藏的训练集不能直接拼接。历史 P1 的训练集包含 021，旧版多工件数据将 021 留作测试。本轮训练按母件来源族隔离，视角、同一缺陷的不同余量状态和同族形状变体跟随其母件划分。[工件来源与旧数据逐项复算](../runs/enterprise_offline_20261123/company_expansion_20261202/catalog/README.md) · [三件样品的近似模型](sample_geometry_20261202.md)
+不同收藏的训练集不能直接拼接。历史 P1 的训练集包含 021，旧版多工件数据将 021 留作测试。本轮训练按母件来源族隔离，视角、同一缺陷的不同余量状态和同族形状变体跟随其母件划分。工件来源与旧数据逐项复算（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/catalog/README.md`） · [三件样品的近似模型](sample_geometry_20261202.md)
 
 ## 配对仿真数据集
 
-可先下载一个约 54 MB 的样本包。杯壳取飞边、方盘取毛刺、侧腔壳体取残根，各取首个案例的同一局部视角及全部四个状态，合计 12 条。包内含原始 RGB、对应的像素和点级掩膜、工件坐标、名义路径、各状态网格及离线索引。123 个原文件均已从压缩包内逐项核对哈希。[三类工件十二条样本（ZIP）](../runs/enterprise_offline_20261123/company_expansion_20261202/meeting_examples_02/三类工件十二条样本.zip) · [三件样本实读图](../runs/enterprise_offline_20261123/company_expansion_20261202/meeting_examples_02/观测与轨迹.png)
+可先下载一个约 54 MB 的样本包。杯壳取飞边、方盘取毛刺、侧腔壳体取残根，各取首个案例的同一局部视角及全部四个状态，合计 12 条。包内含原始 RGB、对应的像素和点级掩膜、工件坐标、名义路径、各状态网格及离线索引。123 个原文件均已从压缩包内逐项核对哈希。三类工件十二条样本（ZIP）（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/meeting_examples_02/三类工件十二条样本.zip`） · [三件样本实读图](../artifacts/results/company_expansion_20261202/meeting_examples_02/观测与轨迹.png)
 
 25 个源 CAD 文件归属 13 个来源族。2 个是企业底座 CAD，8 个是程序化模型，15 个是三个照片外形及其变体。各 CAD 的尺寸扰动、几何哈希和种子共定义 1,100 个不同的仿真实例。每例放置一处飞边、一处毛刺和一处铸造残根，分别从三个机位观测目标区域，并保存四个对应状态，共 39,600 条 RGB-D 记录和 39,600 份点云。
 
@@ -31,9 +31,9 @@
 | RGB-D 记录 | 7,080 | 39,600 |
 | 含保存点云的记录 | 552 | 39,600 |
 
-9,900 个目标机位各有一份磨前、一份粗磨余量、一份薄余量和一份正常对照。五种观测条件各 7,920 条，覆盖清洁、常规、掠射噪声、高反光氧化及较大配准扰动。训练、验证、测试分别为 30,240、2,880、6,480 条。测试集由 021 的 3,600 条和 s03 整族的 2,880 条组成。[逐 CAD、阶段与划分计数](../runs/enterprise_offline_20261123/company_expansion_20261202/scale/summary.json)
+9,900 个目标机位各有一份磨前、一份粗磨余量、一份薄余量和一份正常对照。五种观测条件各 7,920 条，覆盖清洁、常规、掠射噪声、高反光氧化及较大配准扰动。训练、验证、测试分别为 30,240、2,880、6,480 条。测试集由 021 的 3,600 条和 s03 整族的 2,880 条组成。[逐 CAD、阶段与划分计数](../artifacts/results/company_expansion_20261202/scale/summary.json)
 
-本批共保存 **2,301,573,412 个深度返回点**。按缺陷根部中心统计位置，先撤销案例的尺寸扰动，再将母 CAD 外包框沿每轴分 4 格。097 的中心落在 5/64 格，021 落在 8/64 格，杯壳、方盘、侧腔壳体分别落在 23、40、28 格。生成方向有 1,020 例沿 +Z，48 例沿 +X，32 例沿 +Y。每个工件的孔、背面和遮挡区域覆盖程度仍有差别。[每个实例的坐标、方向、形态与根长](../runs/enterprise_offline_20261123/company_expansion_20261202/defect_locations_final/defects.csv)
+本批共保存 **2,301,573,412 个深度返回点**。按缺陷根部中心统计位置，先撤销案例的尺寸扰动，再将母 CAD 外包框沿每轴分 4 格。097 的中心落在 5/64 格，021 落在 8/64 格，杯壳、方盘、侧腔壳体分别落在 23、40、28 格。生成方向有 1,020 例沿 +Z，48 例沿 +X，32 例沿 +Y。每个工件的孔、背面和遮挡区域覆盖程度仍有差别。[每个实例的坐标、方向、形态与根长](../artifacts/results/company_expansion_20261202/defect_locations_final/defects.csv)
 
 | 合成缺陷 | 实例与形态 | 磨前峰高范围 mm | 根线长度范围 mm |
 | --- | --- | ---: | ---: |
@@ -41,9 +41,9 @@
 | 毛刺 | 1,100 处参数不同的不对称凸起 | 0.659–3.733 | 10.13–44.58 |
 | 浇冒口残根 | 1,100 处参数不同的切口残根 | 2.503–4.687 | 17.34–51.83 |
 
-这三类是本批生成器的标签。组会另提到孔口气针残留、腔内凸起和「格皮」类细毛，它们缺逐类确认的企业点云、可去除边界和实测尺寸分布。另有 097 同根线 40 个形态的实验，量化了截面高度、可见跨度、轮廓 DTW 和点云 F-score。将根线横移 20 mm 后，余料单独比较的 F-score 为 0，混入 10,000 个共同正常点后升至 0.915，这也是整件表面和缺陷区域须分别报告的原因。[形态评价与 2 mm 根线对照](shape_sampling_20261202.md) · [生产批分布统计](../runs/enterprise_offline_20261123/company_expansion_20261202/defect_locations_final/summary.json)
+这三类是本批生成器的标签。组会另提到孔口气针残留、腔内凸起和「格皮」类细毛，它们缺逐类确认的企业点云、可去除边界和实测尺寸分布。另有 097 同根线 40 个形态的实验，量化了截面高度、可见跨度、轮廓 DTW 和点云 F-score。将根线横移 20 mm 后，余料单独比较的 F-score 为 0，混入 10,000 个共同正常点后升至 0.915，这也是整件表面和缺陷区域须分别报告的原因。[形态评价与 2 mm 根线对照](shape_sampling_20261202.md) · [生产批分布统计](../artifacts/results/company_expansion_20261202/defect_locations_final/summary.json)
 
-完整性检查曾从方盘的一个残根发现，闭合几何仍可能没有有效去除。该案例保留了原始失败和种子，重新选取有实际 CAD 支撑的面后，三态体积为 149.547、103.039、62.401 mm³。对全部 2,200 个毛刺及残根逐实例复核了有向支撑和三态实际去除。程序另保留了中断时的 8 个坏分片、无有效机位的尝试和 s03 一个变体无法沿 +Y 生出飞边的原请求。[文件与划分检查](../runs/enterprise_offline_20261123/company_expansion_20261202/scale/audit.json) · [紧凑缺陷实际几何复核](../runs/enterprise_offline_20261123/company_expansion_20261202/compact_support_audit_signed_02.json)
+完整性检查曾从方盘的一个残根发现，闭合几何仍可能没有有效去除。该案例保留了原始失败和种子，重新选取有实际 CAD 支撑的面后，三态体积为 149.547、103.039、62.401 mm³。对全部 2,200 个毛刺及残根逐实例复核了有向支撑和三态实际去除。程序另保留了中断时的 8 个坏分片、无有效机位的尝试和 s03 一个变体无法沿 +Y 生出飞边的原请求。[文件与划分检查](../artifacts/results/company_expansion_20261202/scale/audit.json) · [紧凑缺陷实际几何复核](../artifacts/results/company_expansion_20261202/compact_support_audit_signed_02.json)
 
 ## 公司要求的训练字段
 
@@ -54,19 +54,19 @@
 | XYZ 轨迹与工具 | 批量合成记录提供沿根部的名义监督轨迹、法向和研究用工具类别，正常件轨迹为空。整站示例另外提供经过可达性检查的路径、积分反馈和磨后测量。 |
 | 同件加工前后 | 批量样本在同一缺陷几何、同一视角下生成磨前、粗磨余量、薄余量和正常面四个状态。整站示例在实际仿真运动前后重新采深度。 |
 
-以 021 测试件的一处飞边为例，磨前图像 384 × 288，有效点 56,520 个、缺陷像素 153 个、名义路径 65 点。同视角的粗磨余量和薄余量状态分别有 141、131 个缺陷像素，正常对照为 0。[四个状态的实读结果](../runs/enterprise_offline_20261123/company_expansion_20261202/reading_example.json) · [读取代码](../runs/enterprise_offline_20261123/company_expansion_20261202/read_data_example.py) · [采集要求 V0.1](https://hustdian.feishu.cn/wiki/CIWJwNgIJi7M3gkMiKBcdkhwnEf)
+以 021 测试件的一处飞边为例，磨前图像 384 × 288，有效点 56,520 个、缺陷像素 153 个、名义路径 65 点。同视角的粗磨余量和薄余量状态分别有 141、131 个缺陷像素，正常对照为 0。[四个状态的实读结果](../artifacts/results/company_expansion_20261202/reading_example.json) · 读取代码（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/read_data_example.py`） · [采集要求 V0.1](https://hustdian.feishu.cn/wiki/CIWJwNgIJi7M3gkMiKBcdkhwnEf)
 
-逐条独立校核覆盖 356,400 个必需文件、39,600 个数组包，合计 99,602,470,476 字节。逐点反投影和逐像素标注一致，图像正像素与点云正标签各 30,310,456 个。29,700 条实际带余量的观测中，28,698 条看得到选定目标，1,002 条没看到，另有 9,900 条正常对照。训练、验证、测试之间的源家族、形状变体及种子重叠均为 0。[全记录独立核验、可见性和原始计数](../runs/enterprise_offline_20261123/company_expansion_20261202/scale/integrity_audit.json)
+逐条独立校核覆盖 356,400 个必需文件、39,600 个数组包，合计 99,602,470,476 字节。逐点反投影和逐像素标注一致，图像正像素与点云正标签各 30,310,456 个。29,700 条实际带余量的观测中，28,698 条看得到选定目标，1,002 条没看到，另有 9,900 条正常对照。训练、验证、测试之间的源家族、形状变体及种子重叠均为 0。[全记录独立核验、可见性和原始计数](../artifacts/results/company_expansion_20261202/scale/integrity_audit.json)
 
-097、021 的工件包声明了基准保护体积，对应 9,360 条观测，只有 285 幅合计 2,679 个有效像素落入保护体积。另 30,240 条的工装禁磨标签保留为未知。基准多在工件底部，另采的无夹具下视对照中，021 有 27,450/119,653 个测点、097 有 3,626/118,000 个测点落在保护区。实际夹具的遮挡需现场采集。[独立基准保护标签](../runs/enterprise_offline_20261123/company_expansion_20261202/datum_masks_02/manifest.json) · [上下方观测对照](../runs/enterprise_offline_20261123/company_expansion_20261202/datum_controls/manifest.json)
+097、021 的工件包声明了基准保护体积，对应 9,360 条观测，只有 285 幅合计 2,679 个有效像素落入保护体积。另 30,240 条的工装禁磨标签保留为未知。基准多在工件底部，另采的无夹具下视对照中，021 有 27,450/119,653 个测点、097 有 3,626/118,000 个测点落在保护区。实际夹具的遮挡需现场采集。[独立基准保护标签](../artifacts/results/company_expansion_20261202/datum_masks_02/manifest.json) · [上下方观测对照](../artifacts/results/company_expansion_20261202/datum_controls/manifest.json)
 
 ## 识别模型的训练与独立留出
 
 磨后薄余量的后续实验使用同件前后观测、独立噪声复拍及多机位，不改下面这批冻结权重及旧原数。历史薄余量回放、新种子确认、正常误报和更薄信号的限制见[2026-12-03 薄余量复检](thin_stock_reinspection_20261203.md)。
 
-正式模型使用 11 通道 RGB-D 与配准 CAD 深度，从随机权重训练。训练清单有 30,240 张，实际可用于该模型的为 30,216 张，共训练 3 轮、90,648 次视图呈现、7,554 次优化。最初一轮尝试揭示了输入边界。24 张训练图缺足够的有效参考深度，其中 8 张参考表面比模型支持的 0.05 m 更近，另 16 张的有效参考过少。原图和失败日志全部保留。2,880 张验证图均满足输入条件，从中选出第 3 轮、阈值 0.60，验证集两类宏平均 F1 为 0.73225。[逐视图输入资格](../runs/enterprise_offline_20261123/company_expansion_20261202/learning/input_observation_audit_02.json) · [训练回执与权重校验值](../runs/enterprise_offline_20261123/company_expansion_20261202/learning/fit_02/training_receipt.json)
+正式模型使用 11 通道 RGB-D 与配准 CAD 深度，从随机权重训练。训练清单有 30,240 张，实际可用于该模型的为 30,216 张，共训练 3 轮、90,648 次视图呈现、7,554 次优化。最初一轮尝试揭示了输入边界。24 张训练图缺足够的有效参考深度，其中 8 张参考表面比模型支持的 0.05 m 更近，另 16 张的有效参考过少。原图和失败日志全部保留。2,880 张验证图均满足输入条件，从中选出第 3 轮、阈值 0.60，验证集两类宏平均 F1 为 0.73225。[逐视图输入资格](../artifacts/results/company_expansion_20261202/learning/input_observation_audit_02.json) · [训练回执与权重校验值](../artifacts/results/company_expansion_20261202/learning/fit_02/training_receipt.json)
 
-独立测试保留 6,480/6,480 张，含 s03 有效参考过少的 8 张。对这些视图返回空预测，保留其前景、正常和根线分母。网络输出为正常、批缝类、毛刺类，已有标签契约将飞边与浇冒口残根合入批缝类。另按原始三种缺陷计算可见真前景被检测到的比例。根线按分割足迹投影至 CAD 后与可见参考根线比较，3 mm 容差用于算法对照。企业 ±0.10 mm 的实物定位要求需独立标准测量。[冻结训练与验证曲线](../runs/enterprise_offline_20261123/company_expansion_20261202/learning/fit_02/history.json)
+独立测试保留 6,480/6,480 张，含 s03 有效参考过少的 8 张。对这些视图返回空预测，保留其前景、正常和根线分母。网络输出为正常、批缝类、毛刺类，已有标签契约将飞边与浇冒口残根合入批缝类。另按原始三种缺陷计算可见真前景被检测到的比例。根线按分割足迹投影至 CAD 后与可见参考根线比较，3 mm 容差用于算法对照。企业 ±0.10 mm 的实物定位要求需独立标准测量。[冻结训练与验证曲线](../artifacts/results/company_expansion_20261202/learning/fit_02/history.json)
 
 | 正式模型测试组 | 视图 | 前景 F1 | 根线 F1，3 mm | 有误报的正常图 | 正常图误报像素 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -74,11 +74,11 @@
 | 侧腔壳体 s03 整族 | 2,880 | 0.2021 | 0.2594 | 437/720 | 120,625/79,626,240 |
 | 合计 | 6,480 | 0.4813 | 0.3462 | 868/1,620 | 218,116/179,159,040 |
 
-测试图中共有 5,768,928 个可见缺陷像素，检出 2,113,972 个，前景召回率 36.64%。按三种原始生成标签统计，飞边为 609,277/1,473,366（41.35%），毛刺为 384,765/1,082,357（35.55%），浇冒口残根为 1,119,930/3,213,205（34.85%）。三项都以预测成任意缺陷算检出。侧腔整族的三项召回仅为 19.81%、12.47%、11.07%。该模型的输出适合作为待复核候选，不能单独决定下发磨削。[每个来源与原始缺陷的分子、分母](../runs/enterprise_offline_20261123/company_expansion_20261202/learning/benchmark_02/fresh_company.json)
+测试图中共有 5,768,928 个可见缺陷像素，检出 2,113,972 个，前景召回率 36.64%。按三种原始生成标签统计，飞边为 609,277/1,473,366（41.35%），毛刺为 384,765/1,082,357（35.55%），浇冒口残根为 1,119,930/3,213,205（34.85%）。三项都以预测成任意缺陷算检出。侧腔整族的三项召回仅为 19.81%、12.47%、11.07%。该模型的输出适合作为待复核候选，不能单独决定下发磨削。[每个来源与原始缺陷的分子、分母](../artifacts/results/company_expansion_20261202/learning/benchmark_02/fresh_company.json)
 
-用 CPU 重新加载已冻结权重，取 021 和 s03 的首个局部视角、四个状态，共 8 个有效输入，再加入全部 8 个弃权视图。16/16 张的逐类混淆计数与 GPU 回执一致。[16 张观测的独立读回](../runs/enterprise_offline_20261123/company_expansion_20261202/cpu_frozen_detector_replay_01/results.json)
+用 CPU 重新加载已冻结权重，取 021 和 s03 的首个局部视角、四个状态，共 8 个有效输入，再加入全部 8 个弃权视图。16/16 张的逐类混淆计数与 GPU 回执一致。[16 张观测的独立读回](../artifacts/results/company_expansion_20261202/cpu_frozen_detector_replay_01/results.json)
 
-按同件加工阶段看，021 的磨前、粗磨余量、薄余量像素召回分别为 81.39%、72.07%、22.04%，s03 为 19.91%、11.52%、2.76%。将同一几何的 9 个正常视角合看，021 的 100/100 例、s03 的 80/80 例均至少出现过 1 个误报像素。把任意正像素直接当作回磨指令会波及正常对照件。[按 180 个留出几何及状态复算](../runs/enterprise_offline_20261123/company_expansion_20261202/heldout_by_geometry.json)
+按同件加工阶段看，021 的磨前、粗磨余量、薄余量像素召回分别为 81.39%、72.07%、22.04%，s03 为 19.91%、11.52%、2.76%。将同一几何的 9 个正常视角合看，021 的 100/100 例、s03 的 80/80 例均至少出现过 1 个误报像素。把任意正像素直接当作回磨指令会波及正常对照件。[按 180 个留出几何及状态复算](../artifacts/results/company_expansion_20261202/heldout_by_geometry.json)
 
 | 同一测试集的四种方法 | 前景 F1 | 根线 F1，3 mm | 有误报的正常图 / 1,620 |
 | --- | ---: | ---: | ---: |
@@ -87,11 +87,11 @@
 | 冻结历史 v2 | 0.0791 | 0.0956 | 1,537 |
 | 冻结历史 v2.1 | 0.0856 | 0.0983 | 1,301 |
 
-四组都保留了相同的 6,480 张完整视图和 197,915 个可见参考根线点。历史版本曾使用过 021 测试反馈，其分数用于同数据对照。默认登记模型继续使用原冻结权重，本次训练的模型按单独文件交付。[完整四组评分与复核范围](../runs/enterprise_offline_20261123/company_expansion_20261202/learning/benchmark_02/report.md) · [正式权重](../runs/enterprise_offline_20261123/company_expansion_20261202/learning/fit_02/model.pt) · [同件四态预测示例](../runs/enterprise_offline_20261123/company_expansion_20261202/learning/benchmark_02/paired_state_gallery.png)
+四组都保留了相同的 6,480 张完整视图和 197,915 个可见参考根线点。历史版本曾使用过 021 测试反馈，其分数用于同数据对照。默认登记模型继续使用原冻结权重，本次训练的模型按单独文件交付。[完整四组评分与复核范围](../artifacts/results/company_expansion_20261202/learning/benchmark_02/report.md) · 正式权重（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/learning/fit_02/model.pt`） · [同件四态预测示例](../artifacts/results/company_expansion_20261202/learning/benchmark_02/paired_state_gallery.png)
 
 ## 三件样品的采集和加工
 
-采集按两个距离（300、450 mm）、三种姿态、三个工件实跑 18 个仿真配置，并在侧腔壳体上固定条件重复 10 次。每次取得 8,590–43,682 个有效点。十次重复的共同像素有 7,905 个，深度标准差中位数为 0.0497 mm，P95 为 0.0722 mm。另有 18 次对侧补拍和 4 个薄片缺测对照。侧腔壳体在 450 mm 斜视时，候选根部由单侧覆盖 21.14% 提高到双侧 46.64%，仍有 429/804 个参考位置缺测。[采集矩阵、原图与计算口径](../runs/enterprise_offline_20261123/company_expansion_20261202/acquisition/matrix_03/report.md)
+采集按两个距离（300、450 mm）、三种姿态、三个工件实跑 18 个仿真配置，并在侧腔壳体上固定条件重复 10 次。每次取得 8,590–43,682 个有效点。十次重复的共同像素有 7,905 个，深度标准差中位数为 0.0497 mm，P95 为 0.0722 mm。另有 18 次对侧补拍和 4 个薄片缺测对照。侧腔壳体在 450 mm 斜视时，候选根部由单侧覆盖 21.14% 提高到双侧 46.64%，仍有 429/804 个参考位置缺测。采集矩阵、原图与计算口径（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/acquisition/matrix_03/report.md`）
 
 将各工件已有视角全部融合后，再以每件 12 帧的相同预算比较固定多角和按缺测位置补拍。下表分母为名义边缘附近的固定参考位置，只有附近确有带噪深度返回才计入可见。
 
@@ -101,7 +101,7 @@
 | 方盘 | 1,299/1,303 | 1,300/1,303 | 1,302/1,303 |
 | 侧腔壳体 | 665/804 | 796/804 | 798/804 |
 
-按缺测位置补拍后仍有 32、1、6 个根部参考位置未观测到。将两种策略实际取得的 24 帧都纳入归档后，三件的根部覆盖分别为 1,530/1,540、1,302/1,303、802/804。侧腔壳体全表面仍缺 1,773/30,000 个位置。此项实验检验相机视线，新增视角的机器人可达性仍待验证。[相同预算对照](../runs/enterprise_offline_20261123/company_expansion_20261202/acquisition_followup/followup_01/report.md) · [累计可见与缺测数据](../runs/enterprise_offline_20261123/company_expansion_20261202/acquisition_followup/followup_01/analysis/report.md)
+按缺测位置补拍后仍有 32、1、6 个根部参考位置未观测到。将两种策略实际取得的 24 帧都纳入归档后，三件的根部覆盖分别为 1,530/1,540、1,302/1,303、802/804。侧腔壳体全表面仍缺 1,773/30,000 个位置。此项实验检验相机视线，新增视角的机器人可达性仍待验证。相同预算对照（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/acquisition_followup/followup_01/report.md`） · 累计可见与缺测数据（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/acquisition_followup/followup_01/analysis/report.md`）
 
 三个研究工件包共用 ESTUN 工位程序。每件分别运行正常件和带模拟凸起工况，使用独立声明的虚拟夹具和负载。正常件各下发 0 条磨削指令。预登记加工面上的凸起按 0.009 mm/s 模拟去除率处理，依据首磨后的深度量测决定回磨。每件以 3 个加工点和 2 个邻近正常面对照点判定 ±0.30 mm。
 
@@ -111,21 +111,21 @@
 | 方盘 s02 | 64,652 / 105,317 | 0.0848 / 0.0334 | [−0.0205, 0.0527] | [−0.0275, 0.0254] |
 | 侧腔壳体 s03 | 61,843 / 102,336 | 0.0625 / 0.0489 | [−0.0246, 0.0389] | [−0.0262, 0.0279] |
 
-六轮运动的意外接触均为 0。杯壳初版夹爪在中部留有约 6 mm 空隙，最终按实际 CAD 中截面重做了夹爪。方盘首版回磨规划超时。侧腔壳体首版夹架与机械臂干涉，最终改用底板端面和侧向夹持。各版失败及整改后的实跑记录均可追溯。[工位换型及逐工序结果](../runs/enterprise_offline_20261123/company_expansion_20261202/station/report.md)
+六轮运动的意外接触均为 0。杯壳初版夹爪在中部留有约 6 mm 空隙，最终按实际 CAD 中截面重做了夹爪。方盘首版回磨规划超时。侧腔壳体首版夹架与机械臂干涉，最终改用底板端面和侧向夹持。各版失败及整改后的实跑记录均可追溯。工位换型及逐工序结果（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/station/report.md`）
 
-另做了未给定缺陷位置的全图检测。使用观测 RGB-D、正常 CAD 参考和相机标定，先保存预测结果，再与仿真标签对照。三种正常件均无候选。三个凸起中心误差分别为 0.032、0.070、0.028 mm。杯壳和侧腔壳体按新发现的位置规划、首磨和回磨，分别积分 168,495、152,161 步，意外接触均为 0。两件均通过发现区域的同点终检。方盘的凸起靠近断边，未下发自动路径。将杯壳的凸起平移 8 mm 后也保留了拒绝结果。[发现、拒绝原因及原始反馈](../runs/enterprise_offline_20261123/company_expansion_20261202/discovery/validation_01/report.md)
+另做了未给定缺陷位置的全图检测。使用观测 RGB-D、正常 CAD 参考和相机标定，先保存预测结果，再与仿真标签对照。三种正常件均无候选。三个凸起中心误差分别为 0.032、0.070、0.028 mm。杯壳和侧腔壳体按新发现的位置规划、首磨和回磨，分别积分 168,495、152,161 步，意外接触均为 0。两件均通过发现区域的同点终检。方盘的凸起靠近断边，未下发自动路径。将杯壳的凸起平移 8 mm 后也保留了拒绝结果。发现、拒绝原因及原始反馈（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/discovery/validation_01/report.md`）
 
 ## 实际积分轨迹训练样例
 
 在 097、021 和三个样品近似件上，导出了 17 条仿真试验记录。其中 13 条加工、4 条正常对照，共 27 道工序、52 段加工轨迹。清单登记 12 组初态，保留固定与自适应进给等使用相同初态的对照。每道工序可以找到对应的前后观测、获准路径、进给、工具、原始运动回执和六轴反馈 CSV。
 
-274 个视角在轨迹及对照点附近提供 800,554 个有效观测点，258 个视角有像素或点级监督，16 个历史近景保留为无标签。10 Hz 回放共有 32,554 个切削段位姿。八个试验还能读取更密的材料更新记录，共 108,979 个切削段位姿。两档采样覆盖同一运动时段。轨迹坐标取固定磨具的选定接触位置，按积分反馈的工件姿态换算到工件坐标系。实体接触力和真实专家操作记录仍待采集。[仿真加工样例清单](../runs/enterprise_offline_20261123/company_expansion_20261202/process_examples_03/manifest.json) · [源记录与工序对应关系](../config/company_process_trials.json)
+274 个视角在轨迹及对照点附近提供 800,554 个有效观测点，258 个视角有像素或点级监督，16 个历史近景保留为无标签。10 Hz 回放共有 32,554 个切削段位姿。八个试验还能读取更密的材料更新记录，共 108,979 个切削段位姿。两档采样覆盖同一运动时段。轨迹坐标取固定磨具的选定接触位置，按积分反馈的工件姿态换算到工件坐标系。实体接触力和真实专家操作记录仍待采集。[仿真加工样例清单](../artifacts/results/company_expansion_20261202/process_examples_03/manifest.json) · [源记录与工序对应关系](../config/company_process_trials.json)
 
-杯壳和 097 各附一段全景与近景同步的视频，由保存的工件位姿和余料网格变化重渲染，共 943 帧。杯壳的余料在切削时被磨带遮挡，去除量采用磨后复测判定。[杯壳视频，46.5 秒](../runs/enterprise_offline_20261123/company_expansion_20261202/process_video/company_s01_02/process_dual_view.mp4) · [097 视频，47.8 秒](../runs/enterprise_offline_20261123/company_expansion_20261202/process_video/cad_097_02/process_dual_view.mp4) · [图像、时间和位姿映射](../runs/enterprise_offline_20261123/company_expansion_20261202/process_video/README.md)
+杯壳和 097 各附一段全景与近景同步的视频，由保存的工件位姿和余料网格变化重渲染，共 943 帧。杯壳的余料在切削时被磨带遮挡，去除量采用磨后复测判定。[杯壳视频，46.5 秒](../artifacts/videos/grasp/s01-dual-view.mp4) · [097 视频，47.8 秒](../artifacts/videos/grasp/097-dual-view.mp4) · 图像、时间和位姿映射（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/process_video/README.md`）
 
 097 已有完整的示教采集、分段、轨迹微调和磨后复检示例。脚本通过人工审核接口改动进给与法向偏移，实际仿真执行 4 段、241,564 步。磨后五个示教视角量到原 96/96 点，整件未放行。恢复同一磨后状态用固定相机六视角复扫，整件观测放行。人工在位审核和工艺人员实操示范仍待采集。[示教、复扫及两次独立结论](taught_scan_20261202.md)
 
-原 9501 工况另记录了同件砂带与小磨轮换工序，3 段原始路径覆盖 100%，25 个登记点均满足仿真 ±0.30 mm 门限。11 月 26 日纪要还记录了一份工件打磨要求的非对称范围 −0.10 至 +0.70 mm。将同一批最终观测区间与该范围作数值对照，三段分别有 4/8、2/8、2/9 点的区间下界低于 −0.10 mm，区间上界全部低于 +0.70 mm。共 17/25 个区间落入该范围，余下 8 点需进一步测量。具体图号、适用表面及正式公差仍由企业确认。[原始 25 点双边区间](../runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_rate0009_01/whole_original_25_anchors.json) · [其他换夹与回磨工况](simulation_optimization_20261202.md)
+原 9501 工况另记录了同件砂带与小磨轮换工序，3 段原始路径覆盖 100%，25 个登记点均满足仿真 ±0.30 mm 门限。11 月 26 日纪要还记录了一份工件打磨要求的非对称范围 −0.10 至 +0.70 mm。将同一批最终观测区间与该范围作数值对照，三段分别有 4/8、2/8、2/9 点的区间下界低于 −0.10 mm，区间上界全部低于 +0.70 mm。共 17/25 个区间落入该范围，余下 8 点需进一步测量。具体图号、适用表面及正式公差仍由企业确认。[原始 25 点双边区间](../artifacts/results/process/coverage9501_20261202/same_workpiece_multihead_rate0009_01/whole_original_25_anchors.json) · [其他换夹与回磨工况](simulation_optimization_20261202.md)
 
 ## 公开实拍对照
 
@@ -138,7 +138,7 @@
 | Kaggle 金属叶轮，CC BY-NC-ND 4.0 | 1,300 幅原图。7,348 幅原作者增强图另计，原增强划分跨集出现 64 组完全相同图。 | 独立非商业研究按原图重复组留出 210 图，TP 113、FP 0、FN 1、TN 96，图级 F1 0.9956。 |
 | 3D-ADAM 打印件，CC BY-NC-SA 4.0 | MechMind-Nano 23 个类别目录、2,732 个深度视图。另读取 3 个源件目录、9 帧原始 PLY，7,791,419 个有效实测点。 | 独立非商业研究只用仿真图拟合与选阈值。对 1,553 幅实拍观测，像素 F1 0.06173、召回率 0.19066，384/384 幅正常图出现误报。真实跨材料定位不满足自动打磨所需的选择性。 |
 
-三套铸件及工业实拍的统一索引有 20,427 条，其中已包含 7,348 幅增强图。2,383 个留出预测重放后逐图分数完全一致。独立打印件实验检验合成深度分布的迁移。外部图像、同件多光照图和实拍打印件点云分别保留来源及许可，未纳入公司合成训练集。[金属及工业数据、固定划分与许可](public_metal_data_20261202.md) · [三套原包及统一索引核验](../runs/enterprise_offline_20261123/company_expansion_20261202/public_data/bundle_summary.json) · [跨材料实验、原始点云和误报分母](../runs/enterprise_offline_20261123/company_expansion_20261202/public_3d_adam/report.md)
+三套铸件及工业实拍的统一索引有 20,427 条，其中已包含 7,348 幅增强图。2,383 个留出预测重放后逐图分数完全一致。独立打印件实验检验合成深度分布的迁移。外部图像、同件多光照图和实拍打印件点云分别保留来源及许可，未纳入公司合成训练集。[金属及工业数据、固定划分与许可](public_metal_data_20261202.md) · [三套原包及统一索引核验](../artifacts/results/company_expansion_20261202/public_data/bundle_summary.json) · 跨材料实验、原始点云和误报分母（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/public_3d_adam/report.md`）
 
 ## 读取和复现
 
@@ -153,18 +153,18 @@ run=runs/enterprise_offline_20261123/company_expansion_20261202
 .venv/bin/python -m daiyi_grinding.company_station --workpiece s01 --case both --output "$run/station/s01_new"
 ```
 
-其余工件使用 s02、s03 选择工位包。RGB-D 观测、原登记点、局部轨迹及运动反馈按工件、工序和视角编号保存。[生产数据格式、生成与独立核验命令](company_dataset_20261202.md) · [原始观测与轨迹的逐项复核](../runs/enterprise_offline_20261123/company_expansion_20261202/process_examples_03/verification.json) · [采集复现](../runs/enterprise_offline_20261123/company_expansion_20261202/acquisition/matrix_03/report.md) · [全图检测复现](../runs/enterprise_offline_20261123/company_expansion_20261202/discovery/validation_01/report.md)
+其余工件使用 s02、s03 选择工位包。RGB-D 观测、原登记点、局部轨迹及运动反馈按工件、工序和视角编号保存。[生产数据格式、生成与独立核验命令](company_dataset_20261202.md) · [原始观测与轨迹的逐项复核](../artifacts/results/company_expansion_20261202/process_examples_03/verification.json) · 采集复现（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/acquisition/matrix_03/report.md`） · 全图检测复现（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/discovery/validation_01/report.md`）
 
-规划回归曾在 12 秒段预算内只检查到部分轨迹。修复后，缺段会留下原拒绝原因，修改已准入段的工艺参数仍会报错。碰撞计算在夹爪定位工件后仍作一次完整的动力学与接触计算，省去定位前重复计算。对 993 个已保存命令位姿和 192 个补充位姿比较，两种计算得到的关节状态、几何位姿和接触对全部一致，均检出 62 个有非预期接触的探针位姿。另对 121 个逆解目标逐项核对，116 个解及 5 个拒绝结果完全一致。97101 工况的 846 条命令目标与时序一致，连续预检接触均为零。[逐位姿与接触对复核](../runs/enterprise_offline_20261123/company_expansion_20261202/planning_scratch_probe_02/results.json) · [逆解复核](../runs/enterprise_offline_20261123/company_expansion_20261202/planning_ik_comparison_01/results.json) · [命令与预算复核](../runs/enterprise_offline_20261123/company_expansion_20261202/planning_ik_comparison_01/command_receipt_comparison.json)
+规划回归曾在 12 秒段预算内只检查到部分轨迹。修复后，缺段会留下原拒绝原因，修改已准入段的工艺参数仍会报错。碰撞计算在夹爪定位工件后仍作一次完整的动力学与接触计算，省去定位前重复计算。对 993 个已保存命令位姿和 192 个补充位姿比较，两种计算得到的关节状态、几何位姿和接触对全部一致，均检出 62 个有非预期接触的探针位姿。另对 121 个逆解目标逐项核对，116 个解及 5 个拒绝结果完全一致。97101 工况的 846 条命令目标与时序一致，连续预检接触均为零。[逐位姿与接触对复核](../artifacts/results/company_expansion_20261202/planning_scratch_probe_02/results.json) · [逆解复核](../artifacts/results/company_expansion_20261202/planning_ik_comparison_01/results.json) · [命令与预算复核](../artifacts/results/company_expansion_20261202/planning_ik_comparison_01/command_receipt_comparison.json)
 
-项目规定的 `bash scripts/verify.sh` 完整通过，804 项测试耗时 898.274 秒。随后两个独立 CLI 工况给出混合件 14 段、正常件 0 段。运行使用 EGL、各数值库单线程、统一 MuJoCo 锁及 `python-fcl==0.7.0.10`。另对 193 个 Python 文件完成 Ruff 检查和格式检查。[全仓测试与 CLI 回执](../runs/enterprise_offline_20261123/company_expansion_20261202/verify_04.log) · [Ruff 检查](../runs/enterprise_offline_20261123/company_expansion_20261202/final_lint.log) · [格式检查](../runs/enterprise_offline_20261123/company_expansion_20261202/final_format.log)
+项目规定的 `bash scripts/verify.sh` 完整通过，804 项测试耗时 898.274 秒。随后两个独立 CLI 工况给出混合件 14 段、正常件 0 段。运行使用 EGL、各数值库单线程、统一 MuJoCo 锁及 `python-fcl==0.7.0.10`。另对 193 个 Python 文件完成 Ruff 检查和格式检查。全仓测试与 CLI 回执（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/verify_04.log`） · Ruff 检查（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/final_lint.log`） · 格式检查（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/final_format.log`）
 
-三套研究工装另外复核了 2,898 个首磨原命令位姿和 576 个附加位姿。3,474 个位姿的工件位置、几何与接触结果在优化前后逐项相同，复核使用保存命令，新增积分为 0 步。[三套工装逐包核验](../runs/enterprise_offline_20261123/company_expansion_20261202/company_scratch_equivalence.json)
+三套研究工装另外复核了 2,898 个首磨原命令位姿和 576 个附加位姿。3,474 个位姿的工件位置、几何与接触结果在优化前后逐项相同，复核使用保存命令，新增积分为 0 步。[三套工装逐包核验](../artifacts/results/company_expansion_20261202/company_scratch_equivalence.json)
 
-最终交付按 25,920 条逐视图预测回执逐项核对四组模型的身份、前景计数、弃权、正常误报和根线分母，另核对数据版本与正式权重。四个公开原包合计 16,305,494,551 字节，逐包重新计算的 SHA-256 均与获取记录相符。[交付复核与来源文件](../runs/enterprise_offline_20261123/company_expansion_20261202/delivery_01/evidence.json) · [公开原包核对](../runs/enterprise_offline_20261123/company_expansion_20261202/public_archive_hash_recheck.json)
+最终交付按 25,920 条逐视图预测回执逐项核对四组模型的身份、前景计数、弃权、正常误报和根线分母，另核对数据版本与正式权重。四个公开原包合计 16,305,494,551 字节，逐包重新计算的 SHA-256 均与获取记录相符。[交付复核与来源文件](../artifacts/results/company_expansion_20261202/delivery_01/evidence.json) · [公开原包核对](../artifacts/results/company_expansion_20261202/public_archive_hash_recheck.json)
 
 ## 现场仍需取得的数据
 
 组会提出先收同款简单铸件 3–5 件及完好 CAD。每件需按序列号关联磨前、首磨后、回磨后的原始 RGB-D 和独立量具读数，由现场工艺人员标注可磨边界、禁磨区和实际磨具。转速、带速、接触力、磨耗、粗糙度、换型和新品占机墙钟时间分别记录。当前样本和工位试验尚不能验证企业提出的 ±0.10 mm 定位、±0.30 mm 实物型面、30 分钟换型、2 小时新品占机和连续 800 小时无故障。[现场采集方法](field_data_collection_20261127.md) · [公司愿景指标](https://hustdian.feishu.cn/wiki/CZfWwvWKsimxGNkRFsHcSuvjncV)
 
-按同款 3 件、每件 6 个视角预留了 36 条磨前及首磨后拍摄记录，供现场按实际序列号、时间、磨耗和量具填写。回磨按实际发生追加，空行不计为已采。[现场采集空表与填写说明（ZIP）](../runs/enterprise_offline_20261123/company_expansion_20261202/field_intake_03/同款铸件现场采集包.zip)
+按同款 3 件、每件 6 个视角预留了 36 条磨前及首磨后拍摄记录，供现场按实际序列号、时间、磨耗和量具填写。回磨按实际发生追加，空行不计为已采。现场采集空表与填写说明（ZIP）（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/field_intake_03/同款铸件现场采集包.zip`）

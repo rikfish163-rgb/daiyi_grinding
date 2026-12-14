@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "baseline_commit": "0bc1bae488488c8fe3fdc86c682b0bf50b81423b",
+  "baseline_ik_sha256": "7f699639d1fcef9eedcc1834e63472f9639f1de15e98a96a128f7f4eb299ea22",
+  "poses": 121,
+  "reachable": 116,
+  "rejected": 5,
+  "solutions_and_rejections_identical": true,
+  "cpu_seconds_old": 0.7687195680000016,
+  "cpu_seconds_current": 0.5627908400000017,
+  "elapsed_criterion": "process CPU time, adjacent alternating trials"
+}

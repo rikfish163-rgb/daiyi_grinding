@@ -1,0 +1,168 @@
+{
+  "maps": {
+    "maps_val_04": {
+      "rows": 2736,
+      "unique_map_files": 8064,
+      "index_sha256": "13d5379393c46c3c2f2a327ac1dd9b7151f8e30afe291f99833a7f4f60654768",
+      "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+      "passed": true
+    },
+    "maps_confirm_04": {
+      "rows": 1980,
+      "unique_map_files": 7920,
+      "index_sha256": "9054305630b9a59c138e8a8770ee51202d9b4ab26760e181443c577829e5838d",
+      "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+      "passed": true
+    },
+    "maps_test": {
+      "rows": 3240,
+      "unique_map_files": 6480,
+      "index_sha256": "f4515a0a04859e7f9cf0b228a8dff7b3d2ca09625a4e8ae09a2a338c406ce1da",
+      "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+      "passed": true
+    }
+  },
+  "scores": {
+    "reference_test": {
+      "views": 3240,
+      "groups": 6,
+      "mask_counts_recomputed": 3240,
+      "scores_sha256": "47096f2cb818412f27286be96575d421ed8326f1ea74333ed271035d8d57f1ad",
+      "failures": []
+    },
+    "reference_confirm_02": {
+      "views": 1980,
+      "groups": 16,
+      "mask_counts_recomputed": 1980,
+      "scores_sha256": "af84a553130759ab0578453b6cdd73cf0c22f8bb6247a57e1f9fbf809a0c1182",
+      "failures": []
+    },
+    "ablation_test": {
+      "views": 3240,
+      "groups": 6,
+      "mask_counts_recomputed": 3240,
+      "scores_sha256": "4260223e1d88d50a7bcc75738239877e42a959046b460589f829f1137ce94984",
+      "failures": []
+    },
+    "ablation_confirm": {
+      "views": 1980,
+      "groups": 16,
+      "mask_counts_recomputed": 1980,
+      "scores_sha256": "41b0679862d2107ec94d58f51e2dfa2b15749eb592ea4222269e011128f7d790",
+      "failures": []
+    },
+    "score_test_operating_04/one_exposure_multiview": {
+      "views": 3240,
+      "groups": 6,
+      "mask_counts_recomputed": 3240,
+      "scores_sha256": "a7ed4d6a15ca7485ffaaee88f6f1abcb7418d45111a880028d90f0492327f8f8",
+      "failures": []
+    },
+    "score_test_operating_04/one_exposure_singleview": {
+      "views": 3240,
+      "groups": 6,
+      "mask_counts_recomputed": 3240,
+      "scores_sha256": "2d5abc3fa29fa6faf6fa7719e16458681d6460001d07bbaa4f7f0be6e3402f0d",
+      "failures": []
+    },
+    "score_confirm_operating_04/three_exposures_singleview": {
+      "views": 1980,
+      "groups": 16,
+      "mask_counts_recomputed": 1980,
+      "scores_sha256": "8e82eec02409ed8e156809f1f1eb3fc6e393cfb2fc9ec37cbc36baefed2c658b",
+      "failures": []
+    },
+    "score_confirm_operating_04/three_exposures_multiview": {
+      "views": 1980,
+      "groups": 16,
+      "mask_counts_recomputed": 1980,
+      "scores_sha256": "620649ff2cfe1ee9a5695ffa793bbc23154fd4b19c619188a5c9d113fa72cb6d",
+      "failures": []
+    },
+    "score_confirm_operating_04/one_exposure_multiview": {
+      "views": 1980,
+      "groups": 16,
+      "mask_counts_recomputed": 1980,
+      "scores_sha256": "4db079513db6e100b57439eb875ba8faba6d30a9953b84749187829f45131f6a",
+      "failures": []
+    },
+    "score_confirm_operating_04/one_exposure_singleview": {
+      "views": 1980,
+      "groups": 16,
+      "mask_counts_recomputed": 1980,
+      "scores_sha256": "892b2a680770b7471ad866664e0a06d7e6dd59aed8d12e96138328ec49a85bea",
+      "failures": []
+    },
+    "late_selected_02/early_temporal": {
+      "views": 2970,
+      "groups": 24,
+      "mask_counts_recomputed": 2970,
+      "scores_sha256": "0ba145d034dda814a0ea4bc2b1572da6e877cb67d5bfd8eb05e3c54cc8ecae48",
+      "failures": []
+    },
+    "late_selected_02/late_specialist": {
+      "views": 2970,
+      "groups": 24,
+      "mask_counts_recomputed": 2970,
+      "scores_sha256": "9199fc3f5caf87e200e9d31fc0ade345f417e5c28bf7870ec33ea54d9b501813",
+      "failures": []
+    },
+    "late_selected_02/late_no_prior_ablation": {
+      "views": 2970,
+      "groups": 24,
+      "mask_counts_recomputed": 2970,
+      "scores_sha256": "a823855c4e3d43783021e7704fbd3b5d497258377942dcd106831c2fc9840eeb",
+      "failures": []
+    }
+  },
+  "native": {
+    "station_fixed_operating_04": {
+      "saved_masks_recomputed": 1260,
+      "groups": 280,
+      "positive_label_pixels_outside_saved_input": 0,
+      "source_sha256": "e5fc8a004f91216c9d3acb6d0f8f11a96f9d9969c2b2ba4ab0de3b8bfcacb7ca",
+      "scores_sha256": "3a6da87dc9278ab1d78d069cb0a6da4163063e65ddfb72c789093258762665da"
+    },
+    "station_zoom_operating_04": {
+      "saved_masks_recomputed": 1260,
+      "groups": 280,
+      "positive_label_pixels_outside_saved_input": 0,
+      "source_sha256": "a42316f5cbef4f9b906443fd4623f3702192484b534758956d83739f4183a87c",
+      "scores_sha256": "583f35e952c8046ec7bc136cef8fbd5178f8a0a20cc478731795930320dc7140"
+    }
+  },
+  "errors": [],
+  "prior_input_audit_sha256": "83076f560692f2fabdb9d0bb85c6d9cd7d0ebab79ae3bd627c03496d3fc09d17",
+  "prior_audit_limit": "old audit checked image/GT arithmetic, but not injectivity of acquisition-map file identity",
+  "policy_sha256": "c1973ca98a33d5af7cf143cdde7dc14bc4d5b21974a7d93bcf8ea7ba56b9703b",
+  "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+  "protected_defaults": {
+    "config/learned_detector.json": {
+      "expected": "2b2b5300064629a220c1ee3149655d9abb9f8821f66d14c06f6f4d41dfba6c3c",
+      "actual": "2b2b5300064629a220c1ee3149655d9abb9f8821f66d14c06f6f4d41dfba6c3c",
+      "unchanged": true
+    },
+    "runs/learned_grinding_20261121/training_01/model.pt": {
+      "expected": "972f7fad8177f47ce47097d8c6eb277c8ddd31d1fe29c0f99a76a9d7c098b1c9",
+      "actual": "972f7fad8177f47ce47097d8c6eb277c8ddd31d1fe29c0f99a76a9d7c098b1c9",
+      "unchanged": true
+    },
+    "runs/enterprise_offline_20261123/dataset_scale_20261124/training_v2/model.pt": {
+      "expected": "712c210580325a0750ec0358cca669601098f4754342a7dbcf31fe3db082354b",
+      "actual": "712c210580325a0750ec0358cca669601098f4754342a7dbcf31fe3db082354b",
+      "unchanged": true
+    },
+    "runs/enterprise_offline_20261123/dataset_scale_20261124/training_v2_1/model.pt": {
+      "expected": "ab30f609517553053e4ec4402409707d83bd8fc4de1a8c9b6ae43fdb989fcc7f",
+      "actual": "ab30f609517553053e4ec4402409707d83bd8fc4de1a8c9b6ae43fdb989fcc7f",
+      "unchanged": true
+    }
+  },
+  "company_baseline_sha256": "cf8a421b894132188a90d4186539d87da05aba02efb002843edf129ce18d562c",
+  "disqualified_prior_policy": {
+    "path": "fusion_policy.json",
+    "reason": "probability-map identity collision; policy and repeat-view control metrics replaced with validation-only reselection"
+  },
+  "elapsed_seconds": 39.41042364999885,
+  "passed": true
+}

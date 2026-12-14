@@ -1,0 +1,17 @@
+{
+  "exit_signal": "SIGKILL",
+  "kernel_reason": "global out of memory",
+  "kernel_peak_anon_rss_kb": 15250192,
+  "kernel_time": "2026-11-21T17:53:12+08:00",
+  "last_status": {
+    "stage": "executing",
+    "scene": "workstation",
+    "prediction_revision": 5,
+    "simulation_time_s": 155.65600000001513,
+    "phase": "home",
+    "view_count": null,
+    "progress": 1
+  },
+  "complete_execution_record_available": false,
+  "counts_as_completed_validation": false
+}

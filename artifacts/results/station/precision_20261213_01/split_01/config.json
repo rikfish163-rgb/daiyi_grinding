@@ -1,0 +1,14 @@
+{
+  "seed": 121318,
+  "case": "mixed",
+  "mode": "clearance",
+  "views": "multi",
+  "max_passes": 3,
+  "removal_rate_mm_s": 2.0,
+  "workpiece_id": "021",
+  "detector": "cad",
+  "precision": true,
+  "sensor_stress": false,
+  "dense_scan": false,
+  "output": "runs/enterprise_offline_20261123/precision_20261213_01/split_01"
+}

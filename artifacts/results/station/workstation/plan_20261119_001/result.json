@@ -1,0 +1,61 @@
+{
+  "scene": "workstation",
+  "robot": "ESTUN iER220-2700",
+  "seed": 7007,
+  "case": "mixed",
+  "roi": null,
+  "mode": "removal",
+  "width": 1024,
+  "height": 768,
+  "cad_workpiece": "097",
+  "components_separate": true,
+  "tool": "fixed abrasive wheel, CAD Ø45 × 18 mm",
+  "gripper_is_grinding_tool": false,
+  "fixture_loading_yaw_deg": 180,
+  "fixture_loading_orientation_scope": "configured assembly placement, chosen to face the imported gripper toward the robot; requires real-cell pose calibration",
+  "perception": {
+    "auto_regions": 3,
+    "noise_sigma_mm": 0.05991482612444088
+  },
+  "path_count": 10,
+  "path_length_mm": 153.8940888606675,
+  "coordinate_frame": "workpiece_097",
+  "clearance_mm": 0.05,
+  "preflight": {
+    "orientation": {
+      "passed": false,
+      "closest_roll_deg": 0,
+      "unexpected_contacts": [
+        {
+          "reason": "ESTUN 姿态不可达：位置 0.38 mm，姿态 6.29°"
+        }
+      ],
+      "reason": "未找到所有选中区域均可达且无障碍碰撞的工件姿态"
+    },
+    "passed": true,
+    "contact_count": 0,
+    "checked_commands": 0
+  },
+  "robot_executed": false,
+  "material_removal_simulated": false,
+  "prediction_revision": 0,
+  "detector": "thin registered CAD reference",
+  "detector_configuration": {
+    "support_mm": 0.16,
+    "seed_mm": 0.4,
+    "support_noise_multiplier": 2.5,
+    "seed_noise_multiplier": 4.0,
+    "minimum_pixels": 10,
+    "reference_jump_mm": 2.0,
+    "reference_guard_pixels": 1,
+    "closing_pixels": 1,
+    "seam_min_length_mm": 16.0,
+    "seam_max_width_mm": 4.5,
+    "seam_min_aspect": 4.0,
+    "burr_max_length_mm": 16.0,
+    "burr_max_width_mm": 12.0,
+    "review_height_mm": 5.0
+  },
+  "force_control_validated": false,
+  "camera": "virtual inspection camera following the workpiece"
+}

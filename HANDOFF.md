@@ -1,38 +1,46 @@
 # 当前 ESTUN 工位与本机工程交接
 
+## 2026-12-14 工程交付
+
+首次接手先看[安装与两个工位的入口](README.md)、[视频与原始结果索引](artifacts/README.md)和[验收清单](docs/delivery.md)。CAD 源件归入 `assets/cad/`，网格保留在 `assets/ier220_workstation/`，冻结模型登记在 `config/learned_detector.json`。历史基线未移动。未打包的观测、训练数据和逐步回放仍需本地实验盘。
+
 ## 2026-12-13 转台固定工件仿真
+
+[精细模式与离线复核](docs/turntable_precision_20261213.md)使用 `daiyi-turntable --precision`，默认仍按原配置空走。097 混合件种子 7007 已完成精细首磨复检，131201 在低机位检出侧壁拼缝后仍被轴体干涉拦截。外参校正仅在存档观测上评估，未写回运行标定。
+
+两个工位共用 `workstation_jobs.station_parser`、`workstation_runtime` 的 CPU 设置与仿真锁、`file_io` 的原子写入和 `workstation_receipts` 的运动检查。抓件入口由调用方持锁，转台入口自行持锁。历史采集和视频脚本仍通过 `taught_scan.capture`、`cad021_validation.mujoco_lock` 导入公共函数。待这些脚本迁移并复核后再移除旧导出。
 
 `daiyi-turntable` 对应 12 月 11 日现场交流的优先场景。默认先验收侧相机观测、轨迹与主轴关闭的空走。097 混合件和 021 可见水平面换件样例均完成空走。`--mode removal` 单独运行仿真去除，最多三轮。原抓件工位继续用 `daiyi-workstation`。入口内部持共享锁，每次使用新目录。
 
-先看[复现命令与判据](docs/turntable_20261213.md)，再查[换件空走](runs/enterprise_offline_20261123/turntable_20261213/validation_02/021_plane/result.json)、[首磨复检](runs/enterprise_offline_20261123/turntable_20261213/validation_02/097_removal/result.json)和[低去除率回磨](runs/enterprise_offline_20261123/turntable_20261213/validation_02/097_wear/result.json)。现场仍需标定相机、夹具、转台轴线和工具中心点，核对真实刀具数模与盲区。仿真参数不用于实机。
+先看[复现命令与判据](docs/turntable_20261213.md)，再查[换件空走](artifacts/results/station/turntable_20261213/validation_02/021_plane/result.json)、[首磨复检](artifacts/results/station/turntable_20261213/validation_02/097_removal/result.json)和[低去除率回磨](artifacts/results/station/turntable_20261213/validation_02/097_wear/result.json)。现场仍需标定相机、夹具、转台轴线和工具中心点，核对真实刀具数模与盲区。仿真参数不用于实机。
 
 ## 2026-12-03 薄余量复检
 
-新增 `thin_stock_*` 模块提供同件前后 RGB-D、独立曝光、多机位对应和局部高度候选，模型独立保存，生产默认保留。模型与采集策略只由训练族及 p07/p08 验证族选择；已登记区域复检、空预测和尺寸放行分开解释。[实验报告](docs/thin_stock_reinspection_20261203.md) · [可运行模型、数据与样例](runs/enterprise_offline_20261123/thin_reinspection_20261202/README.md)
+新增 `thin_stock_*` 模块提供同件前后 RGB-D、独立曝光、多机位对应和局部高度候选，模型独立保存，生产默认保留。模型与采集策略只由训练族及 p07/p08 验证族选择；已登记区域复检、空预测和尺寸放行分开解释。[实验报告](docs/thin_stock_reinspection_20261203.md) · 可运行模型、数据与样例（本地 `runs/enterprise_offline_20261123/thin_reinspection_20261202/README.md`）
 
 正式采集策略使用 `fusion_policy_04.json`。原概率图的正常 `repeat_views` 与正常重复对照 `views` 命名冲突已由回归测试锁定，旧索引会被拒绝，原目录保留。侧腔强噪声、同薄余量前次扫描、0.06 mm 信号及跨渲染器学习失效仍有不利结果；最初磨前扫描应随同件过程保存。输出 PNG 与 NPZ 只表示识别候选，不下发实机动作。
 
 ## 公司数据与工件扩充
 
-工件代号 s01–s03 分别对应杯壳、方盘、侧腔壳体，901–903 是它们的仿真工位包代号。工件来源、数据单位和可复现入口集中在[数据与打磨流程实验报告](docs/company_data_and_process_20261202.md)。旧数据可按 [catalog.json](runs/enterprise_offline_20261123/company_expansion_20261202/catalog/catalog.json) 查询，实跑的前后观测与 XYZ 反馈按 [process_examples_03](runs/enterprise_offline_20261123/company_expansion_20261202/process_examples_03/manifest.json) 中的工序编号读取。
+工件代号 s01–s03 分别对应杯壳、方盘、侧腔壳体，901–903 是它们的仿真工位包代号。工件来源、数据单位和可复现入口集中在[数据与打磨流程实验报告](docs/company_data_and_process_20261202.md)。旧数据可按 [catalog.json](artifacts/results/company_expansion_20261202/catalog/catalog.json) 查询，实跑的前后观测与 XYZ 反馈按 [process_examples_03](artifacts/results/company_expansion_20261202/process_examples_03/manifest.json) 中的工序编号读取。
 
-本轮正式数据有 39,600 条观测和 1,100 个仿真几何。新权重单独存于 `learning/fit_02/model.pt`，独立测试涵盖 021 与 s03 整族。负责人可从数据目录取得训练划分、四组评测、实际拒绝、现场采集包与同件量测入口。[公司数据交付目录](runs/enterprise_offline_20261123/company_expansion_20261202/README.md) · [复算记录](runs/enterprise_offline_20261123/company_expansion_20261202/delivery_01/evidence.json)
+本轮正式数据有 39,600 条观测和 1,100 个仿真几何。新权重单独存于 `learning/fit_02/model.pt`，独立测试涵盖 021 与 s03 整族。负责人可从数据目录取得训练划分、四组评测、实际拒绝、现场采集包与同件量测入口。公司数据交付目录（本地 `runs/enterprise_offline_20261123/company_expansion_20261202/README.md`） · [复算记录](artifacts/results/company_expansion_20261202/delivery_01/evidence.json)
 
 ## 2026-12-02 单工件仿真实验
 
-097 断续批缝种子 97101 复跑使用 `.venv/bin/python scripts/run_registered_regrind.py --whole-part --output 新目录`。初始登记点与仿真夹姿在 `config/registered_regrind_097.json`。[独立复跑回执](runs/enterprise_offline_20261123/registered_regrind_20261202/portable_07/summary.json)
+097 断续批缝种子 97101 复跑使用 `.venv/bin/python scripts/run_registered_regrind.py --whole-part --output 新目录`。初始登记点与仿真夹姿在 `config/registered_regrind_097.json`。[独立复跑回执](artifacts/results/process/registered_regrind_20261202/portable_07/summary.json)
 
-9501 同件先用固定砂带，再用 Ø45 × 18 mm 小磨轮。0.009 mm/s 工况走完 3/3 段，共 28.860 mm，整件终检 25/25 点合格，意外接触为 0。[两磨具实验入口](runs/enterprise_offline_20261123/coverage9501_20261202/README.md) · [六视角整件终检](runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_rate0009_01/whole_workpiece_reinspection.json)
+9501 同件先用固定砂带，再用 Ø45 × 18 mm 小磨轮。0.009 mm/s 工况走完 3/3 段，共 28.860 mm，整件终检 25/25 点合格，意外接触为 0。两磨具实验入口（本地 `runs/enterprise_offline_20261123/coverage9501_20261202/README.md`） · [六视角整件终检](artifacts/results/process/coverage9501_20261202/same_workpiece_multihead_rate0009_01/whole_workpiece_reinspection.json)
 
-飞边形态和截面评估使用 `.venv/bin/python -m daiyi_grinding.shape_sampling --output 新目录`。在 097 上训练、021 上评估根线定位使用 `.venv/bin/python -m daiyi_grinding.root_sampling --output 新目录`。[输入、指标与复现说明](docs/shape_sampling_20261202.md) · [逐点定位结果](runs/enterprise_offline_20261123/shape_sampling_20261202/root_localization_01/report.md)
+飞边形态和截面评估使用 `.venv/bin/python -m daiyi_grinding.shape_sampling --output 新目录`。在 097 上训练、021 上评估根线定位使用 `.venv/bin/python -m daiyi_grinding.root_sampling --output 新目录`。[输入、指标与复现说明](docs/shape_sampling_20261202.md) · 逐点定位结果（本地 `runs/enterprise_offline_20261123/shape_sampling_20261202/root_localization_01/report.md`）
 
-[实验报告与复现命令](docs/simulation_optimization_20261202.md)列出各工件的输入、运动积分、磨后复测和待采实物数据。[11 月 24、26 日组会记录](runs/enterprise_offline_20261123/integration_20261202/meeting_sources.json)保留了本轮采用的阶段目标和文档版本。
+[实验报告与复现命令](docs/simulation_optimization_20261202.md)列出各工件的输入、运动积分、磨后复测和待采实物数据。11 月 24、26 日组会记录（本地 `runs/enterprise_offline_20261123/integration_20261202/meeting_sources.json`）保留了本轮采用的阶段目标和文档版本。
 
 ## 2026-12-02 CAD 布局与 ESTUN 图像标定
 
 独立入口为 `.venv/bin/python -m daiyi_grinding.layout_alignment_experiment --output 新目录`，
 见 [布局核验报告](docs/layout_alignment_20261202.md)与
-[完成运行](runs/enterprise_offline_20261123/layout_alignment_20261202/verification_05/result.json)。
+[完成运行](artifacts/results/validation/layout_alignment_20261202/verification_05/result.json)。
 16 项 CAD 尺寸、13 项编译几何、7 个布局控制和 8 个相机控制通过；
 30 帧图像分为 24 个训练姿态与 6 个留出姿态，留出最差点为 1.597548 mm。
 22 项相关回归及 Ruff 两项检查通过，使用既有 MuJoCo 锁、EGL 和单线程。
@@ -46,7 +54,7 @@
 ## 2026-12-02 存档手眼标定的纯 CPU 改进
 
 [联合重投影报告](docs/layout_hand_eye_refinement_20261202.md)与
-[独立结果](runs/enterprise_offline_20261123/layout_alignment_20261202/hand_eye_refinement_01/result.json)
+[独立结果](artifacts/results/validation/layout_alignment_20261202/hand_eye_refinement_01/result.json)
 复用原角点、K、棋盘尺寸和 FK；以原 24-fit 几何解为唯一初值，
 check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评分。
 24 帧联合像素解的相机误差为 0.242157446 mm / 0.018179679°，
@@ -77,8 +85,8 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 新数据全部位于 `runs/enterprise_offline_20261123/taught_scan_20261202/`，
 包含锁忙、旧安装碰撞和低分辨率根线碎片的原始失败记录。
 最终 34 项专项与 4 项默认 mock 会话回归、Ruff 两项、编译和两个 CLI 导入通过，
-详见 [示教专项验证](runs/enterprise_offline_20261123/taught_scan_20261202/verification_v3/checks.json)。
-[`运行索引`](runs/enterprise_offline_20261123/taught_scan_20261202/README.md)
+详见 [示教专项验证](artifacts/results/validation/taught_scan_20261202/verification_v3/checks.json)。
+`运行索引`（本地 `runs/enterprise_offline_20261123/taught_scan_20261202/README.md`）
 集中列出三条件对照、连续加工、两种终检、同点数据和复现命令。
 
 ## 2026-11-24 阶段集成交付（数据集 / 规划与换夹 / 自适应工艺 / 可介入会话）
@@ -87,18 +95,18 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 
 1. **程序化可介入执行引擎与控制面（`workstation_session.py`、`serve.py`、`web/`）**
    - 阶段状态机支持 `CREATED → DETECTED → PLANNED → EXECUTING → REINSPECTED → DONE / PAUSED / STOPPED_SAFETY / ABORTED`，支持在执行 trace 中途安全暂停/中止、退刀、审批/屏蔽区域、手动 ROI、调参（`feed_scale` / `normal_offset_mm` / `passes` / `dwell_scale`，且人工参数优先于自适应提案）、切段、切换夹持方案、补扫与跨进程断点重载。
-   - 全部变更仍过完整 PCHIP/碰撞连续安全预检，拒绝放宽任何验收门限；097 实测验证见 [verification_summary.json](runs/enterprise_offline_20261123/p0a_session_01/verification_summary.json)（4 段完整执行、5 份真实运动回执含 1 次 trace 中途暂停、已完成段重载不重磨、0 非预期接触、磨后观测放行，`truth_used_for_control=false`、`enterprise_measured=false`）。
+   - 全部变更仍过完整 PCHIP/碰撞连续安全预检，拒绝放宽任何验收门限；097 实测验证见 [verification_summary.json](artifacts/results/validation/p0a_session_01/verification_summary.json)（4 段完整执行、5 份真实运动回执含 1 次 trace 中途暂停、已完成段重载不重磨、0 非预期接触、磨后观测放行，`truth_used_for_control=false`、`enterprise_measured=false`）。
 2. **多工件包解耦、021 接入与冗余/切段/多夹持规划（`workpiece_packages.py`、`workstation_model.py`、`workstation_planning.py`、`offline_controller.py`）**
    - 工件几何、独立碰撞代理、夹持方案与保护区解耦至 `config/workpieces/wp_097.json` 与 `config/workpieces/wp_021.json`；`021` 已接入真实 `wp_021_c0.stl`、1,007 个独立碰撞代理、渲染与连续预检。
    - `workstation_planning.py` 支持工具绕法向自由度优化、可达性自动切段与多夹持切换，`offline_controller.py` 按 `admitted_rows` 严格验签完整段与子段并保留部分覆盖父段的 `partial` 状态。
-   - 断续 9501 同源前后实测见 [report.md](runs/enterprise_offline_20261123/p0b_planning_03/validation_01/report.md) 与 [evidence.json](runs/enterprise_offline_20261123/p0b_planning_03/validation_01/evidence.json)：历史/旧离散复放 0/3，优化规划获准 2 条（源段长度覆盖 57.62%），实际 MuJoCo 转台换夹（`clock_270_simulation`）重规划并积分执行完成完整源段 3（49,898 步、0 非预期接触、表面跟踪 P95 0.110231 mm、实际执行源段覆盖 36.20%）。
+   - 断续 9501 同源前后实测见 report.md（本地 `runs/enterprise_offline_20261123/p0b_planning_03/validation_01/report.md`） 与 [evidence.json](artifacts/results/validation/p0b_planning_03/validation_01/evidence.json)：历史/旧离散复放 0/3，优化规划获准 2 条（源段长度覆盖 57.62%），实际 MuJoCo 转台换夹（`clock_270_simulation`）重规划并积分执行完成完整源段 3（49,898 步、0 非预期接触、表面跟踪 P95 0.110231 mm、实际执行源段覆盖 36.20%）。
 3. **双母件多样化缺陷数据管线与自适应工艺/复检闭环（`dataset_pipeline.py`、`adaptive_process.py`、`workstation_quality.py`、`workstation_inspection.py`）**
    - 双 CAD（`097` / `021`）× 六类贴根几何缺陷（`thin_seam`、`thick_seam`、`burr`、`riser_stub`、`step_ridge`、`mixed`）+ 域随机化 + 保护区零侵入约束与 `unseen_cad` 零泄漏划分，30 套 / 90 个 NPZ 产物位于 `runs/enterprise_offline_20261123/p1_data_process_01/dataset_097_021_06/`。
-   - `AdaptiveProcessController` 与 `ResidualBiasCalibrator` 仅消费白名单观测与加工带外双侧真实未加工名义锚点（`local_baseline`），支持材料去除率在线辨识、低 SNR/零接触/负去除冻结与系统偏置拦截（绝不放宽原硬门），压测报告见 [process_stress_10/report.md](runs/enterprise_offline_20261123/p1_data_process_01/process_stress_10/report.md)。
+   - `AdaptiveProcessController` 与 `ResidualBiasCalibrator` 仅消费白名单观测与加工带外双侧真实未加工名义锚点（`local_baseline`），支持材料去除率在线辨识、低 SNR/零接触/负去除冻结与系统偏置拦截（绝不放宽原硬门），压测报告见 process_stress_10/report.md（本地 `runs/enterprise_offline_20261123/p1_data_process_01/process_stress_10/report.md`）。
 
 ### 仍待现场与后续推进的边界
 - **真实实物数据与企业验收**：当前所有结果均为离线/仿真验证（`enterprise_measured=false`、`physical_changeover_certified=[]`），真实工件扫描、实机手眼/TCP/夹具标定与实际材料去除率辨识待现场数据到位后标定。
-- **9501 夹持与工位约束。** 11 月 24 日的砂带基线仅执行了第 3 段。12 月 2 日用同一仿真工位的砂带和小磨轮完成了全部三段。现场夹姿、两处磨具安装和材料去除率仍需实测。[最新实跑](runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_rate0009_01/report.md)
+- **9501 夹持与工位约束。** 11 月 24 日的砂带基线仅执行了第 3 段。12 月 2 日用同一仿真工位的砂带和小磨轮完成了全部三段。现场夹姿、两处磨具安装和材料去除率仍需实测。最新实跑（本地 `runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_rate0009_01/report.md`）
 - **感知模型再训练**：数据管线已具备双母件多缺陷样本生成能力，待采集真实样件数据或扩充样本规模后开展跨母件检测模型训练与 `unseen_cad` 泛化评估。
 
 ---
@@ -106,8 +114,8 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 ## 既有薄批缝回磨基线记录
 
 当前薄批缝主链已完成有限去除率下的实际局部回磨和整件观测放行：
-[回磨加工示例](runs/enterprise_offline_20261123/functional_resume/examples_success_thin_120483_finite_03/index.html)
-及其[原始运行结果](runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03/result.json)
+回磨加工示例（本地 `runs/enterprise_offline_20261123/functional_resume/examples_success_thin_120483_finite_03/index.html`）
+及其[原始运行结果](artifacts/results/functional_resume/thin_120483_finite_03/result.json)
 保存首次加工、重复量测确认、局部回磨和最终复检。
 首次加工后确认正超差，局部回磨去除重复覆盖并安排足够接触时长；
 最终注册区域及锚点均放行，仿真运动通过，完整仿真任务完成。
@@ -124,8 +132,8 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 
 当前实现已通过两项 Ruff 检查及完整 `scripts/verify.sh`：
 368 项测试通过，mixed 入口为 14 条路径，normal 入口为 0 条路径。
-[规定验证记录](runs/enterprise_offline_20261123/functional_resume/verification_functional_01/required_checks.json)
-与[完整验证日志](runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify_after_rss.log)
+[规定验证记录](artifacts/results/functional_resume/verification_functional_01/required_checks.json)
+与完整验证日志（本地 `runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify_after_rss.log`）
 保存实际命令、退出码和结果。
 
 当前单件闭环入口是 `.venv/bin/python -m daiyi_grinding.workstation_run`。
@@ -167,10 +175,10 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 及 live 状态。默认配置文件保持原值。功能样例与限制见
 [功能加工说明](docs/functional_grinding_20261123.md)。
 
-[低位毛刺加工页](runs/enterprise_offline_20261123/functional_resume/examples_partial_burr_2026112397_low_camera_02/index.html)
+低位毛刺加工页（本地 `runs/enterprise_offline_20261123/functional_resume/examples_partial_burr_2026112397_low_camera_02/index.html`）
 保留补见外壁后的实际加工与复检。单姿态和分段规划共用法向退让，
 外壁段已完成整段运动及观测放行；剩余顶面 `review` 仍有正超差。
-[断续目标准入报告](runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_admission_01/report.md)
+断续目标准入报告（本地 `runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_admission_01/report.md`）
 保留局部 CAD 轨迹及夹爪与砂带结构的实体拒绝。
 断续目标的新加工前量测与历史独立正下界分别记录，本次没有可执行磨削命令，
 后续从夹持或接触布局的具体改动继续准入。
@@ -195,7 +203,7 @@ check 为 0、5、10、15、20、25，真值只在两项估计保存后用于评
 是生成余料与识别覆盖的事后评价；两项质量条件共同决定 `goal_complete`。
 合成真值用于事后评价，控制器依据观测、运动门、路径和预算继续或停止。
 企业实物验收使用独立现场记录。
-已保存的[重复量测失败比较页](runs/enterprise_offline_20261123/functional_resume/examples_failure_fixed_02/index.html)
+已保存的重复量测失败比较页（本地 `runs/enterprise_offline_20261123/functional_resume/examples_failure_fixed_02/index.html`）
 来自 `thin_120483_fixed_02`，其磨后区域区间仍跨越上限，任务保留待复核状态。
 
 2026-11-23 新增[企业对标离线经验库](docs/enterprise_offline_20261123.md)

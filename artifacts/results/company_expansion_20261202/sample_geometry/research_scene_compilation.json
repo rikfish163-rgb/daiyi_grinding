@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "scenes": [
+    {
+      "id": "s01",
+      "actual_extents_mm": [
+        119.99999731779151,
+        119.9999991708912,
+        69.00000198123945
+      ],
+      "max_dimension_error_mm": 2.6822084890909537e-06,
+      "minimum_envelope_margin_mm": 0.999998141914954,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s01v001",
+      "actual_extents_mm": [
+        125.06663799285924,
+        125.43491960397287,
+        65.20073382053168
+      ],
+      "max_dimension_error_mm": 5.525346907120365e-06,
+      "minimum_envelope_margin_mm": 0.9999952259905909,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s01v002",
+      "actual_extents_mm": [
+        126.39440596103718,
+        122.48507305400996,
+        70.0688026572017
+      ],
+      "max_dimension_error_mm": 7.218299614919488e-06,
+      "minimum_envelope_margin_mm": 0.9999955586963566,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s01v003",
+      "actual_extents_mm": [
+        113.12906444072756,
+        123.4076085729172,
+        69.7806737457787
+      ],
+      "max_dimension_error_mm": 5.292410023116645e-06,
+      "minimum_envelope_margin_mm": 0.9999965206172884,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s01v004",
+      "actual_extents_mm": [
+        113.09078335762058,
+        121.96847235107236,
+        65.56064911913928
+      ],
+      "max_dimension_error_mm": 3.191638313637668e-06,
+      "minimum_envelope_margin_mm": 0.9999984041808435,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s02",
+      "actual_extents_mm": [
+        174.99999701976824,
+        174.99999701976824,
+        59.9999967962505
+      ],
+      "max_dimension_error_mm": 3.2037495003578442e-06,
+      "minimum_envelope_margin_mm": 1.0000004475968425,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s02v001",
+      "actual_extents_mm": [
+        171.7626005411155,
+        165.38500785827702,
+        59.896703809499975
+      ],
+      "max_dimension_error_mm": 7.343199854403792e-06,
+      "minimum_envelope_margin_mm": 0.9999973744235502,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s02v002",
+      "actual_extents_mm": [
+        176.16714537143775,
+        175.27726292610237,
+        63.49005550146129
+      ],
+      "max_dimension_error_mm": 4.647601514307098e-06,
+      "minimum_envelope_margin_mm": 0.999998834609564,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s02v003",
+      "actual_extents_mm": [
+        185.2558553218849,
+        178.3314049243934,
+        60.59548445045972
+      ],
+      "max_dimension_error_mm": 6.792513943310041e-06,
+      "minimum_envelope_margin_mm": 0.9999972076793623,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s02v004",
+      "actual_extents_mm": [
+        181.36504292488146,
+        185.44648587703756,
+        57.25173093378559
+      ],
+      "max_dimension_error_mm": 5.430656017324509e-06,
+      "minimum_envelope_margin_mm": 0.9999972846719968,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s03",
+      "actual_extents_mm": [
+        170.0000035565371,
+        150.0000135710868,
+        150.00001176766511
+      ],
+      "max_dimension_error_mm": 1.3571086810770794e-05,
+      "minimum_envelope_margin_mm": 0.9999920633416148,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s03v001",
+      "actual_extents_mm": [
+        171.5570885268874,
+        146.33410436016996,
+        150.00376424978043
+      ],
+      "max_dimension_error_mm": 2.180246525540497e-06,
+      "minimum_envelope_margin_mm": 0.9999963336928541,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s03v002",
+      "actual_extents_mm": [
+        179.60709388583197,
+        152.8954431069393,
+        155.2365786829836
+      ],
+      "max_dimension_error_mm": 1.357533781742859e-05,
+      "minimum_envelope_margin_mm": 0.9999931302738241,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s03v003",
+      "actual_extents_mm": [
+        170.6461619625786,
+        154.20276660305018,
+        152.35420202635635
+      ],
+      "max_dimension_error_mm": 6.120925746699868e-06,
+      "minimum_envelope_margin_mm": 0.9999964513741494,
+      "compiled_bodies": 2
+    },
+    {
+      "id": "s03v004",
+      "actual_extents_mm": [
+        177.69657221690883,
+        148.25139205474113,
+        143.60040887985804
+      ],
+      "max_dimension_error_mm": 5.711943515507301e-06,
+      "minimum_envelope_margin_mm": 0.9999962706002258,
+      "compiled_bodies": 2
+    }
+  ],
+  "motion_steps": 0,
+  "physical_samples": 0
+}

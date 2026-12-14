@@ -1,0 +1,687 @@
+{
+  "assets_checked": 71403,
+  "hashes_checked": 0,
+  "passed": false,
+  "failures": [
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_05.npz",
+      "reason": "missing"
+    }
+  ],
+  "baseline": {
+    "assets_checked": 59779,
+    "hashes_checked": 0,
+    "passed": true,
+    "failures": []
+  },
+  "nonbaseline_path_failures": [
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/burr_small_seed97101/burr_small_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/curled_sheet_seed97101/curled_sheet_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thick_seed97101/flash_thick_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/flash_thin_seed97101/flash_thin_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/interrupted_low_seed97101/interrupted_low_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/normal_baseline_seed97101/normal_baseline_seed97101/public/view_05.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_00_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_01_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_02_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_03_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_04_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/evaluator/view_05_labels.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_00.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_01.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_02.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_03.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_04.npz",
+      "reason": "missing"
+    },
+    {
+      "path": "runs/enterprise_offline_20261123/scenarios/failed_wrapper_01/observations/torn_sheet_seed97101/torn_sheet_seed97101/public/view_05.npz",
+      "reason": "missing"
+    }
+  ]
+}

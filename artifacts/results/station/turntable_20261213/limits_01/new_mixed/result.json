@@ -1,0 +1,734 @@
+{
+  "scene": "turntable",
+  "robot": "ESTUN iER220-2700",
+  "workpiece_id": "097",
+  "seed": 121317,
+  "case": "mixed",
+  "mode": "clearance",
+  "max_passes": 3,
+  "tool": {
+    "key": "mounted_head",
+    "diameter_mm": 10.0,
+    "flange_to_tcp_m": 0.32,
+    "geometry_source": "simulation proxy pending supplier CAD",
+    "real_process_calibrated": false
+  },
+  "detector": "cad",
+  "reference_source": "registered nominal CAD reference",
+  "camera": {
+    "position_world_m": [
+      -0.4,
+      -1.25,
+      1.2
+    ],
+    "target_world_m": [
+      -0.428,
+      -1.8,
+      0.87
+    ],
+    "fovy_deg": 44.0,
+    "width": 1024,
+    "height": 768,
+    "depth_noise_sigma_mm": 0.06,
+    "dropout_probability": 0.003,
+    "pose_source": "configured fixed virtual 3D camera; real ALSON extrinsics pending calibration",
+    "acquisition_reference": "3D相机的使用: fixed camera, 60 degree steps, six views; 10 ms exposure, enhancement, decoding threshold 4"
+  },
+  "real_calibration_verified": false,
+  "scans": [
+    {
+      "detections": [
+        {
+          "id": 1,
+          "kind": "burr",
+          "pixels": 44,
+          "length_mm": 3.8888533233654674,
+          "width_mm": 2.5425921026887144,
+          "height_mm": 1.525607943534851,
+          "confidence": 0.6102431774139404,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            422,
+            377,
+            431,
+            382
+          ],
+          "best_view": 2,
+          "view_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normal_height_mm": 1.2397304270231813,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 2,
+          "kind": "seam",
+          "pixels": 402,
+          "length_mm": 73.53734387670832,
+          "width_mm": 2.227378769098396,
+          "height_mm": 1.4297137260437012,
+          "confidence": 0.5718854904174805,
+          "reason": "thin positive connected ridge against registered reference",
+          "bbox": [
+            312,
+            367,
+            409,
+            447
+          ],
+          "best_view": 1,
+          "view_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normal_height_mm": 1.4297136516061122,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 3,
+          "kind": "burr",
+          "pixels": 144,
+          "length_mm": 7.9547465537952915,
+          "width_mm": 4.752361916259097,
+          "height_mm": 2.16599440574646,
+          "confidence": 0.866397762298584,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            534,
+            381,
+            552,
+            391
+          ],
+          "best_view": 0,
+          "view_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normal_height_mm": 1.7025528683169424,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 4,
+          "kind": "burr",
+          "pixels": 63,
+          "length_mm": 5.786103091656359,
+          "width_mm": 3.5642714371943223,
+          "height_mm": 1.5299644470214844,
+          "confidence": 0.6119857788085937,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            316,
+            472,
+            323,
+            482
+          ],
+          "best_view": 0,
+          "view_indices": [
+            0
+          ],
+          "normal_height_mm": 1.2206260074772808,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 5,
+          "kind": "seam",
+          "pixels": 159,
+          "length_mm": 38.31942961184711,
+          "width_mm": 1.75083146377987,
+          "height_mm": 1.5021586418151855,
+          "confidence": 0.6008634567260742,
+          "reason": "thin positive connected ridge against registered reference",
+          "bbox": [
+            386,
+            556,
+            448,
+            571
+          ],
+          "best_view": 5,
+          "view_indices": [
+            0,
+            5
+          ],
+          "normal_height_mm": 1.5021585276681442,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        }
+      ],
+      "metrics": {
+        "metrics": {
+          "tp": 2611,
+          "fp": 14,
+          "fn": 109,
+          "tn": 1635793,
+          "precision": 0.9946666666666667,
+          "recall": 0.9599264705882353,
+          "f1": 0.9769878391019644,
+          "iou": 0.9550109729334308,
+          "accuracy": 0.9999249325766374,
+          "visible_defect_count": 5,
+          "matched_defect_count": 5,
+          "object_recall": 1.0,
+          "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+          "truth_used_for_inference": false
+        },
+        "view_count": 6,
+        "supplementary_view_deg": null,
+        "seconds": 5.979941452998901,
+        "prediction_revision": 5,
+        "camera_fixed": true,
+        "encoder_fusion": true,
+        "review_path_guard": {
+          "blocked_paths": [],
+          "blocked_paths_count": 0,
+          "protected_observations": []
+        },
+        "generated_defects": 5,
+        "active_defects_for_evaluation": 5,
+        "unobserved_defects": 0,
+        "learned_detector": null
+      },
+      "paths": 8
+    }
+  ],
+  "passes": [
+    [
+      {
+        "angle_deg": 0,
+        "preflight": {
+          "passed": true,
+          "contact_count": 0,
+          "unexpected_contacts": [],
+          "checked_commands": 621,
+          "samples_per_command": 4,
+          "sampling_policy": "bounded_joint",
+          "max_samples_per_command": 9,
+          "checked_interpolated_samples": 3207,
+          "joint_step_bound_rad": 0.012,
+          "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification",
+          "rows": [
+            {
+              "segment_id": 1,
+              "length_mm": 3.0859223157779456,
+              "detection_id": 1,
+              "admitted": true,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "roll_deg": 0
+            },
+            {
+              "segment_id": 2,
+              "length_mm": 32.17895630207207,
+              "detection_id": 2,
+              "admitted": true,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "roll_deg": 0
+            },
+            {
+              "segment_id": 3,
+              "length_mm": 34.559128757784265,
+              "detection_id": 2,
+              "admitted": true,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "roll_deg": 0
+            },
+            {
+              "segment_id": 4,
+              "length_mm": 13.10818745451692,
+              "detection_id": 2,
+              "admitted": true,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "roll_deg": 0
+            },
+            {
+              "segment_id": 5,
+              "length_mm": 7.221112006617646,
+              "detection_id": 3,
+              "admitted": true,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "roll_deg": 0
+            },
+            {
+              "segment_id": 7,
+              "length_mm": 32.39595986331009,
+              "detection_id": 5,
+              "admitted": true,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "roll_deg": 0
+            },
+            {
+              "segment_id": 8,
+              "length_mm": 8.628770036741292,
+              "detection_id": 5,
+              "admitted": true,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "roll_deg": 0
+            }
+          ]
+        },
+        "motion_passed": true,
+        "executed": true,
+        "execution": {
+          "simulation_steps": 51596,
+          "simulated_seconds": 103.19199999988605,
+          "simulation_start_s": 24.757999999997157,
+          "tracking_trace_rms_mm": 0.04571443751443106,
+          "tracking_trace_p95_mm": 0.06715010392767704,
+          "tracking_trace_max_mm": 0.07414746899162797,
+          "tracking_trace_orientation_p95_deg": 0.009780637555881823,
+          "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+          "unexpected_contact_count": 0,
+          "unexpected_contacts": [],
+          "tool_contact_steps": 0,
+          "contact_duration_s": 0.0,
+          "stock_engagement_duration_s": 0.0,
+          "phase_duration_s": {
+            "transfer": 44.628,
+            "approach": 17.998,
+            "trace": 15.358,
+            "retract": 15.75,
+            "home": 9.458
+          },
+          "segment_phase_timing": [
+            {
+              "segment_id": 1,
+              "phase": "transfer",
+              "duration_s": 3.332,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 1,
+              "phase": "approach",
+              "duration_s": 2.57,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 1,
+              "phase": "trace",
+              "duration_s": 0.45,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 1,
+              "phase": "retract",
+              "duration_s": 2.25,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 2,
+              "phase": "transfer",
+              "duration_s": 1.686,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 2,
+              "phase": "approach",
+              "duration_s": 2.57,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 2,
+              "phase": "trace",
+              "duration_s": 3.3000000000000003,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 2,
+              "phase": "retract",
+              "duration_s": 2.25,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 3,
+              "phase": "transfer",
+              "duration_s": 0.15,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 3,
+              "phase": "approach",
+              "duration_s": 2.572,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 3,
+              "phase": "trace",
+              "duration_s": 3.45,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 3,
+              "phase": "retract",
+              "duration_s": 2.25,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 4,
+              "phase": "transfer",
+              "duration_s": 0.15,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 4,
+              "phase": "approach",
+              "duration_s": 2.572,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 4,
+              "phase": "trace",
+              "duration_s": 1.35,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 4,
+              "phase": "retract",
+              "duration_s": 2.25,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 5,
+              "phase": "transfer",
+              "duration_s": 3.386,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 5,
+              "phase": "approach",
+              "duration_s": 2.572,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 5,
+              "phase": "trace",
+              "duration_s": 0.9,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 5,
+              "phase": "retract",
+              "duration_s": 2.25,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 7,
+              "phase": "transfer",
+              "duration_s": 23.044,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 7,
+              "phase": "approach",
+              "duration_s": 2.57,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 7,
+              "phase": "trace",
+              "duration_s": 5.008,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 7,
+              "phase": "retract",
+              "duration_s": 2.25,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 8,
+              "phase": "transfer",
+              "duration_s": 12.88,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 8,
+              "phase": "approach",
+              "duration_s": 2.572,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 8,
+              "phase": "trace",
+              "duration_s": 0.9,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 8,
+              "phase": "retract",
+              "duration_s": 2.25,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            },
+            {
+              "segment_id": 0,
+              "phase": "home",
+              "duration_s": 9.458,
+              "tool_contact_duration_s": 0.0,
+              "stock_engagement_duration_s": 0.0
+            }
+          ],
+          "stock_engagement_sample_interval_s": 0.01,
+          "max_contact_force_n": 0.0,
+          "interrupted": false,
+          "last_phase": "home",
+          "rigid_grasp_constraint": false,
+          "joint_positions_teleported_during_execution": false,
+          "material_removal_simulated": false,
+          "material_removal_model": null,
+          "tool": {
+            "key": "mounted_head",
+            "diameter_mm": 10.0,
+            "flange_to_tcp_m": 0.32,
+            "geometry_source": "simulation proxy pending supplier CAD",
+            "real_process_calibrated": false
+          },
+          "force_control_validated": false,
+          "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+          "surface_tracking_p95_mm": 0.27266896526048545,
+          "surface_tracking_max_mm": 0.5392643450976946,
+          "grasp_surface_deflection_p95_mm": null,
+          "surface_tracking_scope": "actual tip against interpolated target in measured fixture frame",
+          "removal": {
+            "initial_peak_mm": 2.741755487290498,
+            "remaining_peak_mm": 2.741755487290498,
+            "modified_vertices": 0,
+            "vertex_completion_rate": 0.0,
+            "residual_regions": [
+              {
+                "name": "added_defect_0",
+                "kind": "seam",
+                "region": "top_flange",
+                "remaining_peak_mm": 1.6830876361723646,
+                "vertices_above_0_3mm": 121
+              },
+              {
+                "name": "added_defect_1",
+                "kind": "burr",
+                "region": "top_flange",
+                "remaining_peak_mm": 2.741755487290498,
+                "vertices_above_0_3mm": 361
+              },
+              {
+                "name": "added_defect_2",
+                "kind": "burr",
+                "region": "top_flange",
+                "remaining_peak_mm": 2.020896861729793,
+                "vertices_above_0_3mm": 361
+              },
+              {
+                "name": "added_defect_3",
+                "kind": "burr",
+                "region": "outer_wall",
+                "remaining_peak_mm": 1.6241239685048148,
+                "vertices_above_0_3mm": 221
+              },
+              {
+                "name": "added_defect_4",
+                "kind": "seam",
+                "region": "outer_wall",
+                "remaining_peak_mm": 1.602997274026045,
+                "vertices_above_0_3mm": 63
+              }
+            ],
+            "nominal_cad_modified": false,
+            "rate_mm_s": 2.0,
+            "rate_calibrated": false,
+            "scope": "generated excess removed inside the actual swept tool footprint along CAD surface normals; a configured synthetic rate limits depth per engaged second; vertex statistics do not measure material volume, force or surface finish"
+          }
+        }
+      },
+      {
+        "angle_deg": 90,
+        "preflight": {
+          "passed": false,
+          "rows": [
+            {
+              "segment_id": 6,
+              "length_mm": 4.395574483618502,
+              "detection_id": 4,
+              "admitted": false,
+              "recipe": {
+                "offset_mm": 7.0,
+                "feed_mm_s": 24.0,
+                "spindle_rad_s": 0.0
+              },
+              "rejections": [
+                "目标姿态与整站障碍干涉",
+                "目标姿态与整站障碍干涉",
+                "目标姿态与整站障碍干涉",
+                "目标姿态与整站障碍干涉"
+              ]
+            }
+          ]
+        },
+        "motion_passed": false,
+        "executed": false
+      }
+    ]
+  ],
+  "stop_reason": "motion_or_coverage_rejected",
+  "truth_used_for_control": false,
+  "evaluation_stock": {
+    "initial_peak_mm": 2.741755487290498,
+    "remaining_peak_mm": 2.741755487290498,
+    "modified_vertices": 0,
+    "vertex_completion_rate": 0.0,
+    "residual_regions": [
+      {
+        "name": "added_defect_0",
+        "kind": "seam",
+        "region": "top_flange",
+        "remaining_peak_mm": 1.6830876361723646,
+        "vertices_above_0_3mm": 121
+      },
+      {
+        "name": "added_defect_1",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 2.741755487290498,
+        "vertices_above_0_3mm": 361
+      },
+      {
+        "name": "added_defect_2",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 2.020896861729793,
+        "vertices_above_0_3mm": 361
+      },
+      {
+        "name": "added_defect_3",
+        "kind": "burr",
+        "region": "outer_wall",
+        "remaining_peak_mm": 1.6241239685048148,
+        "vertices_above_0_3mm": 221
+      },
+      {
+        "name": "added_defect_4",
+        "kind": "seam",
+        "region": "outer_wall",
+        "remaining_peak_mm": 1.602997274026045,
+        "vertices_above_0_3mm": 63
+      }
+    ],
+    "nominal_cad_modified": false,
+    "rate_mm_s": 2.0,
+    "rate_calibrated": false,
+    "scope": "generated excess removed inside the actual swept tool footprint along CAD surface normals; a configured synthetic rate limits depth per engaged second; vertex statistics do not measure material volume, force or surface finish"
+  },
+  "motion_gate_passed": false,
+  "observational_release": false,
+  "enterprise_validated": false,
+  "clearance_evaluation": [
+    {
+      "geom": "added_defect_0",
+      "kind": "seam",
+      "above_limit": 121,
+      "covered": 121,
+      "max_distance_mm": 0.9101166472796133
+    },
+    {
+      "geom": "added_defect_1",
+      "kind": "burr",
+      "above_limit": 361,
+      "covered": 361,
+      "max_distance_mm": 4.443545124153069
+    },
+    {
+      "geom": "added_defect_2",
+      "kind": "burr",
+      "above_limit": 361,
+      "covered": 361,
+      "max_distance_mm": 2.599164938953862
+    },
+    {
+      "geom": "added_defect_3",
+      "kind": "burr",
+      "above_limit": 221,
+      "covered": 0,
+      "max_distance_mm": 126.8451022559958
+    },
+    {
+      "geom": "added_defect_4",
+      "kind": "seam",
+      "above_limit": 63,
+      "covered": 63,
+      "max_distance_mm": 2.510475034675061
+    }
+  ],
+  "stage_one_passed": false,
+  "goal_complete": false
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "view_id": "front_upper",
+    "requested_T_world_camera": [
+      [
+        -0.9987066457133339,
+        0.03525610429467181,
+        -0.03663390394135931,
+        -0.4
+      ],
+      [
+        0.05084324741813329,
+        0.6925306200739115,
+        -0.7195945417052731,
+        -1.25
+      ],
+      [
+        0.0,
+        -0.7205264376620798,
+        -0.6934274674614448,
+        1.4
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source": "virtual teaching against nominal CAD; no defect roots",
+    "taught_q": [
+      1.237805967131283,
+      -0.09819755594868858,
+      0.6036135361420332,
+      2.49709476023089,
+      0.4415715104964509,
+      -2.5847819036240423
+    ],
+    "ik_position_error_mm": 5.978733960281816e-13,
+    "ik_orientation_error_deg": 1.6534804407794347e-13,
+    "endpoint_contacts": [
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_taught_housing"
+        ],
+        "penetration_mm": 111.9256508147258
+      },
+      {
+        "pair": [
+          "rob_link4_col",
+          "camera_taught_housing"
+        ],
+        "penetration_mm": 100.33004882745436
+      }
+    ],
+    "teachable": false
+  }
+]

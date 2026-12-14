@@ -1,0 +1,33 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_fixed_02",
+  "source_rescan": 1,
+  "surface_sources": [
+    "saved_observation_masks"
+  ],
+  "published_peak_replay_max_difference_mm": 0.0,
+  "signed_limits_mm": {
+    "lower": -0.3,
+    "upper": 0.3
+  },
+  "before": {
+    "verified": 3,
+    "needs_rework": 0,
+    "uncertain": 1,
+    "overgrind": 0
+  },
+  "after": {
+    "verified": 3,
+    "needs_rework": 0,
+    "uncertain": 1,
+    "overgrind": 0
+  },
+  "observational_release": false,
+  "truth_used_for_decision": false,
+  "mujoco_used": false,
+  "new_sensor_frames_generated": 0,
+  "reference_match_p95_mm": 0.7104077110178098,
+  "normal_noise_factor_range": [
+    0.5299419322339538,
+    0.7644379112303578
+  ]
+}

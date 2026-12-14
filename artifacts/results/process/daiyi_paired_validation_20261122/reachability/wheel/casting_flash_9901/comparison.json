@@ -1,0 +1,155 @@
+{
+  "variant": "wheel",
+  "episode": "casting_flash_9901",
+  "path_sha256": "a5f59d68da964c2b9081e4701a2c9ac570134b8d6fdbcece5a630140652adbb0",
+  "tool": {
+    "key": "wheel",
+    "label": "固定主轴磨轮 · Ø45 × 18 mm",
+    "geom": "abrasive_wheel",
+    "contact_world_m": [
+      -1.642,
+      -1.125,
+      1.156
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.009,
+      0.0225,
+      0.0225
+    ],
+    "geometry_source": "supplied stiff_spindle_c8.stl; configured front abrasive face",
+    "real_process_calibrated": false
+  },
+  "baseline_admitted": 0,
+  "baseline_search_seconds": 12,
+  "search_seconds": 24,
+  "grip_transform": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.421
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.09
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "preflight": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 878,
+    "samples_per_command": 4,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 22,
+        "status": "blocked",
+        "reason": "ESTUN 姿态不可达：位置 0.20 mm，姿态 2.15°",
+        "coverage": 0,
+        "attempts": 384,
+        "seconds": 3.589288753006258,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（22.611 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（6.779 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（23.068 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（12.788 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（23.063 mm）"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 23,
+        "status": "blocked",
+        "reason": "ESTUN 姿态不可达：位置 0.08 mm，姿态 0.87°",
+        "coverage": 0,
+        "attempts": 384,
+        "seconds": 3.0067267269987497,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（4.745 mm）",
+          "加工姿态干涉：gripper_proxy_17 / spindle_proxy_21（9.403 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（10.754 mm）",
+          "加工姿态干涉：gripper_proxy_17 / spindle_proxy_21（5.561 mm）",
+          "加工姿态干涉：gripper_proxy_3 / spindle_proxy_20（7.346 mm）"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 12,
+        "status": "passed",
+        "roll_deg": 45,
+        "attempts": 2,
+        "tool_contact_world": [
+          -1.642,
+          -1.106,
+          1.156
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.00019274134607927262,
+            -0.00010128202634385186,
+            -0.9999999762963621
+          ],
+          [
+            0.7071783816331846,
+            0.707035142919413,
+            -0.00020791247009355196
+          ],
+          [
+            0.7070351472179042,
+            -0.7071784049438136,
+            -6.465044569331502e-05
+          ]
+        ],
+        "tool": "wheel",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 1.514302765004686,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_17 / spindle_proxy_21（7.241 mm）"
+        ]
+      }
+    ],
+    "segment_count": 3,
+    "admitted_count": 1,
+    "blocked_count": 2,
+    "complete_segment_rate": 0.3333333333333333,
+    "all_paths_passed": false,
+    "seconds": 9.856353670002136,
+    "duration_s": 124.2241653536119,
+    "sample_count": 878,
+    "ik_max_mm": 2.831130576030931e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  }
+}

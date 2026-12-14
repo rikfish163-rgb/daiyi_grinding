@@ -1,0 +1,15 @@
+{
+  "seed": 7007,
+  "case": "seam",
+  "mode": "removal",
+  "views": "multi",
+  "max_passes": 3,
+  "removal_rate_mm_s": 0.65,
+  "workpiece_id": "097",
+  "detector": "cad",
+  "precision": true,
+  "sensor_stress": false,
+  "dense_scan": false,
+  "camera_height_m": 1.2,
+  "output": "runs/enterprise_offline_20261123/precision_20261213_01/precise_wear"
+}

@@ -1,0 +1,50 @@
+{
+  "views": 252,
+  "fields": {
+    "rgb": {
+      "exact_views": 0,
+      "values_different": 29538,
+      "max_absolute_difference": 1.0
+    },
+    "depth": {
+      "exact_views": 252,
+      "values_different": 0,
+      "max_absolute_difference": 0.0
+    },
+    "reference_depth": {
+      "exact_views": 252,
+      "values_different": 0,
+      "max_absolute_difference": 0.0
+    },
+    "K": {
+      "exact_views": 252,
+      "values_different": 0,
+      "max_absolute_difference": 0.0
+    },
+    "T_workpiece_camera": {
+      "exact_views": 0,
+      "values_different": 2478,
+      "max_absolute_difference": 1.6653345369377348e-15
+    },
+    "T_world_camera": {
+      "exact_views": 252,
+      "values_different": 0,
+      "max_absolute_difference": 0.0
+    },
+    "encoder_angle_deg": {
+      "exact_views": 168,
+      "values_different": 84,
+      "max_absolute_difference": 2.842170943040401e-14
+    },
+    "synthetic_noise_sigma_mm": {
+      "exact_views": 252,
+      "values_different": 0,
+      "max_absolute_difference": 0.0
+    },
+    "synthetic_dropout_probability": {
+      "exact_views": 252,
+      "values_different": 0,
+      "max_absolute_difference": 0.0
+    }
+  }
+}

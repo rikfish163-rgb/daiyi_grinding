@@ -1,0 +1,459 @@
+{
+  "scene": "turntable",
+  "robot": "ESTUN iER220-2700",
+  "workpiece_id": "097",
+  "seed": 9202,
+  "case": "casting_mixed",
+  "mode": "clearance",
+  "max_passes": 3,
+  "tool": {
+    "key": "mounted_head",
+    "diameter_mm": 10.0,
+    "flange_to_tcp_m": 0.32,
+    "geometry_source": "simulation proxy pending supplier CAD",
+    "real_process_calibrated": false
+  },
+  "detector": "cad",
+  "precision": true,
+  "sensor_stress": false,
+  "scan_angles_deg": [
+    0,
+    60,
+    120,
+    180,
+    240,
+    300
+  ],
+  "reference_source": "registered nominal CAD reference",
+  "camera": {
+    "position_world_m": [
+      -0.4,
+      -1.25,
+      1.16
+    ],
+    "target_world_m": [
+      -0.428,
+      -1.8,
+      0.87
+    ],
+    "fovy_deg": 44.0,
+    "width": 1024,
+    "height": 768,
+    "depth_noise_sigma_mm": 0.06,
+    "dropout_probability": 0.003,
+    "pose_source": "configured fixed virtual 3D camera; real ALSON extrinsics pending calibration",
+    "acquisition_reference": "3D相机的使用: fixed camera, 60 degree steps, six views; 10 ms exposure, enhancement, decoding threshold 4"
+  },
+  "real_calibration_verified": false,
+  "scans": [
+    {
+      "detections": [
+        {
+          "id": 1,
+          "kind": "seam",
+          "pixels": 593,
+          "length_mm": 83.22345791062621,
+          "width_mm": 2.3028991674536736,
+          "height_mm": 1.7147985696792603,
+          "confidence": 0.6859194278717041,
+          "reason": "thin positive connected ridge against registered reference",
+          "bbox": [
+            476,
+            329,
+            647,
+            360
+          ],
+          "best_view": 3,
+          "view_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "normal_height_mm": 1.714798666538264,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 2,
+          "kind": "burr",
+          "pixels": 146,
+          "length_mm": 9.561106677917762,
+          "width_mm": 3.230937009209131,
+          "height_mm": 3.7021608352661133,
+          "confidence": 0.98,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            79,
+            337,
+            100,
+            346
+          ],
+          "best_view": 1,
+          "view_indices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "normal_height_mm": 2.678360573047971,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 3,
+          "kind": "burr",
+          "pixels": 157,
+          "length_mm": 12.084809068910781,
+          "width_mm": 3.4057066418777575,
+          "height_mm": 4.055722236633301,
+          "confidence": 0.98,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            136,
+            319,
+            158,
+            333
+          ],
+          "best_view": 1,
+          "view_indices": [
+            0,
+            1,
+            5
+          ],
+          "normal_height_mm": 3.0364216113014386,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 4,
+          "kind": "burr",
+          "pixels": 137,
+          "length_mm": 9.40817103198811,
+          "width_mm": 3.120068778722341,
+          "height_mm": 3.849968910217285,
+          "confidence": 0.98,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            110,
+            331,
+            131,
+            342
+          ],
+          "best_view": 1,
+          "view_indices": [
+            0,
+            1
+          ],
+          "normal_height_mm": 2.775792241047759,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 5,
+          "kind": "seam",
+          "pixels": 638,
+          "length_mm": 49.84631327329042,
+          "width_mm": 3.9749402339094626,
+          "height_mm": 2.860260009765625,
+          "confidence": 0.98,
+          "reason": "thin positive connected ridge against registered reference",
+          "bbox": [
+            812,
+            307,
+            898,
+            330
+          ],
+          "best_view": 2,
+          "view_indices": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "normal_height_mm": 2.8602600436313184,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 6,
+          "kind": "seam",
+          "pixels": 25,
+          "length_mm": 6.666820235384962,
+          "width_mm": 1.1356135164707861,
+          "height_mm": 1.1423050165176392,
+          "confidence": 0.4569220066070557,
+          "reason": "separate aligned fragments of an interrupted ridge",
+          "bbox": [
+            137,
+            589,
+            150,
+            591
+          ],
+          "best_view": 0,
+          "view_indices": [
+            0,
+            1
+          ],
+          "normal_height_mm": 1.1423050175732954,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 7,
+          "kind": "seam",
+          "pixels": 32,
+          "length_mm": 10.626937667449363,
+          "width_mm": 1.1356135164707861,
+          "height_mm": 1.2528020143508911,
+          "confidence": 0.5011208057403564,
+          "reason": "separate aligned fragments of an interrupted ridge",
+          "bbox": [
+            106,
+            590,
+            127,
+            593
+          ],
+          "best_view": 0,
+          "view_indices": [
+            0,
+            1
+          ],
+          "normal_height_mm": 1.252801926699757,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 8,
+          "kind": "seam",
+          "pixels": 36,
+          "length_mm": 10.499523967567269,
+          "width_mm": 1.1356135164707861,
+          "height_mm": 1.108364462852478,
+          "confidence": 0.4433457851409912,
+          "reason": "separate aligned fragments of an interrupted ridge",
+          "bbox": [
+            77,
+            591,
+            98,
+            593
+          ],
+          "best_view": 0,
+          "view_indices": [
+            0,
+            1
+          ],
+          "normal_height_mm": 1.1083644600857663,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 9,
+          "kind": "preserve",
+          "pixels": 1136,
+          "length_mm": 48.71968410835863,
+          "width_mm": 4.816396522407654,
+          "height_mm": 2.825824022293091,
+          "confidence": 0.98,
+          "reason": "broad mismatch needs registration or design inspection",
+          "bbox": [
+            423,
+            422,
+            526,
+            472
+          ],
+          "best_view": 1,
+          "view_indices": [
+            1
+          ],
+          "normal_height_mm": 2.4543799301607483,
+          "machining_required": false,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 10,
+          "kind": "seam",
+          "pixels": 238,
+          "length_mm": 37.24609396593056,
+          "width_mm": 3.1181996643183725,
+          "height_mm": 3.307821750640869,
+          "confidence": 0.98,
+          "reason": "thin positive connected ridge against registered reference",
+          "bbox": [
+            486,
+            392,
+            516,
+            442
+          ],
+          "best_view": 2,
+          "view_indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "normal_height_mm": 3.307821716791696,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 11,
+          "kind": "burr",
+          "pixels": 39,
+          "length_mm": 3.5201625614378225,
+          "width_mm": 3.2567912353906947,
+          "height_mm": 1.4461455345153809,
+          "confidence": 0.5784582138061524,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            417,
+            456,
+            424,
+            462
+          ],
+          "best_view": 3,
+          "view_indices": [
+            3
+          ],
+          "normal_height_mm": 1.0839192746315929,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 12,
+          "kind": "burr",
+          "pixels": 36,
+          "length_mm": 9.880722696623895,
+          "width_mm": 1.6877923853967027,
+          "height_mm": 2.562401294708252,
+          "confidence": 0.98,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            206,
+            193,
+            221,
+            196
+          ],
+          "best_view": 5,
+          "view_indices": [
+            5
+          ],
+          "normal_height_mm": 2.3679151264915834,
+          "machining_required": true,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        }
+      ],
+      "metrics": {
+        "metrics": {
+          "tp": 4381,
+          "fp": 31,
+          "fn": 1345,
+          "tn": 1687521,
+          "precision": 0.992973708068903,
+          "recall": 0.765106531610199,
+          "f1": 0.8642730321562438,
+          "iou": 0.7609866249782873,
+          "accuracy": 0.9991873750205224,
+          "visible_defect_count": 5,
+          "matched_defect_count": 5,
+          "object_recall": 1.0,
+          "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+          "truth_used_for_inference": false
+        },
+        "view_count": 6,
+        "supplementary_view_deg": null,
+        "seconds": 5.463536028997623,
+        "prediction_revision": 5,
+        "camera_fixed": true,
+        "encoder_fusion": true,
+        "review_path_guard": {
+          "blocked_paths": [],
+          "blocked_paths_count": 0,
+          "protected_observations": []
+        },
+        "generated_defects": 5,
+        "active_defects_for_evaluation": 5,
+        "unobserved_defects": 0,
+        "learned_detector": null
+      },
+      "paths": 15
+    }
+  ],
+  "passes": [],
+  "stop_reason": "review_required",
+  "truth_used_for_control": false,
+  "evaluation_stock": {
+    "initial_peak_mm": 4.100173795028306,
+    "remaining_peak_mm": 4.100173795028306,
+    "modified_vertices": 0,
+    "vertex_completion_rate": 0.0,
+    "residual_regions": [
+      {
+        "name": "added_defect_0",
+        "kind": "seam",
+        "region": "top_flange",
+        "remaining_peak_mm": 2.33909492118628,
+        "vertices_above_0_3mm": 751
+      },
+      {
+        "name": "added_defect_1",
+        "kind": "seam",
+        "region": "top_flange",
+        "remaining_peak_mm": 2.9549300511393373,
+        "vertices_above_0_3mm": 3940
+      },
+      {
+        "name": "added_defect_2",
+        "kind": "seam",
+        "region": "top_flange",
+        "remaining_peak_mm": 4.100173795028306,
+        "vertices_above_0_3mm": 2303
+      },
+      {
+        "name": "added_defect_3",
+        "kind": "seam",
+        "region": "outer_wall",
+        "remaining_peak_mm": 1.4012231030108184,
+        "vertices_above_0_3mm": 213
+      },
+      {
+        "name": "added_defect_4",
+        "kind": "burr",
+        "region": "outer_wall",
+        "remaining_peak_mm": 2.422612518380508,
+        "vertices_above_0_3mm": 313
+      }
+    ],
+    "nominal_cad_modified": false,
+    "rate_mm_s": 2.0,
+    "rate_calibrated": false,
+    "scope": "generated excess removed inside the actual swept tool footprint along CAD surface normals; a configured synthetic rate limits depth per engaged second; vertex statistics do not measure material volume, force or surface finish",
+    "local_removal": {
+      "reference_rad_s": 180,
+      "reference_radius_mm": 3.3333333333333335,
+      "saturation_depth_mm": 0.15,
+      "model": "rotational sliding speed times capped normal overlap, no measured force or substrate erosion",
+      "calibrated": false
+    }
+  },
+  "motion_gate_passed": false,
+  "observational_release": false,
+  "enterprise_validated": false,
+  "clearance_evaluation": [],
+  "stage_one_passed": false,
+  "goal_complete": false
+}

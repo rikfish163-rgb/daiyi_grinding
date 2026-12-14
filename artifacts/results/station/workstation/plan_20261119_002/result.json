@@ -1,0 +1,71 @@
+{
+  "scene": "workstation",
+  "robot": "ESTUN iER220-2700",
+  "seed": 7007,
+  "case": "mixed",
+  "roi": null,
+  "mode": "removal",
+  "width": 1024,
+  "height": 768,
+  "cad_workpiece": "097",
+  "components_separate": true,
+  "tool": "fixed abrasive wheel, CAD Ø45 × 18 mm",
+  "gripper_is_grinding_tool": false,
+  "fixture_loading_yaw_deg": 180,
+  "fixture_loading_orientation_scope": "configured assembly placement, chosen to face the imported gripper toward the robot; requires real-cell pose calibration",
+  "perception": {
+    "auto_regions": 3,
+    "noise_sigma_mm": 0.05991482612444088
+  },
+  "path_count": 10,
+  "path_length_mm": 153.8940888606675,
+  "coordinate_frame": "workpiece_097",
+  "clearance_mm": 0.05,
+  "preflight": {
+    "orientation": {
+      "passed": true,
+      "workpiece_roll_deg": 45,
+      "surface_normal_world": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "tool_contact_world": [
+        -1.6420000000000001,
+        -1.125,
+        1.1769999999999998
+      ],
+      "tool_surface": "configured front abrasive face",
+      "checked_surface_poses": 30,
+      "scope": "CAD-derived convex pieces and published imported joint limits"
+    },
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 1094,
+    "samples_per_command": 4,
+    "scope": "continuous servo command interpolation sampled with CAD-derived convex pieces; not real-controller certification"
+  },
+  "robot_executed": false,
+  "material_removal_simulated": false,
+  "prediction_revision": 0,
+  "detector": "thin registered CAD reference",
+  "detector_configuration": {
+    "support_mm": 0.16,
+    "seed_mm": 0.4,
+    "support_noise_multiplier": 2.5,
+    "seed_noise_multiplier": 4.0,
+    "minimum_pixels": 10,
+    "reference_jump_mm": 2.0,
+    "reference_guard_pixels": 1,
+    "closing_pixels": 1,
+    "seam_min_length_mm": 16.0,
+    "seam_max_width_mm": 4.5,
+    "seam_min_aspect": 4.0,
+    "burr_max_length_mm": 16.0,
+    "burr_max_width_mm": 12.0,
+    "review_height_mm": 5.0
+  },
+  "force_control_validated": false,
+  "camera": "virtual inspection camera following the workpiece"
+}

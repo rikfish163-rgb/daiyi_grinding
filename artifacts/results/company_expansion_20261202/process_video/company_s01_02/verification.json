@@ -1,0 +1,24 @@
+{
+  "directory": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/process_video/company_s01_02",
+  "passed": true,
+  "decoded_frames": 465,
+  "decoded_dimensions": [
+    1600,
+    732
+  ],
+  "fps": 10.0,
+  "encoded_duration_s": 46.5,
+  "all_exported_feedback_exactly_matches_source": true,
+  "full_source_recording_gzip_hash_matches_original": true,
+  "all_cumulative_stock_revision_topologies_match_model": true,
+  "workpiece_cad_bounds_max_error_m": 1.8498251819210054e-09,
+  "workpiece_material_name": "wp_901_mat0",
+  "plus_z_cut_chart_assumption": "Company chart is local +Z; 097 source path normals differ from +Z by less than 0.001 degrees. This axis check does not replace the source normals.",
+  "trace_actual_cut_normal_max_deviation_from_recorded_tool_normal_deg": 0.006831723873213844,
+  "mask_keyframes_checked": 44,
+  "trace_video_frames": 96,
+  "trace_frames_with_workpiece_and_belt_visible": 96,
+  "trace_frames_with_stock_visible": 0,
+  "unchanged_saved_rgb_observations_checked": 6,
+  "maximum_causal_source_sample_age_s": 0.19800000000019224
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "profile": "research_casting_v1",
+  "episodes": 14,
+  "objects": 22,
+  "comparison": "exact arrays vs preserved final_01 original vertices, bases and roots"
+}

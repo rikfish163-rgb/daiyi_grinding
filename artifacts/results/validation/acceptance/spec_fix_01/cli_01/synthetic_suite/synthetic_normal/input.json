@@ -1,0 +1,44 @@
+{
+  "schema": "daiyi-enterprise-input-v1",
+  "source_kind": "synthetic",
+  "identity": {
+    "part_id": "097",
+    "serial": "SYNTHETIC-097-A",
+    "cad_revision": "synthetic-cad-contract-v1",
+    "fixture_revision": "synthetic-fixture-contract-v1"
+  },
+  "artifacts": {
+    "run_result": {
+      "path": "run_result.json",
+      "sha256": "b700120d94b2521eeea2cba45b21f0c54453fcaaa59672ea3fc095821f7a344f"
+    },
+    "registered_regions": {
+      "path": "registered_regions.json",
+      "sha256": "2eea3572b8e537b7b9891c56a6190af709d2707d7c528e7c1fa2cf6ed0c0f499"
+    },
+    "localization": {
+      "path": "localization.json",
+      "sha256": "93fcf87bcbf60d8475bf08e76ce0d7613a0bbdeb03f159e99f1761688795bf24"
+    },
+    "site_manifest": {
+      "path": "site_manifest.json",
+      "sha256": "4bd3055cee706563ae144aa68211071e40e0887894f0f7cfed8ac855b8ca20cc"
+    },
+    "timing_receipt": {
+      "path": "timing_receipt.json",
+      "sha256": "8e64523ac9d3641ffa8406f584372b178c0f32d02825529b8fd4d1f1988bf936"
+    },
+    "controller_receipt": {
+      "path": "controller_receipt.json",
+      "sha256": "e45b8490a212b416264ef3a02f2cf23ff374aa008c1218f8e6fee36fd45a1ba1"
+    },
+    "reliability_receipt": {
+      "path": "reliability_receipt.json",
+      "sha256": "1dda9892be9acc6f4e4719f0146a8de072b8796419767535415cc5f7e292531c"
+    },
+    "cycle_receipt": {
+      "path": "cycle_receipt.json",
+      "sha256": "2b7e3813ed2c66fa90aefd95c3d03db6975090cbe9eabd08562cf482a6ecb8f7"
+    }
+  }
+}

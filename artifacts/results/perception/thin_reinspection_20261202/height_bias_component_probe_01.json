@@ -1,0 +1,26 @@
+{
+  "nominal": {
+    "candidate_pixels": 0,
+    "median_height_mm": null,
+    "mad_mm": 0.018,
+    "within_extra_erode10": 0
+  },
+  "depth_bias_only": {
+    "candidate_pixels": 0,
+    "median_height_mm": null,
+    "mad_mm": 0.02349145216697247,
+    "within_extra_erode10": 0
+  },
+  "pixel_offset_only": {
+    "candidate_pixels": 56,
+    "median_height_mm": 0.10758638381958008,
+    "mad_mm": 0.02033690443261985,
+    "within_extra_erode10": 0
+  },
+  "both": {
+    "candidate_pixels": 2276,
+    "median_height_mm": 0.20784282684326172,
+    "mad_mm": 0.02311576086594746,
+    "within_extra_erode10": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-12-02T15:28:52.466338+08:00",
+  "source": "read-only checks of durable artifacts; no new acquisition or machining",
+  "checks": {
+    "original_limited_done_preserved": true,
+    "source_session_and_checkpoint_hashes_unchanged": true,
+    "before_fixed_scan_same_machined_state": true,
+    "stock_mesh_and_removal_parts_unchanged_by_final_scan": true,
+    "full_six_view_observational_release": true,
+    "same_96_registered_points_in_three_reports": true,
+    "four_actual_execution_receipts_preserved": true,
+    "resume_did_not_repeat_processing": true,
+    "four_executed_paths_have_original_root_support": true,
+    "final_relevant_checks_passed": true,
+    "historical_failures_retained": true
+  },
+  "all_passed": true,
+  "before_fixed_scan_state": {
+    "integration_state_equal": true,
+    "mesh_vertices_equal": true,
+    "camera_mount_equal_to_original": true
+  },
+  "compared_stock_array_keys": [
+    "initial_0",
+    "mesh_vert",
+    "part_names",
+    "vertices_0"
+  ],
+  "registered_anchor_count": 96,
+  "source_limited_stage": "DONE",
+  "source_limited_observational_release": false,
+  "whole_workpiece_observational_release": true,
+  "source_sha256": {
+    "runs/enterprise_offline_20261123/taught_scan_20261202/continuous_thin_v1/operator_session/session_state.json": "58c79e95bf415cc9cb55550045bd00cbd2ef7774d50523aadd373ce626131fe8",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/continuous_thin_v1/operator_session/checkpoints/material_000041.npz": "8c37fc319db0e7085c3d60e47748cbfd479f925a744d1305a35e721b833bf3c7",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/full_reinspection_same_state_v1/result.json": "4853bf5fca018a67ad2a4d27bafee09c38b132ef9ff8a13fb7e9f34a2058c434",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/full_reinspection_same_state_v1/restored_state.json": "b2aaad31f979551b23fa6b403d0c62d1036ed7e028d27b156e4437cd6d143652",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/full_reinspection_same_state_v1/before_scan_state.npz": "86a99be98b326d71f43786fe4e9853cd7eb276c863949f7ee7802b05899df5a8",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/full_reinspection_same_state_v1/after_scan_material.npz": "f32ca11dce20fd6cafa77c1d93c31cabbff71fa75d21bdf8f5fe7f124eb79bc0",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/chain_evidence_v1/continuous_chain_summary.json": "906c862ce8c2a7bbcbfa059563bd89e9c19ba414bd8d7fe7ed6084bb1c6e0873",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/chain_evidence_v1/same_point_registration.json": "ef001fa2526426c7da324b3e352f920f2fec444a0c41efd8bcf0ac1236635a56",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/chain_evidence_v1/same_point_registration.csv": "444d611c1b24a53b4b3c460d6cdf9169d493c28c16dc15134352ef529373cc40",
+    "runs/enterprise_offline_20261123/taught_scan_20261202/verification_v3/checks.json": "3f47cf4473678053346f03679661fe81992e324ea459b1463a7acfa2f87e55bb"
+  },
+  "original_full_invocation_contains_later_environment_metadata": false,
+  "actual_person_reviewed": false,
+  "enterprise_measured": false,
+  "full_verify_delegated_to_main": true,
+  "documentation_links_exist": true,
+  "missing_documentation_links": []
+}

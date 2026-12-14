@@ -1,0 +1,1213 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/same_input_42/episodes/burr_9903",
+  "checkpoint": {
+    "implementation": "trained RGB-D DefectUNet",
+    "checkpoint": "/home/dianrobot/daiyi_grinding/runs/learned_grinding_20261121/training_01/model.pt",
+    "checkpoint_sha256": "972f7fad8177f47ce47097d8c6eb277c8ddd31d1fe29c0f99a76a9d7c098b1c9",
+    "feature_version": "rgbd_registered_v1",
+    "features": [
+      "red",
+      "green",
+      "blue",
+      "signed_registered_depth_residual",
+      "local_median_residual",
+      "local_residual_spread",
+      "normal_x_magnitude",
+      "normal_y_magnitude",
+      "normal_z_magnitude",
+      "nominal_depth",
+      "measured_depth_valid"
+    ],
+    "model_config": {
+      "channels": 11,
+      "width": 16,
+      "classes": 3
+    },
+    "probability_threshold": 0.35,
+    "registered_nominal_depth_required": true,
+    "trained_on_real_scans": false,
+    "truth_used_for_inference": false
+  },
+  "device": "cpu",
+  "torch_threads": 1,
+  "mujoco_imported": false,
+  "truth_used_for_inference": false,
+  "view_count": 6,
+  "comparison": {
+    "geometric": {
+      "candidate_counts": {
+        "seam": 0,
+        "burr": 13,
+        "preserve": 0,
+        "review": 1
+      },
+      "foreground": {
+        "tp": 630,
+        "fp": 6,
+        "fn": 51,
+        "tn": 1684903,
+        "precision": 0.9905660377358491,
+        "recall": 0.9251101321585903,
+        "f1": 0.9567198177676538
+      },
+      "per_kind": {
+        "seam": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1685590,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "burr": {
+          "tp": 630,
+          "fp": 6,
+          "fn": 51,
+          "tn": 1684903,
+          "precision": 0.9905660377358491,
+          "recall": 0.9251101321585903,
+          "f1": 0.9567198177676538
+        },
+        "review": {
+          "tp": 0,
+          "fp": 38,
+          "fn": 0,
+          "tn": 1685552,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "visible_view_components": 14,
+      "correct_class_view_components": 13
+    },
+    "learned": {
+      "candidate_counts": {
+        "seam": 14,
+        "burr": 0,
+        "preserve": 0,
+        "review": 0
+      },
+      "foreground": {
+        "tp": 491,
+        "fp": 2,
+        "fn": 190,
+        "tn": 1684907,
+        "precision": 0.9959432048681541,
+        "recall": 0.7209985315712188,
+        "f1": 0.8364565587734242
+      },
+      "per_kind": {
+        "seam": {
+          "tp": 0,
+          "fp": 493,
+          "fn": 0,
+          "tn": 1685097,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "burr": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 681,
+          "tn": 1684909,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "review": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1685590,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "visible_view_components": 14,
+      "correct_class_view_components": 0
+    },
+    "hybrid": {
+      "candidate_counts": {
+        "seam": 13,
+        "burr": 0,
+        "preserve": 0,
+        "review": 1
+      },
+      "foreground": {
+        "tp": 456,
+        "fp": 2,
+        "fn": 225,
+        "tn": 1684907,
+        "precision": 0.9956331877729258,
+        "recall": 0.6696035242290749,
+        "f1": 0.800702370500439
+      },
+      "per_kind": {
+        "seam": {
+          "tp": 0,
+          "fp": 458,
+          "fn": 0,
+          "tn": 1685132,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "burr": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 681,
+          "tn": 1684909,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "review": {
+          "tp": 0,
+          "fp": 38,
+          "fn": 0,
+          "tn": 1685552,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "visible_view_components": 14,
+      "correct_class_view_components": 0
+    }
+  },
+  "raw_burr": {
+    "truth_pixels": 681,
+    "predicted_class_counts": [
+      188,
+      493,
+      0
+    ],
+    "class_probability_means": [
+      0.26819724728532474,
+      0.7292476435589895,
+      0.0025551082582107683
+    ],
+    "burr_probability_max": 0.36819422245025635
+  },
+  "component_scope": "Connected visible truth components per view, minimum six pixels; matching uses the workstation's three-pixel/20-percent rule. Repeated views are not unique workpieces or independent samples.",
+  "views": [
+    {
+      "view": "view_00",
+      "methods": {
+        "geometric": {
+          "foreground": {
+            "tp": 83,
+            "fp": 1,
+            "fn": 0,
+            "tn": 305083,
+            "precision": 0.9880952380952381,
+            "recall": 1.0,
+            "f1": 0.9940119760479041,
+            "iou": 0.9880952380952381,
+            "accuracy": 0.9999967231057093
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 305167,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            },
+            "burr": {
+              "tp": 83,
+              "fp": 1,
+              "fn": 0,
+              "tn": 305083,
+              "precision": 0.9880952380952381,
+              "recall": 1.0,
+              "f1": 0.9940119760479041,
+              "iou": 0.9880952380952381,
+              "accuracy": 0.9999967231057093
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 305167,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 2
+        },
+        "learned": {
+          "foreground": {
+            "tp": 44,
+            "fp": 0,
+            "fn": 39,
+            "tn": 305084,
+            "precision": 1.0,
+            "recall": 0.5301204819277109,
+            "f1": 0.6929133858267716,
+            "iou": 0.5301204819277109,
+            "accuracy": 0.999872201122664
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 44,
+              "fn": 0,
+              "tn": 305123,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9998558166512106
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 83,
+              "tn": 305084,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997280177738747
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 305167,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        },
+        "hybrid": {
+          "foreground": {
+            "tp": 44,
+            "fp": 0,
+            "fn": 39,
+            "tn": 305084,
+            "precision": 1.0,
+            "recall": 0.5301204819277109,
+            "f1": 0.6929133858267716,
+            "iou": 0.5301204819277109,
+            "accuracy": 0.999872201122664
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 44,
+              "fn": 0,
+              "tn": 305123,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9998558166512106
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 83,
+              "tn": 305084,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997280177738747
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 305167,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        }
+      },
+      "raw_burr": {
+        "truth_pixels": 83,
+        "predicted_class_counts": [
+          39,
+          44,
+          0
+        ],
+        "class_probability_sums": [
+          36.04595184326172,
+          45.42704772949219,
+          1.526995301246643
+        ],
+        "burr_probability_max": 0.36819422245025635
+      }
+    },
+    {
+      "view": "view_01",
+      "methods": {
+        "geometric": {
+          "foreground": {
+            "tp": 148,
+            "fp": 2,
+            "fn": 3,
+            "tn": 281791,
+            "precision": 0.9866666666666667,
+            "recall": 0.9801324503311258,
+            "f1": 0.9833887043189369,
+            "iou": 0.9673202614379085,
+            "accuracy": 0.9999822659818971
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 281944,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            },
+            "burr": {
+              "tp": 148,
+              "fp": 2,
+              "fn": 3,
+              "tn": 281791,
+              "precision": 0.9866666666666667,
+              "recall": 0.9801324503311258,
+              "f1": 0.9833887043189369,
+              "iou": 0.9673202614379085,
+              "accuracy": 0.9999822659818971
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 281944,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 2
+        },
+        "learned": {
+          "foreground": {
+            "tp": 80,
+            "fp": 0,
+            "fn": 71,
+            "tn": 281793,
+            "precision": 1.0,
+            "recall": 0.5298013245033113,
+            "f1": 0.6926406926406926,
+            "iou": 0.5298013245033113,
+            "accuracy": 0.999748176942939
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 80,
+              "fn": 0,
+              "tn": 281864,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997162557103538
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 151,
+              "tn": 281793,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9994644326532929
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 281944,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        },
+        "hybrid": {
+          "foreground": {
+            "tp": 80,
+            "fp": 0,
+            "fn": 71,
+            "tn": 281793,
+            "precision": 1.0,
+            "recall": 0.5298013245033113,
+            "f1": 0.6926406926406926,
+            "iou": 0.5298013245033113,
+            "accuracy": 0.999748176942939
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 80,
+              "fn": 0,
+              "tn": 281864,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997162557103538
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 151,
+              "tn": 281793,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9994644326532929
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 281944,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        }
+      },
+      "raw_burr": {
+        "truth_pixels": 151,
+        "predicted_class_counts": [
+          71,
+          80,
+          0
+        ],
+        "class_probability_sums": [
+          68.81477355957031,
+          82.14515686035156,
+          0.040067173540592194
+        ],
+        "burr_probability_max": 0.0053525869734585285
+      }
+    },
+    {
+      "view": "view_02",
+      "methods": {
+        "geometric": {
+          "foreground": {
+            "tp": 154,
+            "fp": 3,
+            "fn": 41,
+            "tn": 284357,
+            "precision": 0.9808917197452229,
+            "recall": 0.7897435897435897,
+            "f1": 0.875,
+            "iou": 0.7777777777777778,
+            "accuracy": 0.9998453725993217
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 284555,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            },
+            "burr": {
+              "tp": 154,
+              "fp": 3,
+              "fn": 41,
+              "tn": 284357,
+              "precision": 0.9808917197452229,
+              "recall": 0.7897435897435897,
+              "f1": 0.875,
+              "iou": 0.7777777777777778,
+              "accuracy": 0.9998453725993217
+            },
+            "review": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "tn": 284517,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9998664581539597
+            }
+          },
+          "visible_view_components": 3,
+          "correct_class_view_components": 2
+        },
+        "learned": {
+          "foreground": {
+            "tp": 158,
+            "fp": 0,
+            "fn": 37,
+            "tn": 284360,
+            "precision": 1.0,
+            "recall": 0.8102564102564103,
+            "f1": 0.8951841359773371,
+            "iou": 0.8102564102564103,
+            "accuracy": 0.999869972413066
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 158,
+              "fn": 0,
+              "tn": 284397,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9994447470612008
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 195,
+              "tn": 284360,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9993147194742669
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 284555,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 3,
+          "correct_class_view_components": 0
+        },
+        "hybrid": {
+          "foreground": {
+            "tp": 123,
+            "fp": 0,
+            "fn": 72,
+            "tn": 284360,
+            "precision": 1.0,
+            "recall": 0.6307692307692307,
+            "f1": 0.7735849056603774,
+            "iou": 0.6307692307692307,
+            "accuracy": 0.9997469733443447
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 123,
+              "fn": 0,
+              "tn": 284432,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9995677461299222
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 195,
+              "tn": 284360,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9993147194742669
+            },
+            "review": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "tn": 284517,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9998664581539597
+            }
+          },
+          "visible_view_components": 3,
+          "correct_class_view_components": 0
+        }
+      },
+      "raw_burr": {
+        "truth_pixels": 195,
+        "predicted_class_counts": [
+          35,
+          160,
+          0
+        ],
+        "class_probability_sums": [
+          35.15175247192383,
+          159.84140014648438,
+          0.006825329270213842
+        ],
+        "burr_probability_max": 0.0011833437019959092
+      }
+    },
+    {
+      "view": "view_03",
+      "methods": {
+        "geometric": {
+          "foreground": {
+            "tp": 136,
+            "fp": 0,
+            "fn": 4,
+            "tn": 302739,
+            "precision": 1.0,
+            "recall": 0.9714285714285714,
+            "f1": 0.9855072463768116,
+            "iou": 0.9714285714285714,
+            "accuracy": 0.9999867934059475
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 302879,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            },
+            "burr": {
+              "tp": 136,
+              "fp": 0,
+              "fn": 4,
+              "tn": 302739,
+              "precision": 1.0,
+              "recall": 0.9714285714285714,
+              "f1": 0.9855072463768116,
+              "iou": 0.9714285714285714,
+              "accuracy": 0.9999867934059475
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 302879,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 3,
+          "correct_class_view_components": 3
+        },
+        "learned": {
+          "foreground": {
+            "tp": 113,
+            "fp": 1,
+            "fn": 27,
+            "tn": 302738,
+            "precision": 0.9912280701754386,
+            "recall": 0.8071428571428572,
+            "f1": 0.889763779527559,
+            "iou": 0.8014184397163121,
+            "accuracy": 0.9999075538416331
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 114,
+              "fn": 0,
+              "tn": 302765,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9996236120695063
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 140,
+              "tn": 302739,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9995377692081656
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 302879,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 3,
+          "correct_class_view_components": 0
+        },
+        "hybrid": {
+          "foreground": {
+            "tp": 113,
+            "fp": 1,
+            "fn": 27,
+            "tn": 302738,
+            "precision": 0.9912280701754386,
+            "recall": 0.8071428571428572,
+            "f1": 0.889763779527559,
+            "iou": 0.8014184397163121,
+            "accuracy": 0.9999075538416331
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 114,
+              "fn": 0,
+              "tn": 302765,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9996236120695063
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 140,
+              "tn": 302739,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9995377692081656
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 302879,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 3,
+          "correct_class_view_components": 0
+        }
+      },
+      "raw_burr": {
+        "truth_pixels": 140,
+        "predicted_class_counts": [
+          27,
+          113,
+          0
+        ],
+        "class_probability_sums": [
+          25.872798919677734,
+          113.96359252929688,
+          0.16363407671451569
+        ],
+        "burr_probability_max": 0.06578487157821655
+      }
+    },
+    {
+      "view": "view_04",
+      "methods": {
+        "geometric": {
+          "foreground": {
+            "tp": 57,
+            "fp": 0,
+            "fn": 1,
+            "tn": 256955,
+            "precision": 1.0,
+            "recall": 0.9827586206896551,
+            "f1": 0.991304347826087,
+            "iou": 0.9827586206896551,
+            "accuracy": 0.9999961091462299
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 257013,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            },
+            "burr": {
+              "tp": 57,
+              "fp": 0,
+              "fn": 1,
+              "tn": 256955,
+              "precision": 1.0,
+              "recall": 0.9827586206896551,
+              "f1": 0.991304347826087,
+              "iou": 0.9827586206896551,
+              "accuracy": 0.9999961091462299
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 257013,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 2
+        },
+        "learned": {
+          "foreground": {
+            "tp": 52,
+            "fp": 0,
+            "fn": 6,
+            "tn": 256955,
+            "precision": 1.0,
+            "recall": 0.896551724137931,
+            "f1": 0.9454545454545454,
+            "iou": 0.896551724137931,
+            "accuracy": 0.9999766548773797
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 52,
+              "fn": 0,
+              "tn": 256961,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997976756039578
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 58,
+              "tn": 256955,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997743304813376
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 257013,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        },
+        "hybrid": {
+          "foreground": {
+            "tp": 52,
+            "fp": 0,
+            "fn": 6,
+            "tn": 256955,
+            "precision": 1.0,
+            "recall": 0.896551724137931,
+            "f1": 0.9454545454545454,
+            "iou": 0.896551724137931,
+            "accuracy": 0.9999766548773797
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 52,
+              "fn": 0,
+              "tn": 256961,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997976756039578
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 58,
+              "tn": 256955,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997743304813376
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 257013,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        }
+      },
+      "raw_burr": {
+        "truth_pixels": 58,
+        "predicted_class_counts": [
+          6,
+          52,
+          0
+        ],
+        "class_probability_sums": [
+          5.9654388427734375,
+          52.03366470336914,
+          0.0008971515344455838
+        ],
+        "burr_probability_max": 0.00016137796046677977
+      }
+    },
+    {
+      "view": "view_05",
+      "methods": {
+        "geometric": {
+          "foreground": {
+            "tp": 52,
+            "fp": 0,
+            "fn": 2,
+            "tn": 253978,
+            "precision": 1.0,
+            "recall": 0.9629629629629629,
+            "f1": 0.9811320754716981,
+            "iou": 0.9629629629629629,
+            "accuracy": 0.9999921269761289
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 254032,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            },
+            "burr": {
+              "tp": 52,
+              "fp": 0,
+              "fn": 2,
+              "tn": 253978,
+              "precision": 1.0,
+              "recall": 0.9629629629629629,
+              "f1": 0.9811320754716981,
+              "iou": 0.9629629629629629,
+              "accuracy": 0.9999921269761289
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 254032,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 2
+        },
+        "learned": {
+          "foreground": {
+            "tp": 44,
+            "fp": 1,
+            "fn": 10,
+            "tn": 253977,
+            "precision": 0.9777777777777777,
+            "recall": 0.8148148148148148,
+            "f1": 0.8888888888888888,
+            "iou": 0.8,
+            "accuracy": 0.9999566983687095
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 45,
+              "fn": 0,
+              "tn": 253987,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9998228569629023
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 54,
+              "tn": 253978,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997874283554827
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 254032,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        },
+        "hybrid": {
+          "foreground": {
+            "tp": 44,
+            "fp": 1,
+            "fn": 10,
+            "tn": 253977,
+            "precision": 0.9777777777777777,
+            "recall": 0.8148148148148148,
+            "f1": 0.8888888888888888,
+            "iou": 0.8,
+            "accuracy": 0.9999566983687095
+          },
+          "per_kind": {
+            "seam": {
+              "tp": 0,
+              "fp": 45,
+              "fn": 0,
+              "tn": 253987,
+              "precision": 0.0,
+              "recall": null,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9998228569629023
+            },
+            "burr": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 54,
+              "tn": 253978,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0,
+              "iou": 0.0,
+              "accuracy": 0.9997874283554827
+            },
+            "review": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 254032,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "iou": null,
+              "accuracy": 1.0
+            }
+          },
+          "visible_view_components": 2,
+          "correct_class_view_components": 0
+        }
+      },
+      "raw_burr": {
+        "truth_pixels": 54,
+        "predicted_class_counts": [
+          10,
+          44,
+          0
+        ],
+        "class_probability_sums": [
+          10.791609764099121,
+          43.206783294677734,
+          0.0016096915351226926
+        ],
+        "burr_probability_max": 0.0003276890201959759
+      }
+    }
+  ]
+}

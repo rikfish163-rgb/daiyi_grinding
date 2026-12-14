@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "checks": [
+    "selected checkpoint SHA matches final training receipt and tested model",
+    "four models share full view/pixel/normal/visible-root/generated-kind truth denominators",
+    "generated-kind GT/hit sums equal binary foreground GT/TP",
+    "8 abstentions retain 6 visible-positive and 2 normal view denominators",
+    "scoring source snapshots match report hashes",
+    "four frozen default/weight hashes unchanged"
+  ],
+  "counts": {
+    "fresh_company": {
+      "021": {
+        "views": 3600,
+        "normal_views": 900,
+        "abstained_views": 0
+      },
+      "s03": {
+        "views": 2880,
+        "normal_views": 720,
+        "abstained_views": 8
+      }
+    },
+    "geometry_fixed": {
+      "021": {
+        "views": 3600,
+        "normal_views": 900,
+        "abstained_views": 0
+      },
+      "s03": {
+        "views": 2880,
+        "normal_views": 720,
+        "abstained_views": 8
+      }
+    },
+    "historical_v2": {
+      "021": {
+        "views": 3600,
+        "normal_views": 900,
+        "abstained_views": 0
+      },
+      "s03": {
+        "views": 2880,
+        "normal_views": 720,
+        "abstained_views": 8
+      }
+    },
+    "historical_v2_1": {
+      "021": {
+        "views": 3600,
+        "normal_views": 900,
+        "abstained_views": 0
+      },
+      "s03": {
+        "views": 2880,
+        "normal_views": 720,
+        "abstained_views": 8
+      }
+    }
+  },
+  "pixel_truth_class_totals": {
+    "all": [
+      710867232,
+      4686571,
+      1082357
+    ],
+    "family:021": [
+      395274693,
+      2289286,
+      567221
+    ],
+    "family:s03": [
+      315592539,
+      2397285,
+      515136
+    ]
+  },
+  "root_truth_counts": {
+    "all": [
+      197915,
+      490347
+    ],
+    "family:021": [
+      111761,
+      272970
+    ],
+    "family:s03": [
+      86154,
+      217377
+    ]
+  },
+  "generated_kind_truth_pixels": {
+    "all": {
+      "flash": 1473366,
+      "burr": 1082357,
+      "casting_root": 3213205
+    },
+    "family:021": {
+      "flash": 896783,
+      "burr": 567221,
+      "casting_root": 1392503
+    },
+    "family:s03": {
+      "flash": 576583,
+      "burr": 515136,
+      "casting_root": 1820702
+    }
+  },
+  "checkpoint_sha256": "cf8a421b894132188a90d4186539d87da05aba02efb002843edf129ce18d562c",
+  "scope": "artifact and metric consistency checks; no physical validation or automatic training restart exercised"
+}

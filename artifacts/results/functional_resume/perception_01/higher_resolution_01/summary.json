@@ -1,0 +1,43 @@
+{
+  "case": "casting_interrupted",
+  "seed": 97101,
+  "profile": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/scenarios/small_development_02/profiles/interrupted_low.json",
+  "width": 1600,
+  "height": 1200,
+  "views": 6,
+  "raw_acquisitions_per_view": 9,
+  "raw_noise_sigma_mm": 0.11988341993255364,
+  "dropout_probability": 0.002974885628788171,
+  "truth_used_for_inference": false,
+  "motion_executed": false,
+  "enterprise_measurement": false,
+  "argv": [
+    "runs/enterprise_offline_20261123/functional_resume/perception_01/capture.py",
+    "--output",
+    "runs/enterprise_offline_20261123/functional_resume/perception_01/higher_resolution_01",
+    "--repeats",
+    "9"
+  ],
+  "modes": {
+    "single": {
+      "tp": 54,
+      "fp": 4,
+      "fn": 274,
+      "tn": 3166637,
+      "f1": 0.27979274611398963,
+      "detections": 6,
+      "candidate_paths": 6,
+      "unresolved_components": 86
+    },
+    "mean": {
+      "tp": 82,
+      "fp": 0,
+      "fn": 246,
+      "tn": 3176047,
+      "f1": 0.4,
+      "detections": 8,
+      "candidate_paths": 8,
+      "unresolved_components": 10
+    }
+  }
+}

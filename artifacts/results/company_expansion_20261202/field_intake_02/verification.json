@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "original_archive_sha256": "3d39f7dbb5dc7a910028d142dcef862225a290a4ea05e13c646af678b7133ac0",
+  "sha256": "c3b36875515cdc0d57eb7b037963b10f20701e3c8980eb5a7a1b43c8c2bec380",
+  "archive_files": [
+    "加工与轨迹.csv",
+    "同点量测.csv",
+    "填写说明.md",
+    "工件清单.csv",
+    "逐视角原始数据.csv",
+    "site_acceptance.example.json"
+  ],
+  "blank_intake_rejected": "现场验收必须使用独立实测记录",
+  "offline_fixture_rejected_by_real_interface": "现场验收必须使用独立实测记录",
+  "offline_fixture_covered_zones": {
+    "machined_zone_id": "machined",
+    "protected_zone_id": "protected"
+  },
+  "field_measurements": 0
+}

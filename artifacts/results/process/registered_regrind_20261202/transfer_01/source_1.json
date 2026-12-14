@@ -1,0 +1,256 @@
+[
+  {
+    "source": 1,
+    "roll": 90,
+    "tilt": -1,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": null,
+    "errors": [
+      {
+        "phase": "transfer",
+        "xyz": [
+          -0.6,
+          -0.65,
+          1.1
+        ],
+        "error": "目标姿态与整站障碍干涉",
+        "pairs_at_goal": [
+          {
+            "pair": [
+              "rob_link4_col",
+              "rob_link6_col"
+            ],
+            "penetration_mm": 14.779109833128107
+          },
+          {
+            "pair": [
+              "rob_link4_col",
+              "gripper_proxy_10"
+            ],
+            "penetration_mm": 5.4983741246790725
+          },
+          {
+            "pair": [
+              "rob_link4_col",
+              "gripper_proxy_10"
+            ],
+            "penetration_mm": 5.594782390441181
+          }
+        ]
+      }
+    ],
+    "rows": [
+      [
+        "blocked",
+        "加工姿态干涉：wp_proxy_76 / belt_front_proxy_93（0.609 mm）"
+      ]
+    ],
+    "checked": false
+  },
+  {
+    "source": 1,
+    "roll": 90,
+    "tilt": -1,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": [
+      -0.55,
+      -0.72,
+      1.24
+    ],
+    "errors": [
+      {
+        "phase": "transfer",
+        "xyz": [
+          -0.55,
+          -0.72,
+          1.24
+        ],
+        "error": "ESTUN 姿态不可达：位置 0.60 mm，姿态 6.74°"
+      }
+    ],
+    "rows": [
+      [
+        "blocked",
+        "加工姿态干涉：wp_proxy_76 / belt_front_proxy_93（0.609 mm）"
+      ]
+    ],
+    "checked": false
+  },
+  {
+    "source": 1,
+    "roll": 90,
+    "tilt": -1,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": [
+      -0.77,
+      -0.57,
+      1.08
+    ],
+    "errors": [
+      {
+        "phase": "transfer",
+        "xyz": [
+          -0.77,
+          -0.57,
+          1.08
+        ],
+        "error": "目标姿态与整站障碍干涉",
+        "pairs_at_goal": [
+          {
+            "pair": [
+              "rob_link4_col",
+              "rob_link6_col"
+            ],
+            "penetration_mm": 1.5335119001460562
+          },
+          {
+            "pair": [
+              "rob_link4_col",
+              "gripper_proxy_21"
+            ],
+            "penetration_mm": 2.7808133919489664
+          }
+        ]
+      }
+    ],
+    "rows": [
+      [
+        "blocked",
+        "加工姿态干涉：wp_proxy_76 / belt_front_proxy_93（0.609 mm）"
+      ]
+    ],
+    "checked": false
+  },
+  {
+    "source": 1,
+    "roll": 90,
+    "tilt": -1,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": [
+      -0.7,
+      -0.7,
+      1.35
+    ],
+    "errors": [
+      {
+        "phase": "transfer",
+        "xyz": [
+          -0.7,
+          -0.7,
+          1.35
+        ],
+        "error": "ESTUN 姿态不可达：位置 0.51 mm，姿态 6.35°"
+      }
+    ],
+    "rows": [
+      [
+        "blocked",
+        "加工姿态干涉：wp_proxy_76 / belt_front_proxy_93（0.609 mm）"
+      ]
+    ],
+    "checked": false
+  },
+  {
+    "source": 1,
+    "roll": 90,
+    "tilt": -1,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": "direct",
+    "errors": [
+      {
+        "phase": "transfer",
+        "xyz": [
+          -0.8416938263987928,
+          -0.06627051375103801,
+          1.1750548927519737
+        ],
+        "error": "连接段避障搜索达到时间/节点上限",
+        "pairs_at_goal": []
+      }
+    ],
+    "rows": [
+      [
+        "blocked",
+        "加工姿态干涉：wp_proxy_76 / belt_front_proxy_93（0.609 mm）"
+      ]
+    ],
+    "checked": false
+  },
+  {
+    "source": 1,
+    "roll": 90,
+    "tilt": 0,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": null,
+    "errors": [],
+    "rows": [
+      [
+        "blocked",
+        "名义工件脱离砂带所需留量超过剩余高度目标：0.375 mm"
+      ]
+    ],
+    "checked": false
+  },
+  {
+    "source": 1,
+    "roll": 93,
+    "tilt": 1,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": null,
+    "errors": [],
+    "rows": [
+      [
+        "blocked",
+        "名义工件脱离砂带所需留量超过剩余高度目标：202.140 mm"
+      ]
+    ],
+    "checked": false
+  },
+  {
+    "source": 1,
+    "roll": 87,
+    "tilt": -1,
+    "contact": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "stage": null,
+    "errors": [],
+    "rows": [
+      [
+        "blocked",
+        "加工姿态干涉：wp_proxy_76 / belt_front_proxy_93（0.580 mm）"
+      ]
+    ],
+    "checked": false
+  }
+]

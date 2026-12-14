@@ -1,0 +1,43 @@
+{
+  "acquisition": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/taught_scan_20261202/thin_multiview_v1",
+  "actual_reached_views": 5,
+  "complete_detections": 1,
+  "complete_paths": 3,
+  "complete_raw_points": 4044096,
+  "truth_used_for_control": false,
+  "truth_used_for_decision": false,
+  "enterprise_measured": false,
+  "observational_release": false,
+  "comparisons": [
+    {
+      "condition": "complete",
+      "raw_points": 4044096,
+      "root_segment_count": 1,
+      "unsupported_root_samples": 0,
+      "whole_section_bridges_all_samples": true,
+      "grid_origin_consistent": true
+    },
+    {
+      "condition": "occluded",
+      "raw_points": 4044052,
+      "root_segment_count": 2,
+      "unsupported_root_samples": 3,
+      "whole_section_bridges_all_samples": true,
+      "grid_origin_consistent": true
+    },
+    {
+      "condition": "sparse",
+      "raw_points": 318258,
+      "root_segment_count": 22,
+      "unsupported_root_samples": 54,
+      "whole_section_bridges_all_samples": false,
+      "grid_origin_consistent": true
+    }
+  ],
+  "occluded_paths": 4,
+  "occluded_detections": 1,
+  "sparse_paths": 15,
+  "sparse_detections": 2,
+  "exit_code": 0,
+  "seconds": 319.7363721449983
+}

@@ -1,0 +1,86 @@
+{
+  "seed": 97101,
+  "workpiece": "097",
+  "case": "casting_interrupted",
+  "scope": "registered_local_trace",
+  "whole_part_requested": true,
+  "targets": "runs/enterprise_offline_20261123/functional_resume/perception_01/pixel_center_target_180_01/reinspection_01/summary.json",
+  "paths": "runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_prepare_01/paths.json",
+  "plant_rate_mm_s": 0.009,
+  "grasp_setup": "clock_90_simulation",
+  "checkpoint": {
+    "checkpoint_verified": true,
+    "from_grasp_setup": "original",
+    "to_grasp_setup": "clock_90_simulation",
+    "position_error_mm": 1.5695999833336103e-05,
+    "orientation_error_deg": 0.0012243622055925375,
+    "turntable_encoder_deg": 89.99877683833195,
+    "fixture_attached": true,
+    "grasp_attached": false,
+    "joint_positions_teleported": false,
+    "workpiece_pose_teleported": false,
+    "physical_grasp_validated": false,
+    "clocking_simulated_s": 3.063999999999884
+  },
+  "passes": [
+    {
+      "index": 0,
+      "operation": 0,
+      "region": 2,
+      "source_segment_id": 1,
+      "executed_segments": 1,
+      "motion_file": "pass_00_operation_00_execution.json",
+      "minimum_clamp_belt_mm": 51.534344174298205,
+      "simulation_steps": 85544,
+      "simulated_seconds": 171.08800000014298,
+      "unexpected_contact_count": 0,
+      "surface_tracking_p95_mm": 0.0376538606240685,
+      "contact_duration_s": 0.0,
+      "stock_engagement_duration_s": 45.58,
+      "interrupted": false,
+      "last_phase": "home"
+    }
+  ],
+  "local_targets_verified": true,
+  "whole_workpiece_observational_release": false,
+  "enterprise_measurement": false,
+  "last_observation": "extended_01_quality.json",
+  "whole_independent_signals": [
+    {
+      "view": 1,
+      "kind": "burr",
+      "normal_height_mm": 0.30208506991098927
+    },
+    {
+      "view": 2,
+      "kind": "burr",
+      "normal_height_mm": 0.327221542659218
+    },
+    {
+      "view": 2,
+      "kind": "burr",
+      "normal_height_mm": 0.42088539822761073
+    },
+    {
+      "view": 3,
+      "kind": "burr",
+      "normal_height_mm": 0.4453012105477911
+    },
+    {
+      "view": 3,
+      "kind": "burr",
+      "normal_height_mm": 0.3767194287096029
+    },
+    {
+      "view": 4,
+      "kind": "burr",
+      "normal_height_mm": 0.31902384360447744
+    },
+    {
+      "view": 4,
+      "kind": "burr",
+      "normal_height_mm": 0.413573055789902
+    }
+  ],
+  "stop_reason": "post_clocking_plan_rejected"
+}

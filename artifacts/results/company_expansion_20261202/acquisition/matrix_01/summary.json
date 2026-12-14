@@ -1,0 +1,229 @@
+{
+  "schema_version": "daiyi-company-sample-acquisition-v1",
+  "source_kind": "simulated_camera_observation",
+  "generated_at_utc": "2026-12-02T10:07:52.796624+00:00",
+  "base_seed": 20261202,
+  "cad_root": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads",
+  "source_nominal_mesh_sha256": {
+    "s01": "0d380a029c79230b1a27ad604414ec75e0c71991dda54d8e162a533b912abd32",
+    "s02": "2168572cf3aed63aa3e936991feebf795abebab23f8843f3403feaa989334a78",
+    "s03": "0f5be0783f2a975b3bb886316d46ac505e9cfa155447dec2e0fc58d5814d7e2f"
+  },
+  "camera": {
+    "width": 484,
+    "height": 366,
+    "near_m": 0.3,
+    "far_m": 0.6,
+    "K": [
+      [
+        500.68965517241384,
+        0.0,
+        241.5
+      ],
+      [
+        0.0,
+        633.4615384615385,
+        182.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_model": "ALSONTECH AT-S1000-05C-S1-M",
+    "source_native_resolution": [
+      1936,
+      1464
+    ],
+    "source_fov_at_450_mm": [
+      435,
+      260
+    ],
+    "source_single_point_repeatability_at_450_mm": 0.045,
+    "source_typical_acquisition_time_s": 0.6,
+    "intrinsics_kind": "assumed_pinhole_from_documented_fov",
+    "distortion_kind": "assumed_zero_not_measured",
+    "pixel_centres": "integer_uv; boundaries at -0.5 and size-0.5",
+    "depth_convention": "camera_Z_m; NaN means unobserved",
+    "axes": "+X right, +Y down, +Z forward",
+    "rgb": "not_simulated",
+    "physical_calibration": false
+  },
+  "noise_model": {
+    "sigma_at_450_m": 4.5e-05,
+    "frame_bias_sigma_m": 1.5e-05,
+    "dropout_probability": 0.02,
+    "grazing_dropout": 0.35,
+    "boundary_dropout": 0.25,
+    "minimum_incidence_cosine": 0.12
+  },
+  "pose_directions_target_to_camera": {
+    "front": [
+      0.0,
+      -1.0,
+      0.3
+    ],
+    "oblique": [
+      1.0,
+      -1.0,
+      0.85
+    ],
+    "side": [
+      1.0,
+      0.0,
+      0.15
+    ]
+  },
+  "reference_count_per_nominal": 30000,
+  "counts": {
+    "nominal_photo_proxy_families": 3,
+    "physical_samples_acquired": 0,
+    "unique_primary_conditions": 18,
+    "primary_matrix_frames": 18,
+    "extra_fixed_condition_repeats": 10,
+    "primary_total_frames": 28,
+    "opposite_side_supplement_frames": 18,
+    "synthetic_thin_sheet_control_outputs": 4,
+    "synthetic_thin_sheet_independent_noise_realizations": 2,
+    "all_saved_capture_outputs": 50
+  },
+  "ten_extra_repeats": {
+    "frames": 10,
+    "valid_points_min": 21269,
+    "valid_points_max": 21494,
+    "valid_points_mean": 21386.9,
+    "valid_points_sample_std": 72.89634955042521,
+    "all_frame_common_pixels": 7905,
+    "never_observed_pixels": 149533,
+    "repeat_depth_std_common_median_mm": 0.04969978951273712,
+    "repeat_depth_std_common_p95_mm": 0.07219549247499783,
+    "std_convention": "sample_standard_deviation_ddof_1"
+  },
+  "base_plus_ten_repeats": {
+    "frames": 11,
+    "valid_points_min": 21269,
+    "valid_points_max": 21494,
+    "valid_points_mean": 21394.636363636364,
+    "valid_points_sample_std": 73.76214846013194,
+    "all_frame_common_pixels": 7579,
+    "never_observed_pixels": 149532,
+    "repeat_depth_std_common_median_mm": 0.049671444669117694,
+    "repeat_depth_std_common_p95_mm": 0.07089191113265529,
+    "std_convention": "sample_standard_deviation_ddof_1"
+  },
+  "extra_repeat_rows": [
+    {
+      "capture_id": "s03_d450_oblique_a01",
+      "rng_seed": 1238673770030064187,
+      "valid_points": 21269,
+      "root_coverage": 0.21517412935323382,
+      "edge_coverage": 0.19298245614035087
+    },
+    {
+      "capture_id": "s03_d450_oblique_a02",
+      "rng_seed": 6476694768067937564,
+      "valid_points": 21494,
+      "root_coverage": 0.2126865671641791,
+      "edge_coverage": 0.19649122807017544
+    },
+    {
+      "capture_id": "s03_d450_oblique_a03",
+      "rng_seed": 692993238484927467,
+      "valid_points": 21366,
+      "root_coverage": 0.21517412935323382,
+      "edge_coverage": 0.18947368421052632
+    },
+    {
+      "capture_id": "s03_d450_oblique_a04",
+      "rng_seed": 959155842498151910,
+      "valid_points": 21425,
+      "root_coverage": 0.2126865671641791,
+      "edge_coverage": 0.18596491228070175
+    },
+    {
+      "capture_id": "s03_d450_oblique_a05",
+      "rng_seed": 6616017933361055162,
+      "valid_points": 21317,
+      "root_coverage": 0.20398009950248755,
+      "edge_coverage": 0.2
+    },
+    {
+      "capture_id": "s03_d450_oblique_a06",
+      "rng_seed": 3853376362509411840,
+      "valid_points": 21433,
+      "root_coverage": 0.23383084577114427,
+      "edge_coverage": 0.23157894736842105
+    },
+    {
+      "capture_id": "s03_d450_oblique_a07",
+      "rng_seed": 6362817673881978864,
+      "valid_points": 21488,
+      "root_coverage": 0.2027363184079602,
+      "edge_coverage": 0.18596491228070175
+    },
+    {
+      "capture_id": "s03_d450_oblique_a08",
+      "rng_seed": 6782182576957693153,
+      "valid_points": 21384,
+      "root_coverage": 0.2263681592039801,
+      "edge_coverage": 0.23508771929824562
+    },
+    {
+      "capture_id": "s03_d450_oblique_a09",
+      "rng_seed": 6911407805893211487,
+      "valid_points": 21341,
+      "root_coverage": 0.22512437810945274,
+      "edge_coverage": 0.22105263157894736
+    },
+    {
+      "capture_id": "s03_d450_oblique_a10",
+      "rng_seed": 15635517456576532530,
+      "valid_points": 21352,
+      "root_coverage": 0.22388059701492538,
+      "edge_coverage": 0.23508771929824562
+    }
+  ],
+  "matrix_valid_points": {
+    "minimum": 8590.0,
+    "maximum": 43682.0,
+    "mean": 22893.277777777777
+  },
+  "matrix_missing_fraction_of_geometric_hits": {
+    "minimum": 0.13353059081798224,
+    "maximum": 0.2563138310505898,
+    "mean": 0.18609011908290018
+  },
+  "empty_primary_frames": [],
+  "missing_root_primary_frames": [],
+  "missing_reasons": {
+    "0": "valid",
+    "1": "no_triangle_intersection",
+    "2": "outside_working_range",
+    "3": "grazing_incidence",
+    "4": "simulated_stochastic_dropout",
+    "5": "injected_missing_segment_control"
+  },
+  "runtime": {
+    "seconds": 60.85570244099654,
+    "python": "3.12.7",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "trimesh": "5.2.1",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "mujoco_used": false
+  },
+  "limitations": [
+    "照片参数化名义网格不是企业实测CAD；实物尺寸与薄片根部未确认。",
+    "主矩阵不含照片中未经确认的薄片；合成薄片对照分母单列。",
+    "S1-M与S2-C型号资料存在差异；未核对现场铭牌。",
+    "内参、零畸变、外参、噪声规律和丢点规则均含模拟假设。",
+    "缺少结构光投影器、真实反光材质、曝光、RGB、标定/配准误差及独立量具。",
+    "工作区未发现field_data_collection/独立导出目录，未读取不存在的原始点云。",
+    "不代表现场采样、机器人动作、磨后放行或企业实测验收。"
+  ]
+}

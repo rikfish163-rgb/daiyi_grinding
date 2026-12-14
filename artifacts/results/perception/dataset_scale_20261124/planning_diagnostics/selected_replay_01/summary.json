@@ -1,0 +1,1563 @@
+[
+  {
+    "condition": "thin_seam",
+    "status": "passed",
+    "grasp_setup": "original",
+    "selected_roll_deg": 45.0,
+    "selected_tilt_group_deg": 0.0,
+    "tool_contact_world_m": [
+      -1.2608838,
+      0.0301212,
+      1.1815896
+    ],
+    "command_count": 873,
+    "admitted_path_count": 1,
+    "authoritative_preflight": {
+      "passed": true,
+      "contact_count": 0,
+      "unexpected_contacts": [],
+      "checked_commands": 873,
+      "samples_per_command": 4,
+      "sampling_policy": "bounded_joint",
+      "max_samples_per_command": 6,
+      "checked_interpolated_samples": 4429,
+      "joint_step_bound_rad": 0.012,
+      "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+    },
+    "geometry": {
+      "minimum_clamp_belt_clearance_mm": 21.83008108165055,
+      "closest_pair": [
+        "gripper_proxy_18",
+        "belt_front_proxy_96"
+      ],
+      "nominal_point_index": 9,
+      "nominal_point_xyz_m": [
+        -0.12526999839066463,
+        0.008204114924468202,
+        0.36100038641416493
+      ],
+      "workpiece_rotation_world": [
+        [
+          8.577011010868496e-07,
+          3.307702542421076e-07,
+          -0.9999999999995777
+        ],
+        [
+          0.7071065472963591,
+          0.7071070150761594,
+          8.403760313746567e-07
+        ],
+        [
+          0.7071070150761387,
+          -0.7071065472967812,
+          3.7259665303102096e-07
+        ]
+      ],
+      "tool_contact_world": [
+        -1.2608838,
+        0.0301212,
+        1.1815896
+      ],
+      "material_gap_mm": 0.08,
+      "measured_pose_count": 23,
+      "distance_pair_checks": 5340,
+      "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+      "best_orientation_minimum_clamp_belt_clearance_mm": 21.83008108165055,
+      "best_orientation_witness": {
+        "minimum_clamp_belt_clearance_mm": 21.83008108165055,
+        "closest_pair": [
+          "gripper_proxy_18",
+          "belt_front_proxy_96"
+        ],
+        "nominal_point_index": 9,
+        "nominal_point_xyz_m": [
+          -0.12526999839066463,
+          0.008204114924468202,
+          0.36100038641416493
+        ],
+        "workpiece_rotation_world": [
+          [
+            8.577011010868496e-07,
+            3.307702542421076e-07,
+            -0.9999999999995777
+          ],
+          [
+            0.7071065472963591,
+            0.7071070150761594,
+            8.403760313746567e-07
+          ],
+          [
+            0.7071070150761387,
+            -0.7071065472967812,
+            3.7259665303102096e-07
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          0.0301212,
+          1.1815896
+        ],
+        "material_gap_mm": 0.08,
+        "measured_pose_count": 23,
+        "distance_pair_checks": 5340,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces"
+      }
+    },
+    "rejection": {
+      "counts": {},
+      "reasons": [],
+      "collision_pairs": [],
+      "minimum_clamp_belt_clearance_mm": 21.83008108165055,
+      "best_candidate_minimum_clamp_belt_clearance_mm": 21.83008108165055,
+      "required_clearance_mm": 0.0,
+      "budget_exhausted": false,
+      "fixture_change_required_within_candidates": false,
+      "scope": "finite candidate envelope; signed distances at sampled nominal process poses, not continuous-curve or global geometric feasibility certification"
+    },
+    "checks": {
+      "passed": true,
+      "contact_count": 0,
+      "unexpected_contacts": [],
+      "checked_commands": 873,
+      "samples_per_command": 4,
+      "sampling_policy": "bounded_joint",
+      "max_samples_per_command": 6,
+      "checked_interpolated_samples": 4429,
+      "joint_step_bound_rad": 0.012,
+      "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification",
+      "rows": [
+        {
+          "segment_id": 1,
+          "detection_id": 1,
+          "kind": "seam",
+          "view_index": 1,
+          "point_count": 23,
+          "status": "passed",
+          "roll_deg": 45.0,
+          "attempts": 1,
+          "tool_contact_world": [
+            -1.2608838,
+            0.0301212,
+            1.1815896
+          ],
+          "workpiece_rotation_world": [
+            [
+              8.577011010868496e-07,
+              3.307702542421076e-07,
+              -0.9999999999995777
+            ],
+            [
+              0.7071065472963591,
+              0.7071070150761594,
+              8.403760313746567e-07
+            ],
+            [
+              0.7071070150761387,
+              -0.7071065472967812,
+              3.7259665303102096e-07
+            ]
+          ],
+          "tool": "belt",
+          "grasp_setup": "original",
+          "surface_normal_world": [
+            -1.0000000000000002,
+            -1.3505218673076437e-16,
+            -1.6674351666042696e-16
+          ],
+          "normal_deviation_deg": 0.0,
+          "belt_edge_margin_mm": 5,
+          "coverage": 1.0,
+          "coverage_ratio": 1.0,
+          "requested_material_allowance_mm": 0.08,
+          "material_allowance_mm": 0.08,
+          "nominal_tool_penetration_mm": 0.0,
+          "tool_clearance_adjustments": 0,
+          "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+          "seconds": 1.742673040000227,
+          "failure_reasons": [],
+          "budget": {
+            "seconds_limit": 12,
+            "elapsed_seconds": 1.7426686660000996,
+            "call_limits": {
+              "ik": null,
+              "collision": null
+            },
+            "calls": {
+              "ik": 396,
+              "collision": 4044
+            },
+            "exhausted": false,
+            "enforcement": "checkpoints before and after bounded underlying calls"
+          },
+          "source_segment_id": 1,
+          "source_interval_mm": [
+            0.0,
+            32.478892090175414
+          ],
+          "source_length_mm": 32.478892090175414,
+          "source_coverage_ratio": 1.0,
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 32.478892090175414
+          }
+        }
+      ],
+      "segment_count": 1,
+      "admitted_count": 1,
+      "blocked_count": 0,
+      "complete_segment_rate": 1.0,
+      "all_paths_passed": true,
+      "seconds": 5.247829702999297,
+      "duration_s": 120.48863832660112,
+      "sample_count": 873,
+      "motion_binding": {
+        "schema_version": 1,
+        "workpiece_id": "097",
+        "grasp_setup": "original",
+        "frames": {
+          "gripper_from_workpiece": [
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.421
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.09
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.31
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "workpiece_from_gripper": [
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.09
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.31
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.421
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "loading_rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "joint_limits": {
+          "lower": [
+            -3.13659,
+            -1.0422,
+            -3.13659,
+            -4.35832,
+            -2.17666,
+            -6.27819
+          ],
+          "upper": [
+            3.13659,
+            1.3912600000000002,
+            1.3912600000000002,
+            4.35832,
+            2.17666,
+            6.27819
+          ]
+        },
+        "tool": {
+          "key": "belt",
+          "geom": "abrasive_belt"
+        },
+        "scene_sha256": "38fed6687de6c7597c05aa418eaa633ce84b0f56d9ad22477f3e85d7f9ffaf88",
+        "collision_model_sha256": "4c806fa4f561135ee142317628a7bde7ec8a8d5540382c31a8adc80b23af1d18",
+        "source_hashes": {
+          "workstation_motion.py": "b9aaa4f5123bbc2bdcb7b985cf0d6b4ab55fb75a4f30fe49127e4b52bc6cb787",
+          "workstation_planning.py": "a9caa7ec8f3e068f2da5506ddf69f6b382ef662723d801d66c397226688c20a1",
+          "workstation_transfers.py": "f46bd20c5ba082399b835e4a8f9190431c3843218ab3b63456d34246e697df86",
+          "workstation_model.py": "92c33f272d957dd3afb068bf5bfa9153425e4826cffd2d7cb8826709ed0f5ec9",
+          "workstation_tooling.py": "46d33740f4694cc0bdded5a5422bacfd8e5c1202213ce5f39b20e54471c6da66",
+          "workpiece_packages.py": "5deb46d01ebdd4f58388a075232dab0abb331c2a6119112066abb637407c1cd3",
+          "workstation.json": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866",
+          "wp_097.json": "80f25df63d1acd8ca53240fee77b7c8093b22abb18ad1e9c3c677801727e9f57"
+        },
+        "sha256": "8d6b5f3ac3db383aa2fe14f11b21d4e932d383ac2385121c5e0479ce2b78efc6"
+      },
+      "ik_max_mm": 2.8318849551777373e-09,
+      "connecting_motion_repairs": 0,
+      "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+      "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+      "admitted_rows": [
+        {
+          "segment_id": 1,
+          "source_segment_id": 1,
+          "split_from": null,
+          "source_interval_mm": [
+            0.0,
+            32.478892090175414
+          ],
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 32.478892090175414
+          },
+          "source_coverage_ratio": 1.0,
+          "grasp_setup": "original",
+          "detection_id": 1,
+          "status": "passed",
+          "coverage": 1.0,
+          "command_count": 38,
+          "command_sha256": "097273d601bff60d020b38be71fcc209776329fadfe47eedb2793a19261984c9"
+        }
+      ],
+      "grasp_setup": "original",
+      "regrasp_checkpoints": [],
+      "complete_source_segment_count": 1,
+      "source_coverage_ratio": 1.0,
+      "admitted_subsegment_count": 0,
+      "subsegment_admission_rate": 1.0,
+      "admitted_subsegment_coverage_ratio": 1.0,
+      "split_overlap_mm": 3,
+      "split_max_depth": 0,
+      "split_cycle_policy": "independent verified grasp/approach/trace/retract/return cycle per repaired subsegment",
+      "planning_alternative_geometry": {
+        "minimum_clamp_belt_clearance_mm": 21.83008108165055,
+        "closest_pair": [
+          "gripper_proxy_18",
+          "belt_front_proxy_96"
+        ],
+        "nominal_point_index": 9,
+        "nominal_point_xyz_m": [
+          -0.12526999839066463,
+          0.008204114924468202,
+          0.36100038641416493
+        ],
+        "workpiece_rotation_world": [
+          [
+            8.577011010868496e-07,
+            3.307702542421076e-07,
+            -0.9999999999995777
+          ],
+          [
+            0.7071065472963591,
+            0.7071070150761594,
+            8.403760313746567e-07
+          ],
+          [
+            0.7071070150761387,
+            -0.7071065472967812,
+            3.7259665303102096e-07
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          0.0301212,
+          1.1815896
+        ],
+        "material_gap_mm": 0.08,
+        "measured_pose_count": 23,
+        "distance_pair_checks": 5340,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+        "best_orientation_minimum_clamp_belt_clearance_mm": 21.83008108165055,
+        "best_orientation_witness": {
+          "minimum_clamp_belt_clearance_mm": 21.83008108165055,
+          "closest_pair": [
+            "gripper_proxy_18",
+            "belt_front_proxy_96"
+          ],
+          "nominal_point_index": 9,
+          "nominal_point_xyz_m": [
+            -0.12526999839066463,
+            0.008204114924468202,
+            0.36100038641416493
+          ],
+          "workpiece_rotation_world": [
+            [
+              8.577011010868496e-07,
+              3.307702542421076e-07,
+              -0.9999999999995777
+            ],
+            [
+              0.7071065472963591,
+              0.7071070150761594,
+              8.403760313746567e-07
+            ],
+            [
+              0.7071070150761387,
+              -0.7071065472967812,
+              3.7259665303102096e-07
+            ]
+          ],
+          "tool_contact_world": [
+            -1.2608838,
+            0.0301212,
+            1.1815896
+          ],
+          "material_gap_mm": 0.08,
+          "measured_pose_count": 23,
+          "distance_pair_checks": 5340,
+          "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces"
+        }
+      }
+    },
+    "robot_motion_executed": false,
+    "simulation_motion_executed": false,
+    "material_removal_executed": false,
+    "grasp_transition_executed": false,
+    "post_grinding_observation": "not_run",
+    "enterprise_measurement": "not_run"
+  },
+  {
+    "condition": "outer_wall_burr",
+    "status": "passed",
+    "grasp_setup": "original",
+    "selected_roll_deg": 270.0,
+    "selected_tilt_group_deg": -2.0,
+    "tool_contact_world_m": [
+      -1.2608838,
+      -0.0350708,
+      1.1165946
+    ],
+    "command_count": 1285,
+    "admitted_path_count": 1,
+    "authoritative_preflight": {
+      "passed": true,
+      "contact_count": 0,
+      "unexpected_contacts": [],
+      "checked_commands": 1285,
+      "samples_per_command": 4,
+      "sampling_policy": "bounded_joint",
+      "max_samples_per_command": 391,
+      "checked_interpolated_samples": 6988,
+      "joint_step_bound_rad": 0.012,
+      "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+    },
+    "geometry": {
+      "minimum_clamp_belt_clearance_mm": 34.657447004402236,
+      "closest_pair": [
+        "gripper_proxy_32",
+        "belt_front_proxy_116"
+      ],
+      "nominal_point_index": 4,
+      "nominal_point_xyz_m": [
+        -0.17462930843192134,
+        0.12149001611521691,
+        0.2811252592337333
+      ],
+      "workpiece_rotation_world": [
+        [
+          -0.03438542073022682,
+          -0.9991892142809157,
+          -0.020941750306309015
+        ],
+        [
+          0.015168477701349992,
+          0.020429959505139067,
+          -0.9996762146009288
+        ],
+        [
+          0.9992935305131467,
+          -0.034691941705601914,
+          0.01445368656316387
+        ]
+      ],
+      "tool_contact_world": [
+        -1.2608838,
+        -0.0350708,
+        1.1165946
+      ],
+      "material_gap_mm": 0.17500000000000002,
+      "measured_pose_count": 5,
+      "distance_pair_checks": 787,
+      "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+      "best_orientation_minimum_clamp_belt_clearance_mm": 34.657447004402236,
+      "best_orientation_witness": {
+        "minimum_clamp_belt_clearance_mm": 34.657447004402236,
+        "closest_pair": [
+          "gripper_proxy_32",
+          "belt_front_proxy_116"
+        ],
+        "nominal_point_index": 4,
+        "nominal_point_xyz_m": [
+          -0.17462930843192134,
+          0.12149001611521691,
+          0.2811252592337333
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.03438542073022682,
+            -0.9991892142809157,
+            -0.020941750306309015
+          ],
+          [
+            0.015168477701349992,
+            0.020429959505139067,
+            -0.9996762146009288
+          ],
+          [
+            0.9992935305131467,
+            -0.034691941705601914,
+            0.01445368656316387
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0350708,
+          1.1165946
+        ],
+        "material_gap_mm": 0.17500000000000002,
+        "measured_pose_count": 5,
+        "distance_pair_checks": 787,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces"
+      }
+    },
+    "rejection": {
+      "counts": {},
+      "reasons": [],
+      "collision_pairs": [],
+      "minimum_clamp_belt_clearance_mm": 34.657447004402236,
+      "best_candidate_minimum_clamp_belt_clearance_mm": 34.657447004402236,
+      "required_clearance_mm": 0.0,
+      "budget_exhausted": false,
+      "fixture_change_required_within_candidates": false,
+      "scope": "finite candidate envelope; signed distances at sampled nominal process poses, not continuous-curve or global geometric feasibility certification"
+    },
+    "checks": {
+      "passed": true,
+      "contact_count": 0,
+      "unexpected_contacts": [],
+      "checked_commands": 1285,
+      "samples_per_command": 4,
+      "sampling_policy": "bounded_joint",
+      "max_samples_per_command": 391,
+      "checked_interpolated_samples": 6988,
+      "joint_step_bound_rad": 0.012,
+      "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification",
+      "rows": [
+        {
+          "segment_id": 2,
+          "detection_id": 4,
+          "kind": "burr",
+          "view_index": 3,
+          "point_count": 5,
+          "status": "passed",
+          "roll_deg": 270.0,
+          "attempts": 2,
+          "tool_contact_world": [
+            -1.2608838,
+            -0.0350708,
+            1.1165946
+          ],
+          "workpiece_rotation_world": [
+            [
+              -0.03438542073022682,
+              -0.9991892142809157,
+              -0.020941750306309015
+            ],
+            [
+              0.015168477701349992,
+              0.020429959505139067,
+              -0.9996762146009288
+            ],
+            [
+              0.9992935305131467,
+              -0.034691941705601914,
+              0.01445368656316387
+            ]
+          ],
+          "tool": "belt",
+          "grasp_setup": "original",
+          "surface_normal_world": [
+            -0.9993908270190959,
+            0.03489949670250096,
+            3.5504200493267065e-16
+          ],
+          "normal_deviation_deg": 1.999999999999765,
+          "belt_edge_margin_mm": 5,
+          "coverage": 1.0,
+          "coverage_ratio": 1.0,
+          "requested_material_allowance_mm": 0.08,
+          "material_allowance_mm": 0.17500000000000002,
+          "nominal_tool_penetration_mm": 0.09439199342835045,
+          "tool_clearance_adjustments": 1,
+          "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+          "seconds": 2.75375393899958,
+          "failure_reasons": [
+            "加工姿态干涉：wp_proxy_194 / belt_front_proxy_96（2.442 mm）"
+          ],
+          "budget": {
+            "seconds_limit": 12,
+            "elapsed_seconds": 2.753753429000426,
+            "call_limits": {
+              "ik": null,
+              "collision": null
+            },
+            "calls": {
+              "ik": 359,
+              "collision": 7220
+            },
+            "exhausted": false,
+            "enforcement": "checkpoints before and after bounded underlying calls"
+          },
+          "source_segment_id": 2,
+          "source_interval_mm": [
+            0.0,
+            4.480833794869752
+          ],
+          "source_length_mm": 4.480833794869752,
+          "source_coverage_ratio": 1.0,
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 4.480833794869752
+          }
+        }
+      ],
+      "segment_count": 1,
+      "admitted_count": 1,
+      "blocked_count": 0,
+      "complete_segment_rate": 1.0,
+      "all_paths_passed": true,
+      "seconds": 7.434571395000603,
+      "duration_s": 153.41885492707576,
+      "sample_count": 1285,
+      "motion_binding": {
+        "schema_version": 1,
+        "workpiece_id": "097",
+        "grasp_setup": "original",
+        "frames": {
+          "gripper_from_workpiece": [
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.421
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.09
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.31
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "workpiece_from_gripper": [
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.09
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.31
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.421
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "loading_rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "joint_limits": {
+          "lower": [
+            -3.13659,
+            -1.0422,
+            -3.13659,
+            -4.35832,
+            -2.17666,
+            -6.27819
+          ],
+          "upper": [
+            3.13659,
+            1.3912600000000002,
+            1.3912600000000002,
+            4.35832,
+            2.17666,
+            6.27819
+          ]
+        },
+        "tool": {
+          "key": "belt",
+          "geom": "abrasive_belt"
+        },
+        "scene_sha256": "f076320cf05626eef9d9f6c93b715042d89793f26f95bf9f6772aab57ad4ef5e",
+        "collision_model_sha256": "443b1a36ddddbacac4527888487b5226436d994acd925852c7177a028cc18128",
+        "source_hashes": {
+          "workstation_motion.py": "b9aaa4f5123bbc2bdcb7b985cf0d6b4ab55fb75a4f30fe49127e4b52bc6cb787",
+          "workstation_planning.py": "a9caa7ec8f3e068f2da5506ddf69f6b382ef662723d801d66c397226688c20a1",
+          "workstation_transfers.py": "f46bd20c5ba082399b835e4a8f9190431c3843218ab3b63456d34246e697df86",
+          "workstation_model.py": "92c33f272d957dd3afb068bf5bfa9153425e4826cffd2d7cb8826709ed0f5ec9",
+          "workstation_tooling.py": "46d33740f4694cc0bdded5a5422bacfd8e5c1202213ce5f39b20e54471c6da66",
+          "workpiece_packages.py": "5deb46d01ebdd4f58388a075232dab0abb331c2a6119112066abb637407c1cd3",
+          "workstation.json": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866",
+          "wp_097.json": "80f25df63d1acd8ca53240fee77b7c8093b22abb18ad1e9c3c677801727e9f57"
+        },
+        "sha256": "b1efe18e3c51534f238f547e4463d6a1467f0661d91397a14b8733b26645e9ee"
+      },
+      "ik_max_mm": 0.35142269491119754,
+      "connecting_motion_repairs": 0,
+      "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+      "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+      "admitted_rows": [
+        {
+          "segment_id": 2,
+          "source_segment_id": 2,
+          "split_from": null,
+          "source_interval_mm": [
+            0.0,
+            4.480833794869752
+          ],
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 4.480833794869752
+          },
+          "source_coverage_ratio": 1.0,
+          "grasp_setup": "original",
+          "detection_id": 4,
+          "status": "passed",
+          "coverage": 1.0,
+          "command_count": 20,
+          "command_sha256": "dace926b0a1837c7751e08abfca5e785a1dcd12492f46316145e9e677d5628e5"
+        }
+      ],
+      "grasp_setup": "original",
+      "regrasp_checkpoints": [],
+      "complete_source_segment_count": 1,
+      "source_coverage_ratio": 1.0,
+      "admitted_subsegment_count": 0,
+      "subsegment_admission_rate": 1.0,
+      "admitted_subsegment_coverage_ratio": 1.0,
+      "split_overlap_mm": 3,
+      "split_max_depth": 0,
+      "split_cycle_policy": "independent verified grasp/approach/trace/retract/return cycle per repaired subsegment",
+      "planning_alternative_geometry": {
+        "minimum_clamp_belt_clearance_mm": 34.657447004402236,
+        "closest_pair": [
+          "gripper_proxy_32",
+          "belt_front_proxy_116"
+        ],
+        "nominal_point_index": 4,
+        "nominal_point_xyz_m": [
+          -0.17462930843192134,
+          0.12149001611521691,
+          0.2811252592337333
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.03438542073022682,
+            -0.9991892142809157,
+            -0.020941750306309015
+          ],
+          [
+            0.015168477701349992,
+            0.020429959505139067,
+            -0.9996762146009288
+          ],
+          [
+            0.9992935305131467,
+            -0.034691941705601914,
+            0.01445368656316387
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0350708,
+          1.1165946
+        ],
+        "material_gap_mm": 0.17500000000000002,
+        "measured_pose_count": 5,
+        "distance_pair_checks": 787,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+        "best_orientation_minimum_clamp_belt_clearance_mm": 34.657447004402236,
+        "best_orientation_witness": {
+          "minimum_clamp_belt_clearance_mm": 34.657447004402236,
+          "closest_pair": [
+            "gripper_proxy_32",
+            "belt_front_proxy_116"
+          ],
+          "nominal_point_index": 4,
+          "nominal_point_xyz_m": [
+            -0.17462930843192134,
+            0.12149001611521691,
+            0.2811252592337333
+          ],
+          "workpiece_rotation_world": [
+            [
+              -0.03438542073022682,
+              -0.9991892142809157,
+              -0.020941750306309015
+            ],
+            [
+              0.015168477701349992,
+              0.020429959505139067,
+              -0.9996762146009288
+            ],
+            [
+              0.9992935305131467,
+              -0.034691941705601914,
+              0.01445368656316387
+            ]
+          ],
+          "tool_contact_world": [
+            -1.2608838,
+            -0.0350708,
+            1.1165946
+          ],
+          "material_gap_mm": 0.17500000000000002,
+          "measured_pose_count": 5,
+          "distance_pair_checks": 787,
+          "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces"
+        }
+      }
+    },
+    "robot_motion_executed": false,
+    "simulation_motion_executed": false,
+    "material_removal_executed": false,
+    "grasp_transition_executed": false,
+    "post_grinding_observation": "not_run",
+    "enterprise_measurement": "not_run"
+  },
+  {
+    "condition": "discontinuous_target",
+    "status": "infeasible",
+    "grasp_setup": "original",
+    "selected_roll_deg": 180.0,
+    "selected_tilt_group_deg": -2.0,
+    "tool_contact_world_m": [
+      -1.2608838,
+      -0.0350708,
+      1.0515996
+    ],
+    "command_count": 0,
+    "admitted_path_count": 0,
+    "authoritative_preflight": null,
+    "geometry": {
+      "minimum_clamp_belt_clearance_mm": -40.273443621950136,
+      "closest_pair": [
+        "gripper_proxy_12",
+        "belt_front_proxy_665"
+      ],
+      "nominal_point_index": 0,
+      "nominal_point_xyz_m": [
+        0.08617974510681896,
+        0.1451833880542,
+        0.36099975375301446
+      ],
+      "workpiece_rotation_world": [
+        [
+          -1.1258210834552283e-07,
+          -0.034899365842506656,
+          -0.9993908315888128
+        ],
+        [
+          1.3495102624272448e-07,
+          -0.9993908315888105,
+          0.03489936584249138
+        ],
+        [
+          -0.9999999999999848,
+          -1.30939774155292e-07,
+          1.1722323207819375e-07
+        ]
+      ],
+      "tool_contact_world": [
+        -1.2608838,
+        -0.0350708,
+        1.0515996
+      ],
+      "material_gap_mm": 0.08,
+      "measured_pose_count": 6,
+      "distance_pair_checks": 816,
+      "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+      "source_segment_id": 1,
+      "best_orientation_minimum_clamp_belt_clearance_mm": -38.171098162472205,
+      "best_orientation_witness": {
+        "minimum_clamp_belt_clearance_mm": -38.171098162472205,
+        "closest_pair": [
+          "gripper_proxy_12",
+          "belt_front_proxy_665"
+        ],
+        "nominal_point_index": 0,
+        "nominal_point_xyz_m": [
+          0.08617974510681896,
+          0.1451833880542,
+          0.36099975375301446
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.0348993795506603,
+            1.3542972593773792e-07,
+            -0.9993908311101123
+          ],
+          [
+            1.3093975880693174e-07,
+            -0.9999999999999831,
+            -1.309397740336508e-07
+          ],
+          [
+            -0.999390831110113,
+            -1.2629027750713903e-07,
+            -0.0348993795506774
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0350708,
+          1.0515996
+        ],
+        "material_gap_mm": 0.08,
+        "measured_pose_count": 3,
+        "distance_pair_checks": 414,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+        "source_segment_id": 1
+      }
+    },
+    "rejection": {
+      "counts": {
+        "belt_clamp_clearance": 2
+      },
+      "reasons": [
+        "加工姿态干涉：rob_link4_col / belt_front_proxy_65（12.192 mm）",
+        "加工姿态干涉：rob_link4_col / belt_front_proxy_65（35.980 mm）"
+      ],
+      "collision_pairs": [
+        [
+          "rob_link4_col",
+          "belt_front_proxy_65"
+        ]
+      ],
+      "minimum_clamp_belt_clearance_mm": -40.273443621950136,
+      "best_candidate_minimum_clamp_belt_clearance_mm": -38.171098162472205,
+      "required_clearance_mm": 0.0,
+      "budget_exhausted": false,
+      "fixture_change_required_within_candidates": true,
+      "scope": "finite candidate envelope; signed distances at sampled nominal process poses, not continuous-curve or global geometric feasibility certification"
+    },
+    "checks": {
+      "passed": false,
+      "all_paths_passed": false,
+      "source_coverage_ratio": 0.0,
+      "rows": [
+        {
+          "segment_id": 1,
+          "detection_id": 2,
+          "status": "blocked",
+          "reason": "加工姿态干涉：rob_link4_col / belt_front_proxy_65（12.192 mm）",
+          "failure_reasons": [
+            "加工姿态干涉：rob_link4_col / belt_front_proxy_65（35.980 mm）",
+            "加工姿态干涉：rob_link4_col / belt_front_proxy_65（12.192 mm）"
+          ],
+          "budget": {
+            "exhausted": false
+          }
+        }
+      ],
+      "planning_alternative_geometry": {
+        "minimum_clamp_belt_clearance_mm": -40.273443621950136,
+        "closest_pair": [
+          "gripper_proxy_12",
+          "belt_front_proxy_665"
+        ],
+        "nominal_point_index": 0,
+        "nominal_point_xyz_m": [
+          0.08617974510681896,
+          0.1451833880542,
+          0.36099975375301446
+        ],
+        "workpiece_rotation_world": [
+          [
+            -1.1258210834552283e-07,
+            -0.034899365842506656,
+            -0.9993908315888128
+          ],
+          [
+            1.3495102624272448e-07,
+            -0.9993908315888105,
+            0.03489936584249138
+          ],
+          [
+            -0.9999999999999848,
+            -1.30939774155292e-07,
+            1.1722323207819375e-07
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0350708,
+          1.0515996
+        ],
+        "material_gap_mm": 0.08,
+        "measured_pose_count": 6,
+        "distance_pair_checks": 816,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+        "source_segment_id": 1,
+        "best_orientation_minimum_clamp_belt_clearance_mm": -38.171098162472205,
+        "best_orientation_witness": {
+          "minimum_clamp_belt_clearance_mm": -38.171098162472205,
+          "closest_pair": [
+            "gripper_proxy_12",
+            "belt_front_proxy_665"
+          ],
+          "nominal_point_index": 0,
+          "nominal_point_xyz_m": [
+            0.08617974510681896,
+            0.1451833880542,
+            0.36099975375301446
+          ],
+          "workpiece_rotation_world": [
+            [
+              0.0348993795506603,
+              1.3542972593773792e-07,
+              -0.9993908311101123
+            ],
+            [
+              1.3093975880693174e-07,
+              -0.9999999999999831,
+              -1.309397740336508e-07
+            ],
+            [
+              -0.999390831110113,
+              -1.2629027750713903e-07,
+              -0.0348993795506774
+            ]
+          ],
+          "tool_contact_world": [
+            -1.2608838,
+            -0.0350708,
+            1.0515996
+          ],
+          "material_gap_mm": 0.08,
+          "measured_pose_count": 3,
+          "distance_pair_checks": 414,
+          "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+          "source_segment_id": 1
+        }
+      }
+    },
+    "robot_motion_executed": false,
+    "simulation_motion_executed": false,
+    "material_removal_executed": false,
+    "grasp_transition_executed": false,
+    "post_grinding_observation": "not_run",
+    "enterprise_measurement": "not_run"
+  },
+  {
+    "condition": "discontinuous_clock_90",
+    "status": "passed",
+    "grasp_setup": "clock_90_simulation",
+    "selected_roll_deg": 120.0,
+    "selected_tilt_group_deg": 0.0,
+    "tool_contact_world_m": [
+      -1.2608838,
+      0.0301212,
+      1.0515996
+    ],
+    "command_count": 846,
+    "admitted_path_count": 1,
+    "authoritative_preflight": {
+      "passed": true,
+      "contact_count": 0,
+      "unexpected_contacts": [],
+      "checked_commands": 846,
+      "samples_per_command": 4,
+      "sampling_policy": "bounded_joint",
+      "max_samples_per_command": 6,
+      "checked_interpolated_samples": 4298,
+      "joint_step_bound_rad": 0.012,
+      "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+    },
+    "geometry": {
+      "minimum_clamp_belt_clearance_mm": 51.534344174298205,
+      "closest_pair": [
+        "gripper_proxy_17",
+        "belt_front_proxy_666"
+      ],
+      "nominal_point_index": 0,
+      "nominal_point_xyz_m": [
+        0.08617974510681896,
+        0.1451833880542,
+        0.36099975375301446
+      ],
+      "workpiece_rotation_world": [
+        [
+          -1.1722324920471205e-07,
+          1.3093975864686414e-07,
+          -0.9999999999999849
+        ],
+        [
+          0.866025469254305,
+          -0.49999988660282074,
+          -1.6698818389171421e-07
+        ],
+        [
+          -0.49999988660283484,
+          -0.8660254692543112,
+          -5.4785554662317715e-08
+        ]
+      ],
+      "tool_contact_world": [
+        -1.2608838,
+        0.0301212,
+        1.0515996
+      ],
+      "material_gap_mm": 0.08,
+      "measured_pose_count": 3,
+      "distance_pair_checks": 1080,
+      "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+      "best_orientation_minimum_clamp_belt_clearance_mm": 51.534344174298205,
+      "best_orientation_witness": {
+        "minimum_clamp_belt_clearance_mm": 51.534344174298205,
+        "closest_pair": [
+          "gripper_proxy_17",
+          "belt_front_proxy_666"
+        ],
+        "nominal_point_index": 0,
+        "nominal_point_xyz_m": [
+          0.08617974510681896,
+          0.1451833880542,
+          0.36099975375301446
+        ],
+        "workpiece_rotation_world": [
+          [
+            -1.1722324920471205e-07,
+            1.3093975864686414e-07,
+            -0.9999999999999849
+          ],
+          [
+            0.866025469254305,
+            -0.49999988660282074,
+            -1.6698818389171421e-07
+          ],
+          [
+            -0.49999988660283484,
+            -0.8660254692543112,
+            -5.4785554662317715e-08
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          0.0301212,
+          1.0515996
+        ],
+        "material_gap_mm": 0.08,
+        "measured_pose_count": 3,
+        "distance_pair_checks": 1080,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces"
+      }
+    },
+    "rejection": {
+      "counts": {},
+      "reasons": [],
+      "collision_pairs": [],
+      "minimum_clamp_belt_clearance_mm": 51.534344174298205,
+      "best_candidate_minimum_clamp_belt_clearance_mm": 51.534344174298205,
+      "required_clearance_mm": 0.0,
+      "budget_exhausted": false,
+      "fixture_change_required_within_candidates": false,
+      "scope": "finite candidate envelope; signed distances at sampled nominal process poses, not continuous-curve or global geometric feasibility certification"
+    },
+    "checks": {
+      "passed": true,
+      "contact_count": 0,
+      "unexpected_contacts": [],
+      "checked_commands": 846,
+      "samples_per_command": 4,
+      "sampling_policy": "bounded_joint",
+      "max_samples_per_command": 6,
+      "checked_interpolated_samples": 4298,
+      "joint_step_bound_rad": 0.012,
+      "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification",
+      "rows": [
+        {
+          "segment_id": 1,
+          "detection_id": 2,
+          "kind": "burr",
+          "view_index": 6,
+          "point_count": 3,
+          "status": "passed",
+          "roll_deg": 120.0,
+          "attempts": 1,
+          "tool_contact_world": [
+            -1.2608838,
+            0.0301212,
+            1.0515996
+          ],
+          "workpiece_rotation_world": [
+            [
+              -1.1722324920471205e-07,
+              1.3093975864686414e-07,
+              -0.9999999999999849
+            ],
+            [
+              0.866025469254305,
+              -0.49999988660282074,
+              -1.6698818389171421e-07
+            ],
+            [
+              -0.49999988660283484,
+              -0.8660254692543112,
+              -5.4785554662317715e-08
+            ]
+          ],
+          "tool": "belt",
+          "grasp_setup": "clock_90_simulation",
+          "surface_normal_world": [
+            -1.0000000000000004,
+            -1.8389616386487022e-16,
+            9.440097997920258e-17
+          ],
+          "normal_deviation_deg": 0.0,
+          "belt_edge_margin_mm": 5,
+          "coverage": 1.0,
+          "coverage_ratio": 1.0,
+          "requested_material_allowance_mm": 0.08,
+          "material_allowance_mm": 0.08,
+          "nominal_tool_penetration_mm": 0.0,
+          "tool_clearance_adjustments": 0,
+          "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+          "seconds": 1.8143753919994197,
+          "failure_reasons": [],
+          "budget": {
+            "seconds_limit": 12,
+            "elapsed_seconds": 1.8143716539998422,
+            "call_limits": {
+              "ik": null,
+              "collision": null
+            },
+            "calls": {
+              "ik": 369,
+              "collision": 3934
+            },
+            "exhausted": false,
+            "enforcement": "checkpoints before and after bounded underlying calls"
+          },
+          "source_segment_id": 1,
+          "source_interval_mm": [
+            0.0,
+            1.0438036006779898
+          ],
+          "source_length_mm": 1.0438036006779898,
+          "source_coverage_ratio": 1.0,
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 1.0438036006779898
+          }
+        }
+      ],
+      "segment_count": 1,
+      "admitted_count": 1,
+      "blocked_count": 0,
+      "complete_segment_rate": 1.0,
+      "all_paths_passed": true,
+      "seconds": 5.357859620000454,
+      "duration_s": 116.6404149034136,
+      "sample_count": 846,
+      "motion_binding": {
+        "schema_version": 1,
+        "workpiece_id": "097",
+        "grasp_setup": "clock_90_simulation",
+        "frames": {
+          "gripper_from_workpiece": [
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.421
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              -0.09
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.31
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "workpiece_from_gripper": [
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.31
+            ],
+            [
+              -0.0,
+              -1.0,
+              -0.0,
+              -0.09
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.421
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "loading_rotation": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "joint_limits": {
+          "lower": [
+            -3.13659,
+            -1.0422,
+            -3.13659,
+            -4.35832,
+            -2.17666,
+            -6.27819
+          ],
+          "upper": [
+            3.13659,
+            1.3912600000000002,
+            1.3912600000000002,
+            4.35832,
+            2.17666,
+            6.27819
+          ]
+        },
+        "tool": {
+          "key": "belt",
+          "geom": "abrasive_belt"
+        },
+        "scene_sha256": "eb3f07f07b6e3b088086ed78762fc1d28604379ec78016854078c888185447b9",
+        "collision_model_sha256": "2187232a746cac273db23a8fb0af590d14a4b537b62d235b8614196403a7fa44",
+        "source_hashes": {
+          "workstation_motion.py": "b9aaa4f5123bbc2bdcb7b985cf0d6b4ab55fb75a4f30fe49127e4b52bc6cb787",
+          "workstation_planning.py": "a9caa7ec8f3e068f2da5506ddf69f6b382ef662723d801d66c397226688c20a1",
+          "workstation_transfers.py": "f46bd20c5ba082399b835e4a8f9190431c3843218ab3b63456d34246e697df86",
+          "workstation_model.py": "92c33f272d957dd3afb068bf5bfa9153425e4826cffd2d7cb8826709ed0f5ec9",
+          "workstation_tooling.py": "46d33740f4694cc0bdded5a5422bacfd8e5c1202213ce5f39b20e54471c6da66",
+          "workpiece_packages.py": "5deb46d01ebdd4f58388a075232dab0abb331c2a6119112066abb637407c1cd3",
+          "workstation.json": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866",
+          "wp_097.json": "80f25df63d1acd8ca53240fee77b7c8093b22abb18ad1e9c3c677801727e9f57"
+        },
+        "sha256": "15ccbe38b2adb2528648fda7838c212cc394e5c2f2d7a23faa88e1ef15b08023"
+      },
+      "ik_max_mm": 2.772862987976097e-09,
+      "connecting_motion_repairs": 0,
+      "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+      "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+      "admitted_rows": [
+        {
+          "segment_id": 1,
+          "source_segment_id": 1,
+          "split_from": null,
+          "source_interval_mm": [
+            0.0,
+            1.0438036006779898
+          ],
+          "source_interval": {
+            "start_mm": 0.0,
+            "end_mm": 1.0438036006779898
+          },
+          "source_coverage_ratio": 1.0,
+          "grasp_setup": "clock_90_simulation",
+          "detection_id": 2,
+          "status": "passed",
+          "coverage": 1.0,
+          "command_count": 18,
+          "command_sha256": "e83b710116b9ea7d9300c3c751ffc677ff3d0a0ccda17fe2c236a85223dbe7ac"
+        }
+      ],
+      "grasp_setup": "clock_90_simulation",
+      "regrasp_checkpoints": [],
+      "complete_source_segment_count": 1,
+      "source_coverage_ratio": 1.0,
+      "admitted_subsegment_count": 0,
+      "subsegment_admission_rate": 1.0,
+      "admitted_subsegment_coverage_ratio": 1.0,
+      "split_overlap_mm": 3,
+      "split_max_depth": 0,
+      "split_cycle_policy": "independent verified grasp/approach/trace/retract/return cycle per repaired subsegment",
+      "planning_alternative_geometry": {
+        "minimum_clamp_belt_clearance_mm": 51.534344174298205,
+        "closest_pair": [
+          "gripper_proxy_17",
+          "belt_front_proxy_666"
+        ],
+        "nominal_point_index": 0,
+        "nominal_point_xyz_m": [
+          0.08617974510681896,
+          0.1451833880542,
+          0.36099975375301446
+        ],
+        "workpiece_rotation_world": [
+          [
+            -1.1722324920471205e-07,
+            1.3093975864686414e-07,
+            -0.9999999999999849
+          ],
+          [
+            0.866025469254305,
+            -0.49999988660282074,
+            -1.6698818389171421e-07
+          ],
+          [
+            -0.49999988660283484,
+            -0.8660254692543112,
+            -5.4785554662317715e-08
+          ]
+        ],
+        "tool_contact_world": [
+          -1.2608838,
+          0.0301212,
+          1.0515996
+        ],
+        "material_gap_mm": 0.08,
+        "measured_pose_count": 3,
+        "distance_pair_checks": 1080,
+        "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces",
+        "best_orientation_minimum_clamp_belt_clearance_mm": 51.534344174298205,
+        "best_orientation_witness": {
+          "minimum_clamp_belt_clearance_mm": 51.534344174298205,
+          "closest_pair": [
+            "gripper_proxy_17",
+            "belt_front_proxy_666"
+          ],
+          "nominal_point_index": 0,
+          "nominal_point_xyz_m": [
+            0.08617974510681896,
+            0.1451833880542,
+            0.36099975375301446
+          ],
+          "workpiece_rotation_world": [
+            [
+              -1.1722324920471205e-07,
+              1.3093975864686414e-07,
+              -0.9999999999999849
+            ],
+            [
+              0.866025469254305,
+              -0.49999988660282074,
+              -1.6698818389171421e-07
+            ],
+            [
+              -0.49999988660283484,
+              -0.8660254692543112,
+              -5.4785554662317715e-08
+            ]
+          ],
+          "tool_contact_world": [
+            -1.2608838,
+            0.0301212,
+            1.0515996
+          ],
+          "material_gap_mm": 0.08,
+          "measured_pose_count": 3,
+          "distance_pair_checks": 1080,
+          "scope": "sampled_nominal_process_poses; native CCD and the existing convex CAD collision pieces"
+        }
+      }
+    },
+    "robot_motion_executed": false,
+    "simulation_motion_executed": false,
+    "material_removal_executed": false,
+    "grasp_transition_executed": false,
+    "post_grinding_observation": "not_run",
+    "enterprise_measurement": "not_run"
+  }
+]

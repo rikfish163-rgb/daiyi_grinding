@@ -4,7 +4,7 @@
 
 这项实验输出图像候选和实际测得的工件坐标点。识别到残余材料、判定尺寸超差和批准继续磨削是三个不同结论。空预测也可能来自漏检、遮挡或信号不足。当前结果仍不能作为企业实物的自动复检放行依据，亦不能证明已经达到所有仿真方法的最优。
 
-[完整实验目录](../runs/enterprise_offline_20261123/thin_reinspection_20261202/README.md) · [模型](../runs/enterprise_offline_20261123/thin_reinspection_20261202/fit_01/model.pt) · [训练回执](../runs/enterprise_offline_20261123/thin_reinspection_20261202/fit_01/frozen.json) · [九视角样例 ZIP](../runs/enterprise_offline_20261123/thin_reinspection_20261202/薄余量九视角复拍与磨净对照_v04.zip)
+完整实验目录（本地 `runs/enterprise_offline_20261123/thin_reinspection_20261202/README.md`） · 模型（本地 `runs/enterprise_offline_20261123/thin_reinspection_20261202/fit_01/model.pt`） · [训练回执](../artifacts/results/perception/thin_reinspection_20261202/fit_01/frozen.json) · 九视角样例 ZIP（本地 `runs/enterprise_offline_20261123/thin_reinspection_20261202/薄余量九视角复拍与磨净对照_v04.zip`）
 
 ## 任务和输入
 
@@ -18,9 +18,9 @@
 
 原批量数据的磨前、磨后使用相同噪声种子。在验证集 1,627,865 个保留材料的对应像素上，两帧绝对深度差中位数只有 0.001021 mm，P95 为 0.011742 mm；改为独立曝光后，中位数为 0.381984 mm，P95 为 2.402298 mm。薄余量像素的实际高度中位数为 0.16 mm，而模拟传感器标准差中位数为 0.465 mm。
 
-因此，同种子相减会形成过于容易的时间差分条件。新增曝光重新生成传感器噪声、缺测、外观和 CAD 配准扰动；部分相机还发生可标定的小幅移动。保留原历史结果，同时增加真实独立抽样的复拍对照。[原始分布诊断](../runs/enterprise_offline_20261123/thin_reinspection_20261202/baseline_diagnosis.json)
+因此，同种子相减会形成过于容易的时间差分条件。新增曝光重新生成传感器噪声、缺测、外观和 CAD 配准扰动；部分相机还发生可标定的小幅移动。保留原历史结果，同时增加真实独立抽样的复拍对照。[原始分布诊断](../artifacts/results/perception/thin_reinspection_20261202/baseline_diagnosis.json)
 
-旧模型重放时还发现内参精度影响：使用 float64 内参会使 32 个视角的少量边界像素不同。修为与原入口一致的 float32 后，四个历史薄余量/正常分组的 TP、FP、FN 均与原正式报告完全一致。[精度诊断](../runs/enterprise_offline_20261123/thin_reinspection_20261202/baseline_intrinsics_diagnostic.json) · [独立复算](../runs/enterprise_offline_20261123/thin_reinspection_20261202/independent_audit_02.json)
+旧模型重放时还发现内参精度影响：使用 float64 内参会使 32 个视角的少量边界像素不同。修为与原入口一致的 float32 后，四个历史薄余量/正常分组的 TP、FP、FN 均与原正式报告完全一致。[精度诊断](../artifacts/results/perception/thin_reinspection_20261202/baseline_intrinsics_diagnostic.json) · [独立复算](../artifacts/results/perception/thin_reinspection_20261202/independent_audit_02.json)
 
 ## 数据划分和实际训练
 
@@ -58,15 +58,15 @@ F1、召回和精度均针对可见正材料像素。旧模型的两个缺陷头
 | 新 q01，旧单帧 | 0.551259 | 41.38% | 82.53% | 69/144 | 11,164 |
 | 新 q01，三次曝光、多机位 | 0.877075 | 83.66% | 92.17% | 17/144 | 3,125 |
 
-![同分母识别和正常对照](../runs/enterprise_offline_20261123/thin_reinspection_20261202/delivery_05/recognition_and_normal_controls.png)
+![同分母识别和正常对照](../artifacts/results/perception/thin_reinspection_20261202/delivery_05/recognition_and_normal_controls.png)
 
 历史 s03 的正常误报像素增加了 34,749，新 s03 比旧模型增加了 7,233，不能只报告误报警视角减少。新 s03 的一次曝光、多机位方案 F1 和召回率高于三次曝光方案；三次曝光相对一次曝光、多机位方案减少误报，但其报警视角也没有低于新配对单帧的 35/171。四个曝光预算分别由验证集选择，不能称所有指标都更好。
 
 视角也不等于工件：新 s03 的 37 个误报警视角分布在 15/19 个磨净源案例中，全确认批 69 个误报警视角分布在 30/55 个案例中。该结果仍不支持自动批量放行。按整个案例重采样 4,000 次，s03 新方案 F1 的探索性 95% 区间为 [0.7086, 0.8257]；这反映模拟案例差异，不是企业实物置信保证。
 
-[历史回放](../runs/enterprise_offline_20261123/thin_reinspection_20261202/score_test_operating_04/selected.json) · [四档预算的确认结果](../runs/enterprise_offline_20261123/thin_reinspection_20261202/score_confirm_operating_04/selected.json) · [冻结采集策略](../runs/enterprise_offline_20261123/thin_reinspection_20261202/fusion_policy_04.json) · [完整原数和案例重采样](../runs/enterprise_offline_20261123/thin_reinspection_20261202/delivery_05/summary.json)
+[历史回放](../artifacts/results/perception/thin_reinspection_20261202/score_test_operating_04/selected.json) · [四档预算的确认结果](../artifacts/results/perception/thin_reinspection_20261202/score_confirm_operating_04/selected.json) · [冻结采集策略](../artifacts/results/perception/thin_reinspection_20261202/fusion_policy_04.json) · [完整原数和案例重采样](../artifacts/results/perception/thin_reinspection_20261202/delivery_05/summary.json)
 
-概率文件名曾发生冲突：正常件的 `repeat_views` 与正常重复对照的 `views` 共同写到同一文件。旧验证和确认目录分别有 324、495 条冲突。公开入口复跑与批量概率图不一致暴露了该问题；专项回归在修复前失败，修复后模式、来源、案例、样本各自保存且载入检查身份。保留旧图、旧策略和原数字，仅从原验证集重建并重新选择策略。四档策略的最终门限未变，正常误报修正如上；此前 11/171、27/495 的数字撤回。[命名冲突与恢复](../runs/enterprise_offline_20261123/thin_reinspection_20261202/map_identity_recovery_request_04.json) · [最终独立核验](../runs/enterprise_offline_20261123/thin_reinspection_20261202/final_operating_audit_04.json)
+概率文件名曾发生冲突：正常件的 `repeat_views` 与正常重复对照的 `views` 共同写到同一文件。旧验证和确认目录分别有 324、495 条冲突。公开入口复跑与批量概率图不一致暴露了该问题；专项回归在修复前失败，修复后模式、来源、案例、样本各自保存且载入检查身份。保留旧图、旧策略和原数字，仅从原验证集重建并重新选择策略。四档策略的最终门限未变，正常误报修正如上；此前 11/171、27/495 的数字撤回。[命名冲突与恢复](../artifacts/results/perception/thin_reinspection_20261202/map_identity_recovery_request_04.json) · [最终独立核验](../artifacts/results/perception/thin_reinspection_20261202/final_operating_audit_04.json)
 
 ## 复拍对应和局部高度
 
@@ -74,7 +74,7 @@ F1、召回和精度均针对可见正材料像素。旧模型的两个缺陷头
 
 高度分支先从名义 CAD 法向和实测深度估计小幅配准偏差，再计算局部正材料高度及估计标准误差。候选门保持为 0.035 mm 加两倍估计标准误差，要求前次扫描有可测正材料支撑；最终入口还要求第二个不同视角印证。它依赖保留母材占多数、参考 CAD 可可靠配准及局部误差估计适用。
 
-方盘正常斜面曾在 CAD 像素偏移与倾斜深度偏置同时出现时产生 9,071 个跨视角确认误报。单一六自由度刚体模型不能充分表达这种光学深度偏差。增加轴向偏置及图像方向斜率拟合后，原始六视角复现均为零候选；一个简化斜面回归在修复前失败，修复后正常面无候选，0.16 mm 凸起仍保留。原 CAD、观测、几何和识别门均未调整。[修复前复现](../runs/enterprise_offline_20261123/thin_reinspection_20261202/height_bias_before_01.json) · [分量诊断](../runs/enterprise_offline_20261123/thin_reinspection_20261202/height_bias_component_probe_01.json) · [修复后复现](../runs/enterprise_offline_20261123/thin_reinspection_20261202/height_bias_after_02.json)
+方盘正常斜面曾在 CAD 像素偏移与倾斜深度偏置同时出现时产生 9,071 个跨视角确认误报。单一六自由度刚体模型不能充分表达这种光学深度偏差。增加轴向偏置及图像方向斜率拟合后，原始六视角复现均为零候选；一个简化斜面回归在修复前失败，修复后正常面无候选，0.16 mm 凸起仍保留。原 CAD、观测、几何和识别门均未调整。[修复前复现](../artifacts/results/perception/thin_reinspection_20261202/height_bias_before_01.json) · [分量诊断](../artifacts/results/perception/thin_reinspection_20261202/height_bias_component_probe_01.json) · [修复后复现](../artifacts/results/perception/thin_reinspection_20261202/height_bias_after_02.json)
 
 ## 另一渲染器和固定工位
 
@@ -93,9 +93,9 @@ F1、召回和精度均针对可见正材料像素。旧模型的两个缺陷头
 
 学习分支没有稳定跨过该渲染器：原固定视角的三次曝光方案对上述四种高度均无真前景命中；光学近景对部分薄余量召回为 100%，却在正常对照 18/18 视角报警。不能用该高召回宣称跨渲染器识别通过。高度分支在已配准、低噪声工位图上更合适，而在独立强扰动合成图上也仍有误报。
 
-![高度、光学条件和配准误报](../runs/enterprise_offline_20261123/thin_reinspection_20261202/delivery_05/height_and_optics.png)
+![高度、光学条件和配准误报](../artifacts/results/perception/thin_reinspection_20261202/delivery_05/height_and_optics.png)
 
-[原始固定相机输入](../runs/enterprise_offline_20261123/thin_reinspection_20261202/native_corrected/index.json) · [光学近景输入](../runs/enterprise_offline_20261123/thin_reinspection_20261202/native_zoom/index.json) · [完整新策略评分：固定视角](../runs/enterprise_offline_20261123/thin_reinspection_20261202/station_fixed_operating_04/scores.json) · [完整新策略评分：近景](../runs/enterprise_offline_20261123/thin_reinspection_20261202/station_zoom_operating_04/scores.json)
+[原始固定相机输入](../artifacts/results/perception/thin_reinspection_20261202/native_corrected/index.json) · [光学近景输入](../artifacts/results/perception/thin_reinspection_20261202/native_zoom/index.json) · [完整新策略评分：固定视角](../artifacts/results/perception/thin_reinspection_20261202/station_fixed_operating_04/scores.json) · [完整新策略评分：近景](../artifacts/results/perception/thin_reinspection_20261202/station_zoom_operating_04/scores.json)
 
 ## 没有厚余量磨前扫描时
 
@@ -108,7 +108,7 @@ F1、召回和精度均针对可见正材料像素。旧模型的两个缺陷头
 
 只对同一薄余量复拍，无法产生足够的去除差分信号。这个失败保留；没有因为测试结果重新训练或切换未验证的自动处理规则。已有完整过程应持续保留最初磨前扫描，晚阶段弱观测输出不能充当磨净证明。
 
-本批仍是同一组 55 个确认源几何，增加的是高度、曝光和前次状态，不新增 55 个独立母 CAD。[晚阶段配方](../runs/enterprise_offline_20261123/thin_reinspection_20261202/late_recipe.json) · [验证选择及全部排名](../runs/enterprise_offline_20261123/thin_reinspection_20261202/late_selected_02/frozen.json) · [专用模型确认原数](../runs/enterprise_offline_20261123/thin_reinspection_20261202/late_selected_02/late_specialist/scores.json)
+本批仍是同一组 55 个确认源几何，增加的是高度、曝光和前次状态，不新增 55 个独立母 CAD。[晚阶段配方](../artifacts/results/perception/thin_reinspection_20261202/late_recipe.json) · [验证选择及全部排名](../artifacts/results/perception/thin_reinspection_20261202/late_selected_02/frozen.json) · [专用模型确认原数](../artifacts/results/perception/thin_reinspection_20261202/late_selected_02/late_specialist/scores.json)
 
 ## 原积分反馈的观测重放
 
@@ -116,7 +116,7 @@ F1、召回和精度均针对可见正材料像素。旧模型的两个缺陷头
 
 修正高度分支在三件首磨后各命中 3/3 个加工锚点、0/2 个正常对照；回磨后各五个锚点均没有候选，原复检区间放行结果保持。学习分支在这些工位图上仍有背景误报及加工点漏检。档案没有完整像素真值，因此这里只报告登记位置对照，不能转换成全表面像素 F1。
 
-新增识别方案未执行磨削积分；全仓验证按项目既有测试运行仿真，测试积分另计。[54 个原前后观测和原锚点对照](../runs/enterprise_offline_20261123/thin_reinspection_20261202/archive_03/receipt.json)
+新增识别方案未执行磨削积分；全仓验证按项目既有测试运行仿真，测试积分另计。[54 个原前后观测和原锚点对照](../artifacts/results/perception/thin_reinspection_20261202/archive_03/receipt.json)
 
 ## 可运行入口
 
@@ -143,9 +143,9 @@ python -m daiyi_grinding.thin_stock_fusion \
 
 输出 PNG 和 NPZ 中的 `source_pixels_rc`、`workpiece_points_m` 精确对应实际有效观测像素。示例选取新确认批排序第一件 s03，保留九个视角，没有挑选一个全部通过的工件。该件学习分支 TP=4,544/6,779，另一个机位仍漏掉 1,054 个前景像素；正常对照仍有 146 个候选像素。高度入口在这组强扰动图上 TP=6/6,779、正常候选 679 像素，不能代替主学习方案。
 
-最初三视角示例对目标全空的结果也保留。最终示例与模型、源码哈希、输入、输出及 ZIP CRC 均已实际运行核验。[最终示例核验](../runs/enterprise_offline_20261123/thin_reinspection_20261202/example_qualification_04.json)
+最初三视角示例对目标全空的结果也保留。最终示例与模型、源码哈希、输入、输出及 ZIP CRC 均已实际运行核验。[最终示例核验](../artifacts/results/perception/thin_reinspection_20261202/example_qualification_04.json)
 
-![检出、漏检和正常误报原图](../runs/enterprise_offline_20261123/thin_reinspection_20261202/delivery_05/prediction_gallery.png)
+![检出、漏检和正常误报原图](../artifacts/results/perception/thin_reinspection_20261202/delivery_05/prediction_gallery.png)
 
 ## 验证与交付范围
 
@@ -161,6 +161,6 @@ d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2
 
 代码新增 11 个 `thin_stock_*` 模块和专项测试，公共入口可在仓库目录之外导入。报告与 README、HANDOFF 同步；未提交代码。旧权重、默认检测配置及原正式公司模型分别核对保留。没有新增实机动作、企业点云或企业尺寸验收。
 
-[最终测试与交付核验](../runs/enterprise_offline_20261123/thin_reinspection_20261202/delivery_05/verification.json) · [全仓运行日志](../runs/enterprise_offline_20261123/thin_reinspection_20261202/verify_03.log) · [公开与批量逐像素对应](../runs/enterprise_offline_20261123/thin_reinspection_20261202/public_batch_pixel_audit_04.json)
+[最终测试与交付核验](../artifacts/results/perception/thin_reinspection_20261202/delivery_05/verification.json) · 全仓运行日志（本地 `runs/enterprise_offline_20261123/thin_reinspection_20261202/verify_03.log`） · [公开与批量逐像素对应](../artifacts/results/perception/thin_reinspection_20261202/public_batch_pixel_audit_04.json)
 
 下一步实测需要同一铸件按序列号关联磨前、首磨后、回磨后的原始 RGB-D、相机标定和独立量具读数。必须进一步核对材料反光、CAD 配准误差、镜头分辨率、微残留厚度与实际公差。本轮已经改善了可测的模拟条件，并把明显失效条件暴露出来；0.06 mm、同薄余量前次扫描及跨渲染器学习泛化仍是具体限制。

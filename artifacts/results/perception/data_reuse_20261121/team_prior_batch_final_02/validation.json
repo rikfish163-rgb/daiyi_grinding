@@ -1,0 +1,200 @@
+{
+  "passed": true,
+  "profile": "team_prior_20261121",
+  "counts": {
+    "episodes": 14,
+    "views": 84,
+    "objects": 22,
+    "fragments": 38,
+    "visible_objects": 18,
+    "root_samples": 1856,
+    "depth_consistent_root_samples": 308,
+    "adapted_clouds_executed": 68,
+    "adapted_clouds_empty": 16,
+    "normal_false_positive_pixels": 0,
+    "normal_predicted_paths": 0
+  },
+  "source_hashes_match": true,
+  "raw_labels_isolated": true,
+  "shared_materials_verified": true,
+  "fixed_camera_and_integrated_encoder_verified": true,
+  "root_to_original_CAD_max_mm": 1.1102230246251565e-13,
+  "backprojection_numeric_max_mm": 0.00016855371299562147,
+  "macro_min_visible_pixels": 1616,
+  "depth_noise_mad_sigma_mm_range": [
+    0.11947621405124664,
+    0.12000643461942673
+  ],
+  "source_kind": "team synthetic prior; real 097 scan not obtained",
+  "metric_scope": "synthetic file, geometry and numerical checks; no real metrology",
+  "samples": [
+    {
+      "case": "casting_flash",
+      "seed": 9301,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.0,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_flash",
+      "seed": 9302,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.0,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9301,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.5469107551487414,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_interrupted",
+      "seed": 9302,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 2,
+        "preserve": 0
+      },
+      "f1": 0.4714747039827772,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9301,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 1,
+        "preserve": 1
+      },
+      "f1": 0.41353383458646614,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_curled",
+      "seed": 9302,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 0,
+        "review": 0,
+        "preserve": 1
+      },
+      "f1": 0.8267045454545454,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9301,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 2,
+        "review": 3,
+        "preserve": 0
+      },
+      "f1": 0.6348862405200434,
+      "predicted_paths": 2
+    },
+    {
+      "case": "casting_torn",
+      "seed": 9302,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 3,
+        "review": 1,
+        "preserve": 0
+      },
+      "f1": 0.7563636363636363,
+      "predicted_paths": 3
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9301,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.8,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_burr",
+      "seed": 9302,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 1,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": 0.7674418604651163,
+      "predicted_paths": 1
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9301,
+      "counts_by_predicted_kind": {
+        "seam": 1,
+        "burr": 3,
+        "review": 9,
+        "preserve": 1
+      },
+      "f1": 0.308361336232457,
+      "predicted_paths": 5
+    },
+    {
+      "case": "casting_mixed",
+      "seed": 9302,
+      "counts_by_predicted_kind": {
+        "seam": 2,
+        "burr": 3,
+        "review": 7,
+        "preserve": 1
+      },
+      "f1": 0.3282275711159737,
+      "predicted_paths": 6
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9301,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    },
+    {
+      "case": "casting_normal",
+      "seed": 9302,
+      "counts_by_predicted_kind": {
+        "seam": 0,
+        "burr": 0,
+        "review": 0,
+        "preserve": 0
+      },
+      "f1": null,
+      "predicted_paths": 0
+    }
+  ]
+}

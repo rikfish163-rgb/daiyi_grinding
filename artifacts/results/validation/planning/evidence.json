@@ -1,0 +1,769 @@
+{
+  "task": "planning: continuous-curve collision sampling, bounded search, exact-branch transfers and fixture binding",
+  "scope": "offline software + single-process serial MuJoCo; generated CAD097 excess only; no entity control, no messages outside the agent team, no PR; motion counts, observation release and real profile acceptance remain separate",
+  "created_at": "2026-11-23T18:13:35.550884+08:00",
+  "commands": [
+    "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -p test_planning_stress.py -v",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m daiyi_grinding.planning_stress --mujoco-fixture --closed-loop --seed 120483 --output runs/enterprise_offline_20261123/planning/closed_loop_regression_01",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m daiyi_grinding.workstation_run --workpiece-profile 097_thin_seam --seed 120483 --grasp-setup original --mode removal --max-passes 1 --realtime-factor 0 --output /home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m daiyi_grinding.planning_stress --closed-loop --seed 2026112307 --output runs/enterprise_offline_20261123/planning/closed_loop_holdout_01",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m daiyi_grinding.workstation_run --workpiece-profile 097_thin_seam --seed 2026112307 --grasp-setup original --mode removal --max-passes 1 --realtime-factor 0 --output /home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m daiyi_grinding.planning_stress --closed-loop --seed 2026112311 --output runs/enterprise_offline_20261123/planning/closed_loop_holdout_02",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m daiyi_grinding.workstation_run --workpiece-profile 097_thin_seam --seed 2026112311 --grasp-setup original --mode removal --max-passes 1 --realtime-factor 0 --output /home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m unittest discover -s tests -p test_planning_stress.py -v",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m unittest tests.test_workstation.CurrentStockTests -v",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m ruff check src/daiyi_grinding/planning_stress.py src/daiyi_grinding/workstation_planning.py src/daiyi_grinding/workstation_motion.py src/daiyi_grinding/workstation_transfers.py tests/test_planning_stress.py",
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python -m ruff format --check src/daiyi_grinding/planning_stress.py src/daiyi_grinding/workstation_planning.py src/daiyi_grinding/workstation_motion.py src/daiyi_grinding/workstation_transfers.py tests/test_planning_stress.py",
+    ".venv/bin/python -m daiyi_grinding.planning_stress --output runs/enterprise_offline_20261123/planning/software_suite_02"
+  ],
+  "inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/CONTRIBUTING.md",
+      "sha256": "af2b64a0062800b1879a96de1bd843403ef8ca26668eca40c2af5d418ab0edba"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/config/workstation.json",
+      "sha256": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_097_c0.stl",
+      "sha256": "498209ebc02335ee07b9362ccb578f17913e488fd232fde41d5b015b47337d1f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/holdout_registration_01.json",
+      "sha256": "cbc5d9b9703344be7fdc62d8a3e915f30edaf7e2c9e80ad7035a4704b87c0663"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/docs/workstation_full_chain_20261122.md",
+      "sha256": "90e61809f5cac3c474451e228d7534a181513e85f928a30dc5d5c5934f875bfd"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/docs/learned_grinding_20261121.md",
+      "sha256": "ca0a10eaafcb5fadd4586cbe78387cb25c9bf130c31e5fcf0459890aeb607259"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/docs/team_data_reuse_20261121.md",
+      "sha256": "fe9781e9ce449586d1532b5835fa5aa2236115e6c5f8cd27e71d5bd774f97ec7"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/feishu_docs/11.12代码结构、模块功能变化__wiki-H5fxwWJ3Yi5sHVkPRYTcYWc8nCb.md",
+      "sha256": "d04efdc2e08dc5d3654d6751bcbc2b6309b40297520f6e60d16fa6b267639db1"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/feishu_docs/阶段进展汇报11.19__wiki-FCaxwgXVui5vZQky5CPceyAsnYg.md",
+      "sha256": "481e4c4628ec4e4c7f0af3bd5f1e398aa61550f27b9cf2244541c048e02d1c93"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_motion.py",
+      "sha256": "545c10a521245cf9adc520b88bc4fffb6f9529c6602fb06b23461415e9483358"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_planning.py",
+      "sha256": "8149ddb8e0db95f00ea0c7201d05d9a3ff556cca09c84060402e6f81669ff386"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_transfers.py",
+      "sha256": "f46bd20c5ba082399b835e4a8f9190431c3843218ab3b63456d34246e697df86"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/planning_stress.py",
+      "sha256": "8ac02e1709e0c554104720b10d25caf1b5a668b90f3ebe9202fc9d951e16a8bf"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/tests/test_planning_stress.py",
+      "sha256": "281ce6057789d6f7e8cd4b927a4b05151892d8e6e53708396c0c070e9d640e3e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_motion.py",
+      "sha256": "8a216c76bcfc392e9cf5759925f4ee86c0a55d393ead93783ff399891149e087"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_planning.py",
+      "sha256": "70af202094e94729c80b3da3051e11aab33894ac08cc2b77e0f8966468711d4e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_transfers.py",
+      "sha256": "f8b1018b543a07d195e1857c692dc11abb39da1a5ae069b926635b287ab41317"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_regression_01.json",
+      "sha256": "a7568509ab81b85a580a2d3bb38ff3d182a860ad7b05be4b032c18b3fe49d44e",
+      "bytes": 39434,
+      "role": "verified_run_record_manifest"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_holdout_01.json",
+      "sha256": "8d9885f78e0056361277551f0e7549a18452cc6ac12d3d89ec60fda8b6d2c4a1",
+      "bytes": 38493,
+      "role": "verified_run_record_manifest"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_holdout_02.json",
+      "sha256": "06e8af7fc895b7c31713a26e2525df44c8635d4564b4ffcc53f5fbd0b17e4e55",
+      "bytes": 38484,
+      "role": "verified_run_record_manifest"
+    }
+  ],
+  "metrics": {
+    "software_suite": {
+      "guard_count": 7,
+      "guards_passed": 7,
+      "counts": {
+        "legacy_four": {
+          "source_segment_count": 4,
+          "complete_source_segment_count": 4,
+          "workpiece_count": 2,
+          "all_segments_verified_workpiece_count": 2,
+          "physical_workpiece_release_count": 0,
+          "scope": "complete injected source segments; whole-path planning counts exclude profile/inspection release"
+        },
+        "bounded_joint": {
+          "source_segment_count": 4,
+          "complete_source_segment_count": 2,
+          "workpiece_count": 2,
+          "all_segments_verified_workpiece_count": 0,
+          "physical_workpiece_release_count": 0,
+          "scope": "complete injected source segments; whole-path planning counts exclude profile/inspection release"
+        }
+      }
+    },
+    "mujoco_collision_fixture": {
+      "scope": "real MuJoCo sphere collision fixture, no grinding or ESTUN success claim",
+      "scene": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/mujoco_fixture/scene.xml",
+        "sha256": "93db7b1f114950defe041e9140d4fd28ce1179f3771ecd6dd48a02a540837705"
+      },
+      "legacy_four": {
+        "passed": true,
+        "contact_count": 0,
+        "unexpected_contacts": [],
+        "checked_commands": 1,
+        "samples_per_command": 4,
+        "sampling_policy": "legacy_four",
+        "max_samples_per_command": 4,
+        "checked_interpolated_samples": 4,
+        "joint_step_bound_rad": null,
+        "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+      },
+      "bounded_joint": {
+        "passed": false,
+        "contact_count": 1,
+        "unexpected_contacts": [
+          {
+            "command": 0,
+            "phase": "transfer",
+            "fraction": 0.14705882352941177,
+            "pair": [
+              "fixed_obstacle",
+              "robot_tip"
+            ],
+            "penetration_mm": 5.823529479611919
+          }
+        ],
+        "checked_commands": 1,
+        "samples_per_command": 4,
+        "sampling_policy": "bounded_joint",
+        "max_samples_per_command": 34,
+        "checked_interpolated_samples": 35,
+        "joint_step_bound_rad": 0.012,
+        "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+      },
+      "collision_geometry_modified_between_policies": false,
+      "guard_passed": true
+    },
+    "development_regression": {
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "daiyi_grinding.workstation_run",
+        "--workpiece-profile",
+        "097_thin_seam",
+        "--seed",
+        "120483",
+        "--grasp-setup",
+        "original",
+        "--mode",
+        "removal",
+        "--max-passes",
+        "1",
+        "--realtime-factor",
+        "0",
+        "--output",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop"
+      ],
+      "output": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop",
+      "seed": 120483,
+      "case": "thin",
+      "grasp_setup": "original",
+      "sample_role": "development_regression",
+      "source_segment_count": 6,
+      "complete_source_segment_count": 6,
+      "all_segments_verified": true,
+      "robot_executed": true,
+      "material_removal_simulated": true,
+      "motion_gate_passed": true,
+      "tracking_trace_p95_mm": 0.07500028393503445,
+      "surface_tracking_p95_mm": 0.11822838145697695,
+      "unexpected_contact_count": 0,
+      "remaining_peak_mm": 0.13686081860669885,
+      "observational_release": false,
+      "goal_complete": false,
+      "controller_truth_used": false,
+      "stopping_reason": "reinspection_requires_review",
+      "scope": "offline synthetic 097 geometric removal; 1 mm motion gate does not establish enterprise +/-0.3 mm profile acceptance",
+      "record_manifest": {
+        "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_regression_01.json",
+        "sha256": "a7568509ab81b85a580a2d3bb38ff3d182a860ad7b05be4b032c18b3fe49d44e",
+        "bytes": 39434
+      }
+    },
+    "independent_holdouts": [
+      {
+        "command": [
+          "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+          "-m",
+          "daiyi_grinding.workstation_run",
+          "--workpiece-profile",
+          "097_thin_seam",
+          "--seed",
+          "2026112307",
+          "--grasp-setup",
+          "original",
+          "--mode",
+          "removal",
+          "--max-passes",
+          "1",
+          "--realtime-factor",
+          "0",
+          "--output",
+          "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop"
+        ],
+        "output": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop",
+        "seed": 2026112307,
+        "case": "thin",
+        "grasp_setup": "original",
+        "sample_role": "holdout",
+        "source_segment_count": 7,
+        "complete_source_segment_count": 7,
+        "all_segments_verified": true,
+        "robot_executed": true,
+        "material_removal_simulated": true,
+        "motion_gate_passed": true,
+        "tracking_trace_p95_mm": 0.07268522325409309,
+        "surface_tracking_p95_mm": 0.11749307899026858,
+        "unexpected_contact_count": 0,
+        "remaining_peak_mm": 0.1935690380946431,
+        "observational_release": false,
+        "goal_complete": false,
+        "controller_truth_used": false,
+        "stopping_reason": "pass_budget_exhausted",
+        "scope": "offline synthetic 097 geometric removal; 1 mm motion gate does not establish enterprise +/-0.3 mm profile acceptance",
+        "record_manifest": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_holdout_01.json",
+          "sha256": "8d9885f78e0056361277551f0e7549a18452cc6ac12d3d89ec60fda8b6d2c4a1",
+          "bytes": 38493
+        }
+      },
+      {
+        "command": [
+          "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+          "-m",
+          "daiyi_grinding.workstation_run",
+          "--workpiece-profile",
+          "097_thin_seam",
+          "--seed",
+          "2026112311",
+          "--grasp-setup",
+          "original",
+          "--mode",
+          "removal",
+          "--max-passes",
+          "1",
+          "--realtime-factor",
+          "0",
+          "--output",
+          "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop"
+        ],
+        "output": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop",
+        "seed": 2026112311,
+        "case": "thin",
+        "grasp_setup": "original",
+        "sample_role": "holdout",
+        "source_segment_count": 6,
+        "complete_source_segment_count": 6,
+        "all_segments_verified": true,
+        "robot_executed": true,
+        "material_removal_simulated": true,
+        "motion_gate_passed": true,
+        "tracking_trace_p95_mm": 0.07516739143143898,
+        "surface_tracking_p95_mm": 0.117491677309787,
+        "unexpected_contact_count": 0,
+        "remaining_peak_mm": 0.13688430312897015,
+        "observational_release": false,
+        "goal_complete": false,
+        "controller_truth_used": false,
+        "stopping_reason": "reinspection_requires_review",
+        "scope": "offline synthetic 097 geometric removal; 1 mm motion gate does not establish enterprise +/-0.3 mm profile acceptance",
+        "record_manifest": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_holdout_02.json",
+          "sha256": "06e8af7fc895b7c31713a26e2525df44c8635d4564b4ffcc53f5fbd0b17e4e55",
+          "bytes": 38484
+        }
+      }
+    ],
+    "holdout_totals": {
+      "source_segment_count": 13,
+      "complete_source_segment_count": 13,
+      "workpiece_count": 2,
+      "all_segments_verified_workpiece_count": 2,
+      "motion_gate_passed_workpiece_count": 2,
+      "observational_release_workpiece_count": 0,
+      "whole_task_complete_workpiece_count": 0,
+      "enterprise_real_profile_release_count": 0
+    },
+    "tests": {
+      "planning": 14,
+      "existing_motion_compatibility": 4,
+      "all_passed": true,
+      "ruff_check_passed": true,
+      "ruff_format_passed": true
+    },
+    "resource_peaks_kib": {
+      "development": 2295832,
+      "holdout_01": 2305492,
+      "holdout_02": 2313236,
+      "default_software_suite": 168808
+    },
+    "planning_sources_identical_across_closed_loops": true,
+    "same_input_command_regression": {
+      "scope": "historical regression only; same seed is not independent validation",
+      "seed": 120483,
+      "original_path_count": 6,
+      "current_path_count": 6,
+      "same_path_input_json": true,
+      "original_command_count": 1159,
+      "current_command_count": 1159,
+      "inputs": [
+        {
+          "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/final/thin_120483/paths.json",
+          "sha256": "d2248d5a0c85d3cc857ce97cd4bc2dee3f1f6e34fcee885adaca97e0f8000bb9"
+        },
+        {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/paths.json",
+          "sha256": "d2248d5a0c85d3cc857ce97cd4bc2dee3f1f6e34fcee885adaca97e0f8000bb9"
+        },
+        {
+          "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/final/thin_120483/motion_commands.json",
+          "sha256": "baede86918bb10cfa73cd4b57ea84ad0ad8cd73997a86089d92fccc6881576d7"
+        },
+        {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/motion_commands.json",
+          "sha256": "0c13b2001e7a51f02405549c74764ee73298ed185815acef9b90010ca01c0f7e"
+        },
+        {
+          "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/final/thin_120483/preflight.json",
+          "sha256": "94d52d4591689f3524ddf785fde320871d179b13f151a5fd3c692f2e96bdf991"
+        },
+        {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/preflight.json",
+          "sha256": "6cf08650c2fa21b961fe1209e10252f417c738a49170567847a8df98e82abba6"
+        }
+      ],
+      "max_joint_command_delta_rad": 0.0,
+      "max_command_time_delta_s": 0.0,
+      "same_phase_sequence": true
+    },
+    "limits": {
+      "preflight_max_single_joint_step_rad": 0.012,
+      "preflight_sample_budget": 200000,
+      "segment_search_seconds": 12,
+      "motion_p95_limit_mm": 1.0,
+      "enterprise_signed_profile_limits_mm": [
+        -0.3,
+        0.3
+      ]
+    },
+    "controller_truth_used_for_selection": false
+  },
+  "failures": [
+    {
+      "kind": "recorded_hold",
+      "run": "closed_loop_regression_01",
+      "seed": 120483,
+      "sample_role": "development_regression",
+      "reason": "reinspection_requires_review",
+      "goal_complete": false,
+      "observational_release": false,
+      "region_counts": {
+        "verified": 0,
+        "needs_rework": 3,
+        "uncertain": 2,
+        "insufficient": 0
+      }
+    },
+    {
+      "kind": "recorded_hold",
+      "run": "closed_loop_holdout_01",
+      "seed": 2026112307,
+      "sample_role": "holdout",
+      "reason": "pass_budget_exhausted",
+      "goal_complete": false,
+      "observational_release": false,
+      "region_counts": {
+        "verified": 1,
+        "needs_rework": 4,
+        "uncertain": 0,
+        "insufficient": 0
+      }
+    },
+    {
+      "kind": "recorded_hold",
+      "run": "closed_loop_holdout_02",
+      "seed": 2026112311,
+      "sample_role": "holdout",
+      "reason": "reinspection_requires_review",
+      "goal_complete": false,
+      "observational_release": false,
+      "region_counts": {
+        "verified": 0,
+        "needs_rework": 3,
+        "uncertain": 3,
+        "insufficient": 0
+      }
+    },
+    {
+      "kind": "unresolved_development_regression",
+      "sample": "burr_9903",
+      "surface_tracking_p95_mm": 2.7223254424329935,
+      "rerun_this_task": false,
+      "reason": "historical servo/orientation tracking failure remains; not fixed by collision sampling"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/software_suite_02/evidence.json",
+      "sha256": "0fbc375186b0512dc70d8083c46f47a1ff112fcfb4c3f7d585d5928a0899ff9b"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/software_suite_02/suite.json",
+      "sha256": "1379406c005a1c6c1ee90dcf8d36dd9fa649166c0185cc736dc0938e1af5a270"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/software_suite_02/cases.csv",
+      "sha256": "0eab030dfc20211c0c0b98bf07d0c5ce61354dd17998d33e83d3ec9c8d8c7c5c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/checks.json",
+      "sha256": "bb0f7c8e7c52af5d83b1e22f451f6ecc929bcceed271afed6775ddfe08ce43fa"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/red_test.log",
+      "sha256": "8f18d9c6408582de2352209820261cf1dc967c961242023aba57ed3fdb558832"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/diagnosis.json",
+      "sha256": "7b0de493873168bc4e20002a87cee170ee419c48cd5fd445fa16d42cc9ede0ec"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/legacy_snapshot_replay.json",
+      "sha256": "9b10eb850194969fbc95fe0877ca2828d459d44571f0a38f2a5261233bd6469c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/thin_120483_command_regression.json",
+      "sha256": "c5a7a35bae231cf370b702cfc60ab49425d040266f0a9a8ac21f4f0b0e9ba3c2"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/burr_9903_feedback_audit.json",
+      "sha256": "22061a76b30ff0473ba3c2a837213ffcefe4fb82fa57db5bd4d7c5982d18bb63"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/mujoco_fixture/result.json",
+      "sha256": "bff8356a3d3c7872871a6d1fd283740079586645b0ad52e2d83fe4a799ff0a7b"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/mujoco_fixture/scene.xml",
+      "sha256": "93db7b1f114950defe041e9140d4fd28ce1179f3771ecd6dd48a02a540837705"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/docs/planning_stress_20261123.md",
+      "sha256": "6f430f4fa6c3fb0f94ad586c6ecc0694c956219df12e66d0f63788adb6352400"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/ruff_format.log",
+      "sha256": "f114d83b30c5c657ee43a847a45bafccaea255d82673feb87c26d252c61e29c1"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/ruff_check.log",
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/planning_tests.log",
+      "sha256": "d4c476fd12bb11c79495cedafee744bd699288bcd2b68b222ff454df822c2ee7"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/motion_compatibility.log",
+      "sha256": "9030ae8761900f92308bf3ad65d4e59cc7936d83a238d5ba9519b7ea18d37b49"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/evidence.json",
+      "sha256": "833c64ca39a48107f9bf2106dd40add8a62555efd91d7e0a281cf7ce9713a8cd"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01.log",
+      "sha256": "c6bbd122f05b67e717c4ad7af43bd1036d4567133807f9958f09c575bd7db0c0"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01_resources.log",
+      "sha256": "4f29569767bb902528d05269bc96cb9f6e9f245b900224d7b359b7bc0eca9903"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/result.json",
+      "sha256": "2c32663f853eb44dcbfbfeeb96987f122ecf8047519c0bb796a423e116a160b6"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/config.json",
+      "sha256": "e19d15201b682a6efafecf308f897fb3e3ce83a1b15a8b27446b5fe5955985ee"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/source_hashes.json",
+      "sha256": "b6c17444496e05a02cadf4ad957159577279ceeb8e5d6a037ffff428f446e2eb"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/motion_commands.json",
+      "sha256": "0c13b2001e7a51f02405549c74764ee73298ed185815acef9b90010ca01c0f7e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/preflight.json",
+      "sha256": "6cf08650c2fa21b961fe1209e10252f417c738a49170567847a8df98e82abba6"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/pass_00_execution.csv",
+      "sha256": "efc098071510ad94229a665e8f313516d0a57aaa20ec887dcbe56ffd0244fb73"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/pass_00_execution.json",
+      "sha256": "4b32fa00c4448c29ac54181224fe5ebcb416a38326c1ac7fd283bc8455f8580c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/registered_regions.json",
+      "sha256": "9f4afc21728e1b1aa4fa8d92cd26490b61aa0b6e56596d44c7010e2fc0ae9f22"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/rescan_01_perception_metrics.json",
+      "sha256": "1a3bb28b41b8c58c5cb5b10dcb0b43023b2590cbdeedba46173a8a1beb1a07e8"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/cycle_receipt.json",
+      "sha256": "d8520e2965afe507cf5857ae869a38e59ea600a003b57beb0d505112b009da89"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/paths.json",
+      "sha256": "d2248d5a0c85d3cc857ce97cd4bc2dee3f1f6e34fcee885adaca97e0f8000bb9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/views.json",
+      "sha256": "2d10f4f1a8659cc2664d15901b77c922ed9bac297e2e912a0dfc8aec31f26c74"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/rescan_01_views.json",
+      "sha256": "956f6e7e169178bf2eeabf561671af0d9beab075893b4c588fa599f77bd40282"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/replay.json",
+      "sha256": "00002116bd14871b31b7c99fb7cec6f6efeb5e1911bdf40ca30af3811d56d0fb"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/evidence.json",
+      "sha256": "d13e1c1c53d08328e24292ae61da93bd21142371caf7217ae2d3edef331738b0"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01.log",
+      "sha256": "ac321b8e32b0de1c4a065a90bba43f3db5bc86072db5fc90e1a20d701cc44b7d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01_resources.log",
+      "sha256": "af4e89a11637898658be48da756954aa7f94a7b5fc7c9d085bb21f47fdd3732f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/result.json",
+      "sha256": "860bfcfd4886004356ab70682a9afefd2cfd95481b5e36ab098d54246b45ecad"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/config.json",
+      "sha256": "18b8f3138eb03bdc7e2cabfe0a19dcb8da1b946c36e883bc1edc2b7fe4ffe2c2"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/source_hashes.json",
+      "sha256": "b6c17444496e05a02cadf4ad957159577279ceeb8e5d6a037ffff428f446e2eb"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/motion_commands.json",
+      "sha256": "7a349abd1001f9bd25ba64998e701cad52eeb410a7b3aee5037353b259323150"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/preflight.json",
+      "sha256": "1a2bc1907bae9436d7e014ed3b9e3fe65dc09712adc16a1b4bf4f9fcba5a09c1"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/pass_00_execution.csv",
+      "sha256": "d2be789e0b081ad4f31dc286c70a3b2daacaa8ffc8d30e216e021e9ef541f6c4"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/pass_00_execution.json",
+      "sha256": "065b7e83b94492f06c94c362d303b88e4ea67ae06f4264d133641c75efa48887"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/registered_regions.json",
+      "sha256": "b9e0547a23d7f6283663fb3d779f5e2b3b3ee82e63e93fa008137f43597b08ad"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/rescan_01_perception_metrics.json",
+      "sha256": "16d3dbfc0ece1e1fcdc71031356989372c47fb8328ce310456d45202dbe35c40"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/cycle_receipt.json",
+      "sha256": "02969a6de72993ab7afd4afa31292ba98195d9cadeaafd98ed166077ebfbc9dc"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/paths.json",
+      "sha256": "cda615ed705fa93decd7bda281b47770f48b0f04cae9364811cb59e8775099d8"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/views.json",
+      "sha256": "5f258bbedc00ce19c25fdf6603059dffb9c68267f18bb56f418f78d5e3b34313"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/rescan_01_views.json",
+      "sha256": "5664bbeb6f7be55687676ae361c0ba78e64975a0b25b09025048d868ef79337a"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_01/closed_loop/replay.json",
+      "sha256": "04f8950d14c5c42d0396e8c2d7441d6e299c51c4e83dd2c2d2b53ca093cac0e5"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/evidence.json",
+      "sha256": "95ae2ff3cd8ad3249f5ac269b87bea4197479f8c7424d8007206442138946f0d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02.log",
+      "sha256": "2c14b99bc696b33a8bad56d423b0650087199bc3a28fc07c77ff93c354e06fcd"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02_resources.log",
+      "sha256": "b9432ddaf0c11cb302d17c48d43974064c4ecd8693d3345fe013a879417f20ec"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/result.json",
+      "sha256": "6ac2f6573c3397f8c4691efa1dcd2409de7fd4fee57e431196cda3a95d48eabe"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/config.json",
+      "sha256": "cb53d877093093e28ec879781c3a7a227a2a3f3bc612fbe0a5496e184b61c0b2"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/source_hashes.json",
+      "sha256": "a100d32ca600e7f7412a7fb191f9ee6cb7b3608dc8e9431051d5e44129aaf888"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/motion_commands.json",
+      "sha256": "befb11fd3c4895ac61c45933848a5984114bd957c410ac0ec0c26cf659234ce6"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/preflight.json",
+      "sha256": "3e28eecc6a506a060b522688f01b77269da7bb43c2ab4cc8bdac3f5a12bf7f59"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/pass_00_execution.csv",
+      "sha256": "e92520e5d359c72ee058f323ddf61858766f3042f93fbf1eb462703581117df9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/pass_00_execution.json",
+      "sha256": "21f4695748a4a5d581f7bb72854c9d15e991701d4fb80495ef50868d62161e7f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/registered_regions.json",
+      "sha256": "f8642922fe809602038827d05526efa8bf409045bb39d924bf17edd3da8b5bb8"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/rescan_01_perception_metrics.json",
+      "sha256": "4819f24b7674c899e22cb8f71fd08d3db527892e2b7f2d2c4c01c6cd80b0c5a9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/cycle_receipt.json",
+      "sha256": "698e1043eec411aa5cc8fb36863e6964b23fb4f5a85434e1d633a37324b4edbe"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/paths.json",
+      "sha256": "a0f660bf8312b6da26f1bfbec897c1a2cafb47899b0034e3dd0a9eaa41f6dafc"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/views.json",
+      "sha256": "85916fe6e4559182a89c47dbeddfb82fd78cf2ef8ee00563b975bd755e148389"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/rescan_01_views.json",
+      "sha256": "116ec436403b13dc5d590a2e43c405592346395d84c1b3676b06ad03404a12ac"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_holdout_02/closed_loop/replay.json",
+      "sha256": "bd256b0ac39dff327451f84683e850ea8a89d56c563f8e83d906e2f093e3db56"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/software_suite_02.log",
+      "sha256": "c121fdc6727041378d4e030f67b254c3d47aa81e5a1e39e145e6518b51f107d1"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/software_suite_02_resources.log",
+      "sha256": "2a032be08dbd9827b4f8d4c693d2b0f6bb9e75eebc6e328512eabfa5034acadd"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/planning_counts.png",
+      "sha256": "a63ba0716ea971a835a8217904ed20d69a8b43981ffc17104f6c98ff3ff61564",
+      "kind": "exportable scientific counts chart"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_regression_01.json",
+      "sha256": "a7568509ab81b85a580a2d3bb38ff3d182a860ad7b05be4b032c18b3fe49d44e",
+      "bytes": 39434
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_holdout_01.json",
+      "sha256": "8d9885f78e0056361277551f0e7549a18452cc6ac12d3d89ec60fda8b6d2c4a1",
+      "bytes": 38493
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/final_manifests_01/closed_loop_holdout_02.json",
+      "sha256": "06e8af7fc895b7c31713a26e2525df44c8635d4564b4ffcc53f5fbd0b17e4e55",
+      "bytes": 38484
+    }
+  ],
+  "real_data_pending": [
+    "confirmed same-part Yang 097 raw scan and approved defect roots",
+    "ESTUN controller joint mapping and camera/TCP calibration",
+    "fixture repeatability and grasp stiffness measurements",
+    "force, abrasive compliance and material removal calibration",
+    "independent signed before/after profile measurements with uncertainty"
+  ],
+  "integration_interface": {
+    "new_entry": "python -m daiyi_grinding.planning_stress --output <new-directory>",
+    "default_constructs_mujoco_model": false,
+    "default_imports_torch": false,
+    "explicit_dynamics_flags": [
+      "--mujoco-fixture",
+      "--closed-loop"
+    ],
+    "motion_positional_api_compatible": true,
+    "old_sampling_ablation": "preflight(..., sampling_policy=\"legacy_four\")",
+    "new_plan_binding_location": "commands[0].motion_binding",
+    "integration_requires_new_main_chain_run": true
+  },
+  "freeze_status": {
+    "ready_for_parent_freeze": true,
+    "owned_file_count": 6,
+    "further_owned_source_edits_planned": false,
+    "output_directories_are_location_metadata": true,
+    "verified_closed_loop_inputs_use_hashed_file_manifests": true,
+    "integrated_main_chain_requires_separate_rerun": true,
+    "previously_registered_holdout_seeds_are_now_seen": true
+  }
+}

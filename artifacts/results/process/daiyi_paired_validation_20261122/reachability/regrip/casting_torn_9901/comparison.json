@@ -1,0 +1,148 @@
+{
+  "variant": "regrip",
+  "episode": "casting_torn_9901",
+  "path_sha256": "d4edfe94ee815547636db6d212aa3d34e63913da2304540220630e529275eee8",
+  "tool": {
+    "key": "belt",
+    "label": "固定砂带加工面 · 75 × 140 mm",
+    "geom": "abrasive_belt",
+    "contact_world_m": [
+      -1.2608838,
+      -0.0024748,
+      1.1165946
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.0005,
+      0.037596,
+      0.069995
+    ],
+    "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+    "real_process_calibrated": false
+  },
+  "baseline_admitted": 0,
+  "baseline_search_seconds": 12,
+  "search_seconds": 24,
+  "grip_transform": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.421
+    ],
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0,
+      -0.09
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "loading_rotation": [
+    [
+      1.0,
+      2.4492935982947064e-16,
+      0.0
+    ],
+    [
+      -2.4492935982947064e-16,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "preflight": {
+    "passed": false,
+    "reason": "所有加工段均被安全门拒绝",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 3,
+        "point_count": 8,
+        "status": "blocked",
+        "reason": "姿态修复搜索达到每段时间上限",
+        "coverage": 0,
+        "attempts": 2819,
+        "seconds": 24.011248800998146,
+        "failure_reasons": [
+          "ESTUN 姿态不可达：位置 0.41 mm，姿态 8.86°",
+          "ESTUN 姿态不可达：位置 0.40 mm，姿态 8.48°",
+          "ESTUN 姿态不可达：位置 0.42 mm，姿态 9.25°",
+          "ESTUN 姿态不可达：位置 0.40 mm，姿态 8.32°",
+          "ESTUN 姿态不可达：位置 0.42 mm，姿态 9.40°"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 2,
+        "point_count": 8,
+        "status": "blocked",
+        "reason": "姿态修复搜索达到每段时间上限",
+        "coverage": 0,
+        "attempts": 2801,
+        "seconds": 24.009852632996626,
+        "failure_reasons": [
+          "ESTUN 姿态不可达：位置 0.40 mm，姿态 9.42°",
+          "ESTUN 姿态不可达：位置 0.39 mm，姿态 9.05°",
+          "ESTUN 姿态不可达：位置 0.41 mm，姿态 9.79°",
+          "ESTUN 姿态不可达：位置 0.39 mm，姿态 8.91°",
+          "ESTUN 姿态不可达：位置 0.41 mm，姿态 9.93°"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 3,
+        "kind": "seam",
+        "view_index": 2,
+        "point_count": 10,
+        "status": "blocked",
+        "reason": "姿态修复搜索达到每段时间上限",
+        "coverage": 0,
+        "attempts": 2836,
+        "seconds": 24.004843273003644,
+        "failure_reasons": [
+          "ESTUN 姿态不可达：位置 0.41 mm，姿态 9.19°",
+          "ESTUN 姿态不可达：位置 0.40 mm，姿态 8.81°",
+          "ESTUN 姿态不可达：位置 0.41 mm，姿态 9.57°",
+          "ESTUN 姿态不可达：位置 0.39 mm，姿态 8.66°",
+          "ESTUN 姿态不可达：位置 0.42 mm，姿态 9.72°"
+        ]
+      }
+    ],
+    "segment_count": 3,
+    "admitted_count": 0,
+    "blocked_count": 3,
+    "complete_segment_rate": 0,
+    "all_paths_passed": false,
+    "seconds": 72.38814819399704,
+    "duration_s": 29.89139973715436,
+    "sample_count": 0,
+    "ik_max_mm": 1.3009453937030015e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  }
+}

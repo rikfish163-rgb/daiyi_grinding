@@ -1,0 +1,424 @@
+{
+  "case_count": 1100,
+  "defects_count": 3300,
+  "families": {
+    "021": {
+      "instances": 300,
+      "center_cells": 8,
+      "kinds": {
+        "flash": 100,
+        "burr": 100,
+        "casting_root": 100
+      },
+      "flash_heading_bins_30deg": [
+        79,
+        0,
+        0,
+        20,
+        0,
+        1
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -217.53068001526918,
+        -139.73166614328443,
+        361.0000014305114
+      ],
+      "bounding_box_centers_max_mm": [
+        156.9141807733371,
+        174.50025093555473,
+        370.00000476837164
+      ]
+    },
+    "097": {
+      "instances": 480,
+      "center_cells": 5,
+      "kinds": {
+        "flash": 160,
+        "burr": 160,
+        "casting_root": 160
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        33,
+        127,
+        0,
+        0
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -233.49073219299362,
+        -149.68259222531358,
+        361.0000014305114
+      ],
+      "bounding_box_centers_max_mm": [
+        152.40823437466065,
+        81.94893133640296,
+        361.00000143051153
+      ]
+    },
+    "p01": {
+      "instances": 240,
+      "center_cells": 5,
+      "kinds": {
+        "flash": 80,
+        "burr": 80,
+        "casting_root": 80
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        80
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -75.92442501372365,
+        -160.8137064101553,
+        32.000001519918435
+      ],
+      "bounding_box_centers_max_mm": [
+        77.58063037318202,
+        75.60465109348304,
+        108.00000280141832
+      ]
+    },
+    "p02": {
+      "instances": 240,
+      "center_cells": 4,
+      "kinds": {
+        "flash": 80,
+        "burr": 80,
+        "casting_root": 80
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        6,
+        74,
+        0,
+        0
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -184.9484592676163,
+        -63.364861965179486,
+        29.99999932944774
+      ],
+      "bounding_box_centers_max_mm": [
+        115.53431177485874,
+        79.1351380348206,
+        118.00000071525575
+      ]
+    },
+    "p03": {
+      "instances": 240,
+      "center_cells": 5,
+      "kinds": {
+        "flash": 80,
+        "burr": 80,
+        "casting_root": 80
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        19,
+        61,
+        0,
+        0
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -174.83516037464145,
+        -45.74288951353642,
+        29.99999932944774
+      ],
+      "bounding_box_centers_max_mm": [
+        130.1453203079789,
+        90.21126329898841,
+        137.99999654293063
+      ]
+    },
+    "p04": {
+      "instances": 240,
+      "center_cells": 5,
+      "kinds": {
+        "flash": 80,
+        "burr": 80,
+        "casting_root": 80
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        10,
+        70,
+        0,
+        0
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -205.54251676674141,
+        -52.95446725059409,
+        29.99999932944774
+      ],
+      "bounding_box_centers_max_mm": [
+        -33.49449379340704,
+        52.1026698102008,
+        115.9999966621399
+      ]
+    },
+    "p05": {
+      "instances": 240,
+      "center_cells": 6,
+      "kinds": {
+        "flash": 80,
+        "burr": 80,
+        "casting_root": 80
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        0,
+        6,
+        35,
+        39
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -171.71039992438483,
+        -164.0232256441366,
+        87.99999952316283
+      ],
+      "bounding_box_centers_max_mm": [
+        66.54982125099872,
+        66.06741786003117,
+        108.00000280141832
+      ]
+    },
+    "p06": {
+      "instances": 240,
+      "center_cells": 8,
+      "kinds": {
+        "flash": 80,
+        "burr": 80,
+        "casting_root": 80
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        16,
+        28,
+        36,
+        0,
+        0
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -197.8212951541089,
+        -30.413040161132827,
+        28.000000864267342
+      ],
+      "bounding_box_centers_max_mm": [
+        62.571656025649816,
+        87.00714315849542,
+        101.99999809265138
+      ]
+    },
+    "p07": {
+      "instances": 120,
+      "center_cells": 3,
+      "kinds": {
+        "flash": 40,
+        "burr": 40,
+        "casting_root": 40
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        0,
+        40,
+        0,
+        0
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -174.8031579646542,
+        -122.61798426417484,
+        32.000001519918435
+      ],
+      "bounding_box_centers_max_mm": [
+        151.14154254839826,
+        30.60389232635501,
+        97.99999743700029
+      ]
+    },
+    "p08": {
+      "instances": 120,
+      "center_cells": 7,
+      "kinds": {
+        "flash": 40,
+        "burr": 40,
+        "casting_root": 40
+      },
+      "flash_heading_bins_30deg": [
+        0,
+        0,
+        0,
+        40,
+        0,
+        0
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -184.90895438115388,
+        -107.75744239002131,
+        32.000001519918435
+      ],
+      "bounding_box_centers_max_mm": [
+        55.534522580116075,
+        1.989012420177462,
+        118.00000071525575
+      ]
+    },
+    "s01": {
+      "instances": 300,
+      "center_cells": 23,
+      "kinds": {
+        "flash": 100,
+        "burr": 100,
+        "casting_root": 100
+      },
+      "flash_heading_bins_30deg": [
+        12,
+        0,
+        19,
+        24,
+        41,
+        4
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -60.670273684731384,
+        -59.37447896776391,
+        5.3101071772799
+      ],
+      "bounding_box_centers_max_mm": [
+        57.74375849726729,
+        61.15754351286707,
+        70.06879895925523
+      ]
+    },
+    "s02": {
+      "instances": 300,
+      "center_cells": 40,
+      "kinds": {
+        "flash": 100,
+        "burr": 100,
+        "casting_root": 100
+      },
+      "flash_heading_bins_30deg": [
+        5,
+        9,
+        25,
+        10,
+        37,
+        14
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -90.2974547034418,
+        -91.45637364482714,
+        7.450819946825503
+      ],
+      "bounding_box_centers_max_mm": [
+        92.62788600972519,
+        92.0297383567423,
+        63.49005550146104
+      ]
+    },
+    "s03": {
+      "instances": 240,
+      "center_cells": 28,
+      "kinds": {
+        "flash": 80,
+        "burr": 80,
+        "casting_root": 80
+      },
+      "flash_heading_bins_30deg": [
+        16,
+        0,
+        17,
+        31,
+        0,
+        16
+      ],
+      "flash_without_well_defined_azimuth": 0,
+      "bounding_box_centers_min_mm": [
+        -80.07037640906138,
+        -75.66785460355707,
+        5.960464501626128e-06
+      ],
+      "bounding_box_centers_max_mm": [
+        88.94805297520473,
+        75.69525729743742,
+        152.91621461906206
+      ]
+    }
+  },
+  "kinds": {
+    "burr": {
+      "count": 1100,
+      "styles": {
+        "asymmetric_lobed": 1100
+      },
+      "peak_height_min_median_max_mm": [
+        0.6587473624763609,
+        1.7925622119691829,
+        3.733434802331481
+      ],
+      "root_length_min_median_max_mm": [
+        10.12913127718541,
+        18.308998340198517,
+        44.58451578985431
+      ]
+    },
+    "casting_root": {
+      "count": 1100,
+      "styles": {
+        "gate_stub": 1100
+      },
+      "peak_height_min_median_max_mm": [
+        2.503212962821494,
+        3.571966475238428,
+        4.686881426608225
+      ],
+      "root_length_min_median_max_mm": [
+        17.34108027568683,
+        28.678674656411125,
+        51.829845456227204
+      ]
+    },
+    "flash": {
+      "count": 1100,
+      "styles": {
+        "interrupted": 369,
+        "thin_curled_sheet": 376,
+        "variable_ridge": 355
+      },
+      "peak_height_min_median_max_mm": [
+        1.1875372377082165,
+        2.1145830696366383,
+        5.257937421731862
+      ],
+      "root_length_min_median_max_mm": [
+        29.47120902316043,
+        49.627266273002306,
+        73.00708019381787
+      ]
+    }
+  },
+  "source_manifest_sha256": "70a4f8bb6d73bf35911bdc7e5d60441b30579f565207786cf7a2d72a808cd416",
+  "definition": "Each pre-state instance counted once. Bins are 4x4x4 of each parent CAD AABB after undoing case affine. Bin occupancy is a distribution of centers, not surface coverage. Flash azimuth is unsigned (0..180 degrees)."
+}

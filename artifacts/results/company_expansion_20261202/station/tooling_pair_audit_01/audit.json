@@ -1,0 +1,57 @@
+{
+  "scope": "MuJoCo direct signed distance queries bypass the intentional gripper/workpiece body exclusion, at the actual matching CAD grasp FK",
+  "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/package/wp_901.json",
+  "package_sha256": "d6372225760361f7e49c379a74355bff85f524ef503a9f446187cd48936a42d3",
+  "visual_cad_sha256": "0d380a029c79230b1a27ad604414ec75e0c71991dda54d8e162a533b912abd32",
+  "cad_collision_pieces": 354,
+  "rows": [
+    {
+      "gripper_geom": "gripper_proxy_0",
+      "workpiece_geom": "wp_proxy_170",
+      "minimum_signed_distance_mm": 74.15497987556923,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_1",
+      "workpiece_geom": "wp_proxy_270",
+      "minimum_signed_distance_mm": 3.822794326068172,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_2",
+      "workpiece_geom": "wp_proxy_94",
+      "minimum_signed_distance_mm": 3.8227943260681094,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_3",
+      "workpiece_geom": "wp_proxy_255",
+      "minimum_signed_distance_mm": -0.05881319114514474,
+      "is_intended_jaw": true
+    },
+    {
+      "gripper_geom": "gripper_proxy_4",
+      "workpiece_geom": "wp_proxy_78",
+      "minimum_signed_distance_mm": -0.0588131911454654,
+      "is_intended_jaw": true
+    },
+    {
+      "gripper_geom": "gripper_proxy_5",
+      "workpiece_geom": "wp_proxy_188",
+      "minimum_signed_distance_mm": 200.94091302732573,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_6",
+      "workpiece_geom": "wp_proxy_170",
+      "minimum_signed_distance_mm": 74.23129080059206,
+      "is_intended_jaw": false
+    }
+  ],
+  "fk_position_error_mm": 1.5277295184895837e-09,
+  "fk_orientation_error_deg": 1.3372771652041484e-09,
+  "integrated_state_unchanged": true,
+  "nonjaw_clear": true,
+  "paired_jaws": true,
+  "physical_holding_force_measured": false
+}

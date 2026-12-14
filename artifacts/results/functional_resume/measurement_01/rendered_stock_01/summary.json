@@ -1,0 +1,26 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_fixed_02",
+  "view": 3,
+  "pixel": [
+    650,
+    296
+  ],
+  "saved_mean_depth_m": 0.6976699233055115,
+  "saved_reference_depth_m": 0.6981432437896729,
+  "fresh_original_mesh_depth_m": 0.6979032754898071,
+  "fresh_updated_mesh_depth_m": 0.6976770162582397,
+  "fresh_nominal_reference_depth_m": 0.6981432437896729,
+  "meshes": [
+    {
+      "mesh": 2098,
+      "geom": "added_defect_0",
+      "vertex_z_range_m": [
+        0.3609200070003021,
+        0.36113685885502805
+      ],
+      "ray_intersection_camera_depth_m": 0.6982530719912152
+    }
+  ],
+  "integration_used": false,
+  "truth_used_for_control": false
+}

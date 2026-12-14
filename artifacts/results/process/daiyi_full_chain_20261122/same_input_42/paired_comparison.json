@@ -1,0 +1,65 @@
+{
+  "scope": "Same learned checkpoint, seed, CAD, initial stock, tool and views. Each version uses its own search, protections and release criteria. Current transfer comparison is internal to each current plan.",
+  "previous_belt_contact_candidates": 35,
+  "current_belt_contact_candidates": 15,
+  "previous": {
+    "entered": 42,
+    "report_passes": 7,
+    "normal_no_action": 6,
+    "nontrivial_passes": 1,
+    "observational_releases": null,
+    "executed": 22,
+    "motion_gate_passes": 21,
+    "unexpected_contacts": 0,
+    "motion_gate_rejections": 1,
+    "residual_at_or_below_0_30_after_machining": 2,
+    "geometry_and_motion_and_correct_objects": 1,
+    "initial_admitted": 91,
+    "initial_candidates_after_protection_check": 184,
+    "initial_protection_holds": 0,
+    "initial_f1_micro": 0.8832334214543694,
+    "matched": 50,
+    "visible": 79,
+    "generated": 84,
+    "stop_reasons": {
+      "followup_safety_rejected": 11,
+      "motion_safety_gate": 1,
+      "pass_budget_exhausted": 3,
+      "no_observed_excess_above_tolerance": 7,
+      "no_admitted_path": 20
+    }
+  },
+  "current": {
+    "entered": 42,
+    "report_passes": 6,
+    "normal_no_action": 6,
+    "nontrivial_passes": 0,
+    "observational_releases": 0,
+    "executed": 18,
+    "motion_gate_passes": 17,
+    "unexpected_contacts": 0,
+    "motion_gate_rejections": 1,
+    "residual_at_or_below_0_30_after_machining": 2,
+    "geometry_and_motion_and_correct_objects": 1,
+    "initial_admitted": 76,
+    "initial_candidates_after_protection_check": 162,
+    "initial_protection_holds": 20,
+    "initial_f1_micro": 0.9094149838137814,
+    "matched": 53,
+    "visible": 79,
+    "generated": 84,
+    "stop_reasons": {
+      "followup_safety_rejected": 7,
+      "motion_safety_gate": 1,
+      "no_admitted_path": 24,
+      "reinspection_requires_review": 8,
+      "pass_budget_exhausted": 2
+    }
+  },
+  "transfer_plan_comparison": {
+    "samples": 17,
+    "original_total_s": 6050.4654734640935,
+    "optimized_total_s": 3248.02700505731,
+    "shorter_fraction": 0.4631773341567874
+  }
+}

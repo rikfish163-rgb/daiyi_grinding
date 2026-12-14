@@ -1,0 +1,439 @@
+[
+  {
+    "condition": "complete",
+    "raw_points": 90001,
+    "display_voxels": 90001,
+    "root_segments": [
+      [
+        [
+          -0.13401858771270342,
+          0.008835084397538318,
+          0.3609998456491835
+        ],
+        [
+          -0.13376908849057928,
+          0.008822389031799337,
+          0.36099984543100316
+        ]
+      ]
+    ],
+    "support": {
+      "sampled_root_m": [
+        [
+          -0.13401858771270342,
+          0.008835084397538318,
+          0.3609998456491835
+        ],
+        [
+          -0.13376908849057928,
+          0.008822389031799337,
+          0.36099984543100316
+        ]
+      ],
+      "arc_mm": [
+        0.0,
+        0.24982200493920553
+      ],
+      "supported": [
+        true,
+        true
+      ],
+      "raw_witness_indices": [
+        26202,
+        26202
+      ],
+      "witness_view_indices": [
+        0,
+        0
+      ],
+      "cross_section_distance_mm": [
+        0.5834088345572763,
+        0.5834088345572763
+      ],
+      "supported_samples": 2,
+      "unsupported_samples": 0,
+      "segment_count": 1,
+      "source": "original measured points at actual camera feedback poses",
+      "voxel_centroids_used_for_support": false
+    },
+    "whole_section_supported_samples": 2,
+    "whole_section_bridges_all_samples": true,
+    "grid_origin_checks": [
+      {
+        "origin_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.0,
+          0.00025
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.00025,
+          0.0
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.00025,
+          0.00025
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.0,
+          0.0
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.0,
+          0.00025
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.00025,
+          0.0
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.00025,
+          0.00025
+        ],
+        "voxel_count": 90001,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      }
+    ]
+  },
+  {
+    "condition": "occluded",
+    "raw_points": 90000,
+    "display_voxels": 90000,
+    "root_segments": [],
+    "support": {
+      "sampled_root_m": [
+        [
+          -0.13401858771270342,
+          0.008835084397538318,
+          0.3609998456491835
+        ],
+        [
+          -0.13376908849057928,
+          0.008822389031799337,
+          0.36099984543100316
+        ]
+      ],
+      "arc_mm": [
+        0.0,
+        0.24982200493920553
+      ],
+      "supported": [
+        false,
+        false
+      ],
+      "raw_witness_indices": [
+        -1,
+        -1
+      ],
+      "witness_view_indices": [
+        -1,
+        -1
+      ],
+      "cross_section_distance_mm": [
+        null,
+        null
+      ],
+      "supported_samples": 0,
+      "unsupported_samples": 2,
+      "segment_count": 0,
+      "source": "original measured points at actual camera feedback poses",
+      "voxel_centroids_used_for_support": false
+    },
+    "whole_section_supported_samples": 1,
+    "whole_section_bridges_all_samples": false,
+    "grid_origin_checks": [
+      {
+        "origin_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.0,
+          0.00025
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.00025,
+          0.0
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.00025,
+          0.00025
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.0,
+          0.0
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.0,
+          0.00025
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.00025,
+          0.0
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.00025,
+          0.00025
+        ],
+        "voxel_count": 90000,
+        "segment_count": 0,
+        "unsupported_samples": 2,
+        "same_raw_witnesses": true
+      }
+    ]
+  },
+  {
+    "condition": "sparse",
+    "raw_points": 51121,
+    "display_voxels": 51121,
+    "root_segments": [
+      [
+        [
+          -0.13401858771270342,
+          0.008835084397538318,
+          0.3609998456491835
+        ],
+        [
+          -0.13376908849057928,
+          0.008822389031799337,
+          0.36099984543100316
+        ]
+      ]
+    ],
+    "support": {
+      "sampled_root_m": [
+        [
+          -0.13401858771270342,
+          0.008835084397538318,
+          0.3609998456491835
+        ],
+        [
+          -0.13376908849057928,
+          0.008822389031799337,
+          0.36099984543100316
+        ]
+      ],
+      "arc_mm": [
+        0.0,
+        0.24982200493920553
+      ],
+      "supported": [
+        true,
+        true
+      ],
+      "raw_witness_indices": [
+        16781,
+        16781
+      ],
+      "witness_view_indices": [
+        0,
+        0
+      ],
+      "cross_section_distance_mm": [
+        0.5834088345572763,
+        0.5834088345572763
+      ],
+      "supported_samples": 2,
+      "unsupported_samples": 0,
+      "segment_count": 1,
+      "source": "original measured points at actual camera feedback poses",
+      "voxel_centroids_used_for_support": false
+    },
+    "whole_section_supported_samples": 2,
+    "whole_section_bridges_all_samples": true,
+    "grid_origin_checks": [
+      {
+        "origin_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.0,
+          0.00025
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.00025,
+          0.0
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.0,
+          0.00025,
+          0.00025
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.0,
+          0.0
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.0,
+          0.00025
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.00025,
+          0.0
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      },
+      {
+        "origin_m": [
+          0.00025,
+          0.00025,
+          0.00025
+        ],
+        "voxel_count": 51121,
+        "segment_count": 1,
+        "unsupported_samples": 0,
+        "same_raw_witnesses": true
+      }
+    ]
+  }
+]

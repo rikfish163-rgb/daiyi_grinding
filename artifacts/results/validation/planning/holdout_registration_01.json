@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "task": "planning_stress",
+  "frozen_at": "2026-11-23T17:31:17.414409+08:00",
+  "frozen_before_improvement": true,
+  "development_regressions": [
+    {
+      "case": "burr",
+      "seed": 9903,
+      "purpose": "historical tracking failure diagnosis only"
+    },
+    {
+      "case": "thin",
+      "seed": 120483,
+      "purpose": "known grinding regression; never independent holdout"
+    }
+  ],
+  "holdout": [
+    {
+      "case": "thin",
+      "seed": 2026112307,
+      "grasp_setup": "original",
+      "tool": "belt",
+      "workpiece_profile": "097_thin_seam"
+    },
+    {
+      "case": "thin",
+      "seed": 2026112311,
+      "grasp_setup": "original",
+      "tool": "belt",
+      "workpiece_profile": "097_thin_seam"
+    }
+  ],
+  "stress_holdout_seeds": [
+    2026112321,
+    2026112327
+  ],
+  "rules": [
+    "holdout not used for candidate, feed, threshold or controller selection",
+    "one full segment is counted only after complete command preflight",
+    "whole workpiece counts require all original segments and independent quality release",
+    "fixture change requires new plan binding"
+  ],
+  "original_strategy_inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_planning.py",
+      "sha256": "70af202094e94729c80b3da3051e11aab33894ac08cc2b77e0f8966468711d4e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_transfers.py",
+      "sha256": "f8b1018b543a07d195e1857c692dc11abb39da1a5ae069b926635b287ab41317"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_motion.py",
+      "sha256": "8a216c76bcfc392e9cf5759925f4ee86c0a55d393ead93783ff399891149e087"
+    }
+  ]
+}

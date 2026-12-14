@@ -1,0 +1,49 @@
+{
+  "thread_settings": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MUJOCO_GL": "egl"
+  },
+  "checks": [
+    {
+      "name": "related_tests",
+      "command": [
+        ".venv/bin/python",
+        "-c",
+        "import sys, unittest; l=unittest.TestLoader(); s=unittest.TestSuite(); [s.addTests(l.discover('tests',pattern=p)) for p in ['test_shape_similarity.py','test_shape_sampling.py','test_registration_stress.py','test_root_localization.py','test_root_sampling.py']]; r=unittest.TextTestRunner(verbosity=2).run(s); sys.exit(not r.wasSuccessful())"
+      ],
+      "returncode": 0,
+      "log": "related_tests.log",
+      "test_count": 45
+    },
+    {
+      "name": "ruff_check",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "log": "ruff_check.log"
+    },
+    {
+      "name": "ruff_format",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "log": "ruff_format.log"
+    }
+  ],
+  "full_verify_owner": "parent thread; not duplicated by implementation sub-agent"
+}

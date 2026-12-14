@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "counts": {
+    "trials": 17,
+    "operations": 27,
+    "segments": 52,
+    "views": 274,
+    "labeled_views": 258,
+    "empty_local_clouds": 0,
+    "local_points": 800554,
+    "trace_samples": 32554,
+    "high_rate_trace_samples": 108979,
+    "normal_controls": 4
+  },
+  "initial_condition_groups": 12,
+  "max_reprojection_px": 8.04448401368063e-05,
+  "max_contact_roundtrip_m": 1.8348618846614387e-15
+}

@@ -1,0 +1,111 @@
+{
+  "quantity": "registered_region_observed_upper_mm",
+  "tolerance_mm": [
+    -0.3,
+    0.3
+  ],
+  "runs": [
+    {
+      "source_result": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_01/result.json",
+      "source_views": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_01/rescan_01_views.json",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_01/rescan_02_views.json"
+      ],
+      "task_status": "partial",
+      "removal_rate_mm_s": 0.009,
+      "rounds": [
+        {
+          "execution_round": 1,
+          "executed_path_count": 4,
+          "depth_frame_count": 150,
+          "stopping_reason": "followup_planning",
+          "regions": [
+            {
+              "id": 1,
+              "status": "needs_rework",
+              "lower_peak_mm": -0.032702684563654626,
+              "upper_peak_mm": 0.4358406744364704
+            },
+            {
+              "id": 2,
+              "status": "needs_rework",
+              "lower_peak_mm": -0.034924283277256,
+              "upper_peak_mm": 0.3491151015280624
+            }
+          ]
+        },
+        {
+          "execution_round": 2,
+          "executed_path_count": 4,
+          "depth_frame_count": 150,
+          "stopping_reason": "reinspection_requires_review",
+          "regions": [
+            {
+              "id": 1,
+              "status": "needs_rework",
+              "lower_peak_mm": -0.03593312789822913,
+              "upper_peak_mm": 0.36217159230665863
+            },
+            {
+              "id": 2,
+              "status": "uncertain_measurement",
+              "lower_peak_mm": -0.03868890441843244,
+              "upper_peak_mm": 0.30606091894945586
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_result": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03/result.json",
+      "source_views": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03/rescan_01_views.json",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03/rescan_02_views.json"
+      ],
+      "task_status": "complete",
+      "removal_rate_mm_s": 0.009,
+      "rounds": [
+        {
+          "execution_round": 1,
+          "executed_path_count": 4,
+          "depth_frame_count": 150,
+          "stopping_reason": "followup_planning",
+          "regions": [
+            {
+              "id": 1,
+              "status": "needs_rework",
+              "lower_peak_mm": -0.03270268456359913,
+              "upper_peak_mm": 0.4358406744364704
+            },
+            {
+              "id": 2,
+              "status": "needs_rework",
+              "lower_peak_mm": -0.0349242832773115,
+              "upper_peak_mm": 0.3491151015280624
+            }
+          ]
+        },
+        {
+          "execution_round": 2,
+          "executed_path_count": 3,
+          "depth_frame_count": 54,
+          "stopping_reason": "observed_regions_verified",
+          "regions": [
+            {
+              "id": 1,
+              "status": "verified",
+              "lower_peak_mm": -0.07647585217830752,
+              "upper_peak_mm": 0.07711299606588216
+            },
+            {
+              "id": 2,
+              "status": "verified",
+              "lower_peak_mm": -0.07424457414958191,
+              "upper_peak_mm": 0.07392900550799614
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

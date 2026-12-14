@@ -17,12 +17,12 @@
 | 其他完整例 | 新薄批缝、团队先验批缝和毛刺六个 `complete` 记录 |
 | 正常件 | `normal_9904_01` 零候选、零加工，`no_defect_detected` |
 
-主入口与可复跑命令见 [README](../../README.md#离线加工与结果示例)；
+主入口与可复跑命令见[离线加工与结果示例](../experiment_guide.md#离线加工与结果示例)；
 完整加工页为
-[有限率回磨示例](../../runs/enterprise_offline_20261123/functional_resume/examples_success_thin_120483_finite_03/index.html)，
+有限率回磨示例（本地 `runs/enterprise_offline_20261123/functional_resume/examples_success_thin_120483_finite_03/index.html`），
 原始记录为
-[result.json](../../runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03/result.json)，
-[调用记录](../../runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03.invocation.json)
+[result.json](../../artifacts/results/functional_resume/thin_120483_finite_03/result.json)，
+[调用记录](../../artifacts/results/functional_resume/thin_120483_finite_03.invocation.json)
 保存当前实现的独立复跑。
 [功能说明](../functional_grinding_20261123.md)保存各工况、逐轮区间、实际段数与限制。
 
@@ -33,12 +33,12 @@
 独立低位固定相机已实际补见新毛刺的外壁。单姿态与分段规划共用既有法向退让，
 新外壁段已完成识别、规划、实际磨削和独立复检；顶面 `review` 仍有正超差，
 整件保持 `partial`，见
-[低位毛刺加工页](../../runs/enterprise_offline_20261123/functional_resume/examples_partial_burr_2026112397_low_camera_02/index.html)。
+低位毛刺加工页（本地 `runs/enterprise_offline_20261123/functional_resume/examples_partial_burr_2026112397_low_camera_02/index.html`）。
 断续目标的高分辨率补采已恢复 CAD 支持，初始法向 P80 低于门限；
 局部名义轨迹依据历史独立重复量测的正下界，按全件离线语义重新准入，
 因加工姿态夹爪与砂带前部结构干涉而拒绝。本次没有磨削命令及磨后观测，
 新加工前量测没有提供新的超容差下界确认，见
-[实体准入报告](../../runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_admission_01/report.md)。
+实体准入报告（本地 `runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_admission_01/report.md`）。
 
 | 扩展工况 | 实际执行与量测 |
 | --- | --- |
@@ -63,11 +63,11 @@
 | `scripts/verify.sh` | 368 项测试通过，退出 0 |
 | 感知与软件入口 | mixed 14 条路径、normal 0 条路径 |
 
-[规定检查回执](../../runs/enterprise_offline_20261123/functional_resume/verification_functional_01/required_checks.json)
-及[完整验证日志](../../runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify_after_rss.log)
+[规定检查回执](../../artifacts/results/functional_resume/verification_functional_01/required_checks.json)
+及完整验证日志（本地 `runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify_after_rss.log`）
 保存实际运行结果。入口产物位于
-[mixed](../../runs/verification-J3yJfXqP/mixed/result.json)与
-[normal](../../runs/verification-J3yJfXqP/normal/result.json)。
+mixed（本地 `runs/verification-J3yJfXqP/mixed/result.json`）与
+normal（本地 `runs/verification-J3yJfXqP/normal/result.json`）。
 
 Linux `wait4` 的 RSS 是进程全生命周期峰值，包含 fork/exec 前的启动内存。
 大小任务的比较测试从轻量独立解释器启动，与统一运行器 CLI 的运行方式一致。

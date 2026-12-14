@@ -1,0 +1,5 @@
+run,rescan,pass_index,region_id,status,status_reason,observed_anchors,anchors,lower_peak_mm,upper_peak_mm,peak_estimate_mm,upper_peak_anchor_index,upper_peak_positive_view,upper_peak_positive_view_samples,repeated_positive_anchor_count,round_selected_positive_anchor_count,round_regrind_path_count,regrind_reason,stopping_reason
+thin_120483_finite_01,1,0,1,needs_rework,positive_excess,96,96,-0.032702684563654626,0.4358406744364704,0.4198308378799443,26,0,25,20,24,4,local_regrind,followup_planning
+thin_120483_finite_01,1,0,2,needs_rework,positive_excess,49,49,-0.034924283277256,0.3491151015280624,0.33532597459898306,26,4,25,4,24,4,local_regrind,followup_planning
+thin_120483_finite_01,2,1,1,needs_rework,positive_excess,96,96,-0.03593312789822913,0.36217159230665863,0.34357649213523506,25,1,25,7,0,0,uncertain_reinspection,reinspection_requires_review
+thin_120483_finite_01,2,1,2,uncertain_measurement,upper_uncertainty,49,49,-0.03868890441843244,0.30606091894945586,0.2893897245056887,24,1,25,0,0,0,uncertain_reinspection,reinspection_requires_review

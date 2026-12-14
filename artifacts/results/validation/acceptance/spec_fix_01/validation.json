@@ -1,0 +1,164 @@
+{
+  "schema": "daiyi-enterprise-spec-fix-validation-v1",
+  "created_at": "2026-11-23T19:24:57.228344+08:00",
+  "scope": "three exclusive acceptance files; pure Python read-only historical evaluation and explicitly synthetic contract rehearsal",
+  "ready_to_freeze": true,
+  "final_files": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/enterprise_acceptance.py",
+      "sha256": "8bbd4d5860750f440d989eadfe3e039db020e3e2c4032fce175ed35c3373084b",
+      "snapshot": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/after/enterprise_acceptance.py",
+      "snapshot_sha256": "8bbd4d5860750f440d989eadfe3e039db020e3e2c4032fce175ed35c3373084b",
+      "before_sha256": "0091aa2bb0b3a3029adf5c9eea0a983956b88d254045e06735914ff01ebb03ad"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/tests/test_enterprise_acceptance.py",
+      "sha256": "c926829052efde35ebc3db4629f96ad524976fc5cc17ca61c9f4f7165fbb6324",
+      "snapshot": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/after/test_enterprise_acceptance.py",
+      "snapshot_sha256": "c926829052efde35ebc3db4629f96ad524976fc5cc17ca61c9f4f7165fbb6324",
+      "before_sha256": "2e6ba43b9be709bca42f11e824d4f2191aa4fb4b552b1b89ca9e9a1ac182566e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/docs/enterprise_acceptance_20261123.md",
+      "sha256": "4415f70fdd6d8c509587e7f1ecb589d5a36874a86df37fbf61adc035218416a8",
+      "snapshot": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/after/enterprise_acceptance_20261123.md",
+      "snapshot_sha256": "4415f70fdd6d8c509587e7f1ecb589d5a36874a86df37fbf61adc035218416a8",
+      "before_sha256": "d71628647dc02e96114226c028d1f0954f2b014bc424339cf0b76a2bb65660b2"
+    }
+  ],
+  "repair_patch": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/repair_changes.patch",
+    "sha256": "91fc3da4a780b4ba3ab1822cce0d9fd8fe2bedfd6d53fe5ac98ee9f901c9f8e1"
+  },
+  "baseline": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/recheck_02/evidence.json",
+    "sha256": "49fcddf569d6a42575f5933cff75cb58c8f3d93f7c158d3b3dbff54c7ced2103"
+  },
+  "cli_evidence": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/cli_01/evidence.json",
+    "sha256": "372249f5d4c23cae0a3879485f20fd1ed7c01ae3e70ff3b724f620eeadd24913"
+  },
+  "suite_summary": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/cli_01/synthetic_suite/suite_summary.json",
+    "sha256": "e7fe426c21dc31ed0db653d7c7fea6956f986e22a47ebfac8f453cfdded58bde"
+  },
+  "checks": {
+    "tests": {
+      "passed": 51,
+      "acceptance_module": 42,
+      "existing_workstation_quality": 9,
+      "returncode": 0,
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/tests_01.log",
+      "sha256": "914812a0594506df4c98309059d332110784109d8cedce4684642356cf48f262"
+    },
+    "ruff_check": {
+      "returncode": 0,
+      "files": 2,
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/ruff_check_01.log",
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "ruff_format": {
+      "returncode": 0,
+      "files": 2,
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/ruff_format_01.log",
+      "sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938"
+    },
+    "cli": {
+      "returncode": 0,
+      "synthetic_cases": 44,
+      "expected_decisions_reproduced": 44,
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/spec_fix_01/cli_01.log",
+      "sha256": "7c11f0a6bd739a55db5f35dbe650faa768067e1d4d0caa6d1dd2e787d6aa16b2"
+    },
+    "history_comparison": {
+      "same_input_42": {
+        "all_original_fields_identical": true,
+        "before": {
+          "assessed_runs": 42,
+          "normal_no_action_controls": 6,
+          "nontrivial_complete_cycles": 0,
+          "executed_runs": 18,
+          "motion_gate_passes": 17,
+          "real_enterprise_acceptances": 0
+        },
+        "after": {
+          "assessed_runs": 42,
+          "normal_no_action_controls": 6,
+          "nontrivial_complete_cycles": 0,
+          "executed_runs": 18,
+          "executed_feedback_accepted": 18,
+          "executed_feedback_rejected": 0,
+          "executed_feedback_unknown": 0,
+          "execution_unknown_runs": 0,
+          "motion_gate_passes": 17,
+          "real_enterprise_acceptances": 0
+        }
+      },
+      "final_seven": {
+        "all_original_fields_identical": true,
+        "before": {
+          "assessed_runs": 7,
+          "normal_no_action_controls": 1,
+          "nontrivial_complete_cycles": 0,
+          "executed_runs": 5,
+          "motion_gate_passes": 5,
+          "real_enterprise_acceptances": 0
+        },
+        "after": {
+          "assessed_runs": 7,
+          "normal_no_action_controls": 1,
+          "nontrivial_complete_cycles": 0,
+          "executed_runs": 5,
+          "executed_feedback_accepted": 5,
+          "executed_feedback_rejected": 0,
+          "executed_feedback_unknown": 0,
+          "execution_unknown_runs": 0,
+          "motion_gate_passes": 5,
+          "real_enterprise_acceptances": 0
+        }
+      }
+    },
+    "history_input_integrity": {
+      "pass": 49
+    },
+    "history_raw_execution_quality_reports_retained": 23,
+    "feedback_denominator_fixtures": {
+      "execution_feedback_rejected": {
+        "assessed_runs": 2,
+        "normal_no_action_controls": 0,
+        "nontrivial_complete_cycles": 1,
+        "executed_runs": 2,
+        "executed_feedback_accepted": 1,
+        "executed_feedback_rejected": 1,
+        "executed_feedback_unknown": 0,
+        "execution_unknown_runs": 0,
+        "motion_gate_passes": 1,
+        "real_enterprise_acceptances": 0
+      },
+      "execution_feedback_absent": {
+        "assessed_runs": 2,
+        "normal_no_action_controls": 0,
+        "nontrivial_complete_cycles": 1,
+        "executed_runs": 2,
+        "executed_feedback_accepted": 1,
+        "executed_feedback_rejected": 1,
+        "executed_feedback_unknown": 0,
+        "execution_unknown_runs": 0,
+        "motion_gate_passes": 1,
+        "real_enterprise_acceptances": 0
+      }
+    },
+    "prior_evidence": {
+      "manifest_records": 1230,
+      "unique_files_checked": 821,
+      "all_unchanged": true,
+      "mismatches": []
+    }
+  },
+  "enterprise_acceptance_passed": false,
+  "virtual_800h_is_real_800h": false,
+  "new_hardware_or_real_measurements": false,
+  "mujoco_or_models_executed": false,
+  "in_memory_real_clock_schema_fixture_is_field_evidence": false,
+  "git_commit_reset_worktree_used": false
+}

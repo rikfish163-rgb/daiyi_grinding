@@ -1,0 +1,62 @@
+{
+  "source": "direct signed MuJoCo geometry distances, bypassing only the intentional body exclusion for audit",
+  "rows": [
+    {
+      "gripper_geom": "gripper_proxy_0",
+      "workpiece_geom": "wp_proxy_88",
+      "minimum_signed_distance_mm": 71.34424074294252,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_1",
+      "workpiece_geom": "wp_proxy_132",
+      "minimum_signed_distance_mm": 2.7025366926279926,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_2",
+      "workpiece_geom": "wp_proxy_44",
+      "minimum_signed_distance_mm": 2.7025366915519227,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_3",
+      "workpiece_geom": "wp_proxy_127",
+      "minimum_signed_distance_mm": -0.15768078254702655,
+      "is_intended_jaw": true
+    },
+    {
+      "gripper_geom": "gripper_proxy_4",
+      "workpiece_geom": "wp_proxy_39",
+      "minimum_signed_distance_mm": -0.15768078350035855,
+      "is_intended_jaw": true
+    },
+    {
+      "gripper_geom": "gripper_proxy_5",
+      "workpiece_geom": "wp_proxy_86",
+      "minimum_signed_distance_mm": 211.47340003714726,
+      "is_intended_jaw": false
+    },
+    {
+      "gripper_geom": "gripper_proxy_6",
+      "workpiece_geom": "wp_proxy_88",
+      "minimum_signed_distance_mm": 74.56907714559402,
+      "is_intended_jaw": false
+    }
+  ],
+  "collision_pieces": 176,
+  "fk_position_error_mm": 2.462319132998562e-10,
+  "fk_orientation_error_deg": 1.8355320993282333e-10,
+  "integrated_state_unchanged": true,
+  "paired_jaws": true,
+  "nonjaw_clear": true,
+  "physical_holding_force_measured": false,
+  "package_reference": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/package/wp_902.json",
+    "sha256": "132fbcf55c9d19186e6ab4219832e822d3a55fcbe0fa10020057552183c24013"
+  },
+  "nominal_cad_reference": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads/wp_s02_c0.stl",
+    "sha256": "2168572cf3aed63aa3e936991feebf795abebab23f8843f3403feaa989334a78"
+  }
+}

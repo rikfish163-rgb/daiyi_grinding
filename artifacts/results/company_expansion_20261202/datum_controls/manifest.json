@@ -1,0 +1,79 @@
+{
+  "views": [
+    {
+      "case": "021",
+      "view": "above",
+      "observed": 218266,
+      "protected": 0,
+      "file": "021_above.npz"
+    },
+    {
+      "case": "021",
+      "view": "oblique_above",
+      "observed": 135023,
+      "protected": 65,
+      "file": "021_oblique_above.npz"
+    },
+    {
+      "case": "021",
+      "view": "side",
+      "observed": 97279,
+      "protected": 857,
+      "file": "021_side.npz"
+    },
+    {
+      "case": "021",
+      "view": "oblique_below",
+      "observed": 124701,
+      "protected": 16899,
+      "file": "021_oblique_below.npz"
+    },
+    {
+      "case": "021",
+      "view": "below",
+      "observed": 119653,
+      "protected": 27450,
+      "file": "021_below.npz"
+    },
+    {
+      "case": "097",
+      "view": "above",
+      "observed": 217864,
+      "protected": 0,
+      "file": "097_above.npz"
+    },
+    {
+      "case": "097",
+      "view": "oblique_above",
+      "observed": 134005,
+      "protected": 0,
+      "file": "097_oblique_above.npz"
+    },
+    {
+      "case": "097",
+      "view": "side",
+      "observed": 75724,
+      "protected": 0,
+      "file": "097_side.npz"
+    },
+    {
+      "case": "097",
+      "view": "oblique_below",
+      "observed": 113175,
+      "protected": 1720,
+      "file": "097_oblique_below.npz"
+    },
+    {
+      "case": "097",
+      "view": "below",
+      "observed": 118000,
+      "protected": 3626,
+      "file": "097_below.npz"
+    }
+  ],
+  "independent_CAD": 2,
+  "fixtures_rendered": false,
+  "mechanical_access_verified": false,
+  "normal_only": true,
+  "physical_measurements": false
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "daiyi-real-normal-synthesis-demo-v1",
+  "seed": 20261124,
+  "base_scan_provenance": {
+    "observation_file": "/home/dianrobot/daiyi_grinding/runs/data_reuse_20261121/team_prior_batch_01/casting_normal_seed9302/view_00_observation.npz",
+    "observation_case": "casting_normal",
+    "scan_origin": "saved_offline_simulation",
+    "source_seed": 9302,
+    "crop_xyxy_exclusive": [
+      100,
+      160,
+      780,
+      520
+    ],
+    "enterprise_real_scan": false
+  },
+  "paired_bundle_verification": [
+    {
+      "sample_id": "097_normal_control_s20261124",
+      "feature_shape": [
+        11,
+        360,
+        680
+      ],
+      "finite_sensor_features": true,
+      "class_pixels": {
+        "0": 244800,
+        "1": 0,
+        "2": 0
+      },
+      "depth_protrusion_error_mm": 0.0
+    },
+    {
+      "sample_id": "097_normal_injected_s20261124",
+      "feature_shape": [
+        11,
+        360,
+        680
+      ],
+      "finite_sensor_features": true,
+      "class_pixels": {
+        "0": 244778,
+        "1": 13,
+        "2": 9
+      },
+      "depth_protrusion_error_mm": 0.0
+    }
+  ],
+  "injected_defects": [
+    {
+      "instance": 1,
+      "kind": "flash",
+      "center_xy": [
+        622,
+        132
+      ],
+      "height_mm": 1.7430433135164876,
+      "length_mm": 27.335099006201688,
+      "width_mm": 0.9257907714545369,
+      "angle_rad": 1.2058532238006592
+    },
+    {
+      "instance": 2,
+      "kind": "burr",
+      "center_xy": [
+        34,
+        160
+      ],
+      "height_mm": 0.9323665968909054,
+      "length_mm": 4.707661329181025,
+      "width_mm": 5.123569500642373,
+      "angle_rad": 2.3254174029083923
+    }
+  ],
+  "harvests": {
+    "thin_120483_finite_03": {
+      "manifest": "hard_examples_thin/hard_examples_manifest.json",
+      "run_status": "complete",
+      "evidence_scope": "simulation",
+      "example_count": 2,
+      "by_kind": {
+        "persistent_positive_residual": 2
+      }
+    },
+    "burr_2026112397_low_camera_02": {
+      "manifest": "hard_examples_burr/hard_examples_manifest.json",
+      "run_status": "partial",
+      "evidence_scope": "simulation",
+      "example_count": 3,
+      "by_kind": {
+        "review_region": 3
+      }
+    }
+  },
+  "limitations": [
+    "正常输入来自历史离线模拟观测，不是企业实采扫描。",
+    "缺陷是轴向毫米级合成轮廓；未进行企业真实缺陷或计量验证。",
+    "残余与 review 难例是有来源的观测候选，进入监督训练前须定位并复核标签。",
+    "注入样本可由 load_scaled_bundle 直接读取；难例采样权重需由训练编排显式接入。"
+  ],
+  "reproduce_command": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -I /home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/real_normal_demo/demo.py --output /home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/real_normal_demo/example_reproduced --seed 20261124"
+}

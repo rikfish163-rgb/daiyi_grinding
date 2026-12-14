@@ -1,0 +1,15 @@
+{
+  "schema": "daiyi-company-paired-dataset-v1",
+  "mode": "files_all_arrays_one_per_case",
+  "record_files_checked": 39600,
+  "unique_geometry_instances": 1100,
+  "point_count_from_manifest": 2301573412,
+  "zero_group_leakage": true,
+  "errors": [],
+  "passed": true,
+  "physical_validation": false,
+  "reachability_reviewed": false,
+  "manifest_sha256": "70a4f8bb6d73bf35911bdc7e5d60441b30579f565207786cf7a2d72a808cd416",
+  "plan_sha256": "f2ebe9e57d7888ca2aab96c7b14917fd34b7ab9fe15885e09474569d966c2c51",
+  "scope": "all required files; arrays/points one pre-view per independent case"
+}

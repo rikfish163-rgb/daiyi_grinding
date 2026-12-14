@@ -1,0 +1,27 @@
+{
+  "footprint_03": {
+    "estimated_peak_mm": 0.24929950623977828,
+    "estimated_vertices_over_limit": 0,
+    "scope": "synthetic post-hoc scoring only, nominal interpolated poses, unlimited local removal, radius evaluated at base vertices, no dynamics"
+  },
+  "verified_side_removal": {
+    "estimated_peak_mm": 0.23414251631313304,
+    "estimated_vertices_over_limit": 0,
+    "scope": "synthetic post-hoc scoring only, nominal interpolated poses, unlimited local removal, radius evaluated at base vertices, no dynamics"
+  },
+  "holdout_mixed_131205": {
+    "estimated_peak_mm": 0.43460974688002385,
+    "estimated_vertices_over_limit": 2,
+    "scope": "synthetic post-hoc scoring only, nominal interpolated poses, unlimited local removal, radius evaluated at base vertices, no dynamics"
+  },
+  "endpoint_131205": {
+    "estimated_peak_mm": 0.43460974688002385,
+    "estimated_vertices_over_limit": 2,
+    "scope": "synthetic post-hoc scoring only, nominal interpolated poses, unlimited local removal, radius evaluated at base vertices, no dynamics"
+  },
+  "endpoint_131204": {
+    "estimated_peak_mm": 0.2329232156142562,
+    "estimated_vertices_over_limit": 0,
+    "scope": "synthetic post-hoc scoring only, nominal interpolated poses, unlimited local removal, radius evaluated at base vertices, no dynamics"
+  }
+}

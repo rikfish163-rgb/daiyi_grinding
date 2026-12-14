@@ -1,0 +1,14 @@
+{
+  "case": "normal",
+  "scope": "photo_approximation_research_simulation",
+  "physical_controller_used": false,
+  "truth_used_for_control": false,
+  "enterprise_acceptance_passed": false,
+  "executions": [],
+  "model_load_seconds": 6.287457405000055,
+  "stop_reason": "cad_tooling_audit",
+  "error": {
+    "type": "ValueError",
+    "message": "研究装载初始障碍碰撞：[{'pair': ['rob_link4_col', 'gripper_proxy_0'], 'penetration_mm': 138.5767442407067}, {'pair': ['rob_link4_col', 'gripper_proxy_1'], 'penetration_mm': 67.30643736724946}, {'pair': ['rob_link4_col', 'gripper_proxy_2'], 'penetration_mm': 58.97846330037829}, {'pair': ['rob_link4_col', 'gripper_proxy_6'], 'penetration_mm': 146.91674994041838}, {'pair': ['rob_link4_col', 'gripper_proxy_6'], 'penetration_mm': 146.61454405719203}, {'pair': ['rob_link4_col', 'wp_proxy_0'], 'penetration_mm': 38.46912894919084}, {'pair': ['rob_link4_col', 'wp_proxy_2'], 'penetration_mm': 29.501565348345817}, {'pair': ['rob_link4_col', 'wp_proxy_8'], 'penetration_mm': 35.9459317650439}, {'pair': ['rob_link4_col', 'wp_proxy_11'], 'penetration_mm': 24.966665701901384}, {'pair': ['rob_link4_col', 'wp_proxy_16'], 'penetration_mm': 27.230982903278868}, {'pair': ['rob_link4_col', 'wp_proxy_25'], 'penetration_mm': 5.83817930553876}, {'pair': ['rob_link4_col', 'wp_proxy_131'], 'penetration_mm': 5.609611649883023}, {'pair': ['rob_link4_col', 'wp_proxy_139'], 'penetration_mm': 27.23098419921839}, {'pair': ['rob_link4_col', 'wp_proxy_148'], 'penetration_mm': 35.94593009326183}, {'pair': ['rob_link4_col', 'wp_proxy_151'], 'penetration_mm': 24.696273796180765}, {'pair': ['rob_link4_col', 'wp_proxy_156'], 'penetration_mm': 38.46912775599919}, {'pair': ['rob_link4_col', 'wp_proxy_159'], 'penetration_mm': 29.5623895186225}, {'pair': ['rob_link5_col', 'wp_proxy_8'], 'penetration_mm': 5.9459317650438495}, {'pair': ['rob_link5_col', 'wp_proxy_148'], 'penetration_mm': 5.945930093261776}, {'pair': ['rob_link5_col', 'wp_proxy_156'], 'penetration_mm': 8.469127755999144}]"
+  }
+}

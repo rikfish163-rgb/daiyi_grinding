@@ -1,0 +1,11 @@
+{
+  "seed": 131202,
+  "case": "seam",
+  "mode": "clearance",
+  "views": "multi",
+  "max_passes": 3,
+  "removal_rate_mm_s": 2.0,
+  "workpiece_id": "021",
+  "detector": "cad",
+  "output": "runs/enterprise_offline_20261123/precision_20261213_01/baseline_021"
+}

@@ -1,0 +1,331 @@
+{
+  "source": {
+    "repository": "https://huggingface.co/datasets/charlesH777/WeldGrind-Dataset",
+    "revision": "f422bf01fe770718a703ef6d4744cf2b9cea0b81",
+    "archive_sha256": "30ff4e48f1ebde8a3b74845403ea06df5822def7a2ee01607811b71d888e228a",
+    "train_manifest_sha256": "1bcaac751cb884f9173a98bd0776200494d362394991aa273cf64cf8db4de1dc",
+    "verification_receipt_sha256": "066892a382defa365ca4c6388f49c113960082fdaf96cdf270a880e0b472bc7b",
+    "optimizer_training_samples": 2260,
+    "compact_training_instances": 1260,
+    "validation_or_test_used_to_fit": false
+  },
+  "source_kind": "synthetic",
+  "real_097_scan_used": false,
+  "trained_model_used": false,
+  "training_cohorts": {
+    "old": 1000,
+    "new": 1260
+  },
+  "shape_counts": {
+    "butt_plate": 340,
+    "t_joint": 330,
+    "l_joint": 330,
+    "box": 420,
+    "cylinder": 420,
+    "sphere": 420
+  },
+  "semantic_counts": {
+    "502": 238,
+    "602": 1560,
+    "503": 462
+  },
+  "compact_height_mm": {
+    "count": 1260,
+    "min": 0.8007409812694145,
+    "p05": 0.8274383042157372,
+    "median": 1.0766709701675135,
+    "p95": 1.3249321815567532,
+    "max": 1.3499039858597048
+  },
+  "compact_major_diameter_mm": {
+    "count": 1260,
+    "min": 3.603007536344714,
+    "p05": 3.704657676727981,
+    "median": 4.899334986570855,
+    "p95": 6.070944465249936,
+    "max": 6.197230529894194
+  },
+  "compact_minor_diameter_mm": {
+    "count": 1260,
+    "min": 2.1004004498398343,
+    "p05": 2.173395197556187,
+    "median": 2.8606146378156048,
+    "p95": 3.5115092833739685,
+    "max": 3.5990849090963737
+  },
+  "sensor_measurements": [
+    {
+      "sample_id": "primitive_box_001_state_01",
+      "optimizer_split": "train",
+      "family": "box",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11993149320091363,
+      "depth_bias_mm": 0.0001239776611328125,
+      "valid_clean_pixels": 262144,
+      "missing_fraction_on_clean_foreground": 0.00301361083984375,
+      "source_sha256": "1b7b77eec962334195f63e8471db8e465d9f29400bc8c254d6e6a6396946964d"
+    },
+    {
+      "sample_id": "primitive_box_001_state_02",
+      "optimizer_split": "train",
+      "family": "box",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11939137589169257,
+      "depth_bias_mm": -0.000484466552734375,
+      "valid_clean_pixels": 262144,
+      "missing_fraction_on_clean_foreground": 0.003009796142578125,
+      "source_sha256": "1b256acca7cb47d4620b23e8615e54d3c78f43f835263152a0128f3a81ab050c"
+    },
+    {
+      "sample_id": "primitive_box_001_state_03",
+      "optimizer_split": "train",
+      "family": "box",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11970243821637486,
+      "depth_bias_mm": -0.0001373291015625,
+      "valid_clean_pixels": 262144,
+      "missing_fraction_on_clean_foreground": 0.002986907958984375,
+      "source_sha256": "99037774b4e43535664543871f844b6caf47a7b1870461fa1d5ceaf1d749dbe5"
+    },
+    {
+      "sample_id": "workpiece_001_state_01",
+      "optimizer_split": "train",
+      "family": "butt_plate",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.12028497311532532,
+      "depth_bias_mm": 0.000396728515625,
+      "valid_clean_pixels": 882626,
+      "missing_fraction_on_clean_foreground": 0.0029842764659097076,
+      "source_sha256": "e90fdbd7991581a70932ea3669a2b8afaae5031cc23ec4452c1d6b8d013aa459"
+    },
+    {
+      "sample_id": "workpiece_001_state_02",
+      "optimizer_split": "train",
+      "family": "butt_plate",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11988907561118423,
+      "depth_bias_mm": -0.00025177001953125,
+      "valid_clean_pixels": 921600,
+      "missing_fraction_on_clean_foreground": 0.002965494791666634,
+      "source_sha256": "93179ae35f0134a52f370e4a1ebf9fa12bfa9a6e15dbd2a47d40c7981040f53e"
+    },
+    {
+      "sample_id": "workpiece_001_state_03",
+      "optimizer_split": "train",
+      "family": "butt_plate",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11986645289666188,
+      "depth_bias_mm": -0.0001373291015625,
+      "valid_clean_pixels": 868692,
+      "missing_fraction_on_clean_foreground": 0.0029342966206664656,
+      "source_sha256": "2208bcf605af0ff41d811424bd631a16d22a738909b4f72aa75170e2c583cc71"
+    },
+    {
+      "sample_id": "primitive_cylinder_001_state_01",
+      "optimizer_split": "train",
+      "family": "cylinder",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11986079721803129,
+      "depth_bias_mm": -0.000110626220703125,
+      "valid_clean_pixels": 248812,
+      "missing_fraction_on_clean_foreground": 0.0029259038953105554,
+      "source_sha256": "91822984b961d5187b209495b8c612b5ae92cd0656a84caac35ada6ef4bc35ac"
+    },
+    {
+      "sample_id": "primitive_cylinder_001_state_02",
+      "optimizer_split": "train",
+      "family": "cylinder",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11992866536159834,
+      "depth_bias_mm": -5.7220458984375e-05,
+      "valid_clean_pixels": 262144,
+      "missing_fraction_on_clean_foreground": 0.002956390380859375,
+      "source_sha256": "e792f6b4eaf74e3b4c6e4024a1d7424acfe808bff0c31355ccc730a990c7a019"
+    },
+    {
+      "sample_id": "primitive_cylinder_001_state_03",
+      "optimizer_split": "train",
+      "family": "cylinder",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.1200361232555795,
+      "depth_bias_mm": -0.000415802001953125,
+      "valid_clean_pixels": 262144,
+      "missing_fraction_on_clean_foreground": 0.00286102294921875,
+      "source_sha256": "764695fb334b803c426305d7bbaa9dcac6582df20a50e08211f925d5224af4cc"
+    },
+    {
+      "sample_id": "workpiece_003_state_01",
+      "optimizer_split": "train",
+      "family": "l_joint",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.12012661411366889,
+      "depth_bias_mm": 0.00038909912109375,
+      "valid_clean_pixels": 921600,
+      "missing_fraction_on_clean_foreground": 0.0031347656250000355,
+      "source_sha256": "3be34a526a35e2bb93973827e9fd054e97d326727bc1a7fd491c476397604105"
+    },
+    {
+      "sample_id": "workpiece_003_state_02",
+      "optimizer_split": "train",
+      "family": "l_joint",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11978727339583367,
+      "depth_bias_mm": -0.0001068115234375,
+      "valid_clean_pixels": 921600,
+      "missing_fraction_on_clean_foreground": 0.002986111111111134,
+      "source_sha256": "25eb731a198006e8bdf03f46605f9d4b3f7bc1a58e8d9031f6dbece60cae66c3"
+    },
+    {
+      "sample_id": "workpiece_003_state_03",
+      "optimizer_split": "train",
+      "family": "l_joint",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11984948586077013,
+      "depth_bias_mm": 1.9073486328125e-05,
+      "valid_clean_pixels": 919053,
+      "missing_fraction_on_clean_foreground": 0.002934542403974505,
+      "source_sha256": "898e2d810fc3da851bcaa168d6dcf9364d08e3e330f4d7c07437b7ca2e2c8d7c"
+    },
+    {
+      "sample_id": "primitive_sphere_001_state_01",
+      "optimizer_split": "train",
+      "family": "sphere",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11980989611035602,
+      "depth_bias_mm": -8.0108642578125e-05,
+      "valid_clean_pixels": 213311,
+      "missing_fraction_on_clean_foreground": 0.0030331300308000797,
+      "source_sha256": "15e49ccf7c3ad46941a9803558dc3a1b803fef49cb26ce5c3041395ea2a5c19f"
+    },
+    {
+      "sample_id": "primitive_sphere_001_state_02",
+      "optimizer_split": "train",
+      "family": "sphere",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.1198212074676172,
+      "depth_bias_mm": 0.000385284423828125,
+      "valid_clean_pixels": 242737,
+      "missing_fraction_on_clean_foreground": 0.0028590614533424707,
+      "source_sha256": "91eeca978af0788221ec5fb68d52bc62650fb0b542959b1dc39881128385672f"
+    },
+    {
+      "sample_id": "primitive_sphere_001_state_03",
+      "optimizer_split": "train",
+      "family": "sphere",
+      "image_size_wh": [
+        512,
+        512
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.12021710497175828,
+      "depth_bias_mm": -0.000286102294921875,
+      "valid_clean_pixels": 241669,
+      "missing_fraction_on_clean_foreground": 0.003231692935378505,
+      "source_sha256": "3c676a291905a2ed5f9b9d23f2bd682b2c667a480b431eeb8e2b53fe123282ca"
+    },
+    {
+      "sample_id": "workpiece_002_state_01",
+      "optimizer_split": "train",
+      "family": "t_joint",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11987776425392306,
+      "depth_bias_mm": 6.866455078125e-05,
+      "valid_clean_pixels": 921600,
+      "missing_fraction_on_clean_foreground": 0.0029351128472222543,
+      "source_sha256": "60eb9c9cb1644259c44722356ba7c2bce6abde95be7b73b97755850c5e865bc4"
+    },
+    {
+      "sample_id": "workpiece_002_state_02",
+      "optimizer_split": "train",
+      "family": "t_joint",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.11992300968296775,
+      "depth_bias_mm": -9.1552734375e-05,
+      "valid_clean_pixels": 921600,
+      "missing_fraction_on_clean_foreground": 0.0029969618055555314,
+      "source_sha256": "f22cf31a55084fae1cbdc3a54eb1658098df8c5f56c23f1c173cdeb48df72cb7"
+    },
+    {
+      "sample_id": "workpiece_002_state_03",
+      "optimizer_split": "train",
+      "family": "t_joint",
+      "image_size_wh": [
+        960,
+        960
+      ],
+      "declared_sigma_mm": 0.12,
+      "measured_mad_sigma_mm": 0.12009268004188536,
+      "depth_bias_mm": 2.288818359375e-05,
+      "valid_clean_pixels": 919808,
+      "missing_fraction_on_clean_foreground": 0.0029571388811577837,
+      "source_sha256": "6d8e86919f3bd913426000b4eda1173b1b037d1b81cf1df8d32c08358f0e7ff2"
+    }
+  ],
+  "profile_file": "/home/dianrobot/daiyi_grinding/config/casting_team_prior_20261121.json",
+  "profile_sha256": "83ed81b8e6d2f4b87085fba078a3a9b3f4417ed6019bf4c48fdef14a5aa16f1f",
+  "held_out_data_used_for_fitting": false
+}

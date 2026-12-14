@@ -1,0 +1,224 @@
+{
+  "variant": "regrip",
+  "episode": "casting_flash_9902",
+  "path_sha256": "93a00ffb925a4a83c93e209c2de20a15dfd83e740800dbe575e0b0a070d257f1",
+  "tool": {
+    "key": "belt",
+    "label": "固定砂带加工面 · 75 × 140 mm",
+    "geom": "abrasive_belt",
+    "contact_world_m": [
+      -1.2608838,
+      -0.0024748,
+      1.1165946
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.0005,
+      0.037596,
+      0.069995
+    ],
+    "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+    "real_process_calibrated": false
+  },
+  "baseline_admitted": 0,
+  "baseline_search_seconds": 12,
+  "search_seconds": 24,
+  "grip_transform": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.421
+    ],
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0,
+      -0.09
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "loading_rotation": [
+    [
+      1.0,
+      2.4492935982947064e-16,
+      0.0
+    ],
+    [
+      -2.4492935982947064e-16,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "preflight": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 1709,
+    "samples_per_command": 4,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 23,
+        "status": "passed",
+        "roll_deg": 195,
+        "attempts": 905,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0374748,
+          1.1165946
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.00019160246927588283,
+            -8.126445015244066e-05,
+            -0.9999999783422913
+          ],
+          [
+            -0.2588975349282547,
+            -0.9659047830913179,
+            0.00012809913085354285
+          ],
+          [
+            -0.9659047725819387,
+            0.25889755386523705,
+            0.00016403057570388117
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 11.166795580997132,
+        "failure_reasons": [
+          "ESTUN 姿态不可达：位置 0.38 mm，姿态 9.82°",
+          "ESTUN 姿态不可达：位置 0.38 mm，姿态 9.48°",
+          "ESTUN 姿态不可达：位置 0.39 mm，姿态 10.17°",
+          "ESTUN 姿态不可达：位置 0.38 mm，姿态 9.34°",
+          "ESTUN 姿态不可达：位置 0.39 mm，姿态 10.30°"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 23,
+        "status": "passed",
+        "roll_deg": 210,
+        "attempts": 378,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0274748,
+          1.1715946
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.0001916024692756868,
+            -8.126445015244066e-05,
+            -0.9999999783422913
+          ],
+          [
+            -0.5000703662494024,
+            -0.8659847580532654,
+            0.00016618849578786676
+          ],
+          [
+            -0.8659847528032365,
+            0.5000703872611502,
+            0.00012528687464735677
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 9.999693327998102,
+        "failure_reasons": [
+          "ESTUN 姿态不可达：位置 0.36 mm，姿态 10.18°",
+          "ESTUN 姿态不可达：位置 0.35 mm，姿态 9.86°",
+          "ESTUN 姿态不可达：位置 0.36 mm，姿态 10.50°",
+          "ESTUN 姿态不可达：位置 0.35 mm，姿态 9.74°",
+          "ESTUN 姿态不可达：位置 0.36 mm，姿态 10.63°"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 9,
+        "status": "passed",
+        "roll_deg": 210,
+        "attempts": 373,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0274748,
+          1.1165946
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.0001916024692756868,
+            -8.126445015244066e-05,
+            -0.9999999783422913
+          ],
+          [
+            -0.5000703662494024,
+            -0.8659847580532654,
+            0.00016618849578786676
+          ],
+          [
+            -0.8659847528032365,
+            0.5000703872611502,
+            0.00012528687464735677
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 15.534891641997092,
+        "failure_reasons": [
+          "ESTUN 姿态不可达：位置 0.33 mm，姿态 10.56°",
+          "ESTUN 姿态不可达：位置 0.33 mm，姿态 10.26°",
+          "ESTUN 姿态不可达：位置 0.33 mm，姿态 10.86°",
+          "ESTUN 姿态不可达：位置 0.33 mm，姿态 10.14°",
+          "ESTUN 姿态不可达：位置 0.33 mm，姿态 10.97°"
+        ]
+      }
+    ],
+    "segment_count": 3,
+    "admitted_count": 3,
+    "blocked_count": 0,
+    "complete_segment_rate": 1.0,
+    "all_paths_passed": true,
+    "seconds": 39.341973066999344,
+    "duration_s": 268.8515438180318,
+    "sample_count": 1709,
+    "ik_max_mm": 4.4115449067784496e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  }
+}

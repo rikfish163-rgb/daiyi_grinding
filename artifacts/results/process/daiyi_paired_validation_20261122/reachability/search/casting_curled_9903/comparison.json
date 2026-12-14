@@ -1,0 +1,129 @@
+{
+  "variant": "search",
+  "episode": "casting_curled_9903",
+  "path_sha256": "bdbb41a514b6e0f1cc79e7b0d7f3b0057ba454a45125b5d07d206039973ede5a",
+  "tool": {
+    "key": "belt",
+    "label": "固定砂带加工面 · 75 × 140 mm",
+    "geom": "abrasive_belt",
+    "contact_world_m": [
+      -1.2608838,
+      -0.0024748,
+      1.1165946
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.0005,
+      0.037596,
+      0.069995
+    ],
+    "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+    "real_process_calibrated": false
+  },
+  "baseline_admitted": 0,
+  "baseline_search_seconds": 12,
+  "search_seconds": 24,
+  "grip_transform": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.421
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.09
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "loading_rotation": [
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "preflight": {
+    "passed": false,
+    "reason": "所有加工段均被安全门拒绝",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 23,
+        "status": "blocked",
+        "reason": "姿态修复搜索达到每段时间上限",
+        "coverage": 0,
+        "attempts": 3057,
+        "seconds": 24.00866148199566,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_6 / belt_front_proxy_669（20.600 mm）",
+          "加工姿态干涉：gripper_proxy_6 / belt_front_proxy_96（6.282 mm）",
+          "加工姿态干涉：gripper_proxy_6 / belt_front_proxy_669（9.413 mm）",
+          "加工姿态干涉：gripper_proxy_6 / belt_front_proxy_96（13.411 mm）",
+          "加工姿态干涉：gripper_proxy_6 / belt_front_proxy_669（2.692 mm）"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 15,
+        "status": "blocked",
+        "reason": "姿态修复搜索达到每段时间上限",
+        "coverage": 0,
+        "attempts": 2685,
+        "seconds": 24.00013485099771,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_6 / belt_front_proxy_669（23.270 mm）",
+          "加工姿态干涉：gripper_proxy_3 / belt_front_proxy_665（1.844 mm）",
+          "加工姿态干涉：gripper_proxy_6 / belt_front_proxy_669（6.468 mm）",
+          "加工姿态干涉：gripper_proxy_3 / belt_front_proxy_665（10.679 mm）",
+          "加工姿态干涉：gripper_proxy_12 / belt_front_proxy_92（0.923 mm）"
+        ]
+      }
+    ],
+    "segment_count": 2,
+    "admitted_count": 0,
+    "blocked_count": 2,
+    "complete_segment_rate": 0,
+    "all_paths_passed": false,
+    "seconds": 48.54834912799561,
+    "duration_s": 29.89139973715436,
+    "sample_count": 0,
+    "ik_max_mm": 1.3009453937030015e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  }
+}

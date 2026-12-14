@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "baseline_frames_recomputed": 46,
+  "new_frames_exactly_replayed": 72,
+  "strategy_fusions_and_selection_traces_verified": 6,
+  "source_hashes_unchanged": true,
+  "finite_depth_backprojection_and_missing_pixels_verified": true,
+  "fusion_contains_only_raw_measured_points": true,
+  "coverage_union_and_fixed_denominators_verified": true,
+  "residual_reason_partition_verified": true,
+  "robot_reachability_verified": false,
+  "mujoco_imported": false,
+  "torch_imported": false
+}

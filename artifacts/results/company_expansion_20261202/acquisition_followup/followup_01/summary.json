@@ -1,0 +1,265 @@
+{
+  "source": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/acquisition/matrix_03",
+  "output": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/acquisition_followup/followup_01",
+  "measurement_seed": 2026120207,
+  "budget_frames_per_strategy_per_sample": 12,
+  "counts": {
+    "source_nominal_frames": 46,
+    "new_independent_measurement_frames": 72,
+    "strategies": 2,
+    "samples": 3,
+    "normal_CAD_planning_previews": 120,
+    "physical_samples_acquired": 0
+  },
+  "strategies": [
+    "fixed_multi_angle",
+    "cad_observed_greedy"
+  ],
+  "results": [
+    {
+      "sample_id": "s01",
+      "strategy": "fixed_multi_angle",
+      "baseline_frames": 12,
+      "baseline_raw_points": 174279,
+      "supplement_frames": 12,
+      "supplement_raw_points": 255060,
+      "fused_raw_points": 429339,
+      "new_stations": 12,
+      "simulated_repositions_including_first": 12,
+      "extra_linear_slide_scan_frames": 0,
+      "fixed_station_repeats": 0,
+      "nominal_preview_count_shared_between_strategies": 40,
+      "robot_movements_executed": 0,
+      "robot_reachability_evaluated": false,
+      "capture_ids": [
+        "s01_fixed_multi_angle_f01_az000_el+00",
+        "s01_fixed_multi_angle_f02_az090_el+00",
+        "s01_fixed_multi_angle_f03_az180_el+00",
+        "s01_fixed_multi_angle_f04_az270_el+00",
+        "s01_fixed_multi_angle_f05_az000_el+75",
+        "s01_fixed_multi_angle_f06_az090_el+75",
+        "s01_fixed_multi_angle_f07_az180_el+75",
+        "s01_fixed_multi_angle_f08_az270_el+75",
+        "s01_fixed_multi_angle_f09_az000_el-60",
+        "s01_fixed_multi_angle_f10_az090_el-60",
+        "s01_fixed_multi_angle_f11_az180_el-60",
+        "s01_fixed_multi_angle_f12_az270_el-60"
+      ],
+      "fusion": "fusion/s01/fixed_multi_angle/observed_union.npz"
+    },
+    {
+      "sample_id": "s01",
+      "strategy": "cad_observed_greedy",
+      "baseline_frames": 12,
+      "baseline_raw_points": 174279,
+      "supplement_frames": 12,
+      "supplement_raw_points": 264668,
+      "fused_raw_points": 438947,
+      "new_stations": 12,
+      "simulated_repositions_including_first": 12,
+      "extra_linear_slide_scan_frames": 0,
+      "fixed_station_repeats": 0,
+      "nominal_preview_count_shared_between_strategies": 40,
+      "robot_movements_executed": 0,
+      "robot_reachability_evaluated": false,
+      "capture_ids": [
+        "s01_cad_observed_greedy_f01_az180_el-20",
+        "s01_cad_observed_greedy_f02_az000_el-20",
+        "s01_cad_observed_greedy_f03_az090_el-20",
+        "s01_cad_observed_greedy_f04_az270_el-20",
+        "s01_cad_observed_greedy_f05_az225_el+75",
+        "s01_cad_observed_greedy_f06_az180_el-60",
+        "s01_cad_observed_greedy_f07_az000_el-60",
+        "s01_cad_observed_greedy_f08_az045_el+75",
+        "s01_cad_observed_greedy_f09_az180_el+75",
+        "s01_cad_observed_greedy_f10_az000_el+75",
+        "s01_cad_observed_greedy_f11_az135_el+75",
+        "s01_cad_observed_greedy_f12_az090_el-60"
+      ],
+      "fusion": "fusion/s01/cad_observed_greedy/observed_union.npz"
+    },
+    {
+      "sample_id": "s02",
+      "strategy": "fixed_multi_angle",
+      "baseline_frames": 12,
+      "baseline_raw_points": 302193,
+      "supplement_frames": 12,
+      "supplement_raw_points": 551004,
+      "fused_raw_points": 853197,
+      "new_stations": 12,
+      "simulated_repositions_including_first": 12,
+      "extra_linear_slide_scan_frames": 0,
+      "fixed_station_repeats": 0,
+      "nominal_preview_count_shared_between_strategies": 40,
+      "robot_movements_executed": 0,
+      "robot_reachability_evaluated": false,
+      "capture_ids": [
+        "s02_fixed_multi_angle_f01_az000_el+00",
+        "s02_fixed_multi_angle_f02_az090_el+00",
+        "s02_fixed_multi_angle_f03_az180_el+00",
+        "s02_fixed_multi_angle_f04_az270_el+00",
+        "s02_fixed_multi_angle_f05_az000_el+75",
+        "s02_fixed_multi_angle_f06_az090_el+75",
+        "s02_fixed_multi_angle_f07_az180_el+75",
+        "s02_fixed_multi_angle_f08_az270_el+75",
+        "s02_fixed_multi_angle_f09_az000_el-60",
+        "s02_fixed_multi_angle_f10_az090_el-60",
+        "s02_fixed_multi_angle_f11_az180_el-60",
+        "s02_fixed_multi_angle_f12_az270_el-60"
+      ],
+      "fusion": "fusion/s02/fixed_multi_angle/observed_union.npz"
+    },
+    {
+      "sample_id": "s02",
+      "strategy": "cad_observed_greedy",
+      "baseline_frames": 12,
+      "baseline_raw_points": 302193,
+      "supplement_frames": 12,
+      "supplement_raw_points": 670340,
+      "fused_raw_points": 972533,
+      "new_stations": 12,
+      "simulated_repositions_including_first": 12,
+      "extra_linear_slide_scan_frames": 0,
+      "fixed_station_repeats": 0,
+      "nominal_preview_count_shared_between_strategies": 40,
+      "robot_movements_executed": 0,
+      "robot_reachability_evaluated": false,
+      "capture_ids": [
+        "s02_cad_observed_greedy_f01_az090_el-60",
+        "s02_cad_observed_greedy_f02_az270_el-60",
+        "s02_cad_observed_greedy_f03_az000_el+75",
+        "s02_cad_observed_greedy_f04_az180_el+75",
+        "s02_cad_observed_greedy_f05_az225_el+75",
+        "s02_cad_observed_greedy_f06_az045_el+75",
+        "s02_cad_observed_greedy_f07_az315_el+75",
+        "s02_cad_observed_greedy_f08_az135_el+75",
+        "s02_cad_observed_greedy_f09_az090_el+75",
+        "s02_cad_observed_greedy_f10_az180_el-60",
+        "s02_cad_observed_greedy_f11_az180_el+40",
+        "s02_cad_observed_greedy_f12_az270_el+75"
+      ],
+      "fusion": "fusion/s02/cad_observed_greedy/observed_union.npz"
+    },
+    {
+      "sample_id": "s03",
+      "strategy": "fixed_multi_angle",
+      "baseline_frames": 22,
+      "baseline_raw_points": 531510,
+      "supplement_frames": 12,
+      "supplement_raw_points": 421636,
+      "fused_raw_points": 953146,
+      "new_stations": 12,
+      "simulated_repositions_including_first": 12,
+      "extra_linear_slide_scan_frames": 0,
+      "fixed_station_repeats": 0,
+      "nominal_preview_count_shared_between_strategies": 40,
+      "robot_movements_executed": 0,
+      "robot_reachability_evaluated": false,
+      "capture_ids": [
+        "s03_fixed_multi_angle_f01_az000_el+00",
+        "s03_fixed_multi_angle_f02_az090_el+00",
+        "s03_fixed_multi_angle_f03_az180_el+00",
+        "s03_fixed_multi_angle_f04_az270_el+00",
+        "s03_fixed_multi_angle_f05_az000_el+75",
+        "s03_fixed_multi_angle_f06_az090_el+75",
+        "s03_fixed_multi_angle_f07_az180_el+75",
+        "s03_fixed_multi_angle_f08_az270_el+75",
+        "s03_fixed_multi_angle_f09_az000_el-60",
+        "s03_fixed_multi_angle_f10_az090_el-60",
+        "s03_fixed_multi_angle_f11_az180_el-60",
+        "s03_fixed_multi_angle_f12_az270_el-60"
+      ],
+      "fusion": "fusion/s03/fixed_multi_angle/observed_union.npz"
+    },
+    {
+      "sample_id": "s03",
+      "strategy": "cad_observed_greedy",
+      "baseline_frames": 22,
+      "baseline_raw_points": 531510,
+      "supplement_frames": 12,
+      "supplement_raw_points": 380337,
+      "fused_raw_points": 911847,
+      "new_stations": 12,
+      "simulated_repositions_including_first": 12,
+      "extra_linear_slide_scan_frames": 0,
+      "fixed_station_repeats": 0,
+      "nominal_preview_count_shared_between_strategies": 40,
+      "robot_movements_executed": 0,
+      "robot_reachability_evaluated": false,
+      "capture_ids": [
+        "s03_cad_observed_greedy_f01_az090_el-60",
+        "s03_cad_observed_greedy_f02_az090_el-20",
+        "s03_cad_observed_greedy_f03_az225_el-60",
+        "s03_cad_observed_greedy_f04_az090_el+40",
+        "s03_cad_observed_greedy_f05_az045_el+00",
+        "s03_cad_observed_greedy_f06_az135_el+00",
+        "s03_cad_observed_greedy_f07_az135_el-20",
+        "s03_cad_observed_greedy_f08_az045_el-20",
+        "s03_cad_observed_greedy_f09_az225_el+00",
+        "s03_cad_observed_greedy_f10_az270_el-20",
+        "s03_cad_observed_greedy_f11_az090_el+00",
+        "s03_cad_observed_greedy_f12_az000_el+75"
+      ],
+      "fusion": "fusion/s03/cad_observed_greedy/observed_union.npz"
+    }
+  ],
+  "nominal_correction": {
+    "kind": "explicit_assumption_not_measured_registration",
+    "T_registered_workpiece_nominal_m": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mesh_correction_applied": false,
+    "calibration_or_ICP_estimated": false,
+    "basis": "known_synthetic_frame_identity; nominal geometry unchanged"
+  },
+  "coverage_gate": {
+    "point_distance_m": 0.0015,
+    "local_plane_distance_m": 1e-05,
+    "normal_dot_minimum": 0.98,
+    "evaluation_reference": "unchanged_matrix_03_area_uniform_samples"
+  },
+  "runtime": {
+    "seconds": 679.719441839,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "mujoco_imported": false,
+    "torch_imported": false
+  },
+  "limitations": [
+    "仅照片近似正常名义CAD上的多视角光栅观测；三件实物及真实薄厚、根部与去除边界未测量。",
+    "全部主场景是正常结构对照；无缺陷分类、材料去除、正常/缺陷识别准确率或磨后放行结论。",
+    "候选曲线是未确认的正常保留结构；名义边缘带覆盖不能替代真实薄片双面/厚度观测。",
+    "内腔、背面、底面均保留在原评估分母；有限站位与预算下缺测不填充。",
+    "相机内外参、零畸变、噪声/丢点、CAD到工件恒等correction均为显式模拟假设，未拟合现场标定。",
+    "未验证机器人IK、夹具遮挡、线缆、碰撞、扫拍滑动行程或机械臂可达；仿真相机换站不是机器人运动。",
+    "下方与背面相机位置是假设的光学站位，现场可能需要重新装夹；0.6秒仅规格中的单帧时间。",
+    "484×366为文档原分辨率每轴1/4；亚像素真实薄边、结构光双目、反光、曝光和SDK未模拟。",
+    "单次独立噪声实现只比较本预算内结果，不能将策略差异认定为统计显著优势。"
+  ]
+}

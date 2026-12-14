@@ -1,0 +1,530 @@
+{
+  "schema": "enterprise-registration-stress-v1",
+  "task": "offline registration, coordinate and error-budget rehearsal",
+  "source_kind": "synthetic_control",
+  "simulation_only": true,
+  "hardware_controlled": false,
+  "seed": 20261123,
+  "case_results": [
+    {
+      "case": "known_transform",
+      "expectation": "pass",
+      "status": "pass",
+      "T_workpiece_scan_m": [
+        [
+          0.9920992900014012,
+          -0.10688591699302849,
+          -0.06568408884406671,
+          0.021000000051362332
+        ],
+        [
+          0.10427383727356727,
+          0.9936615885306463,
+          -0.04199540854663065,
+          -0.013000000025118358
+        ],
+        [
+          0.06975647381398689,
+          0.034814483010842286,
+          0.9969563611982857,
+          0.0069999999868689215
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "registration": {
+        "rank": 6,
+        "iterations": 1,
+        "fit_trace_rms_mm": [
+          2.4224523417271315e-07
+        ],
+        "fit": {
+          "count": 140,
+          "signed_point_to_plane": {
+            "count": 140,
+            "mean_mm": -8.118510835506266e-09,
+            "rms_mm": 2.388981789799734e-07,
+            "p95_mm": 4.10506754884793e-07,
+            "absolute_p95_mm": 4.4588461676841906e-07,
+            "max_mm": 5.996314617996517e-07
+          },
+          "absolute_distance": {
+            "count": 140,
+            "mean_mm": 1.8576201462378126e-07,
+            "rms_mm": 2.388981789901227e-07,
+            "p95_mm": 4.458846167684191e-07,
+            "absolute_p95_mm": 4.458846167684191e-07,
+            "max_mm": 5.996314617996519e-07
+          }
+        }
+      },
+      "independent_holdout": {
+        "count": 40,
+        "signed_point_to_plane": {
+          "count": 40,
+          "mean_mm": -3.0577129301213216e-08,
+          "rms_mm": 2.692664201129153e-07,
+          "p95_mm": 3.8706008622478827e-07,
+          "absolute_p95_mm": 4.6135652520540294e-07,
+          "max_mm": 5.225338678063057e-07
+        },
+        "absolute_distance": {
+          "count": 40,
+          "mean_mm": 2.2923363559539563e-07,
+          "rms_mm": 2.692664201141083e-07,
+          "p95_mm": 4.6135652520540294e-07,
+          "absolute_p95_mm": 4.6135652520540294e-07,
+          "max_mm": 5.225338678063058e-07
+        }
+      },
+      "processing_signed_normal_height": {
+        "measured": {
+          "count": 36,
+          "mean_mm": 0.5333333169202079,
+          "rms_mm": 0.5582711097374798,
+          "p95_mm": 0.7500000875786929,
+          "absolute_p95_mm": 0.7500000875786929,
+          "max_mm": 0.7500002055610966
+        },
+        "expected": {
+          "count": 36,
+          "mean_mm": 0.5333333333333334,
+          "rms_mm": 0.5582711408148076,
+          "p95_mm": 0.75,
+          "absolute_p95_mm": 0.75,
+          "max_mm": 0.75
+        },
+        "error": {
+          "count": 36,
+          "mean_mm": -1.641312538966686e-08,
+          "rms_mm": 2.1712997675203686e-07,
+          "p95_mm": 3.360522265599686e-07,
+          "absolute_p95_mm": 4.0526903609394704e-07,
+          "max_mm": 4.747574506858143e-07
+        }
+      },
+      "missing_processing_rows": 0,
+      "truth_pose_error": {
+        "translation_mm": 5.8663840880445165e-08,
+        "rotation_deg": 1.6585370925639558e-08
+      },
+      "expected_rejection_reason": null,
+      "expected_outcome_met": true
+    },
+    {
+      "case": "noisy",
+      "expectation": "pass",
+      "status": "pass",
+      "T_workpiece_scan_m": [
+        [
+          0.9921022349920843,
+          -0.1068704580703999,
+          -0.06566475855079604,
+          0.02100369553928636
+        ],
+        [
+          0.104263102359743,
+          0.9936651738052064,
+          -0.04193718937877834,
+          -0.013011041015535173
+        ],
+        [
+          0.0697306303573488,
+          0.034759567869762815,
+          0.9969600852749696,
+          0.007003109482172342
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "registration": {
+        "rank": 6,
+        "iterations": 4,
+        "fit_trace_rms_mm": [
+          0.0942521472586299,
+          0.04503607246727656,
+          0.04503529294838901,
+          0.045035408786546875
+        ],
+        "fit": {
+          "count": 140,
+          "signed_point_to_plane": {
+            "count": 140,
+            "mean_mm": 0.00038733670820969944,
+            "rms_mm": 0.04503541536837895,
+            "p95_mm": 0.07503296741146503,
+            "absolute_p95_mm": 0.08634577375802084,
+            "max_mm": 0.2245647260566419
+          },
+          "absolute_distance": {
+            "count": 140,
+            "mean_mm": 0.02989297039267538,
+            "rms_mm": 0.04503541536837895,
+            "p95_mm": 0.08634577375802083,
+            "absolute_p95_mm": 0.08634577375802083,
+            "max_mm": 0.2245647260566419
+          }
+        }
+      },
+      "independent_holdout": {
+        "count": 40,
+        "signed_point_to_plane": {
+          "count": 40,
+          "mean_mm": -0.0017003047066578702,
+          "rms_mm": 0.03880688402881313,
+          "p95_mm": 0.052007415939257166,
+          "absolute_p95_mm": 0.0770419158493983,
+          "max_mm": 0.11052112293918892
+        },
+        "absolute_distance": {
+          "count": 40,
+          "mean_mm": 0.02770810646616299,
+          "rms_mm": 0.03880688402881313,
+          "p95_mm": 0.0770419158493983,
+          "absolute_p95_mm": 0.0770419158493983,
+          "max_mm": 0.11052112293918892
+        }
+      },
+      "processing_signed_normal_height": {
+        "measured": {
+          "count": 36,
+          "mean_mm": 0.5373552352265141,
+          "rms_mm": 0.5648827092846024,
+          "p95_mm": 0.77650585064603,
+          "absolute_p95_mm": 0.77650585064603,
+          "max_mm": 0.8302249995718046
+        },
+        "expected": {
+          "count": 36,
+          "mean_mm": 0.5333333333333334,
+          "rms_mm": 0.5582711408148076,
+          "p95_mm": 0.75,
+          "absolute_p95_mm": 0.75,
+          "max_mm": 0.75
+        },
+        "error": {
+          "count": 36,
+          "mean_mm": 0.004021901893180694,
+          "rms_mm": 0.0333126971660681,
+          "p95_mm": 0.05557777510544383,
+          "absolute_p95_mm": 0.07012943555493738,
+          "max_mm": 0.08022499957180462
+        }
+      },
+      "missing_processing_rows": 0,
+      "truth_pose_error": {
+        "translation_mm": 0.012051137458559319,
+        "rotation_deg": 0.003586447980863345
+      },
+      "expected_rejection_reason": null,
+      "expected_outcome_met": true
+    },
+    {
+      "case": "dropout",
+      "expectation": "pass",
+      "status": "pass",
+      "T_workpiece_scan_m": [
+        [
+          0.9920992900018413,
+          -0.1068859169870152,
+          -0.06568408884720996,
+          0.021000000048278664
+        ],
+        [
+          0.10427383727521816,
+          0.9936615885351747,
+          -0.04199540843538803,
+          -0.013000000054498577
+        ],
+        [
+          0.06975647380526487,
+          0.03481448290006084,
+          0.9969563612027648,
+          0.006999999996377265
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "registration": {
+        "rank": 6,
+        "iterations": 2,
+        "fit_trace_rms_mm": [
+          0.08002942198767149,
+          6.039384600994167e-06
+        ],
+        "fit": {
+          "count": 133,
+          "signed_point_to_plane": {
+            "count": 133,
+            "mean_mm": -1.91450735604535e-09,
+            "rms_mm": 2.3597682991780365e-07,
+            "p95_mm": 4.066607514973671e-07,
+            "absolute_p95_mm": 4.272283220174215e-07,
+            "max_mm": 6.106485834800957e-07
+          },
+          "absolute_distance": {
+            "count": 133,
+            "mean_mm": 1.8324532684454433e-07,
+            "rms_mm": 2.3597682992246034e-07,
+            "p95_mm": 4.272283220174221e-07,
+            "absolute_p95_mm": 4.272283220174221e-07,
+            "max_mm": 6.106485834800958e-07
+          }
+        }
+      },
+      "independent_holdout": {
+        "count": 37,
+        "signed_point_to_plane": {
+          "count": 37,
+          "mean_mm": -3.76448321485684e-08,
+          "rms_mm": 2.669372063990232e-07,
+          "p95_mm": 4.0194588056657796e-07,
+          "absolute_p95_mm": 4.6790619784439876e-07,
+          "max_mm": 5.288415847516197e-07
+        },
+        "absolute_distance": {
+          "count": 37,
+          "mean_mm": 2.2491209446756186e-07,
+          "rms_mm": 2.6693720640264024e-07,
+          "p95_mm": 4.6790619784439887e-07,
+          "absolute_p95_mm": 4.6790619784439887e-07,
+          "max_mm": 5.288415847516199e-07
+        }
+      },
+      "processing_signed_normal_height": {
+        "measured": {
+          "count": 36,
+          "mean_mm": 0.5333333169224665,
+          "rms_mm": 0.5582711104737421,
+          "p95_mm": 0.7500000983831332,
+          "absolute_p95_mm": 0.7500000983831332,
+          "max_mm": 0.7500002322542443
+        },
+        "expected": {
+          "count": 36,
+          "mean_mm": 0.5333333333333334,
+          "rms_mm": 0.5582711408148076,
+          "p95_mm": 0.75,
+          "absolute_p95_mm": 0.75,
+          "max_mm": 0.75
+        },
+        "error": {
+          "count": 36,
+          "mean_mm": -1.6410866748861608e-08,
+          "rms_mm": 2.1767320514754117e-07,
+          "p95_mm": 3.334180534997344e-07,
+          "absolute_p95_mm": 4.040235799807057e-07,
+          "max_mm": 4.782729262631236e-07
+        }
+      },
+      "missing_processing_rows": 0,
+      "truth_pose_error": {
+        "translation_mm": 7.289751981981595e-08,
+        "rotation_deg": 2.2510249372456475e-08
+      },
+      "expected_rejection_reason": null,
+      "expected_outcome_met": true
+    },
+    {
+      "case": "occluded",
+      "expectation": "pass",
+      "status": "pass",
+      "T_workpiece_scan_m": [
+        [
+          0.9920992899555208,
+          -0.10688591734509578,
+          -0.06568408896414123,
+          0.021000000068173468
+        ],
+        [
+          0.1042738375961554,
+          0.9936615884811901,
+          -0.0419954089158478,
+          -0.01299999993011193
+        ],
+        [
+          0.06975647398430115,
+          0.03481448334150605,
+          0.9969563611748219,
+          0.007000000018050008
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "registration": {
+        "rank": 6,
+        "iterations": 3,
+        "fit_trace_rms_mm": [
+          0.07235410163812826,
+          5.769320229222615e-06,
+          2.257757464693111e-07
+        ],
+        "fit": {
+          "count": 115,
+          "signed_point_to_plane": {
+            "count": 115,
+            "mean_mm": 1.1293112898879626e-09,
+            "rms_mm": 2.2577574458534622e-07,
+            "p95_mm": 4.047037496790472e-07,
+            "absolute_p95_mm": 4.490929482670586e-07,
+            "max_mm": 4.92615518753939e-07
+          },
+          "absolute_distance": {
+            "count": 115,
+            "mean_mm": 1.7168391090221247e-07,
+            "rms_mm": 2.2577574458537197e-07,
+            "p95_mm": 4.490929482673369e-07,
+            "absolute_p95_mm": 4.490929482673369e-07,
+            "max_mm": 4.926155187539391e-07
+          }
+        }
+      },
+      "independent_holdout": {
+        "count": 31,
+        "signed_point_to_plane": {
+          "count": 31,
+          "mean_mm": 1.1720812827830019e-09,
+          "rms_mm": 2.3761679635495382e-07,
+          "p95_mm": 3.594488066174969e-07,
+          "absolute_p95_mm": 4.0718555140930156e-07,
+          "max_mm": 5.331421415455395e-07
+        },
+        "absolute_distance": {
+          "count": 31,
+          "mean_mm": 1.930643991917133e-07,
+          "rms_mm": 2.3761679642968764e-07,
+          "p95_mm": 4.0718555140930166e-07,
+          "absolute_p95_mm": 4.0718555140930166e-07,
+          "max_mm": 5.331421415455395e-07
+        }
+      },
+      "processing_signed_normal_height": {
+        "measured": {
+          "count": 31,
+          "mean_mm": 0.5306451524916214,
+          "rms_mm": 0.5581507203491648,
+          "p95_mm": 0.7500001069943887,
+          "absolute_p95_mm": 0.7500001069943887,
+          "max_mm": 0.7500001797756672
+        },
+        "expected": {
+          "count": 31,
+          "mean_mm": 0.5306451612903226,
+          "rms_mm": 0.5581507485120093,
+          "p95_mm": 0.75,
+          "absolute_p95_mm": 0.75,
+          "max_mm": 0.75
+        },
+        "error": {
+          "count": 31,
+          "mean_mm": -8.798701280110868e-09,
+          "rms_mm": 2.292574989914011e-07,
+          "p95_mm": 3.454172697592295e-07,
+          "absolute_p95_mm": 3.9681658992041235e-07,
+          "max_mm": 5.338158849399477e-07
+        }
+      },
+      "missing_processing_rows": 5,
+      "truth_pose_error": {
+        "translation_mm": 9.928628601805473e-08,
+        "rotation_deg": 2.7978851625153283e-08
+      },
+      "expected_rejection_reason": null,
+      "expected_outcome_met": true
+    },
+    {
+      "case": "incorrect_units",
+      "expectation": "reject",
+      "status": "rejected_expected",
+      "reason": "Cloud extent is inconsistent with explicit units and nominal 097 CAD",
+      "expected_rejection_reason": "Cloud extent is inconsistent",
+      "expected_outcome_met": true
+    },
+    {
+      "case": "degenerate_normals",
+      "expectation": "reject",
+      "status": "rejected_expected",
+      "reason": "Normal regions do not constrain six rigid pose DOFs",
+      "expected_rejection_reason": "do not constrain six rigid pose DOFs",
+      "expected_outcome_met": true
+    },
+    {
+      "case": "wrong_cad_identity",
+      "expectation": "reject",
+      "status": "rejected_expected",
+      "reason": "CAD identity hash does not match nominal 097 CAD",
+      "expected_rejection_reason": "CAD identity hash does not match",
+      "expected_outcome_met": true
+    }
+  ],
+  "cases_passed": 4,
+  "cases_rejected_as_expected": 3,
+  "unexpected_failures": 0,
+  "all_expectations_met": true,
+  "projection_selfcheck_max_difference_mm": 1.6459226008605922e-12,
+  "error_budget": {
+    "method": "sum of independent 3D first-order perturbation vectors",
+    "samples": 20000,
+    "seed": 20261123,
+    "target_mm": 0.1,
+    "support_criterion": "P95 point-localization error <= 0.1 mm",
+    "criterion_scope": "offline diagnostic, not an agreed enterprise acceptance statistic; calibration offsets are sampled across independent setups, not averaged away by taking more camera frames",
+    "axis_convention": "translation/rotation sigmas are per axis; depth is axial, turntable angle is about Z, tilt about X/Y; lever vectors and first-order cross products are synthetic assumptions",
+    "assumptions": {
+      "depth_noise_sigma_mm": 0.06,
+      "camera_extrinsic_translation_sigma_mm": 0.05,
+      "camera_extrinsic_rotation_sigma_deg": 0.01,
+      "turntable_angle_sigma_deg": 0.01,
+      "turntable_axis_tilt_sigma_deg": 0.01,
+      "fixture_tcp_translation_sigma_mm": 0.05,
+      "fixture_tcp_rotation_sigma_deg": 0.01
+    },
+    "geometry_assumptions": {
+      "camera_to_point_distance_mm": 764.319,
+      "turntable_radius_mm": 270.0,
+      "turntable_axis_measurement_height_mm": 50.0,
+      "fixture_tcp_lever_arm_mm": 100.0
+    },
+    "provenance": {
+      "depth_noise": "config/workstation.json virtual sensor assumption; not an ALSON S1-M or S2-C measured specification",
+      "other_sigmas": "offline stress assumptions; no real extrinsic, turntable, fixture or TCP calibration is available",
+      "geometry": "camera distance derived from virtual workstation positions; turntable radius from the virtual config; remaining lever arms are explicit stress assumptions"
+    },
+    "analytic_rss_1sigma_mm": 0.24370753307435628,
+    "monte_carlo": {
+      "count": 20000,
+      "mean_mm": 0.22406565667528183,
+      "rms_mm": 0.24422227667356505,
+      "p95_mm": 0.3997524320665963,
+      "absolute_p95_mm": 0.3997524320665963,
+      "max_mm": 0.6881075722017962
+    },
+    "component_1sigma_mm": {
+      "depth_noise_mm": 0.06033684808472104,
+      "camera_extrinsic_translation_mm": 0.0866685689697146,
+      "camera_extrinsic_rotation_mm": 0.1879766380055996,
+      "turntable_angle_mm": 0.04707048485894038,
+      "turntable_axis_tilt_mm": 0.04884038019105579,
+      "fixture_tcp_translation_mm": 0.08683556942098569,
+      "fixture_tcp_rotation_mm": 0.024531922262567188
+    },
+    "p95_mm": 0.3997524320665963,
+    "supports_target": false
+  }
+}

@@ -1,0 +1,1777 @@
+{
+  "records": [
+    {
+      "family": "s01",
+      "stage": "after_00",
+      "method": "original_single",
+      "points": 0,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.24065364556498,
+            0.48552639146621374
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.29979924507409667,
+            0.5092836805344181
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.20107523568860539,
+            0.5386746366260722
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02601832450720429,
+            0.03025303901034414
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02647053771449319,
+            0.030292808042007874
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_00",
+      "method": "learned_one_exposure_multiview",
+      "points": 16,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.24065364556498,
+            0.48552639146621374
+          ],
+          "nearest_mm": 90.66694708241077,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.29979924507409667,
+            0.5092836805344181
+          ],
+          "nearest_mm": 91.0048602904439,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.20107523568860539,
+            0.5386746366260722
+          ],
+          "nearest_mm": 91.34546458211128,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02601832450720429,
+            0.03025303901034414
+          ],
+          "nearest_mm": 88.24378771928679,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02647053771449319,
+            0.030292808042007874
+          ],
+          "nearest_mm": 94.36526438218607,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_00",
+      "method": "height_single",
+      "points": 137,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.24065364556498,
+            0.48552639146621374
+          ],
+          "nearest_mm": 0.4085966047548009,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.29979924507409667,
+            0.5092836805344181
+          ],
+          "nearest_mm": 0.5430978498169209,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.20107523568860539,
+            0.5386746366260722
+          ],
+          "nearest_mm": 0.3901442124106421,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02601832450720429,
+            0.03025303901034414
+          ],
+          "nearest_mm": 6.3347889772703345,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02647053771449319,
+            0.030292808042007874
+          ],
+          "nearest_mm": 6.449694410023141,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_00",
+      "method": "height_multiview",
+      "points": 132,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.24065364556498,
+            0.48552639146621374
+          ],
+          "nearest_mm": 0.4085966047548009,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.29979924507409667,
+            0.5092836805344181
+          ],
+          "nearest_mm": 0.5430978498169209,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.20107523568860539,
+            0.5386746366260722
+          ],
+          "nearest_mm": 0.3901442124106421,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02601832450720429,
+            0.03025303901034414
+          ],
+          "nearest_mm": 6.577198451562101,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02647053771449319,
+            0.030292808042007874
+          ],
+          "nearest_mm": 6.517431412295993,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_00",
+      "method": "height_confirmed",
+      "points": 131,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.24065364556498,
+            0.48552639146621374
+          ],
+          "nearest_mm": 0.4085966047548009,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.29979924507409667,
+            0.5092836805344181
+          ],
+          "nearest_mm": 0.5430978498169209,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.20107523568860539,
+            0.5386746366260722
+          ],
+          "nearest_mm": 0.3901442124106421,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02601832450720429,
+            0.03025303901034414
+          ],
+          "nearest_mm": 6.3347889772703345,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02647053771449319,
+            0.030292808042007874
+          ],
+          "nearest_mm": 6.449694410023141,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_01",
+      "method": "original_single",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01918004101236613,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.009891837528655039,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.005753536545723735,
+            0.05792140598172904
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.028008595438683646,
+            0.021387132553661984
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02657054998076508,
+            0.022330600389543962
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_01",
+      "method": "learned_one_exposure_multiview",
+      "points": 15,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01918004101236613,
+            0.03689452258743542
+          ],
+          "nearest_mm": 90.67550667469648,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.009891837528655039,
+            0.03689452258743542
+          ],
+          "nearest_mm": 91.01338736055743,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.005753536545723735,
+            0.05792140598172904
+          ],
+          "nearest_mm": 91.35395912040609,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.028008595438683646,
+            0.021387132553661984
+          ],
+          "nearest_mm": 88.25185213296777,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02657054998076508,
+            0.022330600389543962
+          ],
+          "nearest_mm": 94.37416994488768,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_01",
+      "method": "height_single",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01918004101236613,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.009891837528655039,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.005753536545723735,
+            0.05792140598172904
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.028008595438683646,
+            0.021387132553661984
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02657054998076508,
+            0.022330600389543962
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_01",
+      "method": "height_multiview",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01918004101236613,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.009891837528655039,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.005753536545723735,
+            0.05792140598172904
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.028008595438683646,
+            0.021387132553661984
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02657054998076508,
+            0.022330600389543962
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s01",
+      "stage": "after_01",
+      "method": "height_confirmed",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01918004101236613,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.009891837528655039,
+            0.03689452258743542
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.005753536545723735,
+            0.05792140598172904
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.028008595438683646,
+            0.021387132553661984
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02657054998076508,
+            0.022330600389543962
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_00",
+      "method": "original_single",
+      "points": 173,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.1380718267117112,
+            0.5697831255069461
+          ],
+          "nearest_mm": 57.112413448338955,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.31171485052873565,
+            0.509560012020172
+          ],
+          "nearest_mm": 57.01598055486884,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.2476867838083933,
+            0.550154011125952
+          ],
+          "nearest_mm": 56.92570866816111,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.023777041247627223,
+            0.024251260378476545
+          ],
+          "nearest_mm": 54.482926732761825,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02598866480110726,
+            0.02254978879510041
+          ],
+          "nearest_mm": 60.50830333019485,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_00",
+      "method": "learned_one_exposure_multiview",
+      "points": 470,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.1380718267117112,
+            0.5697831255069461
+          ],
+          "nearest_mm": 65.96248952799532,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.31171485052873565,
+            0.509560012020172
+          ],
+          "nearest_mm": 65.78779109133741,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.2476867838083933,
+            0.550154011125952
+          ],
+          "nearest_mm": 65.61811402824691,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.023777041247627223,
+            0.024251260378476545
+          ],
+          "nearest_mm": 64.21554965547135,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02598866480110726,
+            0.02254978879510041
+          ],
+          "nearest_mm": 68.26734282071186,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_00",
+      "method": "height_single",
+      "points": 135,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.1380718267117112,
+            0.5697831255069461
+          ],
+          "nearest_mm": 0.3996635600120725,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.31171485052873565,
+            0.509560012020172
+          ],
+          "nearest_mm": 0.5733733392721014,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.2476867838083933,
+            0.550154011125952
+          ],
+          "nearest_mm": 0.4136505245863684,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.023777041247627223,
+            0.024251260378476545
+          ],
+          "nearest_mm": 6.3278197448965585,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02598866480110726,
+            0.02254978879510041
+          ],
+          "nearest_mm": 6.066336484495435,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_00",
+      "method": "height_multiview",
+      "points": 130,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.1380718267117112,
+            0.5697831255069461
+          ],
+          "nearest_mm": 0.3996635600120725,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.31171485052873565,
+            0.509560012020172
+          ],
+          "nearest_mm": 0.5733733392721014,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.2476867838083933,
+            0.550154011125952
+          ],
+          "nearest_mm": 0.4136505245863684,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.023777041247627223,
+            0.024251260378476545
+          ],
+          "nearest_mm": 6.570803574573597,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02598866480110726,
+            0.02254978879510041
+          ],
+          "nearest_mm": 6.6705420340125965,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_00",
+      "method": "height_confirmed",
+      "points": 114,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.1380718267117112,
+            0.5697831255069461
+          ],
+          "nearest_mm": 0.3996635600120725,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.31171485052873565,
+            0.509560012020172
+          ],
+          "nearest_mm": 0.5733733392721014,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.2476867838083933,
+            0.550154011125952
+          ],
+          "nearest_mm": 0.4136505245863684,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.023777041247627223,
+            0.024251260378476545
+          ],
+          "nearest_mm": 6.3278197448965585,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02598866480110726,
+            0.02254978879510041
+          ],
+          "nearest_mm": 6.723870775427838,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_01",
+      "method": "original_single",
+      "points": 169,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.019901142050763744,
+            0.05266247361295544
+          ],
+          "nearest_mm": 57.12895847075101,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.014853871965939916,
+            0.03949865137810566
+          ],
+          "nearest_mm": 57.03272274415695,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020483963834882317,
+            0.032240354677710956
+          ],
+          "nearest_mm": 56.94264685866791,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.018286496754505593,
+            0.025406360357446346
+          ],
+          "nearest_mm": 54.50195960577352,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.027477666017770384,
+            0.02187114752318935
+          ],
+          "nearest_mm": 60.522717440266895,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_01",
+      "method": "learned_one_exposure_multiview",
+      "points": 468,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.019901142050763744,
+            0.05266247361295544
+          ],
+          "nearest_mm": 65.97421027316194,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.014853871965939916,
+            0.03949865137810566
+          ],
+          "nearest_mm": 65.79950703005287,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020483963834882317,
+            0.032240354677710956
+          ],
+          "nearest_mm": 65.6298242388974,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.018286496754505593,
+            0.025406360357446346
+          ],
+          "nearest_mm": 64.22930317713761,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.027477666017770384,
+            0.02187114752318935
+          ],
+          "nearest_mm": 68.27698634368167,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_01",
+      "method": "height_single",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.019901142050763744,
+            0.05266247361295544
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.014853871965939916,
+            0.03949865137810566
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020483963834882317,
+            0.032240354677710956
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.018286496754505593,
+            0.025406360357446346
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.027477666017770384,
+            0.02187114752318935
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_01",
+      "method": "height_multiview",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.019901142050763744,
+            0.05266247361295544
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.014853871965939916,
+            0.03949865137810566
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020483963834882317,
+            0.032240354677710956
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.018286496754505593,
+            0.025406360357446346
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.027477666017770384,
+            0.02187114752318935
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s02",
+      "stage": "after_01",
+      "method": "height_confirmed",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.019901142050763744,
+            0.05266247361295544
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.014853871965939916,
+            0.03949865137810566
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020483963834882317,
+            0.032240354677710956
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.018286496754505593,
+            0.025406360357446346
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.027477666017770384,
+            0.02187114752318935
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_00",
+      "method": "original_single",
+      "points": 1651,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.30307021039165544,
+            0.543244904951287
+          ],
+          "nearest_mm": 9.935245293959827,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.3977461889980381,
+            0.5532275363095569
+          ],
+          "nearest_mm": 10.116417221295851,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.23020913602150953,
+            0.567710395619191
+          ],
+          "nearest_mm": 10.329312452409965,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.039799568529009594,
+            0.02183946921853171
+          ],
+          "nearest_mm": 17.726442801137182,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024766241228559478,
+            0.03174784030420029
+          ],
+          "nearest_mm": 3.7666275932321787,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_00",
+      "method": "learned_one_exposure_multiview",
+      "points": 9424,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.30307021039165544,
+            0.543244904951287
+          ],
+          "nearest_mm": 44.397862225639244,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.3977461889980381,
+            0.5532275363095569
+          ],
+          "nearest_mm": 44.336819330330826,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.23020913602150953,
+            0.567710395619191
+          ],
+          "nearest_mm": 44.28382240112014,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.039799568529009594,
+            0.02183946921853171
+          ],
+          "nearest_mm": 36.38097945679765,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024766241228559478,
+            0.03174784030420029
+          ],
+          "nearest_mm": 52.306131862572876,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_00",
+      "method": "height_single",
+      "points": 203,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.30307021039165544,
+            0.543244904951287
+          ],
+          "nearest_mm": 0.3957211515518452,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.3977461889980381,
+            0.5532275363095569
+          ],
+          "nearest_mm": 0.5731719713924754,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.23020913602150953,
+            0.567710395619191
+          ],
+          "nearest_mm": 0.38725310860469103,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.039799568529009594,
+            0.02183946921853171
+          ],
+          "nearest_mm": 6.597520223674263,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024766241228559478,
+            0.03174784030420029
+          ],
+          "nearest_mm": 6.304341118529728,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_00",
+      "method": "height_multiview",
+      "points": 187,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.30307021039165544,
+            0.543244904951287
+          ],
+          "nearest_mm": 0.3957211515518452,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.3977461889980381,
+            0.5532275363095569
+          ],
+          "nearest_mm": 0.5731719713924754,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.23020913602150953,
+            0.567710395619191
+          ],
+          "nearest_mm": 0.38725310860469103,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.039799568529009594,
+            0.02183946921853171
+          ],
+          "nearest_mm": 6.593294828721256,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024766241228559478,
+            0.03174784030420029
+          ],
+          "nearest_mm": 6.670374331919119,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_00",
+      "method": "height_confirmed",
+      "points": 196,
+      "registered_release": false,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.30307021039165544,
+            0.543244904951287
+          ],
+          "nearest_mm": 0.3957211515518452,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.3977461889980381,
+            0.5532275363095569
+          ],
+          "nearest_mm": 0.5731719713924754,
+          "within_1_5mm": true
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            0.23020913602150953,
+            0.567710395619191
+          ],
+          "nearest_mm": 0.38725310860469103,
+          "within_1_5mm": true
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.039799568529009594,
+            0.02183946921853171
+          ],
+          "nearest_mm": 6.597520223674263,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024766241228559478,
+            0.03174784030420029
+          ],
+          "nearest_mm": 6.530177314035553,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_01",
+      "method": "original_single",
+      "points": 1654,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024566452599138592,
+            0.03576583471190113
+          ],
+          "nearest_mm": 9.933679049363217,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020367672231296565,
+            0.027601288663235926
+          ],
+          "nearest_mm": 10.114800362235224,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01933844791839314,
+            0.03888319624796466
+          ],
+          "nearest_mm": 10.327651876394265,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020938479883916106,
+            0.023618854400653422
+          ],
+          "nearest_mm": 17.727662873521357,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02615613534939727,
+            0.02789781838192814
+          ],
+          "nearest_mm": 3.765420619094532,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_01",
+      "method": "learned_one_exposure_multiview",
+      "points": 9418,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024566452599138592,
+            0.03576583471190113
+          ],
+          "nearest_mm": 44.39844242539875,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020367672231296565,
+            0.027601288663235926
+          ],
+          "nearest_mm": 44.33739507426943,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01933844791839314,
+            0.03888319624796466
+          ],
+          "nearest_mm": 44.284393573156855,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020938479883916106,
+            0.023618854400653422
+          ],
+          "nearest_mm": 36.38156211473446,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02615613534939727,
+            0.02789781838192814
+          ],
+          "nearest_mm": 52.30670264923436,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_01",
+      "method": "height_single",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024566452599138592,
+            0.03576583471190113
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020367672231296565,
+            0.027601288663235926
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01933844791839314,
+            0.03888319624796466
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020938479883916106,
+            0.023618854400653422
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02615613534939727,
+            0.02789781838192814
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_01",
+      "method": "height_multiview",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024566452599138592,
+            0.03576583471190113
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020367672231296565,
+            0.027601288663235926
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01933844791839314,
+            0.03888319624796466
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020938479883916106,
+            0.023618854400653422
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02615613534939727,
+            0.02789781838192814
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    },
+    {
+      "family": "s03",
+      "stage": "after_01",
+      "method": "height_confirmed",
+      "points": 0,
+      "registered_release": true,
+      "anchors": [
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.024566452599138592,
+            0.03576583471190113
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020367672231296565,
+            0.027601288663235926
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "process",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.01933844791839314,
+            0.03888319624796466
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.020938479883916106,
+            0.023618854400653422
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        },
+        {
+          "role": "control",
+          "observable": true,
+          "signed_interval_mm": [
+            -0.02615613534939727,
+            0.02789781838192814
+          ],
+          "nearest_mm": null,
+          "within_1_5mm": false
+        }
+      ]
+    }
+  ],
+  "grinding_steps_added": 0,
+  "physical_data": 0,
+  "scope": "Six actual prior/post sensor views per recorded integration stage; CAD silhouette from source mesh only. Five sites scored after freezing; no full pixel truth in these archives."
+}

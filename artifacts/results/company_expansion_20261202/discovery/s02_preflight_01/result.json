@@ -1,0 +1,35 @@
+{
+  "package": {
+    "workpiece_id": "902",
+    "coordinate_frame": "workpiece_902",
+    "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/package/wp_902.json",
+    "cad_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads/wp_s02_c0.stl",
+    "source_scene": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/package/source_scene.xml",
+    "bounds_m": [
+      [
+        -0.08749999850988388,
+        -0.08749999850988388,
+        0.0
+      ],
+      [
+        0.08749999850988388,
+        0.08749999850988388,
+        0.05999999865889549
+      ]
+    ],
+    "fixture_id": "research_open_side_cradle_s02",
+    "grasp_setups": [
+      "original"
+    ],
+    "cell_package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/package/cell.json",
+    "real_grasp_calibrated": false,
+    "physical_changeover_validated": false
+  },
+  "prediction_sha256": "8070140d37f876c00f3192ff52d1dca92f002ae43adb90fb48925c17f75e6999",
+  "prediction_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_03/s02_sidefork_02_process_before.json",
+  "truth_used_for_control": false,
+  "physical_controller_used": false,
+  "scope": "nominal_same_cad_tooling_preflight_only",
+  "integrated_steps": 0,
+  "stop_reason": "no_discovered_path_to_admit"
+}

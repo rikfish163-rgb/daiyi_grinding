@@ -1,0 +1,6 @@
+{
+  "complete": false,
+  "reason": "Stopped only this exporter before replacing it with an equivalent static-depth-cached renderer; excluded from delivery.",
+  "delivered_replacement": "cad_097_02",
+  "new_physics_steps": 0
+}

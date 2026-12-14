@@ -1,0 +1,1128 @@
+{
+  "provenance": "dimensioned_local_proxies_no_original_cad_or_routes",
+  "original_ec06_summary": {
+    "file": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/ec06_fetch.md",
+    "cad_file": "1002101xec06_v3.STEP",
+    "original_route_available": false,
+    "warning_rows": [
+      {
+        "version": "原始轨迹",
+        "warning_timestamps": 281,
+        "total_timestamps": 1553,
+        "gripper_pickup": 43,
+        "gripper_return": 55
+      },
+      {
+        "version": "加入关节绕行",
+        "warning_timestamps": 219,
+        "total_timestamps": 1568,
+        "gripper_pickup": 43,
+        "gripper_return": 55
+      },
+      {
+        "version": "再加抬高绕行",
+        "warning_timestamps": 182,
+        "total_timestamps": 1604,
+        "gripper_pickup": 44,
+        "gripper_return": 39
+      },
+      {
+        "version": "再加抓手自动重规划",
+        "warning_timestamps": 102,
+        "total_timestamps": 1756,
+        "gripper_pickup": 2,
+        "gripper_return": 1
+      }
+    ],
+    "latest_warning_phases_available": {
+      "gripper_pickup": 2,
+      "gripper_return": 1
+    },
+    "latest_warning_timestamps_without_phase": 99,
+    "original_pair_and_timestamp_available": false
+  },
+  "missing_ed01a_cad_file": "1002142-ed01a.STEP",
+  "ed01a_patent": "https://patents.google.com/patent/CN122723512A/zh",
+  "versions": {
+    "python_fcl": "0.7.0.10",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "units": "mm",
+  "movement_gate_mm": 8.0,
+  "process_nominal_gate_mm": 40.0,
+  "max_surface_displacement_step_mm": 0.5,
+  "positive_distance_allowance_mm": 0.001,
+  "mujoco_models_created": 0,
+  "source_hashes_sha256": {
+    "src/daiyi_grinding/engine_tool_clearance.py": "b18dfda3e7e150bd7fcce72b68a00a8755c04f9614b0a30e9bb6f9cb690eccea",
+    "src/daiyi_grinding/tool_clearance.py": "f9e4e9351976e65535d64462c874a35b29ae7fa8aa58d6970ec120c4f05b712d",
+    "scripts/run_engine_tool_clearance.py": "5efb1b1dafd1703fcdcc2dccdfc920a3bb58e5f325bcbda4d389ef78f523f042",
+    "runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/ec06_fetch.md": "577950e8c1d1324de18ce02948d009e9a1509268afc342148334ca564db68a2d",
+    "runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/ec06_regions_fetch.md": "c822898952403d9a4d84907c9c660322a67ab7156997f42fe21390b12eeef92c",
+    "runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/ec06_transfers_fetch.md": "666ace670bcc0248fbe648840eeab813e8a52765f4f11e7b856a5b27a8f53c77",
+    "runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/wu_yue_fetch.md": "8a5b64e5b00f85421edcee5936f1ee376841b30bb2acc93be887173fdda1bf56",
+    "runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/engine_chat_20261120_25.json": "57221dc5888d481ef90a1997d9fd343c2a1778ac2200471c456343845ebfe9f3",
+    "runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/process_pdf_download.json": "920a07cd5c8e33c2be3496fa73a4df3af299b5bf9b1e9a8ea3aacf2414cfd60c",
+    "runs/enterprise_offline_20261123/tool_clearance_20261202/ec06_ed01a_01/sources/ec06_search.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "proxy_ec06": {
+    "A2": {
+      "direct": {
+        "phases": 48,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 13728,
+        "under_gate_samples": 6732,
+        "collision_samples": 4644,
+        "failed_phases": 42,
+        "intervals_without_gate_proof": 6798,
+        "minimum_signed_gap_mm": -60.583526544462956,
+        "continuous_unsigned_gap_lower_bound_mm": 0.0,
+        "sum_moving_origin_length_mm": 6828.142806959497,
+        "closest": {
+          "scene": "EC06_A2_proxy_02",
+          "region": 2,
+          "phase": "exit",
+          "closest": {
+            "sample": 147,
+            "progress_mm": 73.3481298324011,
+            "moving_xyz_mm": [
+              -18.24390243902439,
+              -70.82926829268294,
+              95.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "pair": [
+              "motor",
+              "fixture_post"
+            ],
+            "signed_gap_mm": -60.583526544462956,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": [
+          [
+            "arbor",
+            "fixture_post"
+          ],
+          [
+            "disc",
+            "fixture_post"
+          ],
+          [
+            "flange",
+            "fixture_post"
+          ],
+          [
+            "guard",
+            "fixture_post"
+          ],
+          [
+            "locknut",
+            "fixture_post"
+          ],
+          [
+            "motor",
+            "fixture_post"
+          ]
+        ]
+      },
+      "replanned": {
+        "phases": 48,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 22968,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 9.0,
+        "continuous_unsigned_gap_lower_bound_mm": 8.763230301336064,
+        "sum_moving_origin_length_mm": 11448.142806959497,
+        "closest": {
+          "scene": "EC06_A2_proxy_02",
+          "region": 1,
+          "phase": "exit",
+          "closest": {
+            "sample": 225,
+            "progress_mm": 112.36236089274742,
+            "moving_xyz_mm": [
+              -53.44055944055944,
+              -65.39755244755246,
+              140.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "pair": [
+              "motor",
+              "fixture_post"
+            ],
+            "signed_gap_mm": 9.0,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      },
+      "common": {
+        "phases": 72,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 3912,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 35.47308839106062,
+        "continuous_unsigned_gap_lower_bound_mm": 35.3,
+        "sum_moving_origin_length_mm": 1920.0,
+        "closest": {
+          "scene": "EC06_A2_proxy_01",
+          "region": 1,
+          "phase": "approach",
+          "closest": {
+            "sample": 13,
+            "progress_mm": 6.5,
+            "moving_xyz_mm": [
+              -64.0,
+              1.3,
+              88.5
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "pair": [
+              "disc",
+              "fixture_post"
+            ],
+            "signed_gap_mm": 35.47308839106062,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      }
+    },
+    "A1": {
+      "direct": {
+        "phases": 48,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 25224,
+        "under_gate_samples": 20994,
+        "collision_samples": 18923,
+        "failed_phases": 48,
+        "intervals_without_gate_proof": 21042,
+        "minimum_signed_gap_mm": -36.0,
+        "continuous_unsigned_gap_lower_bound_mm": 0.0,
+        "sum_moving_origin_length_mm": 12572.725398985931,
+        "closest": {
+          "scene": "EC06_A1_proxy_06",
+          "region": 1,
+          "phase": "entry",
+          "closest": {
+            "sample": 141,
+            "progress_mm": 70.44608030592734,
+            "moving_xyz_mm": [
+              64.0,
+              189.55391969407265,
+              -95.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "pair": [
+              "casting_surface",
+              "transfer_rail"
+            ],
+            "signed_gap_mm": -36.0,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": [
+          [
+            "casting_surface",
+            "transfer_rail"
+          ],
+          [
+            "gripper",
+            "transfer_rail"
+          ]
+        ]
+      },
+      "replanned": {
+        "phases": 48,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 34824,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 9.0,
+        "continuous_unsigned_gap_lower_bound_mm": 9.0,
+        "sum_moving_origin_length_mm": 17372.72539898593,
+        "closest": {
+          "scene": "EC06_A1_ROB1_12",
+          "region": 1,
+          "phase": "entry",
+          "closest": {
+            "sample": 160,
+            "progress_mm": 79.97323135755258,
+            "moving_xyz_mm": [
+              64.0,
+              225.02676864244742,
+              -140.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "pair": [
+              "flash_1",
+              "transfer_rail"
+            ],
+            "signed_gap_mm": 9.0,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      },
+      "common": {
+        "phases": 72,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 3912,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 20.30000000000001,
+        "continuous_unsigned_gap_lower_bound_mm": 20.30000000000001,
+        "sum_moving_origin_length_mm": 1920.0,
+        "closest": {
+          "scene": "EC06_A1_ROB1_06",
+          "region": 1,
+          "phase": "approach",
+          "closest": {
+            "sample": 2,
+            "progress_mm": 1.0,
+            "moving_xyz_mm": [
+              64.0,
+              -1.3,
+              -269.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "pair": [
+              "gripper",
+              "transfer_rail"
+            ],
+            "signed_gap_mm": 20.30000000000001,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      }
+    },
+    "EC06_rack_empty": {
+      "direct": {
+        "phases": 2,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 322,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 8.0,
+        "continuous_unsigned_gap_lower_bound_mm": 8.0,
+        "sum_moving_origin_length_mm": 160.0,
+        "closest": {
+          "scene": "EC06_rack_empty",
+          "region": null,
+          "phase": "pickup_connector",
+          "closest": {
+            "sample": 26,
+            "progress_mm": 13.0,
+            "moving_xyz_mm": [
+              0.0,
+              -247.0,
+              66.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.7071067811865475,
+              0.7071067811865476
+            ],
+            "pair": [
+              "adapter",
+              "rack_cross_member"
+            ],
+            "signed_gap_mm": 8.0,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      },
+      "replanned": {
+        "phases": 2,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 322,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 8.0,
+        "continuous_unsigned_gap_lower_bound_mm": 8.0,
+        "sum_moving_origin_length_mm": 160.0,
+        "closest": {
+          "scene": "EC06_rack_empty",
+          "region": null,
+          "phase": "pickup_connector",
+          "closest": {
+            "sample": 26,
+            "progress_mm": 13.0,
+            "moving_xyz_mm": [
+              0.0,
+              -247.0,
+              66.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.7071067811865475,
+              0.7071067811865476
+            ],
+            "pair": [
+              "adapter",
+              "rack_cross_member"
+            ],
+            "signed_gap_mm": 8.0,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      },
+      "common": {
+        "phases": 2,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 722,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 15.264337522473747,
+        "continuous_unsigned_gap_lower_bound_mm": 15.013337522473748,
+        "sum_moving_origin_length_mm": 360.0,
+        "closest": {
+          "scene": "EC06_rack_empty",
+          "region": null,
+          "phase": "pickup_dock",
+          "closest": {
+            "sample": 0,
+            "progress_mm": 0.0,
+            "moving_xyz_mm": [
+              0.0,
+              -180.0,
+              66.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.7071067811865475,
+              0.7071067811865476
+            ],
+            "pair": [
+              "adapter",
+              "rack_cross_member"
+            ],
+            "signed_gap_mm": 15.264337522473747,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      }
+    },
+    "EC06_rack_loaded": {
+      "direct": {
+        "phases": 2,
+        "phases_with_fixed_endpoint_below_gate": 2,
+        "sample_evaluations": 322,
+        "under_gate_samples": 322,
+        "collision_samples": 266,
+        "failed_phases": 2,
+        "intervals_without_gate_proof": 320,
+        "minimum_signed_gap_mm": -29.000000000000004,
+        "continuous_unsigned_gap_lower_bound_mm": 0.0,
+        "sum_moving_origin_length_mm": 160.0,
+        "closest": {
+          "scene": "EC06_rack_loaded",
+          "region": null,
+          "phase": "pickup_connector",
+          "closest": {
+            "sample": 72,
+            "progress_mm": 36.0,
+            "moving_xyz_mm": [
+              0.0,
+              -216.0,
+              66.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.7071067811865475,
+              0.7071067811865476
+            ],
+            "pair": [
+              "detachable_gripper",
+              "rack_cross_member"
+            ],
+            "signed_gap_mm": -29.000000000000004,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": [
+          [
+            "detachable_gripper",
+            "rack_cross_member"
+          ]
+        ]
+      },
+      "common": {
+        "phases": 2,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 722,
+        "under_gate_samples": 4,
+        "collision_samples": 0,
+        "failed_phases": 2,
+        "intervals_without_gate_proof": 4,
+        "minimum_signed_gap_mm": 7.0,
+        "continuous_unsigned_gap_lower_bound_mm": 6.999999999999993,
+        "sum_moving_origin_length_mm": 360.0,
+        "closest": {
+          "scene": "EC06_rack_loaded",
+          "region": null,
+          "phase": "pickup_dock",
+          "closest": {
+            "sample": 360,
+            "progress_mm": 180.0,
+            "moving_xyz_mm": [
+              0.0,
+              -180.0,
+              66.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.7071067811865475,
+              0.7071067811865476
+            ],
+            "pair": [
+              "detachable_gripper",
+              "rack_cross_member"
+            ],
+            "signed_gap_mm": 7.0,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": [
+          [
+            "detachable_gripper",
+            "rack_cross_member"
+          ]
+        ]
+      }
+    },
+    "EC06_indexing": {
+      "common": {
+        "phases": 1,
+        "phases_with_fixed_endpoint_below_gate": 0,
+        "sample_evaluations": 2431,
+        "under_gate_samples": 0,
+        "collision_samples": 0,
+        "failed_phases": 0,
+        "intervals_without_gate_proof": 0,
+        "minimum_signed_gap_mm": 46.19097097905963,
+        "continuous_unsigned_gap_lower_bound_mm": 45.93999520613385,
+        "sum_moving_origin_length_mm": 0.0,
+        "closest": {
+          "scene": "EC06_indexing",
+          "region": null,
+          "phase": "table_index",
+          "closest": {
+            "sample": 922,
+            "progress_mm": 0.0,
+            "moving_xyz_mm": [
+              0.0,
+              100.0,
+              0.0
+            ],
+            "moving_quat_xyzw": [
+              0.0,
+              0.0,
+              0.8378481301870864,
+              0.5459033895681572
+            ],
+            "pair": [
+              "casting_surface",
+              "table_side_post"
+            ],
+            "signed_gap_mm": 46.19097097905963,
+            "required_gap_mm": 8.0
+          }
+        },
+        "failing_pairs": []
+      }
+    }
+  },
+  "proxy_ed01a": [
+    {
+      "nominal_plane_gap_mm": 8,
+      "route": "initial_archimedean",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 958,
+      "translation_length_mm": 390.5792572346184,
+      "minimum_signed_gap_mm": -15.328687181399307,
+      "continuous_unsigned_gap_lower_bound_mm": 0.0,
+      "collision_samples": 114,
+      "under_gate_samples": 313,
+      "intervals_without_gate_proof": 317,
+      "gate_passed": false,
+      "separation_status": "contact_sampled",
+      "closest": {
+        "sample": 220,
+        "progress_mm": 74.26010031378502,
+        "moving_xyz_mm": [
+          -55.13825939839896,
+          56.102589825707206,
+          48.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "side_boss"
+        ],
+        "signed_gap_mm": -15.328687181399307,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": {
+        "sample": 57,
+        "progress_mm": 18.351179662641364,
+        "moving_xyz_mm": [
+          -15.769887221220706,
+          20.2564932714873,
+          48.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "motor",
+          "side_boss"
+        ],
+        "signed_gap_mm": -0.03179387594015594,
+        "required_gap_mm": 8.0
+      }
+    },
+    {
+      "nominal_plane_gap_mm": 8,
+      "route": "archived_lift_10_recipe",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 97,
+      "translation_length_mm": 48.0,
+      "minimum_signed_gap_mm": 3.513331391555763,
+      "continuous_unsigned_gap_lower_bound_mm": 3.262331391555763,
+      "collision_samples": 0,
+      "under_gate_samples": 59,
+      "intervals_without_gate_proof": 60,
+      "gate_passed": false,
+      "separation_status": "continuous_clear",
+      "closest": {
+        "sample": 48,
+        "progress_mm": 24.0,
+        "moving_xyz_mm": [
+          0.0,
+          2.1,
+          58.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "near_rib"
+        ],
+        "signed_gap_mm": 3.513331391555763,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": null
+    },
+    {
+      "nominal_plane_gap_mm": 8,
+      "route": "archived_lift_30_recipe",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 177,
+      "translation_length_mm": 88.0,
+      "minimum_signed_gap_mm": 4.716990566028298,
+      "continuous_unsigned_gap_lower_bound_mm": 4.465990566028298,
+      "collision_samples": 0,
+      "under_gate_samples": 16,
+      "intervals_without_gate_proof": 16,
+      "gate_passed": false,
+      "separation_status": "continuous_clear",
+      "closest": {
+        "sample": 0,
+        "progress_mm": 0.0,
+        "moving_xyz_mm": [
+          -14.0,
+          2.1,
+          48.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "flash"
+        ],
+        "signed_gap_mm": 4.716990566028298,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": null
+    },
+    {
+      "nominal_plane_gap_mm": 8,
+      "route": "straight_control",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          48.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 57,
+      "translation_length_mm": 28.0,
+      "minimum_signed_gap_mm": -4.596546968586528,
+      "continuous_unsigned_gap_lower_bound_mm": 0.0,
+      "collision_samples": 15,
+      "under_gate_samples": 57,
+      "intervals_without_gate_proof": 56,
+      "gate_passed": false,
+      "separation_status": "contact_sampled",
+      "closest": {
+        "sample": 34,
+        "progress_mm": 17.0,
+        "moving_xyz_mm": [
+          3.0,
+          2.1,
+          48.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "near_rib"
+        ],
+        "signed_gap_mm": -4.596546968586528,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": {
+        "sample": 21,
+        "progress_mm": 10.5,
+        "moving_xyz_mm": [
+          -3.5,
+          2.1,
+          48.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "near_rib"
+        ],
+        "signed_gap_mm": -1.1437665609914049e-14,
+        "required_gap_mm": 8.0
+      }
+    },
+    {
+      "nominal_plane_gap_mm": 14,
+      "route": "initial_archimedean",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 958,
+      "translation_length_mm": 390.5792572346184,
+      "minimum_signed_gap_mm": -9.737538536326102,
+      "continuous_unsigned_gap_lower_bound_mm": 0.0,
+      "collision_samples": 47,
+      "under_gate_samples": 206,
+      "intervals_without_gate_proof": 210,
+      "gate_passed": false,
+      "separation_status": "contact_sampled",
+      "closest": {
+        "sample": 217,
+        "progress_mm": 73.18516271281922,
+        "moving_xyz_mm": [
+          -54.08877355181092,
+          55.87013197082296,
+          54.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "side_boss"
+        ],
+        "signed_gap_mm": -9.737538536326102,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": {
+        "sample": 213,
+        "progress_mm": 71.75459289259085,
+        "moving_xyz_mm": [
+          -52.69962243589436,
+          55.52855117879762,
+          54.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "side_boss"
+        ],
+        "signed_gap_mm": -0.19962243589436218,
+        "required_gap_mm": 8.0
+      }
+    },
+    {
+      "nominal_plane_gap_mm": 14,
+      "route": "archived_lift_10_recipe",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 97,
+      "translation_length_mm": 48.0,
+      "minimum_signed_gap_mm": 8.717656047562391,
+      "continuous_unsigned_gap_lower_bound_mm": 8.466656047562392,
+      "collision_samples": 0,
+      "under_gate_samples": 0,
+      "intervals_without_gate_proof": 0,
+      "gate_passed": true,
+      "separation_status": "continuous_clear",
+      "closest": {
+        "sample": 55,
+        "progress_mm": 27.5,
+        "moving_xyz_mm": [
+          3.5,
+          2.1,
+          64.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "near_rib"
+        ],
+        "signed_gap_mm": 8.717656047562391,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": null
+    },
+    {
+      "nominal_plane_gap_mm": 14,
+      "route": "archived_lift_30_recipe",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 177,
+      "translation_length_mm": 88.0,
+      "minimum_signed_gap_mm": 10.30776406404415,
+      "continuous_unsigned_gap_lower_bound_mm": 10.05676406404415,
+      "collision_samples": 0,
+      "under_gate_samples": 0,
+      "intervals_without_gate_proof": 0,
+      "gate_passed": true,
+      "separation_status": "continuous_clear",
+      "closest": {
+        "sample": 0,
+        "progress_mm": 0.0,
+        "moving_xyz_mm": [
+          -14.0,
+          2.1,
+          54.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "flash"
+        ],
+        "signed_gap_mm": 10.30776406404415,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": null
+    },
+    {
+      "nominal_plane_gap_mm": 14,
+      "route": "straight_control",
+      "start_pose": {
+        "xyz_mm": [
+          -14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "end_pose": {
+        "xyz_mm": [
+          14.0,
+          2.1,
+          54.0
+        ],
+        "rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sample_count": 57,
+      "translation_length_mm": 28.0,
+      "minimum_signed_gap_mm": 0.16727533405317552,
+      "continuous_unsigned_gap_lower_bound_mm": 0.0,
+      "collision_samples": 0,
+      "under_gate_samples": 45,
+      "intervals_without_gate_proof": 46,
+      "gate_passed": false,
+      "separation_status": "unresolved",
+      "closest": {
+        "sample": 32,
+        "progress_mm": 16.0,
+        "moving_xyz_mm": [
+          2.0,
+          2.1,
+          54.0
+        ],
+        "moving_quat_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "pair": [
+          "disc",
+          "near_rib"
+        ],
+        "signed_gap_mm": 0.16727533405317552,
+        "required_gap_mm": 8.0
+      },
+      "first_collision": null
+    }
+  ],
+  "wall_seconds": 25.749961420002364
+}

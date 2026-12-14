@@ -1,0 +1,47 @@
+{
+  "dataset": "msdd",
+  "outcome": {
+    "images": 1432,
+    "positive": 552,
+    "negative": 880,
+    "tp": 377,
+    "fp": 359,
+    "fn": 175,
+    "tn": 521,
+    "accuracy": 0.6270949720670391,
+    "precision": 0.5122282608695652,
+    "recall": 0.6829710144927537,
+    "f1": 0.5854037267080745,
+    "auroc": 0.6925127635046113,
+    "average_precision": 0.5963339490676796,
+    "threshold": 0.23009885428115015
+  },
+  "split_images": {
+    "train": 6371,
+    "validation": 1403,
+    "test": 1432
+  },
+  "split_capture_groups": {
+    "train": 1047,
+    "validation": 229,
+    "test": 235
+  },
+  "all_split_roles": {
+    "train": 6371,
+    "test": 1432,
+    "validation": 1403,
+    "excluded_exact_duplicate": 33
+  },
+  "records_sha256": "0ad7ccde61fec95ddfa5785e20b9646a8bdeed24f13f188d586330f25a725d3e",
+  "splits_sha256": "b5e30ea2f5ba443830ff3bdd552a4f07a68ccd279b4908fcff1f3c0d0e008cbf",
+  "predictions_sha256": "d7bac64ec7ea784356e4aa1214d6b6892fd73cf3da042c79fc26410626851e81",
+  "source_sha256": "2d84aca1c56877e716b2a92bb6170ab295a4e90f087cde986f91834e5263db20",
+  "source_archive_verified_at_fit": false,
+  "original_member_CRC_verified_before_fit": true,
+  "labels": "original_author_image_presence_labels_only",
+  "localization_ground_truth_quarantined": true,
+  "physical_specimens_disjoint": "unverifiable",
+  "enterprise_paired_measurements": 0,
+  "elapsed_seconds": 135.05942462699977,
+  "runtime_numpy": "2.5.5"
+}

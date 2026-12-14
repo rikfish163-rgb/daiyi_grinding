@@ -1,0 +1,342 @@
+{
+  "passed": true,
+  "archive": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/薄余量九视角复拍与磨净对照_v04.zip",
+  "archive_sha256": "13d4034fc0d9dd4ed3be766bff1714f4448d77d5f64d60402fc0d8e3013586b2",
+  "bytes": 36722272,
+  "case_id": "s03_confirm_s2095000020",
+  "views": 9,
+  "exposures_per_state": 27,
+  "prediction_results": [
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d01_local_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 1054,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d01_oblique_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 8,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d01_overview",
+      "tp": 31,
+      "predicted": 33,
+      "positive": 61,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d02_local_fov",
+      "tp": 92,
+      "predicted": 94,
+      "positive": 623,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d02_oblique_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 397,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d02_overview",
+      "tp": 86,
+      "predicted": 87,
+      "positive": 110,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d03_local_fov",
+      "tp": 2885,
+      "predicted": 3129,
+      "positive": 2968,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d03_oblique_fov",
+      "tp": 1383,
+      "predicted": 1502,
+      "positive": 1473,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "learned",
+      "view_id": "d03_overview",
+      "tp": 67,
+      "predicted": 69,
+      "positive": 85,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d01_local_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 1054,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d01_oblique_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 8,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d01_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 61,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d02_local_fov",
+      "tp": 0,
+      "predicted": 32,
+      "positive": 623,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d02_oblique_fov",
+      "tp": 0,
+      "predicted": 9,
+      "positive": 397,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d02_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 110,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d03_local_fov",
+      "tp": 3,
+      "predicted": 3,
+      "positive": 2968,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d03_oblique_fov",
+      "tp": 3,
+      "predicted": 7,
+      "positive": 1473,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "thin_stock",
+      "method": "height",
+      "view_id": "d03_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 85,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d01_local_fov",
+      "tp": 0,
+      "predicted": 134,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d01_oblique_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d01_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d02_local_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d02_oblique_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d02_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d03_local_fov",
+      "tp": 0,
+      "predicted": 12,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d03_oblique_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "learned",
+      "view_id": "d03_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d01_local_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d01_oblique_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d01_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d02_local_fov",
+      "tp": 0,
+      "predicted": 37,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d02_oblique_fov",
+      "tp": 0,
+      "predicted": 142,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d02_overview",
+      "tp": 0,
+      "predicted": 32,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d03_local_fov",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d03_oblique_fov",
+      "tp": 0,
+      "predicted": 468,
+      "positive": 0,
+      "measured_xyz_verified": true
+    },
+    {
+      "state": "normal",
+      "method": "height",
+      "view_id": "d03_overview",
+      "tp": 0,
+      "predicted": 0,
+      "positive": 0,
+      "measured_xyz_verified": true
+    }
+  ],
+  "sources": {
+    "thin_stock_height.py": "d3bedab348876136884df4a9a9b433594d09a09fe54d736df08d1b91cee3fde4",
+    "thin_stock_detector.py": "123a8a1500cc3c75f1f1aebb158aa41449b4aa07279813cb7245637ac9189ab3",
+    "thin_stock_fusion.py": "b68effab3bae622e0a23194805a5ae5488658885a20e91d42ebd00684b18cadf",
+    "defect_network.py": "012a3e4a4d0987430fb6baf1625cf121da7f65f49baa48a73f1f215a31db3844"
+  },
+  "retained_prior_example": "portable_example and example_qualification.json"
+}

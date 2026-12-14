@@ -1,0 +1,218 @@
+{
+  "schema": "daiyi-company-training-v1",
+  "started_utc": "2026-12-02T12:05:07.491182+00:00",
+  "initialization": "random; no historical weights or distillation",
+  "dataset_root": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/scale",
+  "source_index": {
+    "index_files": {
+      "train.jsonl": "f973bdea297c474e3edf993607128734867e9f5a08647c8145ed2ce32f1df2fd",
+      "val.jsonl": "017f4f96361e4824a77a8de0b0402f62ffedb7f7e6980236db45bff7d656c265",
+      "test.jsonl": "aa1934d5c706a4f5413b13925cd442849d75c3e989c83332ca53b549e6988483"
+    },
+    "rows_sha256": "6ac7c042e0d159ed296be45ce858912574b059b7d225f1a36dd69d906524e8f9"
+  },
+  "input_audit": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/learning/input_observation_audit_02.json",
+    "sha256": "12ceb232d477d2204a273c851643b1b8d34c0240321e7cea4f6e2af75cb93bce",
+    "summary": {
+      "train": {
+        "planned_views": 30240,
+        "eligible_views": 30216,
+        "ineligible_views": 24,
+        "zero_usable_reference_views": 8,
+        "empty_reference_views": 0,
+        "finite_reference_outside_model_range_views": 8,
+        "sparse_nonempty_reference_views": 16,
+        "empty_observation_views": 0,
+        "observation_fraction_quantiles": [
+          0.001003689236111111,
+          0.07923168041087963,
+          0.5010217737268519,
+          0.8857984302662038,
+          0.9514250578703703
+        ],
+        "reference_fraction_quantiles": [
+          0.0,
+          0.10401294849537036,
+          0.6179786964699074,
+          1.0,
+          1.0
+        ],
+        "ineligible_by_family": {
+          "097": 8,
+          "p03": 4,
+          "s02": 12
+        }
+      },
+      "val": {
+        "planned_views": 2880,
+        "eligible_views": 2880,
+        "ineligible_views": 0,
+        "zero_usable_reference_views": 0,
+        "empty_reference_views": 0,
+        "finite_reference_outside_model_range_views": 0,
+        "sparse_nonempty_reference_views": 0,
+        "empty_observation_views": 0,
+        "observation_fraction_quantiles": [
+          0.12029803240740741,
+          0.17151538990162035,
+          0.4517867476851852,
+          0.864176341869213,
+          0.9351038049768519
+        ],
+        "reference_fraction_quantiles": [
+          0.21666124131944445,
+          0.2467357494212963,
+          0.6109619140625,
+          1.0,
+          1.0
+        ],
+        "ineligible_by_family": {}
+      },
+      "test": {
+        "planned_views": 6480,
+        "eligible_views": 6472,
+        "ineligible_views": 8,
+        "zero_usable_reference_views": 0,
+        "empty_reference_views": 0,
+        "finite_reference_outside_model_range_views": 0,
+        "sparse_nonempty_reference_views": 8,
+        "empty_observation_views": 0,
+        "observation_fraction_quantiles": [
+          0.0009403935185185185,
+          0.027749023437500003,
+          0.48753074363425924,
+          0.8875547055844909,
+          0.964111328125
+        ],
+        "reference_fraction_quantiles": [
+          0.0008318865740740741,
+          0.04675745081018518,
+          0.5846218532986112,
+          1.0,
+          1.0
+        ],
+        "ineligible_by_family": {
+          "s03": 8
+        }
+      }
+    },
+    "target_arrays_read_for_eligibility": false
+  },
+  "planned_training_views": 30240,
+  "eligible_training_views": 30216,
+  "excluded_training_views": 24,
+  "completed_source": {
+    "required": true,
+    "complete": true,
+    "samples": 39600,
+    "manifest_sha256": "70a4f8bb6d73bf35911bdc7e5d60441b30579f565207786cf7a2d72a808cd416",
+    "plan_sha256": "f2ebe9e57d7888ca2aab96c7b14917fd34b7ab9fe15885e09474569d966c2c51",
+    "audit_sha256": "1c43cdb81ab87498f1bde97828ade1a59253568faee32d3149201ca1fee083d4",
+    "audit_mode": "files_all_arrays_one_per_case",
+    "source_audit": {
+      "schema": "daiyi-company-paired-dataset-v1",
+      "mode": "files_all_arrays_one_per_case",
+      "record_files_checked": 39600,
+      "unique_geometry_instances": 1100,
+      "point_count_from_manifest": 2301573412,
+      "zero_group_leakage": true,
+      "errors": [],
+      "passed": true,
+      "physical_validation": false,
+      "reachability_reviewed": false,
+      "manifest_sha256": "70a4f8bb6d73bf35911bdc7e5d60441b30579f565207786cf7a2d72a808cd416",
+      "plan_sha256": "f2ebe9e57d7888ca2aab96c7b14917fd34b7ab9fe15885e09474569d966c2c51",
+      "scope": "all required files; arrays/points one pre-view per independent case"
+    }
+  },
+  "source_hashes": {
+    "company_training.py": "464c0a63af163204caa75256cacc38005fa2f242b2a753ce3211bd050200951c",
+    "company_evaluation.py": "afcb5fdeddac632cd7762a8907acd01fc672c03470bdb7da3bf25e8a72fce422",
+    "scaled_training.py": "e90eed3c80f90b397555e667815fcd77182673a5f44bd923b274506887334a67",
+    "learned_defects.py": "e7554e788e39fdb4f27af988cb5bf134e765e797fc99663c0128d728a2b9d093",
+    "defect_training.py": "13218e953072afc90ed5974fa4c75103dff23cb22a3252a9d4565344ac3b180a",
+    "defect_network.py": "012a3e4a4d0987430fb6baf1625cf121da7f65f49baa48a73f1f215a31db3844",
+    "thin_reference.py": "442f54481cb4b2be6691c8ce852a5f7c9dd81ac4c4a2639945291fa868cad4ff"
+  },
+  "device": "cuda",
+  "width": 24,
+  "parameter_count": 870099,
+  "epochs": 3,
+  "batch_size": 12,
+  "tile_size": 256,
+  "learning_rate": 0.001,
+  "workers": 6,
+  "seed": 20261202,
+  "torch_version": "2.6.0+cu124",
+  "numpy_version": "2.5.5",
+  "opencv_version": "4.14.0",
+  "torch_threads": 1,
+  "opencv_threads": 1,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "cuda_version": "12.4",
+  "feature_version": "rgbd_registered_v1",
+  "validation_thresholds": [
+    0.45,
+    0.6,
+    0.75,
+    0.9
+  ],
+  "selection": "highest full-validation mean seam/burr pixel F1; ties choose lower threshold then earlier epoch",
+  "test_used_for_selection": false,
+  "real_scans_used": false,
+  "trained": true,
+  "completed_utc": "2026-12-02T12:29:12.448642+00:00",
+  "seconds": 1444.96,
+  "optimizer_steps": 7554,
+  "unique_train_views_seen": 30216,
+  "training_views": 30216,
+  "chip_presentations": 90648,
+  "validation_views": 2880,
+  "selected_epoch": 3,
+  "selected_threshold": 0.6,
+  "validation_macro_class_f1": 0.7322481461986841,
+  "last_state_l2_distance_from_initial": 40.68516018164428,
+  "checkpoint": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/learning/fit_02/model.pt",
+  "checkpoint_sha256": "cf8a421b894132188a90d4186539d87da05aba02efb002843edf129ce18d562c",
+  "peak_cuda_memory_bytes": 2134149632,
+  "history": [
+    {
+      "epoch": 1,
+      "step": 2518,
+      "mean_training_loss": 0.8947916401341569,
+      "train_views_presented": 30216,
+      "validation_views": 2880,
+      "selected_threshold": 0.75,
+      "validation_macro_class_f1": 0.5940504977193695,
+      "validation_foreground_f1": 0.6751676103166939,
+      "normal_fp_pixels": 38996
+    },
+    {
+      "epoch": 2,
+      "step": 5036,
+      "mean_training_loss": 0.6901891017014589,
+      "train_views_presented": 30216,
+      "validation_views": 2880,
+      "selected_threshold": 0.45,
+      "validation_macro_class_f1": 0.7156696751886422,
+      "validation_foreground_f1": 0.7683361382434983,
+      "normal_fp_pixels": 48488
+    },
+    {
+      "epoch": 3,
+      "step": 7554,
+      "mean_training_loss": 0.5938089667472506,
+      "train_views_presented": 30216,
+      "validation_views": 2880,
+      "selected_threshold": 0.6,
+      "validation_macro_class_f1": 0.7322481461986841,
+      "validation_foreground_f1": 0.7711571238399575,
+      "normal_fp_pixels": 71049
+    }
+  ]
+}

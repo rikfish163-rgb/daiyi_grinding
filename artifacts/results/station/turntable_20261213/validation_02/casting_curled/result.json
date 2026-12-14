@@ -1,0 +1,158 @@
+{
+  "scene": "turntable",
+  "robot": "ESTUN iER220-2700",
+  "workpiece_id": "097",
+  "seed": 9202,
+  "case": "casting_curled",
+  "mode": "clearance",
+  "max_passes": 3,
+  "tool": {
+    "key": "mounted_head",
+    "diameter_mm": 10.0,
+    "flange_to_tcp_m": 0.32,
+    "geometry_source": "simulation proxy pending supplier CAD",
+    "real_process_calibrated": false
+  },
+  "detector": "cad",
+  "reference_source": "registered nominal CAD reference",
+  "camera": {
+    "position_world_m": [
+      -0.4,
+      -1.25,
+      1.2
+    ],
+    "target_world_m": [
+      -0.428,
+      -1.8,
+      0.87
+    ],
+    "fovy_deg": 44.0,
+    "width": 1024,
+    "height": 768,
+    "depth_noise_sigma_mm": 0.06,
+    "dropout_probability": 0.003,
+    "pose_source": "configured fixed virtual 3D camera; real ALSON extrinsics pending calibration",
+    "acquisition_reference": "3D相机的使用: fixed camera, 60 degree steps, six views; 10 ms exposure, enhancement, decoding threshold 4"
+  },
+  "real_calibration_verified": false,
+  "scans": [
+    {
+      "detections": [
+        {
+          "id": 1,
+          "kind": "seam",
+          "pixels": 306,
+          "length_mm": 52.24467047134859,
+          "width_mm": 4.216070608362432,
+          "height_mm": 2.9640135765075684,
+          "confidence": 0.98,
+          "reason": "thin positive connected ridge against registered reference",
+          "bbox": [
+            695,
+            262,
+            710,
+            304
+          ],
+          "best_view": 4,
+          "view_indices": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "normal_height_mm": 2.9640134842516184,
+          "machining_required": true,
+          "normal_height_quantile": 0.95,
+          "target_remaining_height_mm": 0.3
+        },
+        {
+          "id": 2,
+          "kind": "preserve",
+          "pixels": 904,
+          "length_mm": 51.2646254420163,
+          "width_mm": 4.82058827657157,
+          "height_mm": 2.4858291149139404,
+          "confidence": 0.98,
+          "reason": "broad mismatch needs registration or design inspection",
+          "bbox": [
+            477,
+            358,
+            583,
+            380
+          ],
+          "best_view": 3,
+          "view_indices": [
+            2,
+            3
+          ],
+          "normal_height_mm": 2.3543196516473586,
+          "machining_required": false,
+          "normal_height_quantile": 0.8,
+          "target_remaining_height_mm": 0.3
+        }
+      ],
+      "metrics": {
+        "metrics": {
+          "tp": 808,
+          "fp": 4,
+          "fn": 1504,
+          "tn": 1636279,
+          "precision": 0.9950738916256158,
+          "recall": 0.3494809688581315,
+          "f1": 0.5172855313700384,
+          "iou": 0.3488773747841105,
+          "accuracy": 0.9990796993766001,
+          "visible_defect_count": 1,
+          "matched_defect_count": 1,
+          "object_recall": 1.0,
+          "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+          "truth_used_for_inference": false
+        },
+        "view_count": 6,
+        "supplementary_view_deg": null,
+        "seconds": 5.642916218999744,
+        "prediction_revision": 5,
+        "camera_fixed": true,
+        "encoder_fusion": true,
+        "review_path_guard": {
+          "blocked_paths": [],
+          "blocked_paths_count": 0,
+          "protected_observations": []
+        },
+        "generated_defects": 1,
+        "active_defects_for_evaluation": 1,
+        "unobserved_defects": 0,
+        "learned_detector": null
+      },
+      "paths": 2
+    }
+  ],
+  "passes": [],
+  "stop_reason": "review_required",
+  "truth_used_for_control": false,
+  "evaluation_stock": {
+    "initial_peak_mm": 3.0896663646370337,
+    "remaining_peak_mm": 3.0896663646370337,
+    "modified_vertices": 0,
+    "vertex_completion_rate": 0.0,
+    "residual_regions": [
+      {
+        "name": "added_defect_0",
+        "kind": "seam",
+        "region": "top_flange",
+        "remaining_peak_mm": 3.0896663646370337,
+        "vertices_above_0_3mm": 3903
+      }
+    ],
+    "nominal_cad_modified": false,
+    "rate_mm_s": 2.0,
+    "rate_calibrated": false,
+    "scope": "generated excess removed inside the actual swept tool footprint along CAD surface normals; a configured synthetic rate limits depth per engaged second; vertex statistics do not measure material volume, force or surface finish"
+  },
+  "motion_gate_passed": false,
+  "observational_release": false,
+  "enterprise_validated": false,
+  "clearance_evaluation": [],
+  "stage_one_passed": false,
+  "goal_complete": false
+}

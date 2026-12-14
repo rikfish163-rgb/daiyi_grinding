@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "audit_script_sha256": "92907d14ba34a786edd3d44b1279a67bb4a2bc3024021c667d26fbd8a13cb6ac",
+  "checks": [
+    {
+      "check": "separate_denominators_and_independent_primary_supplement_seeds",
+      "passed": true,
+      "captures": 50,
+      "primary": 28,
+      "unique_conditions": 18,
+      "proxy_families": 3,
+      "physical_samples": 0
+    },
+    {
+      "check": "all_source_snapshots_match_bound_sha256",
+      "passed": true,
+      "source_files": 20
+    },
+    {
+      "check": "raw_depth_reason_pixels_ply_world_transform_and_reprojection",
+      "passed": true,
+      "frames": 50,
+      "pixel_shape": [
+        366,
+        484
+      ]
+    },
+    {
+      "check": "all_46_independent_observations_replay_exactly_from_saved_render_and_seed",
+      "passed": true,
+      "frames": 46
+    },
+    {
+      "check": "second_full_run_has_identical_raw_depth_cloud_arrays",
+      "passed": true,
+      "comparison_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/acquisition/matrix_01",
+      "frames": 50
+    },
+    {
+      "check": "all_per_region_counts_agree_with_saved_reference_and_masks",
+      "passed": true,
+      "frames": 50
+    },
+    {
+      "check": "all_18_fusions_contain_exactly_two_observed_clouds_no_filling",
+      "passed": true,
+      "pairs": 18
+    },
+    {
+      "check": "ten_repeat_statistics_recomputed_independently_ddof_1_no_missing_fill",
+      "passed": true,
+      "common_pixels": 7905
+    },
+    {
+      "check": "thin_sheet_missing_segment_reduces_only_observed_pixels_and_keeps_complete_count_zero",
+      "passed": true,
+      "paired_views": 2,
+      "control_outputs": 4
+    }
+  ],
+  "targeted_tests": {
+    "command": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -p 'test_sample_acquisition*.py' -v",
+    "passed": 18
+  },
+  "lint_commands": [
+    ".venv/bin/python -m ruff check src/daiyi_grinding/sample_acquisition*.py tests/test_sample_acquisition*.py",
+    ".venv/bin/python -m ruff format --check src/daiyi_grinding/sample_acquisition*.py tests/test_sample_acquisition*.py"
+  ],
+  "scope": "CPU optical proxy only; no full-repository checks, MuJoCo or hardware motion"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 131201,
+    "case": "mixed",
+    "height": 1.12,
+    "matched": 5,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 131201,
+    "case": "mixed",
+    "height": 1.16,
+    "matched": 5,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 131201,
+    "case": "mixed",
+    "height": 1.2,
+    "matched": 4,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 131201,
+    "case": "mixed",
+    "height": 1.28,
+    "matched": 4,
+    "visible": 4,
+    "generated": 5
+  },
+  {
+    "seed": 131201,
+    "case": "mixed",
+    "height": 1.4,
+    "matched": 4,
+    "visible": 4,
+    "generated": 5
+  },
+  {
+    "seed": 9202,
+    "case": "casting_mixed",
+    "height": 1.12,
+    "matched": 4,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 9202,
+    "case": "casting_mixed",
+    "height": 1.16,
+    "matched": 4,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 9202,
+    "case": "casting_mixed",
+    "height": 1.2,
+    "matched": 3,
+    "visible": 4,
+    "generated": 5
+  },
+  {
+    "seed": 9202,
+    "case": "casting_mixed",
+    "height": 1.28,
+    "matched": 3,
+    "visible": 4,
+    "generated": 5
+  },
+  {
+    "seed": 9202,
+    "case": "casting_mixed",
+    "height": 1.4,
+    "matched": 3,
+    "visible": 4,
+    "generated": 5
+  },
+  {
+    "seed": 7007,
+    "case": "mixed",
+    "height": 1.12,
+    "matched": 5,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 7007,
+    "case": "mixed",
+    "height": 1.16,
+    "matched": 5,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 7007,
+    "case": "mixed",
+    "height": 1.2,
+    "matched": 5,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 7007,
+    "case": "mixed",
+    "height": 1.28,
+    "matched": 5,
+    "visible": 5,
+    "generated": 5
+  },
+  {
+    "seed": 7007,
+    "case": "mixed",
+    "height": 1.4,
+    "matched": 4,
+    "visible": 4,
+    "generated": 5
+  }
+]

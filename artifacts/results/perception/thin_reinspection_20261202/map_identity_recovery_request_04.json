@@ -1,0 +1,18 @@
+{
+  "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+  "model_retrained": false,
+  "collision_counts": {
+    "maps_val": 324,
+    "maps_confirm": 495,
+    "maps_test": 0
+  },
+  "normal_bug": "normal + repeat_views collided with normal_repeat + views",
+  "selection": "same p07/p08 validation grid; confirmation read only after new policy frozen",
+  "preserved_policy": "fusion_policy.json",
+  "sources": {
+    "thin_stock_fusion_eval.py": "e7738494e7e571d0d7fa4433c14de609b398f4062ebac9392be66d806cb8c22d",
+    "thin_stock_height.py": "d3bedab348876136884df4a9a9b433594d09a09fe54d736df08d1b91cee3fde4",
+    "thin_stock_fusion.py": "b68effab3bae622e0a23194805a5ae5488658885a20e91d42ebd00684b18cadf",
+    "thin_stock_detector.py": "123a8a1500cc3c75f1f1aebb158aa41449b4aa07279813cb7245637ac9189ab3"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "selected_reference_method": "thin_reference",
+  "chosen_on_split": "development",
+  "selected_utc": "2026-11-18T15:34:09.789716+00:00",
+  "ranked": [
+    {
+      "method": "cad_reference",
+      "eligible": true,
+      "pooled_thin_f1": 0.7597285067873303,
+      "pooled_thin_recall": 0.6333459072048284
+    },
+    {
+      "method": "thin_reference",
+      "eligible": true,
+      "pooled_thin_f1": 0.8256496227996647,
+      "pooled_thin_recall": 0.7431158053564693
+    }
+  ],
+  "development_summary_sha256": {
+    "runs/defect_study_20261118/cad_refinement/resolution_1024/development/summary.json": "979a25fc47ee679eb550326897831fdf176f9c5a0c5c18dfd22f9baa6835b04b",
+    "runs/defect_study_20261118/cad_refinement/resolution_1920/development/summary.json": "a616b6102ee92f56fb049fcf5c50b8da2ca8cf9f26ee6e52323937a314de341d"
+  },
+  "requires_registered_reference": true
+}

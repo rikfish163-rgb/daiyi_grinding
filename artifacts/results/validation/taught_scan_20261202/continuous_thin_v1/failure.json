@@ -1,0 +1,6 @@
+{
+  "type": "ImportError",
+  "reason": "cannot import name 'register_scan_paths' from 'daiyi_grinding.workstation_quality' (/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_quality.py)",
+  "seconds": 988.4829825349989,
+  "truth_used_for_control": false
+}

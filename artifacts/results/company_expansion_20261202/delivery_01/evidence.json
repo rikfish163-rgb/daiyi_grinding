@@ -1,0 +1,226 @@
+{
+  "passed": true,
+  "manifest_sha256": "70a4f8bb6d73bf35911bdc7e5d60441b30579f565207786cf7a2d72a808cd416",
+  "evidence_sha256": {
+    "catalog/baseline_recomputed.json": "7fc159e504c4a7b0be3b1c17fa6c085bf250d76b457e54a2c26f71a4d1237fa0",
+    "sample_geometry/research_scene_compilation.json": "f05db0fbcf7c145e9e7964703ba27b81366e7c69f66cf3d393e936fdd8664c76",
+    "scale/summary.json": "6b9bd7309f29a4eb3aa86c296aeb42f1d6945f874a6bcbaec4419ee44ec1e397",
+    "scale/audit.json": "1c43cdb81ab87498f1bde97828ade1a59253568faee32d3149201ca1fee083d4",
+    "scale/integrity_audit.json": "2831236d840ce5085d197ce9d4afa09a2cb016bb14390691be70e918202f3ec3",
+    "datum_masks_02/manifest.json": "6c01b3287917890db5c3c76cf289e438eba073d4b3645972d88a82bf06009e97",
+    "defect_locations_final/summary.json": "96517feb7b1307c9110b52644cb79415a84e3d98c64015f85584d84af7e6bfce",
+    "meeting_examples_02/verification.json": "28c9c079d65c1f493f993e89d7185b3dbc8ecc2deff6b488f38009c611d87350",
+    "acquisition/matrix_03/validation.json": "3cf616f15f2890573369a165d7b19b2772ed92892f88c04575baa08e963da09b",
+    "acquisition_followup/followup_01/validation.json": "3b3513742af8df083fbc818e0e67afcf500f42f96b7986c23891fbfee6a51731",
+    "station/station_acceptance.json": "3f38b3154bc5c3646f06cf2fb1392ef1ae7f05380f837f685b0dab95ea7d3c5e",
+    "discovery/validation_01/summary.json": "af55ac024c620fdcba87637ec25c1a93be289790b9ad9e4de759a3cf3c3d6191",
+    "discovery/validation_01/verification.json": "f281c3c58f911c94dddb5e2eecd74e42f114c95090b0b2762321771929d34ceb",
+    "process_examples_03/verification.json": "a030525bd85dbbf3f268ed4e3a6e3d8e690a44f1c70c5f98e6cce98ab0d02891",
+    "public_data/bundle_summary.json": "71d440c2eb232a68650e0986c17d7412af591821af98c72359aefd7871d5af3a",
+    "public_data/msdd_asset_audit.json": "f81b8a6615b9e4360005094b7186cb1157799647c926f99a4d932dc8f9faad43",
+    "public_3d_adam/acquisition.json": "7ad8c25b2f16725518d7598278c349fb00897ca0f2ba177ef6dc87bb34006580",
+    "public_3d_adam/raw_observation_audit.json": "4411c950593bcbaac6a2abe1605bf1df880312addf7f7d20483293be5af6b00c",
+    "public_3d_adam/score_verification.json": "f3f0cfd870ab3efdfa74e133cfdb4b521e8d5951166b42f4f901b1c793063fcd",
+    "learning/input_observation_audit_02.json": "12ceb232d477d2204a273c851643b1b8d34c0240321e7cea4f6e2af75cb93bce",
+    "learning/fit_02/training_receipt.json": "ac2c85961616e53ae90fdb521dd4362bbe033e1f64a843e3c0da04c0460f211b",
+    "learning/benchmark_02/report.json": "8843ff249d264b2d5e6dfc2ee7bfc4be7c5ae65c351ee7dceb136c8011f7cea7",
+    "field_intake_03/verification.json": "161d22d526e008e5204d01f719733c617a003d9a29b7facc883ee508b2664ae5",
+    "meeting_chart/chart_inputs.json": "6bff7f63358dd384ef86fa42d203a5c7d52be99f01009b3da024df1fbd6c3cac",
+    "planning_scratch_probe_02/results.json": "163246bb71afede7cd9b0f77f2a9d0471d7b6d9091c64580add15aca28bb6bec",
+    "planning_ik_comparison_01/results.json": "a52cc8cca698ccc00241a2460fa68b736ab7ae64a793515d7aaddfde369f3249",
+    "verify_04.log": "f3622ba09e03161f8a322ebee6ebec122a1b34a47fca66e8b1a90661ccf5d655",
+    "verify_04.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "check_placement_02_s01_sidefork_04/results.json": "9a3d9a2849ae8dedfbeedf2d35c2ad4be9fd4aff5f2d55340e716f9fa4dc1032",
+    "check_placement_02_s02_sidefork_02/results.json": "1026980f2cf18801d8a19e2a4d82fc14041cacb6723c616fee9b3201920477b2",
+    "check_placement_02_s03_sidefork_03/results.json": "eba097033718ae6ad69d0112f67d97b40ab9391d13505678a9934f2aca93e4f3"
+  },
+  "local_report_links_checked": 111,
+  "collection_path_base": "company_expansion_20261202/",
+  "collections": [
+    {
+      "name": "historical",
+      "index": "catalog/records.jsonl",
+      "records": 13420,
+      "unit": "source-typed catalog rows; includes derived records"
+    },
+    {
+      "name": "current_synthetic",
+      "index": "scale/manifest.json",
+      "records": 39600,
+      "unit": "registered sensor view and stock state",
+      "splits": {
+        "test": 6480,
+        "train": 30240,
+        "val": 2880
+      }
+    },
+    {
+      "name": "actual_simulated_process",
+      "index": "process_examples_03/manifest.json",
+      "records": 17,
+      "unit": "integration or normal-control trial; overlaps station archives"
+    },
+    {
+      "name": "industrial_photographs",
+      "index": "public_data/records.jsonl",
+      "records": 20427,
+      "unit": "publisher image; includes Kaggle augmentations",
+      "publisher_counts": {
+        "kaggle_casting": 8648,
+        "btad": 2540,
+        "msdd": 9239
+      }
+    },
+    {
+      "name": "additive_manufacturing_depth",
+      "index": "public_3d_adam/score_01/public_scores.csv",
+      "records": 1553,
+      "unit": "held-out real prepared FDM observation"
+    },
+    {
+      "name": "additive_manufacturing_raw",
+      "index": "public_3d_adam/raw_index.json",
+      "records": 9,
+      "unit": "raw PLY/RGB view; same public release family as prepared FDM views"
+    }
+  ],
+  "data": {
+    "source_families": 13,
+    "source_cads": 25,
+    "geometry_instances": 1100,
+    "defect_instances": 3300,
+    "views": 9900,
+    "state_observations": 39600,
+    "points": 2301573412,
+    "positive_points": 30310456,
+    "physical_paired_company_samples": 0
+  },
+  "training": {
+    "planned": 30240,
+    "eligible": 30216,
+    "epochs": 3,
+    "selected_epoch": 3,
+    "selected_threshold": 0.6,
+    "optimizer_steps": 7554,
+    "checkpoint_sha256": "cf8a421b894132188a90d4186539d87da05aba02efb002843edf129ce18d562c",
+    "test": {
+      "fresh_company": {
+        "all": {
+          "views": 6480,
+          "foreground_f1": 0.48130616475073235,
+          "root_f1_at_3mm": 0.34616105383909085,
+          "normal_false_positive_views": 868,
+          "normal_views": 1620
+        },
+        "021": {
+          "views": 3600,
+          "foreground_f1": 0.6902586734362814,
+          "root_f1_at_3mm": 0.4004168781613242,
+          "normal_false_positive_views": 431,
+          "normal_views": 900
+        },
+        "s03": {
+          "views": 2880,
+          "foreground_f1": 0.20213094983239346,
+          "root_f1_at_3mm": 0.2593863304056044,
+          "normal_false_positive_views": 437,
+          "normal_views": 720
+        }
+      },
+      "geometry_fixed": {
+        "all": {
+          "views": 6480,
+          "foreground_f1": 0.033950991778802196,
+          "root_f1_at_3mm": 0.05058051285218087,
+          "normal_false_positive_views": 1413,
+          "normal_views": 1620
+        },
+        "021": {
+          "views": 3600,
+          "foreground_f1": 0.02962121446188559,
+          "root_f1_at_3mm": 0.0380047369095239,
+          "normal_false_positive_views": 770,
+          "normal_views": 900
+        },
+        "s03": {
+          "views": 2880,
+          "foreground_f1": 0.049723868611208394,
+          "root_f1_at_3mm": 0.09436923791196938,
+          "normal_false_positive_views": 643,
+          "normal_views": 720
+        }
+      },
+      "historical_v2": {
+        "all": {
+          "views": 6480,
+          "foreground_f1": 0.07905917428921157,
+          "root_f1_at_3mm": 0.09559871717949492,
+          "normal_false_positive_views": 1537,
+          "normal_views": 1620
+        },
+        "021": {
+          "views": 3600,
+          "foreground_f1": 0.06876329095229665,
+          "root_f1_at_3mm": 0.08488848709691765,
+          "normal_false_positive_views": 838,
+          "normal_views": 900
+        },
+        "s03": {
+          "views": 2880,
+          "foreground_f1": 0.14191360920959273,
+          "root_f1_at_3mm": 0.16533968337692528,
+          "normal_false_positive_views": 699,
+          "normal_views": 720
+        }
+      },
+      "historical_v2_1": {
+        "all": {
+          "views": 6480,
+          "foreground_f1": 0.08562283031250403,
+          "root_f1_at_3mm": 0.0983369571527893,
+          "normal_false_positive_views": 1301,
+          "normal_views": 1620
+        },
+        "021": {
+          "views": 3600,
+          "foreground_f1": 0.07481662498801694,
+          "root_f1_at_3mm": 0.08971530915174972,
+          "normal_false_positive_views": 705,
+          "normal_views": 900
+        },
+        "s03": {
+          "views": 2880,
+          "foreground_f1": 0.15896058158718665,
+          "root_f1_at_3mm": 0.17289881280757818,
+          "normal_false_positive_views": 596,
+          "normal_views": 720
+        }
+      }
+    }
+  },
+  "process": {
+    "research_geometry_packages": 3,
+    "simulation_steps": 500981,
+    "trials": 17,
+    "operations": 27,
+    "segments": 52,
+    "views": 274,
+    "labeled_views": 258,
+    "empty_local_clouds": 0,
+    "local_points": 800554,
+    "trace_samples": 32554,
+    "high_rate_trace_samples": 108979,
+    "normal_controls": 4
+  },
+  "public": {
+    "indexed_industrial_observations": 20427,
+    "msdd_original_light_members": 138585,
+    "adam_scored_real_views": 1553
+  },
+  "regression": {
+    "tests": 804,
+    "mixed_paths": 14,
+    "normal_paths": 0,
+    "receipt": "verify_04.log"
+  }
+}

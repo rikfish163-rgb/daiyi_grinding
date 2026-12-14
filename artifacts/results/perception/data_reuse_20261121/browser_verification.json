@@ -1,0 +1,200 @@
+{
+  "record": "f016807998e04d75a720e7b37f74ac55",
+  "profile_switch_invalidated_old_plan": true,
+  "cad_components": 169,
+  "component_visibility_verified": true,
+  "six_view_dialog_verified": true,
+  "replay_finished": true,
+  "replay_end_simulation_s": 180,
+  "retained_feedback_frames": 1618,
+  "stock_states": 4,
+  "motion_gate_failure_visible": true,
+  "real_scan_pending_visible": true,
+  "screenshot": "workstation_team_prior_ui.png",
+  "browser_runtime_events": [
+    {
+      "sequence": 94,
+      "source": {
+        "tabId": 1834361704
+      },
+      "method": "Runtime.exceptionThrown",
+      "params": {
+        "exceptionDetails": {
+          "columnNumber": 45399,
+          "exception": {
+            "className": "Object",
+            "description": "Object",
+            "objectId": "8276824515524061573.26.1",
+            "preview": {
+              "description": "Object",
+              "overflow": true,
+              "properties": [
+                {
+                  "name": "name",
+                  "type": "string",
+                  "value": "n"
+                },
+                {
+                  "name": "httpError",
+                  "type": "boolean",
+                  "value": "false"
+                },
+                {
+                  "name": "httpStatus",
+                  "type": "number",
+                  "value": "200"
+                },
+                {
+                  "name": "httpStatusText",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "code",
+                  "type": "number",
+                  "value": "403"
+                }
+              ],
+              "type": "object"
+            },
+            "type": "object"
+          },
+          "exceptionId": 37,
+          "executionContextId": 26,
+          "lineNumber": 7372,
+          "scriptId": "74",
+          "stackTrace": {
+            "callFrames": [
+              {
+                "columnNumber": 45399,
+                "functionName": "init",
+                "lineNumber": 7372,
+                "scriptId": "74",
+                "url": "chrome-extension://ofpnmcalabcbjgholdjcjblkibolbppb/content.js"
+              }
+            ]
+          },
+          "text": "Uncaught (in promise)",
+          "url": "chrome-extension://ofpnmcalabcbjgholdjcjblkibolbppb/content.js"
+        },
+        "timestamp": 1795256363668.932
+      }
+    }
+  ],
+  "additional_events": [
+    {
+      "sequence": 96,
+      "source": {
+        "tabId": 1834361704
+      },
+      "method": "Runtime.exceptionThrown",
+      "params": {
+        "exceptionDetails": {
+          "columnNumber": 0,
+          "exception": {
+            "className": "Object",
+            "description": "Object",
+            "objectId": "8276824515524061573.26.2",
+            "preview": {
+              "description": "Object",
+              "overflow": true,
+              "properties": [
+                {
+                  "name": "name",
+                  "type": "string",
+                  "value": "n"
+                },
+                {
+                  "name": "httpError",
+                  "type": "boolean",
+                  "value": "false"
+                },
+                {
+                  "name": "httpStatus",
+                  "type": "number",
+                  "value": "200"
+                },
+                {
+                  "name": "httpStatusText",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "code",
+                  "type": "number",
+                  "value": "403"
+                }
+              ],
+              "type": "object"
+            },
+            "type": "object"
+          },
+          "exceptionId": 38,
+          "executionContextId": 26,
+          "lineNumber": 0,
+          "scriptId": "1",
+          "text": "Uncaught (in promise)",
+          "url": "http://127.0.0.1:8848/"
+        },
+        "timestamp": 1795256363858.427
+      }
+    },
+    {
+      "sequence": 97,
+      "source": {
+        "tabId": 1834361704
+      },
+      "method": "Runtime.exceptionThrown",
+      "params": {
+        "exceptionDetails": {
+          "columnNumber": 0,
+          "exception": {
+            "className": "Object",
+            "description": "Object",
+            "objectId": "8276824515524061573.26.3",
+            "preview": {
+              "description": "Object",
+              "overflow": true,
+              "properties": [
+                {
+                  "name": "name",
+                  "type": "string",
+                  "value": "n"
+                },
+                {
+                  "name": "httpError",
+                  "type": "boolean",
+                  "value": "false"
+                },
+                {
+                  "name": "httpStatus",
+                  "type": "number",
+                  "value": "200"
+                },
+                {
+                  "name": "httpStatusText",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "code",
+                  "type": "number",
+                  "value": "403"
+                }
+              ],
+              "type": "object"
+            },
+            "type": "object"
+          },
+          "exceptionId": 39,
+          "executionContextId": 26,
+          "lineNumber": 0,
+          "scriptId": "1",
+          "text": "Uncaught (in promise)",
+          "url": "http://127.0.0.1:8848/"
+        },
+        "timestamp": 1795256363858.49
+      }
+    }
+  ]
+}

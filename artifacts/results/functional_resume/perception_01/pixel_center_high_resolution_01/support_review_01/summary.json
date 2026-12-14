@@ -1,0 +1,339 @@
+{
+  "input": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/perception_01/pixel_center_high_resolution_01",
+  "snapshots": {
+    "before": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/scenarios/small_development_02/source_snapshot/thin_reference.py",
+    "after": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/perception_01/pixel_center_high_resolution_01/source_snapshot/thin_reference.py"
+  },
+  "versions": {
+    "before": {
+      "tp": 142,
+      "fp": 0,
+      "fn": 121,
+      "tn": 3179298,
+      "f1": 0.7012345679012346,
+      "detections": 12,
+      "candidate_paths": 10
+    },
+    "after": {
+      "tp": 163,
+      "fp": 0,
+      "fn": 100,
+      "tn": 3179298,
+      "f1": 0.7652582159624414,
+      "detections": 14,
+      "candidate_paths": 10
+    }
+  },
+  "all_after_records_reproduced": true,
+  "newly_selected_support_pixels": 21,
+  "unresolved_components": [
+    {
+      "view": 0,
+      "angle_deg": 0,
+      "component_id": 1,
+      "reason": "strong_seed_insufficient_support",
+      "pixels": [
+        [
+          291,
+          894
+        ]
+      ],
+      "nominal_xyz": [
+        [
+          0.086601335024133,
+          0.1429275187991298,
+          0.36100014904570443
+        ]
+      ],
+      "seed_count": 1,
+      "support_count": 1,
+      "permitted_pixel_count": 1,
+      "minimum_pixels": 6,
+      "optical_residual_range_mm": [
+        0.4183650016784668,
+        0.4183650016784668
+      ],
+      "normal_height_quantile_0_8_mm": 0.22749192017122646,
+      "normal_height_max_mm": 0.22749192017122646,
+      "external_support_inside_2mm": 0,
+      "nearest_external_support_mm": 2.0413613342952877,
+      "automatic_path_from_component": false,
+      "nearest_returned_detection": {
+        "view": 4,
+        "detection_id": 3,
+        "kind": "burr",
+        "normal_height_mm": 0.24623903025801216,
+        "distance_mm": 0.2192029998058252
+      },
+      "nearest_candidate_path": {
+        "view": 1,
+        "detection_id": 3,
+        "distance_mm": 9.790843568085869,
+        "motion_validated": false
+      }
+    },
+    {
+      "view": 1,
+      "angle_deg": 60,
+      "component_id": 1,
+      "reason": "strong_seed_insufficient_support",
+      "pixels": [
+        [
+          295,
+          580
+        ],
+        [
+          295,
+          581
+        ]
+      ],
+      "nominal_xyz": [
+        [
+          0.08618061076285,
+          0.14591877640697387,
+          0.3609999859531457
+        ],
+        [
+          0.08642675530643751,
+          0.14543759769102355,
+          0.360999953397093
+        ]
+      ],
+      "seed_count": 1,
+      "support_count": 2,
+      "permitted_pixel_count": 2,
+      "minimum_pixels": 6,
+      "optical_residual_range_mm": [
+        0.34874677658081055,
+        0.49889087677001953
+      ],
+      "normal_height_quantile_0_8_mm": 0.2558644205433499,
+      "normal_height_max_mm": 0.2722516828748152,
+      "external_support_inside_2mm": 0,
+      "nearest_external_support_mm": 2.9742148505781842,
+      "automatic_path_from_component": false,
+      "nearest_returned_detection": {
+        "view": 4,
+        "detection_id": 3,
+        "kind": "burr",
+        "normal_height_mm": 0.24623903025801216,
+        "distance_mm": 0.15186228642014898
+      },
+      "nearest_candidate_path": {
+        "view": 1,
+        "detection_id": 3,
+        "distance_mm": 12.266967158733026,
+        "motion_validated": false
+      }
+    },
+    {
+      "view": 1,
+      "angle_deg": 60,
+      "component_id": 2,
+      "reason": "strong_seed_insufficient_support",
+      "pixels": [
+        [
+          296,
+          586
+        ],
+        [
+          296,
+          587
+        ]
+      ],
+      "nominal_xyz": [
+        [
+          0.08682320775172081,
+          0.14248992413817269,
+          0.3609997046958922
+        ],
+        [
+          0.08706917578926043,
+          0.14200920335766087,
+          0.3609996395564629
+        ]
+      ],
+      "seed_count": 1,
+      "support_count": 2,
+      "permitted_pixel_count": 2,
+      "minimum_pixels": 6,
+      "optical_residual_range_mm": [
+        0.34809112548828125,
+        0.5213022232055664
+      ],
+      "normal_height_quantile_0_8_mm": 0.26581228716576233,
+      "normal_height_max_mm": 0.28473270917905047,
+      "external_support_inside_2mm": 0,
+      "nearest_external_support_mm": 2.9742148505781842,
+      "automatic_path_from_component": false,
+      "nearest_returned_detection": {
+        "view": 2,
+        "detection_id": 3,
+        "kind": "burr",
+        "normal_height_mm": 0.20686363434743912,
+        "distance_mm": 0.06157335716886648
+      },
+      "nearest_candidate_path": {
+        "view": 1,
+        "detection_id": 3,
+        "distance_mm": 8.783523034837593,
+        "motion_validated": false
+      }
+    },
+    {
+      "view": 3,
+      "angle_deg": 180,
+      "component_id": 3,
+      "reason": "strong_seed_insufficient_support",
+      "pixels": [
+        [
+          695,
+          532
+        ],
+        [
+          696,
+          532
+        ],
+        [
+          697,
+          532
+        ],
+        [
+          698,
+          532
+        ]
+      ],
+      "nominal_xyz": [
+        [
+          0.08616325193606608,
+          0.14488778301046007,
+          0.36099966043688214
+        ],
+        [
+          0.08612081494113961,
+          0.1454292450043413,
+          0.3609996702037691
+        ],
+        [
+          0.08607842026636714,
+          0.1459700599544887,
+          0.36099974750032354
+        ],
+        [
+          0.08603610265713994,
+          0.14651006564831343,
+          0.3609997149990249
+        ]
+      ],
+      "seed_count": 2,
+      "support_count": 4,
+      "permitted_pixel_count": 4,
+      "minimum_pixels": 6,
+      "optical_residual_range_mm": [
+        0.2735257148742676,
+        0.4933476448059082
+      ],
+      "normal_height_quantile_0_8_mm": 0.32799203694970647,
+      "normal_height_max_mm": 0.36533422839316304,
+      "external_support_inside_2mm": 0,
+      "nearest_external_support_mm": 2.8060606962801775,
+      "automatic_path_from_component": false,
+      "nearest_returned_detection": {
+        "view": 4,
+        "detection_id": 3,
+        "kind": "burr",
+        "normal_height_mm": 0.24623903025801216,
+        "distance_mm": 0.04735697579913918
+      },
+      "nearest_candidate_path": {
+        "view": 1,
+        "detection_id": 3,
+        "distance_mm": 11.797404613108176,
+        "motion_validated": false
+      }
+    },
+    {
+      "view": 5,
+      "angle_deg": 300,
+      "component_id": 1,
+      "reason": "strong_seed_insufficient_support",
+      "pixels": [
+        [
+          451,
+          1098
+        ],
+        [
+          452,
+          1096
+        ],
+        [
+          453,
+          1095
+        ],
+        [
+          454,
+          1093
+        ],
+        [
+          455,
+          1092
+        ]
+      ],
+      "nominal_xyz": [
+        [
+          0.0859051716590779,
+          0.14648102749863084,
+          0.3609996487445651
+        ],
+        [
+          0.08597048032491794,
+          0.1451771258091475,
+          0.3609996919047703
+        ],
+        [
+          0.08629317990278124,
+          0.14427312532518227,
+          0.3609997123461437
+        ],
+        [
+          0.08635804306069411,
+          0.14297301989818506,
+          0.36099970883114774
+        ],
+        [
+          0.08667992781215039,
+          0.14207215404755885,
+          0.360999717147279
+        ]
+      ],
+      "seed_count": 2,
+      "support_count": 5,
+      "permitted_pixel_count": 5,
+      "minimum_pixels": 6,
+      "optical_residual_range_mm": [
+        0.24932622909545898,
+        0.4786849021911621
+      ],
+      "normal_height_quantile_0_8_mm": 0.29385695801673073,
+      "normal_height_max_mm": 0.2981766306224877,
+      "external_support_inside_2mm": 0,
+      "nearest_external_support_mm": 9.144690448192344,
+      "automatic_path_from_component": false,
+      "nearest_returned_detection": {
+        "view": 4,
+        "detection_id": 3,
+        "kind": "burr",
+        "normal_height_mm": 0.24623903025801216,
+        "distance_mm": 0.09853612310263948
+      },
+      "nearest_candidate_path": {
+        "view": 1,
+        "detection_id": 3,
+        "distance_mm": 8.946731743735931,
+        "motion_validated": false
+      }
+    }
+  ],
+  "truth_used_for_inference": false,
+  "mujoco_used": false
+}

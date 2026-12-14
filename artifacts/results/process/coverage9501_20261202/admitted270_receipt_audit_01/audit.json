@@ -1,0 +1,96 @@
+{
+  "original_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/coverage9501_20261202/admitted270_motion_reinspection_02",
+  "original_summary": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/coverage9501_20261202/admitted270_motion_reinspection_02/summary.json",
+    "sha256": "b2b784390a73f054f61e83b823128f5f348e716b001fbb80ebd92a885d4f6de1"
+  },
+  "original_source_input_sha256": "dbf9fc944eab5ced6fcc10ad19850f64bfffe021794c8b234d084b4f715c2e73",
+  "existing_workstation_config": {
+    "path": "/home/dianrobot/daiyi_grinding/config/workstation.json",
+    "sha256": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866"
+  },
+  "requested_operation_count": 1,
+  "passed_requested_operation_count": 1,
+  "all_requested_operations_passed": true,
+  "strict_gate_accepted_source_coverage": {
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "length_mm": 9.05125943609612,
+        "covered_mm": 0.0,
+        "coverage_ratio": 0.0,
+        "intervals_mm": []
+      },
+      {
+        "source_segment_id": 2,
+        "length_mm": 9.360332812156683,
+        "covered_mm": 6.1801664060783414,
+        "coverage_ratio": 0.6602507122451761,
+        "intervals_mm": [
+          [
+            0.0,
+            6.1801664060783414
+          ]
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "length_mm": 10.448170961487293,
+        "covered_mm": 10.448170961487293,
+        "coverage_ratio": 1.0,
+        "intervals_mm": [
+          [
+            0.0,
+            10.448170961487293
+          ]
+        ]
+      }
+    ],
+    "complete_source_segment_count": 1,
+    "source_coverage_ratio": 0.576177193371899
+  },
+  "original_source_denominator_mm": 28.859763209740095,
+  "operation_receipts": [
+    {
+      "prefix": "admitted_",
+      "requested_path_count": 2,
+      "receipt_present": true,
+      "recorded_operation_status": "completed",
+      "fresh_full_preflight_passed": true,
+      "motion_receipt_gate": {
+        "passed": true,
+        "checks": {
+          "trace_tracking_p95_valid_and_below_limit": true,
+          "surface_tracking_p95_valid_and_below_limit": true,
+          "no_unexpected_contact": true,
+          "not_interrupted": true,
+          "last_phase_home": true,
+          "fixture_attached": true,
+          "grasp_released": true
+        },
+        "failed_checks": [],
+        "tracking_limit_mm": 1.0,
+        "tracking_comparison": "finite and 0 <= P95 < existing limit",
+        "tracking_trace_p95_mm": 0.0755853698127288,
+        "surface_tracking_p95_mm": 0.11054982676437027,
+        "simulation_or_commands_created": false
+      },
+      "requested_operation_passed": true,
+      "terminal_state_evidence": {
+        "fixture_attached": true,
+        "grasp_attached": false,
+        "simulation_time_s": 191.47000000018613,
+        "qpos_sha256": null
+      },
+      "original_feedback_not_recomputed": true,
+      "terminal_state_source": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/coverage9501_20261202/admitted270_motion_reinspection_02/workstation/replay.json",
+      "terminal_state_time_s": 191.47000000018613,
+      "execution_end_s": 191.47000000018613,
+      "terminal_state_sample_gap_s": 0.0
+    }
+  ],
+  "simulation_repeated": false,
+  "original_files_modified": false,
+  "simulation_or_controller_created": false,
+  "truth_used_for_decision": false
+}

@@ -1,0 +1,13 @@
+{
+  "case": "normal",
+  "scope": "photo_approximation_research_simulation",
+  "physical_controller_used": false,
+  "truth_used_for_control": false,
+  "enterprise_acceptance_passed": false,
+  "executions": [],
+  "stop_reason": "model_creation",
+  "error": {
+    "type": "ValueError",
+    "message": "CAD top plane has insufficient supported area"
+  }
+}

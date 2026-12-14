@@ -1,0 +1,53 @@
+{
+  "schema": "planning-budget-pure-checks-v1",
+  "created_at": "2026-11-23T19:17:07.405451+08:00",
+  "phase": "green",
+  "command": [
+    "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+    "-B",
+    "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/budget_validation_01/run_budget_checks.py",
+    "--phase",
+    "green"
+  ],
+  "cwd": "/home/dianrobot/daiyi_grinding",
+  "exit_code": 0,
+  "elapsed_seconds": 0.43735289799951715,
+  "tests_run": 25,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "source_inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_planning.py",
+      "sha256": "d782ba8e745292dc12b6040af13252e6544ed33aba8aaf0df00362d6465f023c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/workstation_motion.py",
+      "sha256": "3a5dfc8283986f4d6eedb160730026764c7e7549bc934b22f699bcc207d600f6"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/tests/test_planning_stress.py",
+      "sha256": "539a4a306ff03611b51677b2520a80360070bf1a38c41ed6e6e961fb3253171d"
+    }
+  ],
+  "source_hashes_unchanged_during_checks": true,
+  "mujoco_execution_guard": {
+    "blocked_entry_points": [
+      "MjModel.from_xml_path",
+      "MjModel.from_xml_string",
+      "MjModel.from_binary_path",
+      "MjData",
+      "Renderer",
+      "mj_step",
+      "mj_forward",
+      "mj_inverse",
+      "mj_collision",
+      "mj_resetData"
+    ],
+    "attempted_calls": [],
+    "library_imported": true,
+    "scope": "analytical software fixtures; no model, render or servo"
+  },
+  "torch_loaded": false
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "processing-example-v1",
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_fixed_02",
+  "task_status": "partial",
+  "motion_gate_passed": true,
+  "observational_release": false,
+  "geometric_goal_complete": true,
+  "goal_complete": false,
+  "enterprise_acceptance": "pending_site_measurements",
+  "reason": "reinspection_requires_review",
+  "execution_rounds": 1,
+  "reinspection_rounds": 1,
+  "rounds": [
+    {
+      "execution_round": 1,
+      "depth_frame_count": 102,
+      "view_count": 6,
+      "stopping_reason": "reinspection_requires_review",
+      "regrind": {
+        "source": "current repeated signed measurements at registered CAD anchors",
+        "truth_used_for_control": false,
+        "requires_fresh_motion_plan": true,
+        "source_trace_count": 6,
+        "positive_anchor_count": 0,
+        "unmapped_anchors": [],
+        "path_count": 0,
+        "reason": "uncertain_reinspection",
+        "review_blocked_paths": [],
+        "duplicate_trace_count": 0,
+        "candidate_path_count": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "command": [
+      "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_planning_stress.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/planning_tests.log"
+  },
+  {
+    "command": [
+      "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+      "-m",
+      "unittest",
+      "tests.test_workstation.CurrentStockTests",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/motion_compatibility.log"
+  },
+  {
+    "command": [
+      "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+      "-m",
+      "ruff",
+      "check",
+      "src/daiyi_grinding/planning_stress.py",
+      "src/daiyi_grinding/workstation_planning.py",
+      "src/daiyi_grinding/workstation_motion.py",
+      "src/daiyi_grinding/workstation_transfers.py",
+      "tests/test_planning_stress.py"
+    ],
+    "exit_code": 0,
+    "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/ruff_check.log"
+  },
+  {
+    "command": [
+      "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "src/daiyi_grinding/planning_stress.py",
+      "src/daiyi_grinding/workstation_planning.py",
+      "src/daiyi_grinding/workstation_motion.py",
+      "src/daiyi_grinding/workstation_transfers.py",
+      "tests/test_planning_stress.py"
+    ],
+    "exit_code": 0,
+    "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/verification_01/ruff_format.log"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "seed": 7,
+  "case": "burr",
+  "method": "geometry",
+  "noise_mm": 0.06,
+  "dropout": 0.003,
+  "calibration_source": "image + FK solved eye-to-hand",
+  "roi": null,
+  "selected_ids": null,
+  "perception": {
+    "tp": 585,
+    "fp": 9,
+    "fn": 105,
+    "precision": 0.9848484848484849,
+    "recall": 0.8478260869565217,
+    "f1": 0.911214953271028,
+    "normal_structure_selected_pixels": 0,
+    "selected_pixels": 594,
+    "unsupported_stump_selected_pixels": 0,
+    "auto_regions": 2,
+    "review_regions": 0,
+    "wrong_type_pixels": 0,
+    "defect_footprint_coverage_3mm": 1.0,
+    "coverage_definition": "XY footprint within nominal 3 mm tool radius; not removal or finish quality"
+  },
+  "path_count": 10,
+  "path_length_mm": 60.56071717163985,
+  "clearance_mm": 3.0,
+  "simulation_only": true,
+  "material_removal_simulated": false,
+  "wall_time_s": 0.595368776000214
+}

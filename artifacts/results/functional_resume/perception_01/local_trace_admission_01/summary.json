@@ -1,0 +1,507 @@
+{
+  "prepared": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_prepare_01",
+  "source_paths": 1,
+  "permission": {
+    "scope": "whole_workpiece",
+    "selection_all_true": true,
+    "roi_guard": "existing constrain_roi",
+    "footprint_radius_mm": 79.45287434070589,
+    "review_regions": 0,
+    "review_footprint_blocked": []
+  },
+  "truth_used_for_control": false,
+  "robot_executed": false,
+  "material_removal_executed": false,
+  "fresh_whole_cell_plan_completed": false,
+  "whole_workpiece_release": false,
+  "before_target": {
+    "regions": [
+      {
+        "id": 1,
+        "kind": "burr",
+        "status": "uncertain_measurement",
+        "status_reason": "upper_uncertainty",
+        "positive_excess": false,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0
+        ],
+        "anchors": 4,
+        "observed_anchors": 4,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.25771671499698784,
+        "trough_mm": 0.018950123748033235,
+        "signed_peak_mm": 0.25771671499698784,
+        "lower_peak_mm": -0.053559111312260266,
+        "upper_peak_mm": 0.3300806777316514,
+        "anchor_bounds_mm": [
+          [
+            0.18535275226232426,
+            0.3300806777316514
+          ],
+          [
+            0.14016540212775175,
+            0.2849834302665934
+          ],
+          [
+            0.12238386282614486,
+            0.26730101416531327
+          ],
+          [
+            -0.053559111312260266,
+            0.09145935880832673
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.25771671499698784,
+          0.21257441619717257,
+          0.19484243849572908,
+          0.018950123748033235
+        ],
+        "anchor_observation_counts": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "anchor_positive_lower_mm": [
+          0.18535275226232426,
+          0.14016540212775175,
+          0.12238386282614486,
+          -0.053559111312260266
+        ],
+        "anchor_positive_estimates_mm": [
+          0.25771671499698784,
+          0.21257441619717257,
+          0.19484243849572908,
+          0.018950123748033235
+        ],
+        "anchor_positive_observation_counts": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "anchor_positive_view_indices": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": 2,
+        "kind": "burr",
+        "status": "needs_rework",
+        "status_reason": "positive_excess",
+        "positive_excess": true,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0
+        ],
+        "anchors": 30,
+        "observed_anchors": 30,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.3529112287156515,
+        "trough_mm": 0.09255497583694701,
+        "signed_peak_mm": 0.3529112287156515,
+        "lower_peak_mm": 0.02007015682641637,
+        "upper_peak_mm": 0.42525147410317343,
+        "anchor_bounds_mm": [
+          [
+            0.10430978712355356,
+            0.24828537553082292
+          ],
+          [
+            0.12623585475327398,
+            0.2703098444558409
+          ],
+          [
+            0.1366006417533227,
+            0.28072927576088635
+          ],
+          [
+            0.06510545487805944,
+            0.20928002524693048
+          ],
+          [
+            0.12684922539372112,
+            0.2710218117056017
+          ],
+          [
+            0.1711112240331536,
+            0.3153170718025847
+          ],
+          [
+            0.16029277213734863,
+            0.30456613517723086
+          ],
+          [
+            0.14952572253589103,
+            0.2938411881961336
+          ],
+          [
+            0.13309184226969295,
+            0.27746220918516457
+          ],
+          [
+            0.1810828812011867,
+            0.32549941311244585
+          ],
+          [
+            0.15246759029363607,
+            0.2969048015452973
+          ],
+          [
+            0.021590125333489266,
+            0.16609315185324935
+          ],
+          [
+            0.09751048733490032,
+            0.24206860430920923
+          ],
+          [
+            0.18122794145776627,
+            0.3258304161831313
+          ],
+          [
+            0.20529605382081156,
+            0.3499429198686424
+          ],
+          [
+            0.2805709833281296,
+            0.42525147410317343
+          ],
+          [
+            0.18537666829094718,
+            0.3301232679756059
+          ],
+          [
+            0.19244614681588929,
+            0.3372372667673937
+          ],
+          [
+            0.1401720145047671,
+            0.2849968745107182
+          ],
+          [
+            0.023182193621916647,
+            0.1680070536278472
+          ],
+          [
+            0.17155846408281017,
+            0.3164387612664138
+          ],
+          [
+            0.11979315884368874,
+            0.2646734560273107
+          ],
+          [
+            0.12239044644467605,
+            0.2673153935766967
+          ],
+          [
+            0.11126608399727562,
+            0.2561910311293085
+          ],
+          [
+            0.02007015682641637,
+            0.16503979484747766
+          ],
+          [
+            0.20407616079223734,
+            0.3490457988132837
+          ],
+          [
+            0.1740583161388604,
+            0.3190726860287808
+          ],
+          [
+            0.181181683735752,
+            0.3262408265136349
+          ],
+          [
+            0.14677357677140193,
+            0.29188840983430675
+          ],
+          [
+            0.04012622635584044,
+            0.1852859212154498
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.17629758132718823,
+          0.19827284960455743,
+          0.20866495875710453,
+          0.13719274006249496,
+          0.1989355185496614,
+          0.24321414791786916,
+          0.23242945365728973,
+          0.2216834553660123,
+          0.20527702572742876,
+          0.2532911471568163,
+          0.2246861959194667,
+          0.09384163859336932,
+          0.16978954582205477,
+          0.2535291788204488,
+          0.277619486844727,
+          0.3529112287156515,
+          0.25774996813327655,
+          0.2648417067916415,
+          0.21258444450774264,
+          0.09559462362488193,
+          0.24399861267461198,
+          0.1922333074354997,
+          0.19485292001068638,
+          0.18372855756329207,
+          0.09255497583694701,
+          0.2765609798027605,
+          0.2465655010838206,
+          0.25371125512469345,
+          0.21933099330285433,
+          0.11270607378564512
+        ],
+        "anchor_observation_counts": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "anchor_positive_lower_mm": [
+          0.10430978712355356,
+          0.12623585475327398,
+          0.1366006417533227,
+          0.06510545487805944,
+          0.12684922539372112,
+          0.1711112240331536,
+          0.16029277213734863,
+          0.14952572253589103,
+          0.13309184226969295,
+          0.1810828812011867,
+          0.15246759029363607,
+          0.021590125333489266,
+          0.09751048733490032,
+          0.18122794145776627,
+          0.20529605382081156,
+          0.2805709833281296,
+          0.18537666829094718,
+          0.19244614681588929,
+          0.1401720145047671,
+          0.023182193621916647,
+          0.17155846408281017,
+          0.11979315884368874,
+          0.12239044644467605,
+          0.11126608399727562,
+          0.02007015682641637,
+          0.20407616079223734,
+          0.1740583161388604,
+          0.181181683735752,
+          0.14677357677140193,
+          0.04012622635584044
+        ],
+        "anchor_positive_estimates_mm": [
+          0.17629758132718823,
+          0.19827284960455743,
+          0.20866495875710453,
+          0.13719274006249496,
+          0.1989355185496614,
+          0.24321414791786916,
+          0.23242945365728973,
+          0.2216834553660123,
+          0.20527702572742876,
+          0.2532911471568163,
+          0.2246861959194667,
+          0.09384163859336932,
+          0.16978954582205477,
+          0.2535291788204488,
+          0.277619486844727,
+          0.3529112287156515,
+          0.25774996813327655,
+          0.2648417067916415,
+          0.21258444450774264,
+          0.09559462362488193,
+          0.24399861267461198,
+          0.1922333074354997,
+          0.19485292001068638,
+          0.18372855756329207,
+          0.09255497583694701,
+          0.2765609798027605,
+          0.2465655010838206,
+          0.25371125512469345,
+          0.21933099330285433,
+          0.11270607378564512
+        ],
+        "anchor_positive_observation_counts": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "anchor_positive_view_indices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "verified": 0,
+    "needs_rework": 1,
+    "uncertain": 1,
+    "overgrind": 0,
+    "negative_limit_risk": 0,
+    "automatic_regrind_allowed": true,
+    "insufficient": 0,
+    "coverage_scope": "limited_view_or_roi",
+    "signed_limits_mm": {
+      "lower": -0.3,
+      "upper": 0.3
+    },
+    "uncertainty_model": {
+      "sigma_multiplier": 2,
+      "source": "reported effective camera-depth noise projected onto each CAD normal",
+      "cross_view_fusion": "extreme interval envelope",
+      "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+      "calibrated": false
+    },
+    "invalid_observations": [],
+    "truth_used_for_decision": false,
+    "observational_release": false
+  },
+  "admitted_paths": 0,
+  "commands": 0,
+  "preflight_passed": false,
+  "preflight": {
+    "passed": false,
+    "reason": "所有加工段均被安全门拒绝",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 2,
+        "kind": "burr",
+        "view_index": 6,
+        "point_count": 3,
+        "status": "blocked",
+        "reason": "加工姿态干涉：gripper_proxy_1 / belt_front_proxy_93（26.855 mm）",
+        "coverage": 0,
+        "attempts": 360,
+        "seconds": 3.6556143570051063,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_3 / belt_front_proxy_91（0.499 mm）",
+          "加工姿态干涉：gripper_proxy_3 / belt_front_proxy_93（2.363 mm）",
+          "加工姿态干涉：gripper_proxy_3 / belt_front_proxy_93（28.184 mm）",
+          "加工姿态干涉：gripper_proxy_3 / belt_front_proxy_93（11.697 mm）",
+          "加工姿态干涉：gripper_proxy_3 / belt_front_proxy_93（25.750 mm）"
+        ],
+        "budget": {
+          "seconds_limit": 12,
+          "elapsed_seconds": 3.65562733799743,
+          "call_limits": {
+            "ik": null,
+            "collision": null
+          },
+          "calls": {
+            "ik": 360,
+            "collision": 225
+          },
+          "exhausted": false,
+          "enforcement": "checkpoints before and after bounded underlying calls"
+        }
+      }
+    ],
+    "segment_count": 1,
+    "admitted_count": 0,
+    "blocked_count": 1,
+    "complete_segment_rate": 0,
+    "all_paths_passed": false,
+    "seconds": 4.064355850001448,
+    "duration_s": 0.0,
+    "sample_count": 0,
+    "motion_binding": null,
+    "ik_max_mm": 1.3009453937030015e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  },
+  "stopping_reason": "motion_admission_blocked"
+}

@@ -1,0 +1,102 @@
+{
+  "scene": "workstation",
+  "robot": "ESTUN iER220-2700",
+  "seed": 7007,
+  "case": "mixed",
+  "roi": null,
+  "mode": "removal",
+  "width": 1024,
+  "height": 768,
+  "cad_workpiece": "097",
+  "components_separate": true,
+  "tool": "fixed abrasive wheel, CAD Ø45 × 18 mm",
+  "gripper_is_grinding_tool": false,
+  "fixture_loading_yaw_deg": 180,
+  "fixture_loading_orientation_scope": "configured assembly placement, chosen to face the imported gripper toward the robot; requires real-cell pose calibration",
+  "perception": {
+    "auto_regions": 3,
+    "noise_sigma_mm": 0.05991482612444088
+  },
+  "path_count": 10,
+  "path_length_mm": 153.8940888606675,
+  "coordinate_frame": "workpiece_097",
+  "clearance_mm": 0.05,
+  "preflight": {
+    "orientation": {
+      "passed": true,
+      "workpiece_roll_deg": 45,
+      "surface_normal_world": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "tool_contact_world": [
+        -1.6420000000000001,
+        -1.125,
+        1.1769999999999998
+      ],
+      "tool_surface": "configured front abrasive face",
+      "checked_surface_poses": 30,
+      "scope": "CAD-derived convex pieces and published imported joint limits"
+    },
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 1094,
+    "samples_per_command": 4,
+    "scope": "continuous servo command interpolation sampled with CAD-derived convex pieces; not real-controller certification"
+  },
+  "robot_executed": true,
+  "material_removal_simulated": true,
+  "prediction_revision": 1,
+  "detector": "thin registered CAD reference",
+  "detector_configuration": {
+    "support_mm": 0.16,
+    "seed_mm": 0.4,
+    "support_noise_multiplier": 2.5,
+    "seed_noise_multiplier": 4.0,
+    "minimum_pixels": 10,
+    "reference_jump_mm": 2.0,
+    "reference_guard_pixels": 1,
+    "closing_pixels": 1,
+    "seam_min_length_mm": 16.0,
+    "seam_max_width_mm": 4.5,
+    "seam_min_aspect": 4.0,
+    "burr_max_length_mm": 16.0,
+    "burr_max_width_mm": 12.0,
+    "review_height_mm": 5.0
+  },
+  "force_control_validated": false,
+  "camera": "virtual inspection camera following the workpiece",
+  "execution": {
+    "simulation_steps": 53043,
+    "simulated_seconds": 106.08599999993416,
+    "tracking_trace_rms_mm": 0.760205748131584,
+    "tracking_trace_p95_mm": 2.05425043664041,
+    "tracking_trace_max_mm": 3.3703481251220326,
+    "tracking_trace_orientation_p95_deg": 0.08740793945020162,
+    "unexpected_contact_count": 0,
+    "unexpected_contacts": [],
+    "tool_contact_steps": 59,
+    "max_contact_force_n": 1705.9570307553242,
+    "rigid_grasp_constraint": true,
+    "joint_positions_teleported_during_execution": false,
+    "material_removal_simulated": true,
+    "material_removal_model": "geometric swept-cylinder clipping of generated excess",
+    "force_control_validated": false,
+    "controller": "MuJoCo joint position servo and model feedforward; imported approximate inertia",
+    "removal": {
+      "initial_peak_mm": 3.398181448915294,
+      "remaining_peak_mm": 1.5257167937907656,
+      "modified_vertices": 845,
+      "scope": "generated excess geometry clipped by actual swept abrasive cylinder; no calibrated material-removal rate or force-quality model"
+    }
+  },
+  "motion_gate_passed": false,
+  "reinspection": {
+    "remaining_regions": 1,
+    "remaining_paths": 3,
+    "revision": 1,
+    "source": "new rendered RGB-D after actual simulated motion and geometric stock update"
+  }
+}

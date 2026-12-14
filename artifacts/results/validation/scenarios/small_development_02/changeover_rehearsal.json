@@ -1,0 +1,159 @@
+{
+  "station": {
+    "supported_part_cad": [
+      "097",
+      "097"
+    ],
+    "checks": {
+      "fixed_097_mesh": true,
+      "fixed_097_body": true,
+      "fixed_097_coordinate_frame": true
+    },
+    "source_sha256": {
+      "workstation_model.py": "d1c214fd548d7745d794c4dcbdca58313a4cce932a74d5ffa39fb7c32b423659",
+      "workstation_inspection.py": "776d4e3be1a5d097ca03cda3b9bc915c5179d311e4c05699ee7bb2c4dc14868a"
+    },
+    "cad_097_sha256": "498209ebc02335ee07b9362ccb578f17913e488fd232fde41d5b015b47337d1f",
+    "limitation": "The current main station supports only 097. No alternate CAD, gripper, fixture, collision proxy or trajectory binding is inferred."
+  },
+  "cases": [
+    {
+      "input_kind": "021",
+      "part_id": "021",
+      "cad_id": "021",
+      "cad_path": "assets/ier220_workstation/meshes/workpiece/wp_021_c0.stl",
+      "cad_sha256": "676b1696b9aaeb7ae0f3c179e61033ea11a2e0aad3e1bd4a652b2747b3167c45",
+      "identity_status": "supplied CAD file identifier; not a before/after variant of 097 and manufacturing stage is unconfirmed",
+      "main_station_support": "metadata_only_reject",
+      "rejection_reason": "workstation_model.py fixes WORKPIECE_MESH, body/material names, workpiece_097 coordinates, grasp, fixture and collision proxies to 097; renaming a file is not a changeover",
+      "cad_available": true,
+      "observed_cad_sha256": "676b1696b9aaeb7ae0f3c179e61033ea11a2e0aad3e1bd4a652b2747b3167c45",
+      "import_result": {
+        "schema_valid": false,
+        "accepted": false,
+        "stage": "changeover_manifest",
+        "missing_fields": [
+          "cad_sha256",
+          "units",
+          "coordinate_frame",
+          "identity_confirmed",
+          "manufacturing_stage_confirmed",
+          "T_workpiece_gripper_m",
+          "fixture_id",
+          "gripper_id",
+          "collision_proxy_manifest",
+          "camera_registration",
+          "machining_permission"
+        ],
+        "reason": "A new part needs an explicit, complete changeover manifest"
+      },
+      "import_template": {
+        "part_id": "021",
+        "cad_id": "021",
+        "cad_path": "assets/ier220_workstation/meshes/workpiece/wp_021_c0.stl",
+        "cad_sha256": "676b1696b9aaeb7ae0f3c179e61033ea11a2e0aad3e1bd4a652b2747b3167c45",
+        "units": "m",
+        "coordinate_frame": "pending_enterprise_datum",
+        "identity_confirmed": false,
+        "manufacturing_stage_confirmed": false,
+        "T_workpiece_gripper_m": null,
+        "fixture_id": "pending",
+        "gripper_id": "pending",
+        "collision_proxy_manifest": "pending",
+        "camera_registration": "pending",
+        "machining_permission": "pending"
+      },
+      "import_template_result": {
+        "schema_valid": true,
+        "accepted": false,
+        "stage": "metric_transform",
+        "reason": "Changeover requires metre units and a rigid 4x4 transform"
+      },
+      "unverified_bindings": [
+        "enterprise-confirmed CAD identity, manufacturing stage and datum",
+        "registered T_workpiece_gripper in metres and verified clamp repeatability",
+        "part-specific gripper, fixture and collision proxy geometry",
+        "camera intrinsics, extrinsics and encoder registration for the fixture",
+        "approved mold parting roots, machining zones and protected surfaces",
+        "tool geometry, TCP, permitted contacts and whole-path collision checks",
+        "physical commissioning and independently logged machine occupancy"
+      ],
+      "software_import_check_s": 0.0011174100000062026,
+      "expected_rejection": true,
+      "renamed_to_097": false,
+      "main_station_executed": false,
+      "new_holdout_claimed": false
+    },
+    {
+      "input_kind": "cao_box_train",
+      "part_id": "primitive_box_001",
+      "cad_id": "weldgrind_primitive_box_001_nominal_mesh",
+      "cad_path": "external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/mesh_target.ply",
+      "source_metadata": "external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/metadata.json",
+      "program_input": "external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/program_inputs/train/primitive_box_001_state_01.npz",
+      "identity_status": "Cao public synthetic train base; neither an enterprise casting nor a new holdout",
+      "main_station_support": "public_io_only_reject",
+      "rejection_reason": "world-mm RGB-D/point/trajectory schema can be read, but this mesh and its FRANKA/world trajectory have no registered 097 grasp, fixture, camera or ESTUN changeover binding",
+      "cad_available": false,
+      "observed_cad_sha256": null,
+      "import_result": {
+        "schema_valid": false,
+        "accepted": false,
+        "stage": "changeover_manifest",
+        "missing_fields": [
+          "cad_sha256",
+          "units",
+          "coordinate_frame",
+          "identity_confirmed",
+          "manufacturing_stage_confirmed",
+          "T_workpiece_gripper_m",
+          "fixture_id",
+          "gripper_id",
+          "collision_proxy_manifest",
+          "camera_registration",
+          "machining_permission"
+        ],
+        "reason": "A new part needs an explicit, complete changeover manifest"
+      },
+      "import_template": {
+        "part_id": "primitive_box_001",
+        "cad_id": "weldgrind_primitive_box_001_nominal_mesh",
+        "cad_path": "external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/mesh_target.ply",
+        "cad_sha256": null,
+        "units": "m",
+        "coordinate_frame": "pending_enterprise_datum",
+        "identity_confirmed": false,
+        "manufacturing_stage_confirmed": false,
+        "T_workpiece_gripper_m": null,
+        "fixture_id": "pending",
+        "gripper_id": "pending",
+        "collision_proxy_manifest": "pending",
+        "camera_registration": "pending",
+        "machining_permission": "pending"
+      },
+      "import_template_result": {
+        "schema_valid": true,
+        "accepted": false,
+        "stage": "cad_hash",
+        "reason": "CAD file or declared SHA256 does not match"
+      },
+      "unverified_bindings": [
+        "enterprise-confirmed CAD identity, manufacturing stage and datum",
+        "registered T_workpiece_gripper in metres and verified clamp repeatability",
+        "part-specific gripper, fixture and collision proxy geometry",
+        "camera intrinsics, extrinsics and encoder registration for the fixture",
+        "approved mold parting roots, machining zones and protected surfaces",
+        "tool geometry, TCP, permitted contacts and whole-path collision checks",
+        "physical commissioning and independently logged machine occupancy"
+      ],
+      "software_import_check_s": 5.891800537938252e-05,
+      "expected_rejection": true,
+      "renamed_to_097": false,
+      "main_station_executed": false,
+      "new_holdout_claimed": false
+    }
+  ],
+  "physical_machine_time": "pending",
+  "physical_new_part_occupancy": "pending",
+  "import_path": "Fill the explicit template, run hash/unit/rigid-transform/schema checks, then keep rejection until main-station bindings are implemented"
+}

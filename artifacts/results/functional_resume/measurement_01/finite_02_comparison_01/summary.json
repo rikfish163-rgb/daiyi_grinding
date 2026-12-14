@@ -1,0 +1,157 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_02",
+  "anchor_frame": "workpiece",
+  "task_status": "complete",
+  "observational_release": true,
+  "controller_stopping_reason": "observed_regions_verified",
+  "source": "published per-round signed anchor observations and decisions",
+  "rounds": [
+    {
+      "rescan": 1,
+      "pass_index": 0,
+      "signed_limits_mm": {
+        "lower": -0.3,
+        "upper": 0.3
+      },
+      "uncertainty_model": {
+        "sigma_multiplier": 2,
+        "source": "reported effective camera-depth noise projected onto each CAD normal",
+        "cross_view_fusion": "extreme interval envelope",
+        "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+        "calibrated": false
+      },
+      "verified": 0,
+      "needs_rework": 2,
+      "uncertain": 0,
+      "overgrind": 0,
+      "insufficient": 0,
+      "repeated_positive_anchor_count": 24,
+      "selected_positive_anchor_count": 24,
+      "regrind_path_count": 4,
+      "regrind_reason": "local_regrind",
+      "stopping_reason": "followup_planning",
+      "regions": [
+        {
+          "run": "thin_120483_finite_02",
+          "rescan": 1,
+          "pass_index": 0,
+          "region_id": 1,
+          "status": "needs_rework",
+          "status_reason": "positive_excess",
+          "observed_anchors": 96,
+          "anchors": 96,
+          "lower_peak_mm": -0.032702684563654626,
+          "upper_peak_mm": 0.4358406744364704,
+          "peak_estimate_mm": 0.4198308378799443,
+          "upper_peak_anchor_index": 26,
+          "upper_peak_positive_view": 0,
+          "upper_peak_positive_view_samples": 25,
+          "repeated_positive_anchor_count": 20,
+          "round_selected_positive_anchor_count": 24,
+          "round_regrind_path_count": 4,
+          "regrind_reason": "local_regrind",
+          "stopping_reason": "followup_planning"
+        },
+        {
+          "run": "thin_120483_finite_02",
+          "rescan": 1,
+          "pass_index": 0,
+          "region_id": 2,
+          "status": "needs_rework",
+          "status_reason": "positive_excess",
+          "observed_anchors": 49,
+          "anchors": 49,
+          "lower_peak_mm": -0.034924283277256,
+          "upper_peak_mm": 0.3491151015280624,
+          "peak_estimate_mm": 0.33532597459898306,
+          "upper_peak_anchor_index": 26,
+          "upper_peak_positive_view": 4,
+          "upper_peak_positive_view_samples": 25,
+          "repeated_positive_anchor_count": 4,
+          "round_selected_positive_anchor_count": 24,
+          "round_regrind_path_count": 4,
+          "regrind_reason": "local_regrind",
+          "stopping_reason": "followup_planning"
+        }
+      ]
+    },
+    {
+      "rescan": 2,
+      "pass_index": 1,
+      "signed_limits_mm": {
+        "lower": -0.3,
+        "upper": 0.3
+      },
+      "uncertainty_model": {
+        "sigma_multiplier": 2,
+        "source": "reported effective camera-depth noise projected onto each CAD normal",
+        "cross_view_fusion": "extreme interval envelope",
+        "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+        "calibrated": false
+      },
+      "verified": 2,
+      "needs_rework": 0,
+      "uncertain": 0,
+      "overgrind": 0,
+      "insufficient": 0,
+      "repeated_positive_anchor_count": 0,
+      "selected_positive_anchor_count": 0,
+      "regrind_path_count": 0,
+      "regrind_reason": "no_confirmed_positive_excess",
+      "stopping_reason": "observed_regions_verified",
+      "regions": [
+        {
+          "run": "thin_120483_finite_02",
+          "rescan": 2,
+          "pass_index": 1,
+          "region_id": 1,
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "observed_anchors": 96,
+          "anchors": 96,
+          "lower_peak_mm": -0.07647585217830749,
+          "upper_peak_mm": 0.0772399057763362,
+          "peak_estimate_mm": 0.04509525044556378,
+          "upper_peak_anchor_index": 19,
+          "upper_peak_positive_view": 1,
+          "upper_peak_positive_view_samples": 9,
+          "repeated_positive_anchor_count": 0,
+          "round_selected_positive_anchor_count": 0,
+          "round_regrind_path_count": 0,
+          "regrind_reason": "no_confirmed_positive_excess",
+          "stopping_reason": "observed_regions_verified"
+        },
+        {
+          "run": "thin_120483_finite_02",
+          "rescan": 2,
+          "pass_index": 1,
+          "region_id": 2,
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "observed_anchors": 49,
+          "anchors": 49,
+          "lower_peak_mm": -0.07424457414958194,
+          "upper_peak_mm": 0.07392900550799618,
+          "peak_estimate_mm": 0.040024025254836636,
+          "upper_peak_anchor_index": 25,
+          "upper_peak_positive_view": 1,
+          "upper_peak_positive_view_samples": 9,
+          "repeated_positive_anchor_count": 0,
+          "round_selected_positive_anchor_count": 0,
+          "round_regrind_path_count": 0,
+          "regrind_reason": "no_confirmed_positive_excess",
+          "stopping_reason": "observed_regions_verified"
+        }
+      ]
+    }
+  ],
+  "anchor_rows": 290,
+  "paired_anchor_rows": 145,
+  "field_notes": {
+    "lower_mm / upper_mm": "保存的跨视角区间外包络，极值可能来自不同视角。",
+    "raw_samples_across_views": "保存的跨视角有效原始样本总数，不用于同视角高点重复确认。",
+    "positive_view_*": "保存的最强正余量下界视角；均值、下界和有效样本数来自同一视角。上界由保存的对称 ±2σ 区间按 2×均值−下界还原。",
+    "repeated_positive_excess": "同视角下界越过保存的正容差且至少两份有效原始样本；仅描述量测证据，是否生成回磨路径按保存的整轮处置记录。",
+    "upper_change_mm": "同一注册锚点相邻轮的上界差，后轮减前轮。"
+  }
+}

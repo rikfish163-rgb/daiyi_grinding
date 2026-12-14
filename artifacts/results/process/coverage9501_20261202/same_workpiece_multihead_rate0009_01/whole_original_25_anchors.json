@@ -1,0 +1,622 @@
+{
+  "original_source_segment_count": 3,
+  "original_anchor_count": 25,
+  "signed_limits_mm": {
+    "lower": -0.3,
+    "upper": 0.3
+  },
+  "source_rows": [
+    {
+      "source_segment_id": 1,
+      "registered_anchor_count": 8,
+      "observed_anchor_count": 8,
+      "missing_anchor_count": 0,
+      "positive_excess_anchor_count": 0,
+      "negative_risk_anchor_count": 0,
+      "region_status": "verified",
+      "region_status_reason": "signed_interval_within_limits",
+      "anchors": [
+        {
+          "anchor_index": 0,
+          "source_arc_mm": 0.0,
+          "nominal_xyz_m": [
+            0.10180271022660908,
+            -0.10938960208182039,
+            0.3611687379438788
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.10207187847462623,
+            0.08305778313019985
+          ],
+          "estimate_mm": 0.02968524403043484,
+          "strongest_positive_estimate_mm": 0.02968524403043484,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 1,
+          "source_arc_mm": 1.261159235986746,
+          "nominal_xyz_m": [
+            0.10243626638699918,
+            -0.10829913007494557,
+            0.36116884915917846
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.08927736394220248,
+            0.09107310751969025
+          ],
+          "estimate_mm": 0.026759195622611594,
+          "strongest_positive_estimate_mm": 0.026759195622611594,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 4
+        },
+        {
+          "anchor_index": 2,
+          "source_arc_mm": 2.5646546679277726,
+          "nominal_xyz_m": [
+            0.1031543498196368,
+            -0.10721126219793722,
+            0.3611689330391882
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.10017457258226445,
+            0.08899725026280828
+          ],
+          "estimate_mm": 0.0354276291540449,
+          "strongest_positive_estimate_mm": 0.0354276291540449,
+          "observation_count": 53,
+          "positive_observation_count": 8,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 3,
+          "source_arc_mm": 3.8889900454390207,
+          "nominal_xyz_m": [
+            0.1039850555065335,
+            -0.10617985914882003,
+            0.36116886856377006
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.1029352908141438,
+            0.06775795459066723
+          ],
+          "estimate_mm": -0.0008741595045126906,
+          "strongest_positive_estimate_mm": -0.0020439014379470552,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 4,
+          "source_arc_mm": 5.223405185943082,
+          "nominal_xyz_m": [
+            0.10493291769054201,
+            -0.10524059293142306,
+            0.36116872647268206
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09702356486592559,
+            0.08570556892434418
+          ],
+          "estimate_mm": 0.028971488352035262,
+          "strongest_positive_estimate_mm": 0.028971488352035262,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 5,
+          "source_arc_mm": 6.543885468231388,
+          "nominal_xyz_m": [
+            0.10595768513901732,
+            -0.10440781454660145,
+            0.36116860717673915
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09195106795482302,
+            0.10523757791925778
+          ],
+          "estimate_mm": 0.03897624877216741,
+          "strongest_positive_estimate_mm": 0.03897624877216741,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 5
+        },
+        {
+          "anchor_index": 6,
+          "source_arc_mm": 7.822677910792814,
+          "nominal_xyz_m": [
+            0.10700162948054583,
+            -0.10366924138891448,
+            0.36116849018470304
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09914502609680267,
+            0.1195670141903788
+          ],
+          "estimate_mm": 0.051158462567183434,
+          "strongest_positive_estimate_mm": 0.051158462567183434,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 0
+        },
+        {
+          "anchor_index": 7,
+          "source_arc_mm": 9.05125943609612,
+          "nominal_xyz_m": [
+            0.10803228029879493,
+            -0.10300053260576533,
+            0.36116835417647836
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.10218013509189688,
+            0.0940686968178634
+          ],
+          "estimate_mm": 0.04233252297900665,
+          "strongest_positive_estimate_mm": 0.04233252297900665,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 3
+        }
+      ]
+    },
+    {
+      "source_segment_id": 2,
+      "registered_anchor_count": 8,
+      "observed_anchor_count": 8,
+      "missing_anchor_count": 0,
+      "positive_excess_anchor_count": 0,
+      "negative_risk_anchor_count": 0,
+      "region_status": "verified",
+      "region_status_reason": "signed_interval_within_limits",
+      "anchors": [
+        {
+          "anchor_index": 0,
+          "source_arc_mm": 0.0,
+          "nominal_xyz_m": [
+            0.09126651914021376,
+            -0.1235558701124299,
+            0.3611696163629878
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.101554553228331,
+            0.1056751344359672
+          ],
+          "estimate_mm": 0.0522346139336142,
+          "strongest_positive_estimate_mm": 0.0522346139336142,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 1,
+          "source_arc_mm": 1.0173326513165497,
+          "nominal_xyz_m": [
+            0.09183064895527189,
+            -0.12270927500768171,
+            0.36116955460825706
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.13266960510128573,
+            0.09217612415330603
+          ],
+          "estimate_mm": 0.028978072626803995,
+          "strongest_positive_estimate_mm": 0.028978072626803995,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 4
+        },
+        {
+          "anchor_index": 2,
+          "source_arc_mm": 2.196203028134485,
+          "nominal_xyz_m": [
+            0.09250329499584903,
+            -0.12174114141660229,
+            0.3611694158335039
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.08096386037512113,
+            0.10397005488095609
+          ],
+          "estimate_mm": 0.03399524922595126,
+          "strongest_positive_estimate_mm": 0.03399524922595126,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 0
+        },
+        {
+          "anchor_index": 3,
+          "source_arc_mm": 3.538570064784721,
+          "nominal_xyz_m": [
+            0.09329053244940345,
+            -0.12065384825033412,
+            0.36116926288639467
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.07600898384340987,
+            0.12397563619982499
+          ],
+          "estimate_mm": 0.06062858372659805,
+          "strongest_positive_estimate_mm": 0.06062858372659805,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 4
+        },
+        {
+          "anchor_index": 4,
+          "source_arc_mm": 4.9921193046217125,
+          "nominal_xyz_m": [
+            0.09415315696116706,
+            -0.11948394041562256,
+            0.3611692117415691
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09301092874626682,
+            0.11535109466670881
+          ],
+          "estimate_mm": 0.0519295524317902,
+          "strongest_positive_estimate_mm": 0.0519295524317902,
+          "observation_count": 53,
+          "positive_observation_count": 9,
+          "positive_view_indices": 4
+        },
+        {
+          "anchor_index": 5,
+          "source_arc_mm": 6.473254529877959,
+          "nominal_xyz_m": [
+            0.09503142299228662,
+            -0.11829129196432205,
+            0.3611691363302819
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.05746853432002443,
+            0.1582542065668969
+          ],
+          "estimate_mm": 0.08857745389597656,
+          "strongest_positive_estimate_mm": 0.08857745389597656,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 0
+        },
+        {
+          "anchor_index": 6,
+          "source_arc_mm": 7.93512547077807,
+          "nominal_xyz_m": [
+            0.09590533191669912,
+            -0.11711939186770928,
+            0.3611690794148588
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.08965777433732801,
+            0.09908880782681084
+          ],
+          "estimate_mm": 0.029561069035572644,
+          "strongest_positive_estimate_mm": 0.01655233534249253,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 3
+        },
+        {
+          "anchor_index": 7,
+          "source_arc_mm": 9.360332812156683,
+          "nominal_xyz_m": [
+            0.09677155856724996,
+            -0.11598763776255508,
+            0.36116904389637905
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09247297074025627,
+            0.0953112067954778
+          ],
+          "estimate_mm": 0.04419919249729026,
+          "strongest_positive_estimate_mm": 0.04419919249729026,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 3
+        }
+      ]
+    },
+    {
+      "source_segment_id": 3,
+      "registered_anchor_count": 9,
+      "observed_anchor_count": 9,
+      "missing_anchor_count": 0,
+      "positive_excess_anchor_count": 0,
+      "negative_risk_anchor_count": 0,
+      "region_status": "verified",
+      "region_status_reason": "signed_interval_within_limits",
+      "anchors": [
+        {
+          "anchor_index": 0,
+          "source_arc_mm": 0.0,
+          "nominal_xyz_m": [
+            0.08567690710708573,
+            -0.1404664214272068,
+            0.36116847249733863
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.11373309683548423,
+            0.10082415019887052
+          ],
+          "estimate_mm": 0.029287216907915983,
+          "strongest_positive_estimate_mm": 0.027661532754923907,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 1,
+          "source_arc_mm": 1.18698505922429,
+          "nominal_xyz_m": [
+            0.08563058197117739,
+            -0.13928034069479378,
+            0.36116856632349187
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09209383948914246,
+            0.08344641764660336
+          ],
+          "estimate_mm": 0.02312780116789479,
+          "strongest_positive_estimate_mm": 0.016749694393269204,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 2,
+          "source_arc_mm": 2.441126457908276,
+          "nominal_xyz_m": [
+            0.08567332108213185,
+            -0.13802692774916533,
+            0.36116862971803587
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.07263997286504585,
+            0.10215279711959278
+          ],
+          "estimate_mm": 0.03536213581824679,
+          "strongest_positive_estimate_mm": 0.027199087875562116,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 3
+        },
+        {
+          "anchor_index": 3,
+          "source_arc_mm": 3.7721129442784056,
+          "nominal_xyz_m": [
+            0.08583800227525012,
+            -0.13670616844884823,
+            0.3611686761820671
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.11730060051391106,
+            0.09594378987171125
+          ],
+          "estimate_mm": 0.02961392342095633,
+          "strongest_positive_estimate_mm": 0.02961392342095633,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 5
+        },
+        {
+          "anchor_index": 4,
+          "source_arc_mm": 5.157022635818072,
+          "nominal_xyz_m": [
+            0.08614128127885796,
+            -0.1353548739961306,
+            0.36116871796397476
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09089391615346189,
+            0.07489768330376345
+          ],
+          "estimate_mm": 0.008567825404470137,
+          "strongest_positive_estimate_mm": 0.008567825404470137,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 5
+        },
+        {
+          "anchor_index": 5,
+          "source_arc_mm": 6.552213622380826,
+          "nominal_xyz_m": [
+            0.08659345223231382,
+            -0.13403498789657722,
+            0.36116867276973363
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.09830308502565374,
+            0.07543405118055024
+          ],
+          "estimate_mm": 0.022061266479885044,
+          "strongest_positive_estimate_mm": 0.022061266479885044,
+          "observation_count": 53,
+          "positive_observation_count": 8,
+          "positive_view_indices": 2
+        },
+        {
+          "anchor_index": 6,
+          "source_arc_mm": 7.909996500717224,
+          "nominal_xyz_m": [
+            0.0871778386824274,
+            -0.13280939954071344,
+            0.36116861278443135
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.08053734113695979,
+            0.1142392400703032
+          ],
+          "estimate_mm": 0.05163776829461262,
+          "strongest_positive_estimate_mm": 0.05163776829461262,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 4
+        },
+        {
+          "anchor_index": 7,
+          "source_arc_mm": 9.209134005159907,
+          "nominal_xyz_m": [
+            0.08786531456182269,
+            -0.1317070678511462,
+            0.36116848288040637
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.0791216419776345,
+            0.08647282737677173
+          ],
+          "estimate_mm": 0.02379684950841713,
+          "strongest_positive_estimate_mm": 0.02379684950841713,
+          "observation_count": 53,
+          "positive_observation_count": 9,
+          "positive_view_indices": 4
+        },
+        {
+          "anchor_index": 8,
+          "source_arc_mm": 10.44817096148729,
+          "nominal_xyz_m": [
+            0.08860029313733844,
+            -0.13070956143079715,
+            0.3611686013721594
+          ],
+          "executed_interval_contains_point": true,
+          "missing_observation": false,
+          "positive_excess": false,
+          "negative_limit_risk": false,
+          "uncertain_measurement": false,
+          "signed_bounds_mm": [
+            -0.08970014341978169,
+            0.08826001314075274
+          ],
+          "estimate_mm": 0.017542591107306407,
+          "strongest_positive_estimate_mm": 0.005904630509874334,
+          "observation_count": 54,
+          "positive_observation_count": 9,
+          "positive_view_indices": 2
+        }
+      ]
+    }
+  ],
+  "truth_used_for_decision": false
+}

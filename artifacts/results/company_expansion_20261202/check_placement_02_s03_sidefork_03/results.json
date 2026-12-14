@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "source_sha256": "acbce7b6984d59b3355fbc08d6a9e09dec46994b9b23217b00b2fe467a8119fa",
+  "source": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/round_00_commands.json",
+  "saved_command_poses": 892,
+  "seeded_other_poses": 192,
+  "phases": {
+    "grasp": 45,
+    "lift": 48,
+    "transfer": 536,
+    "approach": 8,
+    "trace": 2,
+    "retract": 8,
+    "return": 344,
+    "release": 49,
+    "home": 44
+  },
+  "counts": {
+    "poses_with_any_contact": 47,
+    "poses_with_unexpected_contacts": 47
+  },
+  "identical_properties": [
+    "qpos",
+    "xpos",
+    "xmat",
+    "geom_xpos",
+    "geom_xmat",
+    "site_xpos",
+    "site_xmat",
+    "qacc",
+    "contact.geom",
+    "contact.dist",
+    "contact.pos",
+    "contact.frame",
+    "unexpected_contacts"
+  ],
+  "seconds": {
+    "old": 0.33458404695556965,
+    "new": 0.17557469900384604
+  }
+}

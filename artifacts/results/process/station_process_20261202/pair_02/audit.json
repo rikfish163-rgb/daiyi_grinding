@@ -1,0 +1,119 @@
+{
+  "first_motion_commands_sha256_without_run_binding": {
+    "nominal/fixed": "74f0e3a42eb948b27111d7b0fca0a50cd0fb3219097dba70de71e058ab51c8e8",
+    "nominal/adaptive": "74f0e3a42eb948b27111d7b0fca0a50cd0fb3219097dba70de71e058ab51c8e8",
+    "disturbed/fixed": "74f0e3a42eb948b27111d7b0fca0a50cd0fb3219097dba70de71e058ab51c8e8",
+    "disturbed/adaptive": "74f0e3a42eb948b27111d7b0fca0a50cd0fb3219097dba70de71e058ab51c8e8"
+  },
+  "phase_and_segment_times_reconcile": true,
+  "regrind_admitted_geometry_matches_motion_coverage": [
+    {
+      "condition": "nominal",
+      "policy": "fixed",
+      "pass_index": 1,
+      "segment_id": 1,
+      "parent_segment_id": 3,
+      "geometry_mm": 8.974131542270467,
+      "coverage_mm": 8.974131542270465
+    },
+    {
+      "condition": "nominal",
+      "policy": "adaptive",
+      "pass_index": 1,
+      "segment_id": 1,
+      "parent_segment_id": 3,
+      "geometry_mm": 8.974131542270467,
+      "coverage_mm": 8.974131542270465
+    },
+    {
+      "condition": "disturbed",
+      "policy": "fixed",
+      "pass_index": 1,
+      "segment_id": 1,
+      "parent_segment_id": 1,
+      "geometry_mm": 16.70678298959375,
+      "coverage_mm": 16.70678298959375
+    },
+    {
+      "condition": "disturbed",
+      "policy": "fixed",
+      "pass_index": 1,
+      "segment_id": 2,
+      "parent_segment_id": 2,
+      "geometry_mm": 8.937288016322197,
+      "coverage_mm": 8.937288016322197
+    },
+    {
+      "condition": "disturbed",
+      "policy": "fixed",
+      "pass_index": 1,
+      "segment_id": 3,
+      "parent_segment_id": 2,
+      "geometry_mm": 7.543242720372063,
+      "coverage_mm": 7.543242720372064
+    },
+    {
+      "condition": "disturbed",
+      "policy": "fixed",
+      "pass_index": 1,
+      "segment_id": 4,
+      "parent_segment_id": 3,
+      "geometry_mm": 22.376708612131715,
+      "coverage_mm": 22.37670861213171
+    },
+    {
+      "condition": "disturbed",
+      "policy": "fixed",
+      "pass_index": 1,
+      "segment_id": 5,
+      "parent_segment_id": 4,
+      "geometry_mm": 28.57819616931314,
+      "coverage_mm": 28.57819616931314
+    },
+    {
+      "condition": "disturbed",
+      "policy": "adaptive",
+      "pass_index": 1,
+      "segment_id": 1,
+      "parent_segment_id": 1,
+      "geometry_mm": 16.70678298959375,
+      "coverage_mm": 16.70678298959375
+    },
+    {
+      "condition": "disturbed",
+      "policy": "adaptive",
+      "pass_index": 1,
+      "segment_id": 2,
+      "parent_segment_id": 2,
+      "geometry_mm": 8.937288016322197,
+      "coverage_mm": 8.937288016322197
+    },
+    {
+      "condition": "disturbed",
+      "policy": "adaptive",
+      "pass_index": 1,
+      "segment_id": 3,
+      "parent_segment_id": 2,
+      "geometry_mm": 7.543242720372063,
+      "coverage_mm": 7.543242720372064
+    },
+    {
+      "condition": "disturbed",
+      "policy": "adaptive",
+      "pass_index": 1,
+      "segment_id": 4,
+      "parent_segment_id": 3,
+      "geometry_mm": 22.376708612131715,
+      "coverage_mm": 22.37670861213171
+    },
+    {
+      "condition": "disturbed",
+      "policy": "adaptive",
+      "pass_index": 1,
+      "segment_id": 5,
+      "parent_segment_id": 4,
+      "geometry_mm": 28.57819616931314,
+      "coverage_mm": 28.57819616931314
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "scope": "analytical software failure injection; no CAD grinding, no evaluator labels and no real release",
+  "baseline_scope": "exact old four-fraction sampling on the same C1 curve; other safety guards remain current",
+  "cases": [
+    {
+      "id": "mid_curve_collision_2026112321",
+      "kind": "mid_curve_collision",
+      "seed": 2026112321,
+      "input": {
+        "obstacle_q0_interval_rad": [
+          0.02519110827980247,
+          0.045191108279802474
+        ]
+      },
+      "source_segment_ids": [
+        1,
+        2
+      ],
+      "expected": "first segment complete; second whole segment rejected",
+      "guard_passed": true,
+      "outcomes": {
+        "legacy_four": [
+          {
+            "passed": true,
+            "contact_count": 0,
+            "unexpected_contacts": [],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "legacy_four",
+            "max_samples_per_command": 4,
+            "checked_interpolated_samples": 4,
+            "joint_step_bound_rad": null,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          },
+          {
+            "passed": true,
+            "contact_count": 0,
+            "unexpected_contacts": [],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "legacy_four",
+            "max_samples_per_command": 4,
+            "checked_interpolated_samples": 4,
+            "joint_step_bound_rad": null,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          }
+        ],
+        "bounded_joint": [
+          {
+            "passed": true,
+            "contact_count": 0,
+            "unexpected_contacts": [],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "bounded_joint",
+            "max_samples_per_command": 4,
+            "checked_interpolated_samples": 5,
+            "joint_step_bound_rad": 0.012,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          },
+          {
+            "passed": false,
+            "contact_count": 1,
+            "unexpected_contacts": [
+              {
+                "command": 0,
+                "phase": "trace",
+                "fraction": 0.08823529411764706,
+                "pair": [
+                  "robot_tip",
+                  "fixed_obstacle"
+                ],
+                "penetration_mm": 1.0
+              }
+            ],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "bounded_joint",
+            "max_samples_per_command": 34,
+            "checked_interpolated_samples": 35,
+            "joint_step_bound_rad": 0.012,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mid_curve_collision_2026112327",
+      "kind": "mid_curve_collision",
+      "seed": 2026112327,
+      "input": {
+        "obstacle_q0_interval_rad": [
+          0.03120936241774748,
+          0.051209362417747484
+        ]
+      },
+      "source_segment_ids": [
+        1,
+        2
+      ],
+      "expected": "first segment complete; second whole segment rejected",
+      "guard_passed": true,
+      "outcomes": {
+        "legacy_four": [
+          {
+            "passed": true,
+            "contact_count": 0,
+            "unexpected_contacts": [],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "legacy_four",
+            "max_samples_per_command": 4,
+            "checked_interpolated_samples": 4,
+            "joint_step_bound_rad": null,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          },
+          {
+            "passed": true,
+            "contact_count": 0,
+            "unexpected_contacts": [],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "legacy_four",
+            "max_samples_per_command": 4,
+            "checked_interpolated_samples": 4,
+            "joint_step_bound_rad": null,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          }
+        ],
+        "bounded_joint": [
+          {
+            "passed": true,
+            "contact_count": 0,
+            "unexpected_contacts": [],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "bounded_joint",
+            "max_samples_per_command": 4,
+            "checked_interpolated_samples": 5,
+            "joint_step_bound_rad": 0.012,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          },
+          {
+            "passed": false,
+            "contact_count": 2,
+            "unexpected_contacts": [
+              {
+                "command": 0,
+                "phase": "trace",
+                "fraction": 0.08823529411764706,
+                "pair": [
+                  "robot_tip",
+                  "fixed_obstacle"
+                ],
+                "penetration_mm": 1.0
+              },
+              {
+                "command": 0,
+                "phase": "trace",
+                "fraction": 0.11764705882352941,
+                "pair": [
+                  "robot_tip",
+                  "fixed_obstacle"
+                ],
+                "penetration_mm": 1.0
+              }
+            ],
+            "checked_commands": 1,
+            "samples_per_command": 4,
+            "sampling_policy": "bounded_joint",
+            "max_samples_per_command": 34,
+            "checked_interpolated_samples": 35,
+            "joint_step_bound_rad": 0.012,
+            "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unreachable",
+      "kind": "unreachable",
+      "guard_passed": true,
+      "retained_commands": 0,
+      "reason": "压力样本目标超出解析工作空间",
+      "scope": "unreachable entire trace rolls back without retained fragments"
+    },
+    {
+      "id": "different_joint_branch",
+      "kind": "different_joint_branch",
+      "guard_passed": true,
+      "replacement_retained": false,
+      "expected_endpoint_q6_rad": 6.283185307179586,
+      "scope": "same Cartesian orientation on another joint branch cannot replace the original join"
+    },
+    {
+      "id": "ik_budget_exhaustion",
+      "kind": "budget_exhaustion",
+      "guard_passed": true,
+      "retained_commands": 0,
+      "budget": {
+        "seconds_limit": null,
+        "elapsed_seconds": 0.00048369499563705176,
+        "call_limits": {
+          "ik": 2,
+          "collision": null
+        },
+        "calls": {
+          "ik": 2,
+          "collision": 2
+        },
+        "exhausted": true,
+        "enforcement": "checkpoints before and after bounded underlying calls"
+      },
+      "reason": "规划预算耗尽：ik 调用上限"
+    },
+    {
+      "id": "preflight_budget_exhaustion",
+      "kind": "budget_exhaustion",
+      "guard_passed": true,
+      "outcome": {
+        "passed": false,
+        "checked_commands": 0,
+        "contact_count": 0,
+        "unexpected_contacts": [],
+        "reason": "连续曲线预检达到采样预算，整条命令拒绝执行",
+        "budget_exhausted": true,
+        "required_samples": 35,
+        "sample_budget": 4
+      }
+    },
+    {
+      "id": "fixture_change_stale_plan",
+      "kind": "fixture_change_stale_plan",
+      "guard_passed": true,
+      "before": {
+        "passed": true,
+        "contact_count": 0,
+        "unexpected_contacts": [],
+        "checked_commands": 1,
+        "samples_per_command": 4,
+        "sampling_policy": "bounded_joint",
+        "max_samples_per_command": 4,
+        "checked_interpolated_samples": 5,
+        "joint_step_bound_rad": 0.012,
+        "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+      },
+      "after": {
+        "passed": false,
+        "checked_commands": 0,
+        "contact_count": 0,
+        "unexpected_contacts": [],
+        "reason": "装夹、坐标、场景或运动源码已变化，旧计划哈希失效",
+        "expected_binding_sha256": "a8f489dd2ff323464eefac6e5be3fceecf931f733fc429cfd1fa8cf24fd76848",
+        "actual_binding_sha256": "e6221b7e230bcba2cfad4949665e9860ea180b9706be4a9e5fb3061648daa2a1",
+        "stale_plan": true
+      }
+    }
+  ],
+  "guards_passed": 7,
+  "guard_count": 7,
+  "workpiece_counts": {
+    "legacy_four": {
+      "source_segment_count": 4,
+      "complete_source_segment_count": 4,
+      "workpiece_count": 2,
+      "all_segments_verified_workpiece_count": 2,
+      "physical_workpiece_release_count": 0,
+      "scope": "complete injected source segments; whole-path planning counts exclude profile/inspection release"
+    },
+    "bounded_joint": {
+      "source_segment_count": 4,
+      "complete_source_segment_count": 2,
+      "workpiece_count": 2,
+      "all_segments_verified_workpiece_count": 0,
+      "physical_workpiece_release_count": 0,
+      "scope": "complete injected source segments; whole-path planning counts exclude profile/inspection release"
+    }
+  }
+}

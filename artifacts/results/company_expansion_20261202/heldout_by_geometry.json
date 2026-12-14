@@ -1,0 +1,138 @@
+{
+  "scope": "Observed variation among this held-out family\u2019s simulated geometric cases; same 36 planned views per case. Each original case included once. Normal-control case flag = any false foreground pixel in any of its nine normal views.",
+  "source_sha256": "f91fb4c95c15d807fefd03966679a7274fd1bc29598421b1757ba52c5ac6dc00",
+  "families": {
+    "021": {
+      "cases": 100,
+      "geometries_with_visible_positives": 100,
+      "no_foreground_hit_cases": 0,
+      "cases_with_any_false_positive_in_nine_normal_views": 100,
+      "per_case_foreground_recall_q0_q25_q50_q75_q100": [
+        0.33567398119122255,
+        0.5043299942301116,
+        0.6083716532546942,
+        0.7004806309259572,
+        0.8752289681170193
+      ]
+    },
+    "s03": {
+      "cases": 80,
+      "geometries_with_visible_positives": 80,
+      "no_foreground_hit_cases": 0,
+      "cases_with_any_false_positive_in_nine_normal_views": 80,
+      "per_case_foreground_recall_q0_q25_q50_q75_q100": [
+        0.005623648161499639,
+        0.06076580171745644,
+        0.13613124848719393,
+        0.2118484257527854,
+        0.5239442415513605
+      ]
+    }
+  },
+  "state_breakdown": [
+    {
+      "family": "021",
+      "state": "normal",
+      "tp": 0,
+      "fn": 0,
+      "fp": 97491,
+      "views": 900,
+      "positive_views": 0,
+      "normal_views": 900,
+      "normal_false_positive_views": 431,
+      "abstained_views": 0,
+      "recall": null
+    },
+    {
+      "family": "021",
+      "state": "pre",
+      "tp": 880944,
+      "fn": 201418,
+      "fp": 111447,
+      "views": 900,
+      "positive_views": 900,
+      "normal_views": 0,
+      "normal_false_positive_views": 0,
+      "abstained_views": 0,
+      "recall": 0.8139088401107947
+    },
+    {
+      "family": "021",
+      "state": "rough_residual",
+      "tp": 665466,
+      "fn": 257924,
+      "fp": 118752,
+      "views": 900,
+      "positive_views": 900,
+      "normal_views": 0,
+      "normal_false_positive_views": 0,
+      "abstained_views": 0,
+      "recall": 0.7206770703603028
+    },
+    {
+      "family": "021",
+      "state": "thin_stock",
+      "tp": 187526,
+      "fn": 663229,
+      "fp": 105885,
+      "views": 900,
+      "positive_views": 900,
+      "normal_views": 0,
+      "normal_false_positive_views": 0,
+      "abstained_views": 0,
+      "recall": 0.22042303600919183
+    },
+    {
+      "family": "s03",
+      "state": "normal",
+      "tp": 0,
+      "fn": 0,
+      "fp": 120625,
+      "views": 720,
+      "positive_views": 0,
+      "normal_views": 720,
+      "normal_false_positive_views": 437,
+      "abstained_views": 2,
+      "recall": null
+    },
+    {
+      "family": "s03",
+      "state": "pre",
+      "tp": 254455,
+      "fn": 1023687,
+      "fp": 101784,
+      "views": 720,
+      "positive_views": 690,
+      "normal_views": 0,
+      "normal_false_positive_views": 0,
+      "abstained_views": 2,
+      "recall": 0.1990819486410743
+    },
+    {
+      "family": "s03",
+      "state": "rough_residual",
+      "tp": 105863,
+      "fn": 812933,
+      "fp": 116135,
+      "views": 720,
+      "positive_views": 685,
+      "normal_views": 0,
+      "normal_false_positive_views": 0,
+      "abstained_views": 2,
+      "recall": 0.11521926521229957
+    },
+    {
+      "family": "s03",
+      "state": "thin_stock",
+      "tp": 19718,
+      "fn": 695765,
+      "fp": 129294,
+      "views": 720,
+      "positive_views": 677,
+      "normal_views": 0,
+      "normal_false_positive_views": 0,
+      "abstained_views": 2,
+      "recall": 0.02755900559482196
+    }
+  ]
+}

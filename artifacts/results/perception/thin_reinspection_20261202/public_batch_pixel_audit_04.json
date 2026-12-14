@@ -1,0 +1,133 @@
+{
+  "passed": true,
+  "views": [
+    {
+      "state": "normal",
+      "view": "d01_local_fov",
+      "public": 134,
+      "bulk": 134,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d01_oblique_fov",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d01_overview",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d02_local_fov",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d02_oblique_fov",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d02_overview",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d03_local_fov",
+      "public": 12,
+      "bulk": 12,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d03_oblique_fov",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "normal",
+      "view": "d03_overview",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d01_local_fov",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d01_oblique_fov",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d01_overview",
+      "public": 33,
+      "bulk": 33,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d02_local_fov",
+      "public": 94,
+      "bulk": 94,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d02_oblique_fov",
+      "public": 0,
+      "bulk": 0,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d02_overview",
+      "public": 87,
+      "bulk": 87,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d03_local_fov",
+      "public": 3129,
+      "bulk": 3129,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d03_oblique_fov",
+      "public": 1502,
+      "bulk": 1502,
+      "different": 0
+    },
+    {
+      "state": "thin_stock",
+      "view": "d03_overview",
+      "public": 69,
+      "bulk": 69,
+      "different": 0
+    }
+  ],
+  "public_device": "cpu",
+  "bulk_device": "cuda"
+}

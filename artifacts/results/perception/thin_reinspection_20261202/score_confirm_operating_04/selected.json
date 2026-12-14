@@ -1,0 +1,12 @@
+{
+  "budgets": {
+    "one_exposure_singleview": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/score_confirm_operating_04/one_exposure_singleview/scores.json",
+    "one_exposure_multiview": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/score_confirm_operating_04/one_exposure_multiview/scores.json",
+    "three_exposures_singleview": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/score_confirm_operating_04/three_exposures_singleview/scores.json",
+    "three_exposures_multiview": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/score_confirm_operating_04/three_exposures_multiview/scores.json"
+  },
+  "views": 1980,
+  "chosen_before_test": true,
+  "policy_sha256": "c1973ca98a33d5af7cf143cdde7dc14bc4d5b21974a7d93bcf8ea7ba56b9703b",
+  "primary_denominator": "same first exposure for every acquisition budget"
+}

@@ -1,0 +1,148 @@
+{
+  "files": [
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/1_3648_2736.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/1_3648_2736.jpg",
+      "bytes": 1238527,
+      "sha256": "0b8ea35eff0f1740ddd5f027acc3df42260b957fa910aba875901413ae795644",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/1_3648_2736.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/1_3648_2736.png",
+      "bytes": 28007,
+      "sha256": "57240bec729b40bfd66636e8c6f595f805c4893d6614f03936a2c85db800a607",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/2_3648_2736.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/2_3648_2736.jpg",
+      "bytes": 1582931,
+      "sha256": "5b8e6da03918dba184a667bc87cb0f92e75d76de5b014a834385cf08f87ce5e2",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/2_3648_2736.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/2_3648_2736.png",
+      "bytes": 20495,
+      "sha256": "9d3faf4fef9fd657af72bf348bd4d23e337c6928822d4608c9acbe6d3f08ba38",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/3_3648_2736.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/3_3648_2736.jpg",
+      "bytes": 1537591,
+      "sha256": "0602f020e064d102688a72e5bbf52fb18fea9e66a747c5c8a583db2a84060481",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/3_3648_2736.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/3_3648_2736.png",
+      "bytes": 22739,
+      "sha256": "ee2fd62a6a1097b75a69962877b64e063beaacbe98ed3183915c2dcbb58c24bf",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/10_3648_2736.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/10_3648_2736.jpg",
+      "bytes": 1508201,
+      "sha256": "f28ffbadb6a1dd79b51fa1e3584180c6a430e64009295ceb7e90ab2593b4801a",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/10_3648_2736.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/10_3648_2736.png",
+      "bytes": 30844,
+      "sha256": "8ff8ea07504c9f120baefa967cf0385262c87a0dcaac8b6d602bf8ebd0fc4b47",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/100_3648_2736.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/100_3648_2736.jpg",
+      "bytes": 1588436,
+      "sha256": "0f54a70985071bd374d88116f3679718edb1be4ed8bf110814e562c24c573def",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/100_3648_2736.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/100_3648_2736.png",
+      "bytes": 26176,
+      "sha256": "15ed67972f88fc822b0ff3d9f6e5a489fa7ac7f1d41807c6bfde75c8b11a554a",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/101_3648_2736.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/101_3648_2736.jpg",
+      "bytes": 1603710,
+      "sha256": "a7efaa8631381a7fb385520a8ec26746dea2230c139fa912a58f63d56ab65e42",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/101_3648_2736.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/101_3648_2736.png",
+      "bytes": 26974,
+      "sha256": "ea85f47b38898f83ceec6527ddddc10262604a4823d9fab37c610a6215c46728",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/1_4032_3024.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/1_4032_3024.jpg",
+      "bytes": 4002960,
+      "sha256": "99bb3fe85992c867d3f2372007817c54781f9966bcbb2ab8b40caa05b7dd35dd",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/1_4032_3024.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/1_4032_3024.png",
+      "bytes": 29782,
+      "sha256": "79ed6aa9f001e3cf3310d3855e010e52185661e2f35f9989d9cfda7baf149aba",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/images/2_4032_3024.jpg",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/images/2_4032_3024.jpg",
+      "bytes": 4064542,
+      "sha256": "7a20d2fb20e3a8908d495313bd89c3cd800b4a3e68387e2b71ff120b9e912350",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/labels/2_4032_3024.png",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/Injection-Molded%20Defect%20Dataset/labels/2_4032_3024.png",
+      "bytes": 29455,
+      "sha256": "3488420296aacd26c1fbbd35885dfc12433fa876a54c0405b47b8e6f93e764b7",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/LICENSE",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    },
+    {
+      "file": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/README.md",
+      "url": "https://raw.githubusercontent.com/ZianYuCode/SSAL/main/README.md",
+      "bytes": 843,
+      "sha256": "f73669cb3a9dd9e13db19a4b1ef71672289b89d03f61a66eb2a98280dc4c7dd6",
+      "license": "CC0-1.0 (repository LICENSE)",
+      "source": "ZianYuCode/SSAL"
+    }
+  ]
+}

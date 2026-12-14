@@ -1,0 +1,38 @@
+{
+  "scope": "historical regression only; same seed is not independent validation",
+  "seed": 120483,
+  "original_path_count": 6,
+  "current_path_count": 6,
+  "same_path_input_json": true,
+  "original_command_count": 1159,
+  "current_command_count": 1159,
+  "inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/final/thin_120483/paths.json",
+      "sha256": "d2248d5a0c85d3cc857ce97cd4bc2dee3f1f6e34fcee885adaca97e0f8000bb9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/paths.json",
+      "sha256": "d2248d5a0c85d3cc857ce97cd4bc2dee3f1f6e34fcee885adaca97e0f8000bb9"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/final/thin_120483/motion_commands.json",
+      "sha256": "baede86918bb10cfa73cd4b57ea84ad0ad8cd73997a86089d92fccc6881576d7"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/motion_commands.json",
+      "sha256": "0c13b2001e7a51f02405549c74764ee73298ed185815acef9b90010ca01c0f7e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/final/thin_120483/preflight.json",
+      "sha256": "94d52d4591689f3524ddf785fde320871d179b13f151a5fd3c692f2e96bdf991"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/closed_loop/preflight.json",
+      "sha256": "6cf08650c2fa21b961fe1209e10252f417c738a49170567847a8df98e82abba6"
+    }
+  ],
+  "max_joint_command_delta_rad": 0.0,
+  "max_command_time_delta_s": 0.0,
+  "same_phase_sequence": true
+}

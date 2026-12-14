@@ -1,0 +1,11 @@
+{
+  "workpiece_id": "021",
+  "case": "mixed",
+  "seed": 121318,
+  "mode": "clearance",
+  "views": "multi",
+  "detector": "cad",
+  "max_passes": 3,
+  "removal_rate_mm_s": 2.0,
+  "output": "runs/enterprise_offline_20261123/turntable_20261213/limits_01/swap_021"
+}

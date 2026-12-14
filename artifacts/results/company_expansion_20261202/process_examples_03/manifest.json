@@ -1,0 +1,209 @@
+{
+  "schema": "daiyi-integrated-process-examples-v1",
+  "source_index_sha256": "5c7eb5a5ed58acbc34fcfd2f74d6692f917f576e6fc982e7db1d7fe62fccc1e4",
+  "trial_count": 17,
+  "initial_condition_groups": [
+    "021_normal",
+    "021_top_20261202",
+    "097_interrupted_9501",
+    "097_interrupted_97101",
+    "097_thin_120483",
+    "s01_normal",
+    "s01_research_positive",
+    "s02_normal",
+    "s02_research_positive",
+    "s03_normal",
+    "s03_research_positive",
+    "s03_research_positive_20261223"
+  ],
+  "trials": [
+    {
+      "trial": "021_normal",
+      "initial_condition_group": "021_normal",
+      "operations": 0,
+      "segments": 0,
+      "views": 6,
+      "views_with_labels": 6,
+      "observed_points": 7248,
+      "trace_pose_samples": 0,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "021_top",
+      "initial_condition_group": "021_top_20261202",
+      "operations": 2,
+      "segments": 2,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 12232,
+      "trace_pose_samples": 2131,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "097_9501",
+      "initial_condition_group": "097_interrupted_9501",
+      "operations": 2,
+      "segments": 4,
+      "views": 24,
+      "views_with_labels": 24,
+      "observed_points": 45618,
+      "trace_pose_samples": 16119,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "097_97101",
+      "initial_condition_group": "097_interrupted_97101",
+      "operations": 3,
+      "segments": 3,
+      "views": 28,
+      "views_with_labels": 12,
+      "observed_points": 284103,
+      "trace_pose_samples": 1986,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "097_disturbed_adaptive",
+      "initial_condition_group": "097_thin_120483",
+      "operations": 2,
+      "segments": 9,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 57715,
+      "trace_pose_samples": 3289,
+      "high_rate_trace_samples": 32893
+    },
+    {
+      "trial": "097_disturbed_fixed",
+      "initial_condition_group": "097_thin_120483",
+      "operations": 2,
+      "segments": 9,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 57715,
+      "trace_pose_samples": 3229,
+      "high_rate_trace_samples": 32291
+    },
+    {
+      "trial": "097_nominal_adaptive",
+      "initial_condition_group": "097_thin_120483",
+      "operations": 2,
+      "segments": 5,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 57715,
+      "trace_pose_samples": 459,
+      "high_rate_trace_samples": 4587
+    },
+    {
+      "trial": "097_nominal_fixed",
+      "initial_condition_group": "097_thin_120483",
+      "operations": 2,
+      "segments": 5,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 57715,
+      "trace_pose_samples": 665,
+      "high_rate_trace_samples": 6644
+    },
+    {
+      "trial": "097_standard",
+      "initial_condition_group": "097_thin_120483",
+      "operations": 2,
+      "segments": 5,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 57672,
+      "trace_pose_samples": 651,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "s01_cup",
+      "initial_condition_group": "s01_research_positive",
+      "operations": 2,
+      "segments": 2,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 18822,
+      "trace_pose_samples": 768,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "s01_discovered",
+      "initial_condition_group": "s01_research_positive",
+      "operations": 2,
+      "segments": 2,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 18861,
+      "trace_pose_samples": 801,
+      "high_rate_trace_samples": 8007
+    },
+    {
+      "trial": "s01_normal",
+      "initial_condition_group": "s01_normal",
+      "operations": 0,
+      "segments": 0,
+      "views": 6,
+      "views_with_labels": 6,
+      "observed_points": 10148,
+      "trace_pose_samples": 0,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "s02_dish",
+      "initial_condition_group": "s02_research_positive",
+      "operations": 2,
+      "segments": 2,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 20957,
+      "trace_pose_samples": 819,
+      "high_rate_trace_samples": 8193
+    },
+    {
+      "trial": "s02_normal",
+      "initial_condition_group": "s02_normal",
+      "operations": 0,
+      "segments": 0,
+      "views": 6,
+      "views_with_labels": 6,
+      "observed_points": 12093,
+      "trace_pose_samples": 0,
+      "high_rate_trace_samples": 0
+    },
+    {
+      "trial": "s03_discovered",
+      "initial_condition_group": "s03_research_positive_20261223",
+      "operations": 2,
+      "segments": 2,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 32958,
+      "trace_pose_samples": 821,
+      "high_rate_trace_samples": 8205
+    },
+    {
+      "trial": "s03_housing",
+      "initial_condition_group": "s03_research_positive",
+      "operations": 2,
+      "segments": 2,
+      "views": 18,
+      "views_with_labels": 18,
+      "observed_points": 33279,
+      "trace_pose_samples": 816,
+      "high_rate_trace_samples": 8159
+    },
+    {
+      "trial": "s03_normal",
+      "initial_condition_group": "s03_normal",
+      "operations": 0,
+      "segments": 0,
+      "views": 6,
+      "views_with_labels": 6,
+      "observed_points": 15703,
+      "trace_pose_samples": 0,
+      "high_rate_trace_samples": 0
+    }
+  ],
+  "real_workpiece_count": 0
+}

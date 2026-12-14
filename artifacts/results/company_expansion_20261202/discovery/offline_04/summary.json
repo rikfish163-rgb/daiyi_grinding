@@ -1,0 +1,663 @@
+{
+  "scope": "photo_approximation_research_rgbd_not_enterprise_samples",
+  "thresholds_shared_across_samples": true,
+  "training_or_threshold_fit_performed": false,
+  "runs": [
+    {
+      "name": "s01_sidefork_04_normal_before",
+      "case": "normal",
+      "prefix": "before_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s01_sidefork_04_normal_before.json",
+      "prediction_sha256": "f40b8bebb2ebfc923645b6baa79e95f24396fe36d5465ffe0645f2d8a6b8019c",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/normal/before_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/normal/before_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/normal/before_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/normal/before_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/normal/before_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/normal/before_view_05_observation.npz"
+      ],
+      "prediction_seconds": 9.46662919099981,
+      "score": {
+        "prediction_sha256": "f40b8bebb2ebfc923645b6baa79e95f24396fe36d5465ffe0645f2d8a6b8019c",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 0,
+        "prediction_path_count": 0,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "expected_positive_regions": 0,
+        "false_positive_regions": 0,
+        "false_positive_paths": 0,
+        "true_positive_regions": 0,
+        "missed_regions": 0,
+        "independent_station_quality": {
+          "verified": 2,
+          "needs_rework": 0,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": true
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/normal/before_quality.json",
+          "sha256": "9e0fa284c7dec386730b591507b7dec7cdf03deb99ee15a39a811b743cd99b6e"
+        }
+      }
+    },
+    {
+      "name": "s01_sidefork_04_process_before",
+      "case": "process",
+      "prefix": "before_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s01_sidefork_04_process_before.json",
+      "prediction_sha256": "65adcd514e61358b69e0bc628a3a5aa3219c5bd4f5e2e2dd503246af0b651e13",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/before_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/before_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/before_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/before_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/before_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/before_view_05_observation.npz"
+      ],
+      "prediction_seconds": 8.770422606000011,
+      "score": {
+        "prediction_sha256": "65adcd514e61358b69e0bc628a3a5aa3219c5bd4f5e2e2dd503246af0b651e13",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 1,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "truth_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/synthetic_process_input.json",
+          "sha256": "de02ac74a03034a1fcc001354bd0f3362b383a0c5bfcba7747e5de1640b0187b"
+        },
+        "expected_positive_regions": 1,
+        "true_positive_regions": 1,
+        "false_positive_regions": 0,
+        "missed_regions": 0,
+        "matched_region_has_local_path": true,
+        "discovered_but_not_admitted": 0,
+        "center_error_mm": 0.032225631981010784,
+        "truth_center_m": [
+          0.05552291249235471,
+          -0.0009754748704532782,
+          0.0689999982714653
+        ],
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/before_quality.json",
+          "sha256": "3670b8b0443b78b7d56339d44c4b4a337fc8293b9ceaf97fcfe2d43d91637f0d"
+        }
+      }
+    },
+    {
+      "name": "s01_sidefork_04_process_after_00",
+      "case": "process",
+      "prefix": "after_00_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s01_sidefork_04_process_after_00.json",
+      "prediction_sha256": "13ad7fa5cf0c258206fa9668b5005c239b4dbcf29ff44a54da47552aed3ae382",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_00_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_00_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_00_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_00_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_00_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_00_view_05_observation.npz"
+      ],
+      "prediction_seconds": 7.246004445999915,
+      "score": {
+        "prediction_sha256": "13ad7fa5cf0c258206fa9668b5005c239b4dbcf29ff44a54da47552aed3ae382",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 1,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "postgrind_pixel_truth_available": false,
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_00_quality.json",
+          "sha256": "29a03c09860b720ac9b0c0bd4c3991b9f9a76873fbf914629b933c646d1569a5"
+        }
+      }
+    },
+    {
+      "name": "s01_sidefork_04_process_after_01",
+      "case": "process",
+      "prefix": "after_01_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s01_sidefork_04_process_after_01.json",
+      "prediction_sha256": "04d937682a9302aac70f197a8c0c2af44a271cb410c85b74527820e3ded03987",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_01_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_01_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_01_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_01_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_01_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_01_view_05_observation.npz"
+      ],
+      "prediction_seconds": 5.997221289999743,
+      "score": {
+        "prediction_sha256": "04d937682a9302aac70f197a8c0c2af44a271cb410c85b74527820e3ded03987",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 0,
+        "prediction_path_count": 0,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "postgrind_pixel_truth_available": false,
+        "independent_station_quality": {
+          "verified": 2,
+          "needs_rework": 0,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": true
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/process/after_01_quality.json",
+          "sha256": "e8c61cbc01dc54e7df3de43095d04b6ee3afcebd395c6f0e8da9aaa82680df21"
+        }
+      }
+    },
+    {
+      "name": "s02_sidefork_01_normal_before",
+      "case": "normal",
+      "prefix": "before_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s02_sidefork_01_normal_before.json",
+      "prediction_sha256": "c00557ac511ce6481d2161e91bac25b78e314450f59920fa5b80492adadc80f9",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/normal/before_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/normal/before_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/normal/before_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/normal/before_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/normal/before_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/normal/before_view_05_observation.npz"
+      ],
+      "prediction_seconds": 4.261162795000018,
+      "score": {
+        "prediction_sha256": "c00557ac511ce6481d2161e91bac25b78e314450f59920fa5b80492adadc80f9",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 0,
+        "prediction_path_count": 0,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "expected_positive_regions": 0,
+        "false_positive_regions": 0,
+        "false_positive_paths": 0,
+        "true_positive_regions": 0,
+        "missed_regions": 0,
+        "independent_station_quality": {
+          "verified": 2,
+          "needs_rework": 0,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": true
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/normal/before_quality.json",
+          "sha256": "06420634167f0e45a651e55aeb159cf615843cc787bf5e27d48033c0f7f75e1c"
+        }
+      }
+    },
+    {
+      "name": "s02_sidefork_01_process_before",
+      "case": "process",
+      "prefix": "before_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s02_sidefork_01_process_before.json",
+      "prediction_sha256": "bd30079b7c04e880027b5870f82859cb0dbdda86ed4f2859f65f4b0629b3c692",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/before_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/before_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/before_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/before_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/before_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/before_view_05_observation.npz"
+      ],
+      "prediction_seconds": 4.18881490800004,
+      "score": {
+        "prediction_sha256": "bd30079b7c04e880027b5870f82859cb0dbdda86ed4f2859f65f4b0629b3c692",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 0,
+        "held_candidates": [
+          {
+            "id": 1,
+            "reason": "near_hole_lip_or_missing_surface"
+          }
+        ],
+        "missing_surface_pixels": 0,
+        "truth_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/synthetic_process_input.json",
+          "sha256": "ed7f887cbe3a1ffbfca205604e73b70a900e6d426b85dacebc059dd1fdfb40d5"
+        },
+        "expected_positive_regions": 1,
+        "true_positive_regions": 1,
+        "false_positive_regions": 0,
+        "missed_regions": 0,
+        "matched_region_has_local_path": false,
+        "discovered_but_not_admitted": 1,
+        "center_error_mm": 0.07045397168310781,
+        "truth_center_m": [
+          0.07130322108666103,
+          -0.0012266918395956357,
+          0.05999999865889549
+        ],
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/before_quality.json",
+          "sha256": "7a2be5fc3cc4bbf9608c4d11169722acce8740cd4bbe040358b3729c2ef5bdfd"
+        }
+      }
+    },
+    {
+      "name": "s02_sidefork_01_process_after_00",
+      "case": "process",
+      "prefix": "after_00_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s02_sidefork_01_process_after_00.json",
+      "prediction_sha256": "b68cf09a3839b849477aa678c4bbd808e4a2e83f7e87e169b4083a723421ec9d",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/after_00_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/after_00_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/after_00_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/after_00_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/after_00_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/after_00_view_05_observation.npz"
+      ],
+      "prediction_seconds": 3.7086369319999903,
+      "score": {
+        "prediction_sha256": "b68cf09a3839b849477aa678c4bbd808e4a2e83f7e87e169b4083a723421ec9d",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 0,
+        "held_candidates": [
+          {
+            "id": 1,
+            "reason": "near_hole_lip_or_missing_surface"
+          }
+        ],
+        "missing_surface_pixels": 0,
+        "postgrind_pixel_truth_available": false,
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01/process/after_00_quality.json",
+          "sha256": "7872d4c30d7dffbd06e6f7b53367c7376c62ca4a93f0b8b85e374812a0202fc4"
+        }
+      }
+    },
+    {
+      "name": "s02_sidefork_02_process_before",
+      "case": "process",
+      "prefix": "before_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s02_sidefork_02_process_before.json",
+      "prediction_sha256": "a0f1ff8c10f940e558114967ad44ae4a25fa09d0e1c4bc6ea8cdd82e3d2aa0ac",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/before_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/before_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/before_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/before_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/before_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/before_view_05_observation.npz"
+      ],
+      "prediction_seconds": 4.9179609749999145,
+      "score": {
+        "prediction_sha256": "a0f1ff8c10f940e558114967ad44ae4a25fa09d0e1c4bc6ea8cdd82e3d2aa0ac",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 0,
+        "held_candidates": [
+          {
+            "id": 1,
+            "reason": "near_hole_lip_or_missing_surface"
+          }
+        ],
+        "missing_surface_pixels": 0,
+        "truth_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/synthetic_process_input.json",
+          "sha256": "9d150894f6f625eebc1fd80d33b8c795948c62b235b192e214c152d0ae120704"
+        },
+        "expected_positive_regions": 1,
+        "true_positive_regions": 1,
+        "false_positive_regions": 0,
+        "missed_regions": 0,
+        "matched_region_has_local_path": false,
+        "discovered_but_not_admitted": 1,
+        "center_error_mm": 0.07045397168310781,
+        "truth_center_m": [
+          0.07130322108666103,
+          -0.0012266918395956357,
+          0.05999999865889549
+        ],
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/before_quality.json",
+          "sha256": "7a2be5fc3cc4bbf9608c4d11169722acce8740cd4bbe040358b3729c2ef5bdfd"
+        }
+      }
+    },
+    {
+      "name": "s02_sidefork_02_process_after_00",
+      "case": "process",
+      "prefix": "after_00_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s02_sidefork_02_process_after_00.json",
+      "prediction_sha256": "b0122828453b775a014d767fcd36b8013d75d3949076f8ed34b6f40a78be3546",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_00_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_00_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_00_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_00_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_00_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_00_view_05_observation.npz"
+      ],
+      "prediction_seconds": 7.563773199000025,
+      "score": {
+        "prediction_sha256": "b0122828453b775a014d767fcd36b8013d75d3949076f8ed34b6f40a78be3546",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 0,
+        "held_candidates": [
+          {
+            "id": 1,
+            "reason": "near_hole_lip_or_missing_surface"
+          }
+        ],
+        "missing_surface_pixels": 0,
+        "postgrind_pixel_truth_available": false,
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_00_quality.json",
+          "sha256": "7872d4c30d7dffbd06e6f7b53367c7376c62ca4a93f0b8b85e374812a0202fc4"
+        }
+      }
+    },
+    {
+      "name": "s02_sidefork_02_process_after_01",
+      "case": "process",
+      "prefix": "after_01_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s02_sidefork_02_process_after_01.json",
+      "prediction_sha256": "0c5395c35c89d12df3036b2dd958977ebf29cb6ebbf69f6ae4126e909b2a4270",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_01_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_01_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_01_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_01_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_01_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_01_view_05_observation.npz"
+      ],
+      "prediction_seconds": 4.423650643000201,
+      "score": {
+        "prediction_sha256": "0c5395c35c89d12df3036b2dd958977ebf29cb6ebbf69f6ae4126e909b2a4270",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 0,
+        "prediction_path_count": 0,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "postgrind_pixel_truth_available": false,
+        "independent_station_quality": {
+          "verified": 2,
+          "needs_rework": 0,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": true
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02/process/after_01_quality.json",
+          "sha256": "97c28da0cfae46e71c57e3072aa262fe341ffc8b354ec1156e7474de26954e99"
+        }
+      }
+    },
+    {
+      "name": "s03_sidefork_03_normal_before",
+      "case": "normal",
+      "prefix": "before_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s03_sidefork_03_normal_before.json",
+      "prediction_sha256": "2ef393bff25aaa0eb9618751ac0acdd2d0d7cc34a40890134298694bcb1f1d4b",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/normal/before_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/normal/before_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/normal/before_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/normal/before_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/normal/before_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/normal/before_view_05_observation.npz"
+      ],
+      "prediction_seconds": 4.529043246999663,
+      "score": {
+        "prediction_sha256": "2ef393bff25aaa0eb9618751ac0acdd2d0d7cc34a40890134298694bcb1f1d4b",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 0,
+        "prediction_path_count": 0,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "expected_positive_regions": 0,
+        "false_positive_regions": 0,
+        "false_positive_paths": 0,
+        "true_positive_regions": 0,
+        "missed_regions": 0,
+        "independent_station_quality": {
+          "verified": 2,
+          "needs_rework": 0,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": true
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/normal/before_quality.json",
+          "sha256": "865a8cf66e54e1cc921437153e72479eb776f5717b45b09d9f3deec48096046d"
+        }
+      }
+    },
+    {
+      "name": "s03_sidefork_03_process_before",
+      "case": "process",
+      "prefix": "before_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s03_sidefork_03_process_before.json",
+      "prediction_sha256": "49d8f3e3d8f8c8b56c581833a5f44d18edb4bb495f492021633fcaa72ff15159",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/before_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/before_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/before_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/before_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/before_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/before_view_05_observation.npz"
+      ],
+      "prediction_seconds": 4.537666319999971,
+      "score": {
+        "prediction_sha256": "49d8f3e3d8f8c8b56c581833a5f44d18edb4bb495f492021633fcaa72ff15159",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 1,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "truth_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/synthetic_process_input.json",
+          "sha256": "5f7cc1bbf10ce9d74ecb07c64d6d4757b1a26483c69e3d4f90c10270e6915ac2"
+        },
+        "expected_positive_regions": 1,
+        "true_positive_regions": 1,
+        "false_positive_regions": 0,
+        "missed_regions": 0,
+        "matched_region_has_local_path": true,
+        "discovered_but_not_admitted": 0,
+        "center_error_mm": 0.028127444695001412,
+        "truth_center_m": [
+          0.08500000089406967,
+          0.06484993795553844,
+          0.007956944406032562
+        ],
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/before_quality.json",
+          "sha256": "af3e218108ede268b9e4d89d59e0a22b8bb73d477b51d6ea56da87d5908309a5"
+        }
+      }
+    },
+    {
+      "name": "s03_sidefork_03_process_after_00",
+      "case": "process",
+      "prefix": "after_00_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s03_sidefork_03_process_after_00.json",
+      "prediction_sha256": "0ab71bfd8cdcca142b729cc0a27fbaaf820359b48b6693444da7672608bddf09",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_00_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_00_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_00_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_00_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_00_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_00_view_05_observation.npz"
+      ],
+      "prediction_seconds": 7.8478052850000495,
+      "score": {
+        "prediction_sha256": "0ab71bfd8cdcca142b729cc0a27fbaaf820359b48b6693444da7672608bddf09",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 1,
+        "prediction_path_count": 1,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "postgrind_pixel_truth_available": false,
+        "independent_station_quality": {
+          "verified": 1,
+          "needs_rework": 1,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": false
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_00_quality.json",
+          "sha256": "03750f5e74fbcd92b89415977a9f14c6e9deae88791a466c0569215e0bf99588"
+        }
+      }
+    },
+    {
+      "name": "s03_sidefork_03_process_after_01",
+      "case": "process",
+      "prefix": "after_01_",
+      "station": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03",
+      "prediction": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/offline_04/s03_sidefork_03_process_after_01.json",
+      "prediction_sha256": "832c7f1b99c98acd4a6121f430b77541c7323a3a136d17e2c2332658b53df5a4",
+      "sensor_inputs": [
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_01_view_00_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_01_view_01_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_01_view_02_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_01_view_03_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_01_view_04_observation.npz",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_01_view_05_observation.npz"
+      ],
+      "prediction_seconds": 7.319535137000003,
+      "score": {
+        "prediction_sha256": "832c7f1b99c98acd4a6121f430b77541c7323a3a136d17e2c2332658b53df5a4",
+        "truth_loaded_after_prediction_frozen": true,
+        "prediction_candidate_count": 0,
+        "prediction_path_count": 0,
+        "held_candidates": [],
+        "missing_surface_pixels": 0,
+        "postgrind_pixel_truth_available": false,
+        "independent_station_quality": {
+          "verified": 2,
+          "needs_rework": 0,
+          "uncertain": 0,
+          "insufficient": 0,
+          "observational_release": true
+        },
+        "station_quality_source": {
+          "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03/process/after_01_quality.json",
+          "sha256": "db44cc37fd1f081d1f534466592a5d45dadf2c9fda9efb9897c690afe2735524"
+        }
+      }
+    }
+  ],
+  "incomplete": [
+    {
+      "station": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04",
+      "case": "process",
+      "prefix": "after_02_",
+      "views": 0
+    },
+    {
+      "station": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01",
+      "case": "process",
+      "prefix": "after_01_",
+      "views": 0
+    },
+    {
+      "station": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_01",
+      "case": "process",
+      "prefix": "after_02_",
+      "views": 0
+    },
+    {
+      "station": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02",
+      "case": "normal",
+      "prefix": "before_",
+      "views": 0
+    },
+    {
+      "station": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s02_sidefork_02",
+      "case": "process",
+      "prefix": "after_02_",
+      "views": 0
+    },
+    {
+      "station": "runs/enterprise_offline_20261123/company_expansion_20261202/station/s03_sidefork_03",
+      "case": "process",
+      "prefix": "after_02_",
+      "views": 0
+    }
+  ],
+  "detector_source": {
+    "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/company_discovery.py",
+    "sha256": "dac97d5dbf72a180c3c65f11615c82117fb6228e84bb1089c93343c2fbeeb376"
+  },
+  "runner_source": {
+    "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/company_discovery_run.py",
+    "sha256": "af0b0d6f311f80c33f62f8b1ac4b26a0d15745b57a28622528b825188b23ae9d"
+  }
+}

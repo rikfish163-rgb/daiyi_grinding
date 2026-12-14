@@ -1,0 +1,34 @@
+{
+  "geometry": {
+    "reference_stations": 0,
+    "matched_stations": 0,
+    "missing_stations": 0,
+    "within_0_5mm": 0,
+    "within_0_5mm_fraction": null,
+    "conditional_within_0_5mm_fraction": null,
+    "lateral_error": null,
+    "normal_error": null,
+    "predicted_points": 0,
+    "predicted_tracks": 0,
+    "predicted_length_mm": 0.0,
+    "false_positive_points_3d_0_5mm": 0,
+    "prediction_precision_3d_0_5mm": null,
+    "stations": []
+  },
+  "learning": {
+    "reference_stations": 0,
+    "matched_stations": 0,
+    "missing_stations": 0,
+    "within_0_5mm": 0,
+    "within_0_5mm_fraction": null,
+    "conditional_within_0_5mm_fraction": null,
+    "lateral_error": null,
+    "normal_error": null,
+    "predicted_points": 0,
+    "predicted_tracks": 0,
+    "predicted_length_mm": 0.0,
+    "false_positive_points_3d_0_5mm": 0,
+    "prediction_precision_3d_0_5mm": null,
+    "stations": []
+  }
+}

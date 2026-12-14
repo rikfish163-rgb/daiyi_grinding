@@ -1,0 +1,65 @@
+{
+  "method": "registered_reference",
+  "case": "CAD version 097 with synthetic mixed additions",
+  "scene_source": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/scene.xml",
+  "defect_source": "/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_dataset/development/mixed_seed7007",
+  "source_hashes": {
+    "original_station": "791c48580ef035a41d27e2d096168ce5447e4e73bf502577875ff279c1abc572",
+    "addition_files": {
+      "added_defect_0.stl": "8e41eeee4b0de6ae59150dc2b1f8b7071e2f2e53bfeb06439c16cb17e927c72e",
+      "added_defect_1.stl": "d0de096b0e78e6238c0dd7ea90bcec677a81607758442cc0436616ae3b11e0c8",
+      "added_defect_2.stl": "5844720bc547b05da16f1c1b5d14c80a452c0fa8bc2b10c4f1493152998f758e"
+    },
+    "source": {
+      "cad_station_demo.py": "0c6bfaaaa7c99ab911c31118c850580ff74c5d617035d12dde4807188a116ed7",
+      "reference_detection.py": "ba12ec26a85655bddc06cf4373384c55d8154cc0b75a4e4a1c31e9159c5fddc8",
+      "planning.py": "42f521916d77c526e18dacf63cee603d8957731c16d9e6947fff36d5c89baa2a"
+    }
+  },
+  "configuration": {
+    "low_mm": 0.18,
+    "high_mm": 0.45,
+    "noise_multiplier": 4.0,
+    "minimum_pixels": 10,
+    "seam_min_length_mm": 16.0,
+    "seam_max_width_mm": 4.5,
+    "seam_min_aspect": 4.0,
+    "burr_max_length_mm": 16.0,
+    "burr_max_width_mm": 12.0,
+    "review_height_mm": 5.0
+  },
+  "static_capture_only": true,
+  "robot_executed": false,
+  "material_removal_simulated": false,
+  "reference": "same pose and camera, only added defect geometry hidden",
+  "camera": "additional configured inspection camera inside the cell",
+  "width": 1600,
+  "height": 1200,
+  "original_model_physics_parameters_changed": false,
+  "perception": {
+    "tp": 1042,
+    "fp": 37,
+    "fn": 201,
+    "precision": 0.9657089898053753,
+    "recall": 0.8382944489139179,
+    "f1": 0.8975021533161068,
+    "normal_structure_selected_pixels": 37,
+    "selected_pixels": 1079,
+    "unsupported_stump_selected_pixels": 0,
+    "auto_regions": 3,
+    "review_regions": 0,
+    "wrong_type_pixels": 11,
+    "defect_footprint_coverage_3mm": 1.0,
+    "coverage_definition": "XY footprint within nominal 3 mm tool radius; not removal or finish quality"
+  },
+  "path_count": 9,
+  "path_length_mm": 152.94108929190807,
+  "path_scope": "surface traces with nominal 3 mm ball-tool footprint; ESTUN carries workpiece and execution adapter remains pending",
+  "visible_label_pixels": {
+    "0": 1019677,
+    "1": 836,
+    "2": 407,
+    "3": 899080,
+    "4": 0
+  }
+}

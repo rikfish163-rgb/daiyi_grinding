@@ -1,0 +1,1116 @@
+{
+  "schema": "daiyi-layout-landmarks-v1",
+  "cad_sha256": "5cf49be0e225457e20db01bd3462ed93c15da3240ee31e90ada09900738ec900",
+  "source_frame": "layout",
+  "target_frame": "site",
+  "source_units": "mm",
+  "target_units": "mm",
+  "observation_kind": "pending_site_measurement",
+  "landmarks": [
+    {
+      "id": "pedestal_plate_vertex_00",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        8410.13425507332,
+        722.99999999722,
+        16039.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_01",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        9430.13425507332,
+        752.99999999722,
+        16949.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_02",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        8430.13425507332,
+        752.99999999722,
+        16969.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_03",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        9410.13425507332,
+        722.999999997221,
+        16019.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_04",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        9081.38425507332,
+        722.99999999722,
+        16764.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_05",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        9081.38425507332,
+        752.99999999722,
+        16224.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_06",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        8560.13425507332,
+        722.99999999722,
+        16699.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_07",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        8638.88425507332,
+        752.99999999722,
+        16224.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_08",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        8540.13425507332,
+        722.99999999722,
+        16289.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_09",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        8638.88425507332,
+        752.99999999722,
+        16764.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_10",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        9138.88425507332,
+        722.99999999722,
+        16264.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "pedestal_plate_vertex_11",
+      "component": "pedestal_plate",
+      "split": "fit",
+      "cad_point": [
+        9138.88425507332,
+        752.99999999722,
+        16724.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_00",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        6360.13425507332,
+        752.999999997218,
+        19094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_01",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        10360.1342550733,
+        1052.99999999722,
+        13094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_02",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        6360.13425507332,
+        752.99999999722,
+        13094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_03",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        10360.1342550733,
+        1052.99999999722,
+        19094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_04",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        6360.13425507332,
+        1052.99999999722,
+        19094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_05",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        6360.13425507332,
+        1052.99999999722,
+        13094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_06",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        10360.1342550733,
+        752.99999999722,
+        19094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "floor_vertex_07",
+      "component": "floor",
+      "split": "fit",
+      "cad_point": [
+        10360.1342550733,
+        752.999999997223,
+        13094.9072848635
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_00",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        7765.134255074284,
+        419.49999999622213,
+        14314.90731999824
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_01",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        9155.13425507328,
+        -432.9999998448252,
+        14277.407320189981
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_02",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8828.634255073279,
+        647.693368947541,
+        13901.980073378782
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_03",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8696.6342550733,
+        312.99999999722104,
+        14914.90728486351
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_04",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        7805.134255232537,
+        -433.0707055626251,
+        14277.40729346175
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_05",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8215.03425507324,
+        266.9999999972226,
+        13654.907284863559
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_06",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8385.134255073277,
+        720.999999997221,
+        14464.907284863522
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_07",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8480.134255234634,
+        -353.07070689889906,
+        14314.9073146373
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_08",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        9115.13425507228,
+        226.99999999622298,
+        14312.907320189981
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_09",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8215.03425507334,
+        151.99999999722152,
+        14614.90728486348
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_10",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8072.6342550732825,
+        752.9999999972214,
+        13854.907284863473
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "loading_station_vertex_11",
+      "component": "loading_station",
+      "split": "fit",
+      "cad_point": [
+        8465.234255073241,
+        281.9999999972226,
+        14134.907284863559
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_00",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        6460.134255073313,
+        726.9999999972188,
+        17173.02002134852
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_01",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7187.093067697236,
+        -975.000000002781,
+        16363.020988384595
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_02",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7747.093067697233,
+        339.6012208874662,
+        16368.678430054291
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_03",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        6483.093067697233,
+        -975.0000000027812,
+        17218.67843005429
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_04",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7255.390892537924,
+        -228.38432262449675,
+        17138.51769734704
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_05",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        6566.399385036704,
+        246.37377087728737,
+        16367.020988384593
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_06",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7185.093067697232,
+        586.9999999972191,
+        16925.020988384593
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_07",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7747.093067697231,
+        279.6012208874663,
+        17218.67843005429
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_08",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7185.093067697233,
+        -973.0000000027795,
+        17165.020988384593
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_09",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        6483.093067697235,
+        -975.0000000027815,
+        16363.020988384593
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_10",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7080.931888092333,
+        -222.06156149823994,
+        16460.020988384593
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "belt_grinder_vertex_11",
+      "component": "belt_grinder",
+      "split": "fit",
+      "cad_point": [
+        7129.505798272409,
+        742.999999997219,
+        16278.389463922762
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_00",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        6700.134255073325,
+        722.9999999972197,
+        14554.90728486347
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_01",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        6919.20647157648,
+        -627.0000000027754,
+        14681.407359546913
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_02",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        7539.17821383927,
+        42.999999997221266,
+        13891.29219999997
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_03",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        7344.17821383927,
+        752.9999999972216,
+        14051.292199999969
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_04",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        6960.134255073325,
+        737.9999999972197,
+        14754.90728486347
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_05",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        7604.17821383927,
+        737.9999999972216,
+        13851.292199999969
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_06",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        7429.17821383927,
+        512.9999999972216,
+        13954.87659999998
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_07",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        6785.134255073325,
+        497.9999999972197,
+        14654.90728486347
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_08",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        6720.134255073325,
+        737.9999999972197,
+        14774.90728486347
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_09",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        6940.134255073325,
+        722.9999999972197,
+        14534.90728486347
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_10",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        7364.17821383927,
+        737.9999999972216,
+        13831.292199999969
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "columns_vertex_11",
+      "component": "columns",
+      "split": "check",
+      "cad_point": [
+        7584.17821383927,
+        752.9999999972216,
+        14071.292199999969
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_00",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        8480.4949413162,
+        -54.50000000277805,
+        18741.54
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_01",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        10253.3609726754,
+        -1346.0000000027799,
+        18215.5730167474
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_02",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        10255.360972675402,
+        752.99999999722,
+        18250.8890167474
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_03",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        9818.88509184212,
+        -296.325688517285,
+        18831.07317440454
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_04",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        9261.88509184212,
+        -1346.0000000027799,
+        18820.57344735639
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_05",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        9130.794941316199,
+        707.999999997214,
+        18100.04
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_06",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        9301.3609726754,
+        -646.50000000278,
+        18221.5730167474
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_07",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        8534.1949413162,
+        752.999999997222,
+        18741.54
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_08",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        9345.38509184212,
+        487.49999999722,
+        18818.57344735639
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_09",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        10206.3609726754,
+        -48.500000002779984,
+        18216.5730167474
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_10",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        10381.299826480135,
+        -777.925161911538,
+        18692.57344735639
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "cabinets_vertex_11",
+      "component": "cabinets",
+      "split": "check",
+      "cad_point": [
+        8486.0049413162,
+        306.11999999722195,
+        18110.34
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_00",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6695.134255073314,
+        -307.00000000277777,
+        15239.907284863466
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_01",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6932.134255073331,
+        766.4999999972207,
+        15474.907284863497
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_02",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        7218.134255073332,
+        -403.00000000277987,
+        15392.407284863508
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_03",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6930.063340447612,
+        -267.00000000277925,
+        15458.825962597717
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_04",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6720.13425507332,
+        722.9999999972214,
+        15244.907284863506
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_05",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6708.704965751452,
+        -492.6000000027782,
+        15472.40728486351
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_06",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6944.1342550733325,
+        -493.00000000278,
+        15274.907284863508
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_07",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6950.13425507332,
+        742.9999999972207,
+        15244.907284863506
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_08",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        7035.134255073314,
+        -287.0000000027788,
+        15239.907284863466
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_09",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6710.13425507332,
+        722.9999999972217,
+        15484.907284863506
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_10",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        6705.134255073314,
+        -287.00000000277777,
+        15509.907284863466
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "stiff_spindle_vertex_11",
+      "component": "stiff_spindle",
+      "split": "check",
+      "cad_point": [
+        7064.1342550733325,
+        -493.00000000277987,
+        15464.907284863508
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_00",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        7466.578213839271,
+        -35.384527076194,
+        14066.2922
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_01",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8546.17821383927,
+        -485.884527076186,
+        14335.292200000005
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_02",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8546.178213839275,
+        364.115472923801,
+        13805.292200000005
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_03",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8046.17821383927,
+        -250.884527076194,
+        13955.292199999993
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_04",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8296.17821383927,
+        249.115472923806,
+        14260.292200000007
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_05",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8546.178213839275,
+        -485.884527076189,
+        13805.292200000005
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_06",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8046.17821383927,
+        129.11547292380402,
+        13955.2922
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_07",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8296.17821383927,
+        249.115472923801,
+        13880.292200000007
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_08",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8296.17821383927,
+        -370.884527076196,
+        13880.292200000007
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_09",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8296.17821383927,
+        -370.884527076196,
+        14260.292199999993
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_10",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8546.17821383927,
+        364.115472923798,
+        14335.292200000005
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    },
+    {
+      "id": "vision_sensor_vertex_11",
+      "component": "vision_sensor",
+      "split": "check",
+      "cad_point": [
+        8046.178213839269,
+        129.115472923803,
+        14185.292200000007
+      ],
+      "point_source": "placed STEP topological vertex; not measured",
+      "observed_point": null
+    }
+  ],
+  "provenance": "template only; raw site readings have not been collected"
+}

@@ -1,0 +1,142 @@
+{
+  "created_at": "2026-12-02T15:24:10.406458+08:00",
+  "checks": [
+    {
+      "name": "ruff_check",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src/daiyi_grinding/taught_scan",
+        "src/daiyi_grinding/workstation_model.py",
+        "src/daiyi_grinding/workstation_inspection.py",
+        "src/daiyi_grinding/workstation_session.py",
+        "tests/test_taught_scan.py"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.031103195004106965,
+      "log": "ruff_check.log"
+    },
+    {
+      "name": "ruff_format",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/daiyi_grinding/taught_scan",
+        "src/daiyi_grinding/workstation_model.py",
+        "src/daiyi_grinding/workstation_inspection.py",
+        "src/daiyi_grinding/workstation_session.py",
+        "tests/test_taught_scan.py"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.03107365400501294,
+      "log": "ruff_format.log"
+    },
+    {
+      "name": "related_tests",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "unittest",
+        "test_taught_scan",
+        "test_thin_reference",
+        "test_reinspection_acquisition",
+        "test_workstation.CurrentPerceptionTests",
+        "-v"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 1.0342826270061778,
+      "log": "related_tests.log",
+      "test_count": 34
+    },
+    {
+      "name": "default_mock_session",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "unittest",
+        "test_workstation_session.SessionCheckpointTests.test_create_and_reload_preserve_identity_and_configuration",
+        "test_workstation_session.SessionCheckpointTests.test_stage_progression_and_reload_do_not_repeat_executed_segments",
+        "test_workstation_session.SessionCheckpointTests.test_paused_parameter_edit_is_rechecked_and_unsafe_offset_is_blocked",
+        "test_workstation_session.SessionCheckpointTests.test_mask_skip_split_and_grasp_changes_keep_auditable_segment_history",
+        "-v"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.7349395889978041,
+      "log": "default_mock_session.log",
+      "test_count": 4
+    },
+    {
+      "name": "cli_import",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "daiyi_grinding.taught_scan",
+        "--help"
+      ],
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "seconds": 0.28083300199796213,
+      "log": "cli_import.log"
+    },
+    {
+      "name": "full_reinspection_cli_import",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "daiyi_grinding.taught_scan.full_reinspection",
+        "--help"
+      ],
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "seconds": 0.34665936199598946,
+      "log": "full_reinspection_cli_import.log"
+    },
+    {
+      "name": "compile",
+      "command": [
+        "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "src/daiyi_grinding/taught_scan"
+      ],
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "exit_code": 0,
+      "seconds": 0.0386950469983276,
+      "log": "compile.log"
+    }
+  ],
+  "environment": {
+    "MUJOCO_GL": "egl",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONPATH": "/home/dianrobot/daiyi_grinding/tests"
+  },
+  "source_sha256": {
+    "src/daiyi_grinding/taught_scan/__init__.py": "b470556eac6581d7008cf643198464204d8f7e5fb0ab3f43bd5105bdaccdeb09",
+    "src/daiyi_grinding/taught_scan/__main__.py": "a3ed8b71e790373a3b43758ff97ce7e5552353ed3c6fd4f2df5910a02124cd53",
+    "src/daiyi_grinding/taught_scan/capture.py": "7341db4dd2e500601c1aa006cf813e2f3b51e5f708b6cad86d4c7f8094a68a26",
+    "src/daiyi_grinding/taught_scan/cloud.py": "dc03369d9671815fef67ba9d1163fcaf63db1a77155ef4ded4baacc4a9efa3d6",
+    "src/daiyi_grinding/taught_scan/full_reinspection.py": "80d185e57b091c6fd44684e69fd22bc22f6d63f610cd6262ff169ba070f6d975",
+    "src/daiyi_grinding/taught_scan/inspection.py": "56c38fd6696943cee429a95b5ba84da66f8aff583e52b22f3418c9f918627808",
+    "src/daiyi_grinding/taught_scan/session.py": "20d1e18e4ae2eb8da126d9d2f6175b6bc240dcf967ae5292812d4a9b0c09fa58",
+    "src/daiyi_grinding/workstation_model.py": "1a5830da0fbca5f84f6029280ddb1e807f8c08619126bbfc12b4dc2497e563b5",
+    "src/daiyi_grinding/workstation_inspection.py": "472f891be5fa2c6a1824168d10fb496a1a2a39ed0aa4d4d4c85d1f57919c416f",
+    "src/daiyi_grinding/workstation_session.py": "2fe4887fea6d6988f4bf88fb680748535b24d8b80087864c5edef0a18363215d",
+    "tests/test_taught_scan.py": "38c49e25748c8b5d4b13e9604b2bbc39cbc229ae02c433a4d06994f2a0f5b96a"
+  },
+  "source_unchanged_during_checks": true,
+  "all_passed": true,
+  "full_verify_delegated_to_main": true,
+  "enterprise_measured": false
+}

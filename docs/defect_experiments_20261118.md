@@ -16,13 +16,13 @@ seed 7、mixed、3 mm 名义间隙：14 段路径、280.816 mm，仿真 120.87 s
 
 原两方法批测复刻 84 条配对记录（7 类 × 6 种子 × 2 方法），逐场景指标和 14 组汇总全部与原 `benchmark_v3` 精确一致。视频全帧解码及反馈 CSV 已核验，共有 1,451 帧视频和 12,087 条反馈。
 
-[复刻视频](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/reproduction/demo.mp4) · [复现比较记录](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/reproduction_comparison.json) · [复现命令](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/reproduction_notes.md)
+[复刻视频](../artifacts/videos/fr5/reproduction.mp4) · [复现比较记录](../artifacts/results/perception/defect_study_20261118/reproduction_comparison.json) · 复现命令（本地 `runs/defect_study_20261118/reproduction_notes.md`）
 
 ## 同一观测的五方法比较
 
 比较方法：全局高度阈值、原局部几何、多尺度几何、鲁棒局部基面和已配准 CAD 参考差值。`robust_local` 使用正向残差重加权估计局部基面，并做噪声自适应双阈值连接；原场景的低噪声薄批缝因此可保留更多连续像素。多尺度候选和鲁棒局部候选在观测噪声 MAD >0.12 mm 时回退原几何后端，`noisy` 的相同结果来自此路由。CAD 参考法增加正常参考深度和精确配准输入，应视为条件不同的附加对照。
 
-![五种算法留出比较](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/comparison.png)
+![五种算法留出比较](../artifacts/results/perception/defect_study_20261118/comparison.png)
 
 ### 原 FR5 合成工件
 
@@ -74,7 +74,7 @@ CAD 标签 3 代表全部可见原模型表面，区别于原合成场景专门�
 
 第二轮使用新的开发种子 8207–8208 和留出种子 8307–8312。两种分辨率拍摄相同的 CAD、缺陷和位姿，112 帧观测对应 56 个物理场景状态；不能按 112 件独立工件计数。参考法均使用同位姿理想 CAD 深度。缺陷标签仍只进入事后评分。三个方法共记录 336 条开发及留出结果；其中留出为 42 个场景状态 × 2 档分辨率 × 3 方法，共 252 条记录。
 
-![CAD 细缝与分辨率对照](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_refinement_comparison.png)
+![CAD 细缝与分辨率对照](../artifacts/results/perception/defect_study_20261118/cad_refinement_comparison.png)
 
 ### 1024×768 留出结果
 
@@ -115,7 +115,7 @@ CAD 标签 3 代表全部可见原模型表面，区别于原合成场景专门�
 | 1024×768 | 85.71% / 73.57% | 96.32% / 55.05% |
 | 1920×1440 | 93.20% / 81.79% | 98.42% / 61.12% |
 
-开发集选型为 `thin_reference`，记录见[selection.json](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_refinement/selection.json)。选型使用开发集，留出指标只用于确认。
+开发集选型为 `thin_reference`，记录见[selection.json](../artifacts/results/perception/defect_study_20261118/cad_refinement/selection.json)。选型使用开发集，留出指标只用于确认。
 
 各分辨率结果分别评价；没有把不同像素数的观察合并成一个泛化分数。
 
@@ -123,14 +123,14 @@ CAD 标签 3 代表全部可见原模型表面，区别于原合成场景专门�
 
 [SSAL 作者仓库](https://github.com/ZianYuCode/SSAL)提供 CC0-1.0 的注塑飞边照片和像素标签。本轮实际取得 8 对，4 张开发、4 张留出，统一宽度 800 像素。该划分按照片，开发/留出可能包含同一实物不同角度。
 
-![公开塑料飞边照片实验](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_comparison.png)
+公开塑料飞边照片实验（本地 `runs/defect_study_20261118/external_comparison.png`）
 
 | 方法 | 留出精确率 | 留出召回率 | 留出 F1 | TP / FP / FN |
 | --- | ---: | ---: | ---: | ---: |
 | 外轮廓开运算 | 15.81% | 21.97% | 18.39% | 6,450 / 34,335 / 22,904 |
 | 灰度顶帽 | 11.20% | 63.24% | 19.03% | 18,564 / 147,173 / 10,790 |
 
-背景格栅亮线和高光带来误报，宽飞边被漏检。照片结果与金属 RGB-D 仿真分别解释。[SINTEF 真实铸件研究](https://www.sintef.no/en/projects/2015/self-supervised-learning-when-you-dont-have-enough-labeled-data/)支持 CAD–RGBD 配准与毛刺高度估计路线，但本轮未核实开放原始数据下载。更多数据集的许可和获取状态见[来源核验](/home/dianrobot/daiyi_grinding/docs/defect_sources_20261118.md)。
+背景格栅亮线和高光带来误报，宽飞边被漏检。照片结果与金属 RGB-D 仿真分别解释。[SINTEF 真实铸件研究](https://www.sintef.no/en/projects/2015/self-supervised-learning-when-you-dont-have-enough-labeled-data/)支持 CAD–RGBD 配准与毛刺高度估计路线，但本轮未核实开放原始数据下载。更多数据集的许可和获取状态见[来源核验](defect_sources_20261118.md)。
 
 ## 选定方法的完整轨迹执行
 
@@ -141,7 +141,7 @@ CAD 标签 3 代表全部可见原模型表面，区别于原合成场景专门�
 | 批缝与毛刺混合，seed 6007 | 15 | 335.373 | 133.112 | 0.0288 | 0.0461 | 0.2302 | 通过 |
 | 薄批缝，seed 6007 | 1 | 207.543 | 31.556 | 0.0134 | 0.0129 | 0.2107 | 通过 |
 
-[混合缺陷执行视频](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/selected_robust_local_mixed_6007/demo.mp4) · [薄批缝执行视频](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/selected_robust_local_thin_6007/demo.mp4) · [混合执行结果](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/selected_robust_local_mixed_6007/result.json) · [薄缝执行结果](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/selected_robust_local_thin_6007/result.json)
+[混合缺陷执行视频](../artifacts/videos/fr5/mixed-6007.mp4) · [薄批缝执行视频](../artifacts/videos/fr5/thin-6007.mp4) · [混合执行结果](../artifacts/results/perception/defect_study_20261118/selected_robust_local_mixed_6007/result.json) · [薄缝执行结果](../artifacts/results/perception/defect_study_20261118/selected_robust_local_thin_6007/result.json)
 
 这两次运动沿观测面保持 3 mm 名义间隙，异常接触和工具接触记录均为 0；路径 3 mm 覆盖为 XY 投影指标，不代表材料实际去除。
 
@@ -149,9 +149,9 @@ CAD 标签 3 代表全部可见原模型表面，区别于原合成场景专门�
 
 在用户现成工站模型上复用同一混合缺陷，1600×1200 静态 RGB-D 检测出 3 个区域（1 条批缝、2 处毛刺）。精确率 96.57%、召回率 83.83%，原 CAD 表面误选 37 像素、类别错分 11 像素。生成 9 段表面轨迹预览，共 152.94 mm。
 
-![现成工站静态检测](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_station_demo_highres/preview.png)
+![现成工站静态检测](../artifacts/results/perception/defect_study_20261118/cad_station_demo_highres/preview.png)
 
-[实际检测图](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_station_demo_highres/detection_paths.png) · [完整记录](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_station_demo_highres/result.json)。此处机械臂未执行动作，轨迹仍按原球头工具的表面预览定义；后续需另行映射为抓工件对砂带机/主轴的运动。
+[实际检测图](../artifacts/results/perception/defect_study_20261118/cad_station_demo_highres/detection_paths.png) · [完整记录](../artifacts/results/perception/defect_study_20261118/cad_station_demo_highres/result.json)。此处机械臂未执行动作，轨迹仍按原球头工具的表面预览定义；后续需另行映射为抓工件对砂带机/主轴的运动。
 
 ## 适用边界与复现入口
 
@@ -180,19 +180,19 @@ MUJOCO_GL=egl .venv/bin/daiyi-cad-refinement --output runs/defect_study_new --re
 
 ## 可检查的证据
 
-1. [原基线复现比较](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/reproduction_comparison.json)
-2. [原场景五方法留出汇总](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/coupon_comparison/holdout/summary.json)
-3. [CAD 五方法留出汇总](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_comparison/holdout/summary.json)
-4. [公开照片实际获取记录](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/acquisition.json)与[两方法实验](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/external_samples/ssal/benchmark_results.json)
-5. [观测方法选型记录](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/selection.json)
-6. [静态工站检测记录](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/cad_station_demo_highres/result.json)
-7. 独立核验记录：[independent_audit_precomparison.json](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/independent_audit_precomparison.json) · [independent_cad_audit.json](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/independent_cad_audit.json) · [independent_coupon_audit.json](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/independent_coupon_audit.json) · [audit_data_all.json](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/audit_data_all.json)
+1. [原基线复现比较](../artifacts/results/perception/defect_study_20261118/reproduction_comparison.json)
+2. [原场景五方法留出汇总](../artifacts/results/perception/defect_study_20261118/coupon_comparison/holdout/summary.json)
+3. [CAD 五方法留出汇总](../artifacts/results/perception/defect_study_20261118/cad_comparison/holdout/summary.json)
+4. [公开照片实际获取记录](../artifacts/results/perception/defect_study_20261118/external_samples/ssal/acquisition.json)与[两方法实验](../artifacts/results/perception/defect_study_20261118/external_samples/ssal/benchmark_results.json)
+5. [观测方法选型记录](../artifacts/results/perception/defect_study_20261118/selection.json)
+6. [静态工站检测记录](../artifacts/results/perception/defect_study_20261118/cad_station_demo_highres/result.json)
+7. 独立核验记录：[independent_audit_precomparison.json](../artifacts/results/perception/defect_study_20261118/independent_audit_precomparison.json) · [independent_cad_audit.json](../artifacts/results/perception/defect_study_20261118/independent_cad_audit.json) · [independent_coupon_audit.json](../artifacts/results/perception/defect_study_20261118/independent_coupon_audit.json) · [audit_data_all.json](../artifacts/results/perception/defect_study_20261118/audit_data_all.json)
 `independent_audit_precomparison.json`：预评测数据/默认检测已验证，完整比较当时尚未生成。该状态仅覆盖记录中列出的数据、预测或执行检查；不会扩展为真实加工验证。
 `independent_cad_audit.json`：通过所覆盖检查。该状态仅覆盖记录中列出的数据、预测或执行检查；不会扩展为真实加工验证。
 `independent_coupon_audit.json`：通过所覆盖检查。该状态仅覆盖记录中列出的数据、预测或执行检查；不会扩展为真实加工验证。
 `audit_data_all.json`：通过所覆盖检查。该状态仅覆盖记录中列出的数据、预测或执行检查；不会扩展为真实加工验证。
 
-[完整测试日志](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/tests_final.log)：53 项中 52 项通过，1 项已有网页临时目录路径测试失败（`serve.py` 中 `relative_to(ROOT)` 拒绝仓库外测试目录）。该故障未在本轮检测实验中修复，不能报告为全量测试通过。
-[源码与测试 lint](/home/dianrobot/daiyi_grinding/runs/defect_study_20261118/lint_final.log)通过；报告生成器本身的 lint 和格式检查也通过。
+完整测试日志（本地 `runs/defect_study_20261118/tests_final.log`）：53 项中 52 项通过，1 项已有网页临时目录路径测试失败（`serve.py` 中 `relative_to(ROOT)` 拒绝仓库外测试目录）。该故障未在本轮检测实验中修复，不能报告为全量测试通过。
+源码与测试 lint（本地 `runs/defect_study_20261118/lint_final.log`）通过；报告生成器本身的 lint 和格式检查也通过。
 
 检测输入与评分标签分文件保存。`prediction.npz`、`evaluator/truth.npz`、逐场景记录、源码快照和数据哈希支持进一步独立核验。

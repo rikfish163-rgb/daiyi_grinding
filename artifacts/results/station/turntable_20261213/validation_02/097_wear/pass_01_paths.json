@@ -1,0 +1,1025 @@
+[
+  {
+    "detection_id": 1,
+    "kind": "burr",
+    "xyz": [
+      [
+        -0.21210317605486978,
+        0.002694709752315525,
+        0.36100045325306496
+      ],
+      [
+        -0.21300853751539378,
+        0.002608978023770796,
+        0.36100045043470336
+      ],
+      [
+        -0.2139269904107723,
+        0.002519939987841491,
+        0.3610004570449191
+      ]
+    ],
+    "nominal_xyz": [
+      [
+        -0.21210317605486978,
+        0.002694709752315525,
+        0.36100045325306496
+      ],
+      [
+        -0.21300853751539378,
+        0.002608978023770796,
+        0.36100045043470336
+      ],
+      [
+        -0.2139269904107723,
+        0.002519939987841491,
+        0.3610004570449191
+      ]
+    ],
+    "observed_xyz": [
+      [
+        -0.21210317738569698,
+        0.002694709054341046,
+        0.36151290428518457
+      ],
+      [
+        -0.21290627667820403,
+        0.0026348041729576683,
+        0.3614775814873208
+      ],
+      [
+        -0.21392699124197395,
+        0.00251993955190393,
+        0.3613205212595235
+      ]
+    ],
+    "normal": [
+      -2.5969840989736665e-06,
+      -1.3620315605730984e-06,
+      0.9999999999957003
+    ],
+    "normal_height_mm": 0.47463397331782,
+    "machining_required": true,
+    "coordinate_frame": "workpiece_097",
+    "clearance_mm": 7.0,
+    "material_allowance_mm": 0.08,
+    "tool_diameter_mm": 10.0,
+    "tool_width_mm": 10.0,
+    "recipe": {
+      "tool": "mounted_head",
+      "feed_mm_s": 7,
+      "force_target_n": null,
+      "overlap": null
+    },
+    "filter": {
+      "implementation": "original WeldGrind-V1 CPU filter",
+      "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+      "units": "mm",
+      "configuration": {
+        "smoothness_weight": 4.0,
+        "jerk_weight": 0.5,
+        "surface_weight": 2.0,
+        "surface_tolerance_mm": 0.3,
+        "max_removal_depth_mm": null,
+        "max_correction_mm": 0.35,
+        "huber_delta_mm": 0.75,
+        "outlier_mad_scale": 4.0,
+        "phase_switch_cost": 1.5,
+        "contact_probability_threshold": 0.65,
+        "corner_angle_degrees": 65.0,
+        "corner_window": 3,
+        "boundary_join_distance_mm": 0.5,
+        "boundary_join_weight": 4.0,
+        "admm_rho": 4.0,
+        "max_iterations": 160,
+        "tolerance_mm": 0.0002,
+        "surface": {
+          "voxel_size_mm": 0.25,
+          "neighbors": 24,
+          "radius_mm": 2.5,
+          "outlier_mad_scale": 4.0,
+          "min_neighbors": 8,
+          "max_normal_sigma_mm": 0.35,
+          "max_planarity_ratio": 0.25,
+          "min_tangent_ratio": 0.02,
+          "robust_iterations": 3
+        },
+        "background": {
+          "annulus_gap_mm": 0.25,
+          "annulus_width_mm": 2.0,
+          "annulus_width_scale": 0.5,
+          "max_annulus_width_mm": 6.0,
+          "min_points": 32,
+          "min_quadratic_points": 60,
+          "max_points": 4096,
+          "robust_iterations": 6,
+          "noise_floor_mm": 0.01,
+          "max_residual_sigma_mm": 0.2,
+          "model_residual_floor_mm": 0.04,
+          "max_model_residual_noise_ratio": 4.0,
+          "min_inlier_fraction": 0.7,
+          "min_tangent_ratio": 0.025,
+          "quadratic_min_relative_improvement": 0.25,
+          "quadratic_min_absolute_improvement_mm": 0.015,
+          "max_design_condition": 10000.0,
+          "max_slope": 1.5,
+          "min_view_cosine": 0.1,
+          "max_query_normal_distance_mm": 20.0
+        },
+        "background_weight": 8.0,
+        "background_tolerance_mm": 0.15,
+        "preserve_air_normal_height": true,
+        "air_normal_tolerance_mm": 0.15,
+        "global_continuity_guard": true
+      },
+      "points": 3,
+      "uses_ground_truth": false,
+      "execution_time_available": false,
+      "robot_dynamics_validated": false,
+      "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+      "inward_depth_limit_enabled": false,
+      "surface_term_enabled": true,
+      "surface_eligible_points": 1,
+      "surface_cloud": {
+        "input_points": 731,
+        "roi_points": 11,
+        "nonfinite_roi_points_removed": 0,
+        "duplicate_points_removed": 0,
+        "voxel_points": 11,
+        "statistical_outliers_removed": 0,
+        "retained_points": 11,
+        "normal_orientation": "toward_observation_camera",
+        "source": "observed_point_cloud_only",
+        "units": "mm"
+      },
+      "spike_candidates": 0,
+      "protected_geometric_corners": 0,
+      "short_phase_boundary_joins": 0,
+      "phase_changes": 0,
+      "correction_mean_mm": 0.0351576699341093,
+      "correction_max_mm": 0.1054730098023279,
+      "endpoints_preserved": true,
+      "surface_exterior_violation_raw_mean_mm": 0.0,
+      "surface_exterior_violation_filtered_mean_mm": 0.0,
+      "iterations": 28,
+      "converged": true,
+      "primal_residual_mm": 0.00017035931083376072,
+      "dual_residual_mm": 8.110009127056416e-05,
+      "raw_continuity": {
+        "domain": "spatial_sequence_not_execution_time",
+        "points": 3,
+        "step_rms_mm": 0.9229328808771146,
+        "step_max_mm": 1.0271577209299034,
+        "step_p95_mm": 1.0160663601103987,
+        "step_within_phase_rms_mm": 0.9229328808771146,
+        "second_difference_rms_mm": 0.22444851323896678,
+        "second_difference_max_mm": 0.22444851323896678,
+        "second_difference_p95_mm": 0.22444851323896678,
+        "second_difference_within_phase_rms_mm": 0.22444851323896678,
+        "third_difference_rms_mm": 0.0,
+        "third_difference_max_mm": 0.0,
+        "third_difference_p95_mm": 0.0,
+        "third_difference_within_phase_rms_mm": 0.0
+      },
+      "filtered_continuity": {
+        "domain": "spatial_sequence_not_execution_time",
+        "points": 3,
+        "step_rms_mm": 0.9161093811133695,
+        "step_max_mm": 0.9227586319484102,
+        "step_p95_mm": 0.9220912760976344,
+        "step_within_phase_rms_mm": 0.9161093811133695,
+        "second_difference_rms_mm": 0.01350249363431095,
+        "second_difference_max_mm": 0.01350249363431095,
+        "second_difference_p95_mm": 0.01350249363431095,
+        "second_difference_within_phase_rms_mm": 0.01350249363431095,
+        "third_difference_rms_mm": 0.0,
+        "third_difference_max_mm": 0.0,
+        "third_difference_p95_mm": 0.0,
+        "third_difference_within_phase_rms_mm": 0.0
+      },
+      "global_continuity_guard": {
+        "enabled": true,
+        "blend_fraction": 1.0,
+        "uses_ground_truth": false,
+        "orders": [
+          2,
+          3
+        ],
+        "candidate_continuity": {
+          "domain": "spatial_sequence_not_execution_time",
+          "points": 3,
+          "step_rms_mm": 0.9161093811133695,
+          "step_max_mm": 0.9227586319484102,
+          "step_p95_mm": 0.9220912760976344,
+          "step_within_phase_rms_mm": 0.9161093811133695,
+          "second_difference_rms_mm": 0.01350249363431095,
+          "second_difference_max_mm": 0.01350249363431095,
+          "second_difference_p95_mm": 0.01350249363431095,
+          "second_difference_within_phase_rms_mm": 0.01350249363431095,
+          "third_difference_rms_mm": 0.0,
+          "third_difference_max_mm": 0.0,
+          "third_difference_p95_mm": 0.0,
+          "third_difference_within_phase_rms_mm": 0.0
+        },
+        "solver_residuals_describe": "pre-guard ADMM candidate",
+        "physical_penalties": "soft; continuity blending can reduce the correction"
+      },
+      "limitations": [
+        "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+        "observed surface is pre-machining, not a later-pass target surface",
+        "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+      ],
+      "background_cloud": {
+        "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+        "units": "mm",
+        "source": "observed_nonroi_point_cloud_only",
+        "uses_ground_truth": false,
+        "input_points": 731,
+        "roi_points": 11,
+        "nonroi_points": 720,
+        "nonfinite_points_removed": 0,
+        "oriented": true,
+        "model": "plane",
+        "available": true,
+        "support_points": 88,
+        "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+        "normal_distance_limit_mm": 20.0,
+        "annulus_width_mm": 2.0,
+        "annulus_gap_mm": 0.25,
+        "annulus_candidate_points": 93,
+        "roi_tangent_radius_mm": 1.6931344464089533,
+        "plane_sigma_mm": 0.009626719129358965,
+        "plane_rms_mm": 0.00788979857975082,
+        "quadratic_sigma_mm": 0.009058598547871402,
+        "quadratic_rms_mm": 0.008182256153645075,
+        "fit_sigma_mm": 0.009626719129358965,
+        "inlier_fraction": 0.946236559139785,
+        "design_condition": 1.7978831440403067,
+        "tangent_ratio": 0.43689660650698375,
+        "local_measurement_noise_sigma_mm": 0.011720141264899918,
+        "model_residual_limit_mm": 0.04688056505959967,
+        "occupied_ring_sectors": 8,
+        "roi_center_inside_support": true,
+        "reason": "supported_observed_annulus",
+        "fit_confidence": 0.9440468151891223
+      },
+      "background_eligible_points": 3,
+      "inconsistent_corridor_points": 0,
+      "air_normal_height_preserved_points": 0,
+      "air_normal_height_tolerance_mm": 0.15,
+      "air_normal_height_max_change_mm": 0.0,
+      "air_final_curve_height_checked_points": 0,
+      "air_final_curve_height_max_change_mm": null,
+      "background_lower_violation_raw_mean_mm": 0.0,
+      "background_lower_violation_filtered_mean_mm": 0.0,
+      "background_final_curve_checked_points": 3,
+      "background_final_curve_lower_violation_mean_mm": 0.0,
+      "surface_final_query_checked_points": 1,
+      "surface_final_query_exterior_violation_mean_mm": 0.0,
+      "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+    },
+    "root_source": "registered nominal CAD reference",
+    "view_index": 1,
+    "segment_id": 1,
+    "followup": true,
+    "tip_normals": [
+      [
+        -2.596984170386435e-06,
+        -1.3620316083980177e-06,
+        0.9999999999957003
+      ],
+      [
+        1.1420231162351784e-07,
+        2.4451032898563995e-08,
+        0.9999999999999932
+      ],
+      [
+        1.1420231623826813e-07,
+        2.445108700669146e-08,
+        0.9999999999999932
+      ]
+    ]
+  },
+  {
+    "detection_id": 1,
+    "kind": "seam",
+    "xyz": [
+      [
+        -0.1294370055929684,
+        0.0033170288165375577,
+        0.3609994793659834
+      ],
+      [
+        -0.13093099042260395,
+        0.0034301284952033073,
+        0.36099949692539207
+      ],
+      [
+        -0.13242975408798086,
+        0.0035190761977658444,
+        0.36099949955986166
+      ],
+      [
+        -0.13392325607657704,
+        0.003591528686418811,
+        0.36099951830093446
+      ],
+      [
+        -0.13542468833531515,
+        0.003650118359680307,
+        0.3609995452422893
+      ],
+      [
+        -0.13694221151838767,
+        0.0036901092446894636,
+        0.36099956060092886
+      ],
+      [
+        -0.13846592105909358,
+        0.0037007944634091508,
+        0.36099958542840593
+      ],
+      [
+        -0.13997553041641872,
+        0.0036778507080311583,
+        0.3609995825188015
+      ],
+      [
+        -0.14147341682263798,
+        0.003631623480037317,
+        0.36099961356407034
+      ]
+    ],
+    "nominal_xyz": [
+      [
+        -0.1294370055929684,
+        0.0033170288165375577,
+        0.3609994793659834
+      ],
+      [
+        -0.13093099042260395,
+        0.0034301284952033073,
+        0.36099949692539207
+      ],
+      [
+        -0.13242975408798086,
+        0.0035190761977658444,
+        0.36099949955986166
+      ],
+      [
+        -0.13392325607657704,
+        0.003591528686418811,
+        0.36099951830093446
+      ],
+      [
+        -0.13542468833531515,
+        0.003650118359680307,
+        0.3609995452422893
+      ],
+      [
+        -0.13694221151838767,
+        0.0036901092446894636,
+        0.36099956060092886
+      ],
+      [
+        -0.13846592105909358,
+        0.0037007944634091508,
+        0.36099958542840593
+      ],
+      [
+        -0.13997553041641872,
+        0.0036778507080311583,
+        0.3609995825188015
+      ],
+      [
+        -0.14147341682263798,
+        0.003631623480037317,
+        0.36099961356407034
+      ]
+    ],
+    "observed_xyz": [
+      [
+        -0.1317890850987964,
+        0.002443655007887201,
+        0.36131130320382093
+      ],
+      [
+        -0.13155252213109525,
+        0.001981069982465845,
+        0.3613203056567839
+      ],
+      [
+        -0.13314262704825378,
+        0.0027271568969747446,
+        0.36139920559192373
+      ],
+      [
+        -0.1329065068367573,
+        0.002265436216052328,
+        0.36135356399284063
+      ],
+      [
+        -0.13267038610281356,
+        0.001803715800756322,
+        0.36135356397716467
+      ],
+      [
+        -0.1344911288014334,
+        0.003009584310366451,
+        0.36150097399374437
+      ],
+      [
+        -0.13401975296608631,
+        0.0020878882600003012,
+        0.36136465223183456
+      ],
+      [
+        -0.13559933223470308,
+        0.0028310054913282,
+        0.36139027821996667
+      ],
+      [
+        -0.1353640910434133,
+        0.0023710045937960123,
+        0.3613741048711671
+      ],
+      [
+        -0.13670345787018834,
+        0.002653047033540387,
+        0.3614658694161201
+      ],
+      [
+        -0.13646865378646544,
+        0.0021939012514694853,
+        0.3614658694005315
+      ],
+      [
+        -0.13827221825908964,
+        0.0033923416468394692,
+        0.36135902094462474
+      ],
+      [
+        -0.13803784372188316,
+        0.0029340394610053136,
+        0.36135904626747745
+      ]
+    ],
+    "normal": [
+      9.339952669152998e-06,
+      2.0334927073596803e-06,
+      0.9999999999543151
+    ],
+    "normal_height_mm": 0.501433671463744,
+    "machining_required": true,
+    "coordinate_frame": "workpiece_097",
+    "clearance_mm": 7.0,
+    "material_allowance_mm": 0.08,
+    "tool_diameter_mm": 10.0,
+    "tool_width_mm": 10.0,
+    "recipe": {
+      "tool": "mounted_head",
+      "feed_mm_s": 10,
+      "force_target_n": null,
+      "overlap": null
+    },
+    "filter": {
+      "implementation": "local selection of the previously filtered nominal trace",
+      "nominal_points_unchanged": true,
+      "source_segment_id": 1
+    },
+    "root_source": "remeasured registered CAD anchors on a previously permitted nominal trace",
+    "view_index": 1,
+    "segment_id": 2,
+    "regrind": {
+      "registered_target_ids": [
+        1
+      ],
+      "support_anchor_count": 13,
+      "minimum_observations": 24,
+      "minimum_lower_mm": 0.3029842559534311,
+      "source_segment_id": 1,
+      "truth_used_for_control": false
+    },
+    "followup": true,
+    "tip_normals": [
+      [
+        1.0004354983208506e-05,
+        2.9529404471317556e-06,
+        0.9999999999455965
+      ],
+      [
+        6.431372976390861e-06,
+        3.2550098960504227e-06,
+        0.9999999999740212
+      ],
+      [
+        6.874745181321504e-06,
+        3.481747493963828e-06,
+        0.9999999999703076
+      ],
+      [
+        8.309201750122081e-06,
+        2.786630809081054e-06,
+        0.9999999999615959
+      ],
+      [
+        9.461568600057344e-06,
+        4.215318971395674e-06,
+        0.9999999999463549
+      ],
+      [
+        9.46156862792076e-06,
+        4.5393386069827754e-06,
+        0.9999999999449366
+      ],
+      [
+        6.74548522436307e-06,
+        3.4156448337324877e-06,
+        0.999999999971416
+      ],
+      [
+        9.940555135336783e-06,
+        1.4878742305779963e-06,
+        0.9999999999494859
+      ],
+      [
+        9.963355421244552e-06,
+        5.049582145995615e-06,
+        0.9999999999376167
+      ]
+    ]
+  },
+  {
+    "detection_id": 1,
+    "kind": "seam",
+    "xyz": [
+      [
+        -0.17744558615656109,
+        0.002437999705612729,
+        0.3609999784287697
+      ],
+      [
+        -0.17893907511916923,
+        0.002359027847456548,
+        0.36100000717322445
+      ],
+      [
+        -0.18043496679995574,
+        0.0022870601668791663,
+        0.36099998019195434
+      ],
+      [
+        -0.18193052274778312,
+        0.0022279517602802074,
+        0.3609999833525396
+      ],
+      [
+        -0.18342691922834733,
+        0.0021794435557508244,
+        0.3609999469641789
+      ],
+      [
+        -0.18492466046887568,
+        0.0021380590511000607,
+        0.3609999044008276
+      ],
+      [
+        -0.1864194944422531,
+        0.0020995472369094246,
+        0.36099971677856857
+      ],
+      [
+        -0.18791712436815158,
+        0.00206842954007695,
+        0.36099964952449703
+      ]
+    ],
+    "nominal_xyz": [
+      [
+        -0.17744558615656109,
+        0.002437999705612729,
+        0.3609999784287697
+      ],
+      [
+        -0.17893907511916923,
+        0.002359027847456548,
+        0.36100000717322445
+      ],
+      [
+        -0.18043496679995574,
+        0.0022870601668791663,
+        0.36099998019195434
+      ],
+      [
+        -0.18193052274778312,
+        0.0022279517602802074,
+        0.3609999833525396
+      ],
+      [
+        -0.18342691922834733,
+        0.0021794435557508244,
+        0.3609999469641789
+      ],
+      [
+        -0.18492466046887568,
+        0.0021380590511000607,
+        0.3609999044008276
+      ],
+      [
+        -0.1864194944422531,
+        0.0020995472369094246,
+        0.36099971677856857
+      ],
+      [
+        -0.18791712436815158,
+        0.00206842954007695,
+        0.36099964952449703
+      ]
+    ],
+    "observed_xyz": [
+      [
+        -0.1800624742016741,
+        0.0026161265224735218,
+        0.3613253781433708
+      ],
+      [
+        -0.1810131893330563,
+        0.0024509082151954594,
+        0.3613570418784557
+      ],
+      [
+        -0.1807946397817281,
+        0.0020235340016178625,
+        0.3613570441516604
+      ],
+      [
+        -0.1805760857543523,
+        0.0015961620747188794,
+        0.3614260342525803
+      ],
+      [
+        -0.18035753366270726,
+        0.0011687956571661102,
+        0.3613570306427481
+      ],
+      [
+        -0.18217884418505423,
+        0.0027128687320172903,
+        0.36140689858925007
+      ],
+      [
+        -0.18196066364382596,
+        0.002286236926978901,
+        0.36140689727543707
+      ],
+      [
+        -0.18174248618459848,
+        0.0018596035458258546,
+        0.36140689726095226
+      ],
+      [
+        -0.181524308725371,
+        0.0014329701646728509,
+        0.3614068972464676
+      ],
+      [
+        -0.18130613126934736,
+        0.0010063367820453545,
+        0.3614020657429178
+      ],
+      [
+        -0.18108795381011988,
+        0.0005797034008923452,
+        0.36140206572843303
+      ],
+      [
+        -0.18312266221377177,
+        0.002548043423744336,
+        0.3614029008116902
+      ],
+      [
+        -0.18290486513542695,
+        0.002122150775815138,
+        0.3614028854446108
+      ],
+      [
+        -0.1826870799629956,
+        0.001696236337070473,
+        0.36140135390979655
+      ],
+      [
+        -0.1824692744404521,
+        0.0012703333115705916,
+        0.36140136917937976
+      ],
+      [
+        -0.1822514730707493,
+        0.0008444355139408274,
+        0.36139322602377844
+      ],
+      [
+        -0.1838457951930597,
+        0.001958628269298859,
+        0.3613641466348283
+      ],
+      [
+        -0.1836283725619682,
+        0.0015334681178570766,
+        0.361364130464357
+      ],
+      [
+        -0.18341096809122312,
+        0.0011082836919588295,
+        0.36136414003591066
+      ],
+      [
+        -0.18319353848662936,
+        0.000683113754365527,
+        0.36139318640951484
+      ],
+      [
+        -0.1847835034356235,
+        0.0017956892161354644,
+        0.3613640527080863
+      ]
+    ],
+    "normal": [
+      9.339952669152998e-06,
+      2.0334927073596803e-06,
+      0.9999999999543151
+    ],
+    "normal_height_mm": 0.4260501800206328,
+    "machining_required": true,
+    "coordinate_frame": "workpiece_097",
+    "clearance_mm": 7.0,
+    "material_allowance_mm": 0.08,
+    "tool_diameter_mm": 10.0,
+    "tool_width_mm": 10.0,
+    "recipe": {
+      "tool": "mounted_head",
+      "feed_mm_s": 10,
+      "force_target_n": null,
+      "overlap": null
+    },
+    "filter": {
+      "implementation": "local selection of the previously filtered nominal trace",
+      "nominal_points_unchanged": true,
+      "source_segment_id": 3
+    },
+    "root_source": "remeasured registered CAD anchors on a previously permitted nominal trace",
+    "view_index": 1,
+    "segment_id": 3,
+    "regrind": {
+      "registered_target_ids": [
+        1
+      ],
+      "support_anchor_count": 21,
+      "minimum_observations": 24,
+      "minimum_lower_mm": 0.3149849627753262,
+      "source_segment_id": 3,
+      "truth_used_for_control": false
+    },
+    "followup": true,
+    "tip_normals": [
+      [
+        8.62099351264077e-06,
+        1.9127964172015428e-06,
+        0.9999999999610099
+      ],
+      [
+        8.620993515575985e-06,
+        4.374767197767532e-06,
+        0.9999999999532699
+      ],
+      [
+        -1.2845889177607808e-05,
+        1.0767999441780768e-06,
+        0.9999999999169118
+      ],
+      [
+        6.631268110326511e-07,
+        3.0516741938372025e-07,
+        0.9999999999997335
+      ],
+      [
+        -2.6200554424101362e-05,
+        4.543206955378855e-06,
+        0.9999999996464451
+      ],
+      [
+        -0.00011013095293502964,
+        9.317201332472025e-06,
+        0.9999999938921816
+      ],
+      [
+        -0.00012060337929605867,
+        9.317201333203916e-06,
+        0.9999999926840074
+      ],
+      [
+        0.0001538973360863284,
+        7.322609859337766e-06,
+        0.9999999881309946
+      ]
+    ]
+  },
+  {
+    "detection_id": 1,
+    "kind": "seam",
+    "xyz": [
+      [
+        -0.20897716215883683,
+        0.00313211535120131,
+        0.36100038960225167
+      ],
+      [
+        -0.210428340169638,
+        0.0031056201054502413,
+        0.3610004585526527
+      ],
+      [
+        -0.2118476940663325,
+        0.002997366250846841,
+        0.36100045608268727
+      ],
+      [
+        -0.21324403540134165,
+        0.0028158966992693807,
+        0.361000448190386
+      ],
+      [
+        -0.21462357659320108,
+        0.0025893379936967388,
+        0.3610004589597438
+      ]
+    ],
+    "nominal_xyz": [
+      [
+        -0.20897716215883683,
+        0.00313211535120131,
+        0.36100038960225167
+      ],
+      [
+        -0.210428340169638,
+        0.0031056201054502413,
+        0.3610004585526527
+      ],
+      [
+        -0.2118476940663325,
+        0.002997366250846841,
+        0.36100045608268727
+      ],
+      [
+        -0.21324403540134165,
+        0.0028158966992693807,
+        0.361000448190386
+      ],
+      [
+        -0.21462357659320108,
+        0.0025893379936967388,
+        0.3610004589597438
+      ]
+    ],
+    "observed_xyz": [
+      [
+        -0.2116351897300712,
+        0.0028700250341105677,
+        0.3614875647682907
+      ],
+      [
+        -0.21310558256898046,
+        0.0039278929760493495,
+        0.36154261004183175
+      ],
+      [
+        -0.21289849281454407,
+        0.003522940959236148,
+        0.36154261002808324
+      ],
+      [
+        -0.21269140324622118,
+        0.003117988844812631,
+        0.3616142752681197
+      ],
+      [
+        -0.2124843131303132,
+        0.002713037017579285,
+        0.3614750862615395
+      ],
+      [
+        -0.2122772230647106,
+        0.002308085163962377,
+        0.36135526796349066
+      ],
+      [
+        -0.21374415701325913,
+        0.0033651427677559675,
+        0.3615370025742971
+      ],
+      [
+        -0.21353740617968323,
+        0.002960853491049646,
+        0.361537002560571
+      ],
+      [
+        -0.21333065559469622,
+        0.0025565640911562027,
+        0.3614209634814175
+      ],
+      [
+        -0.21312390490185223,
+        0.002152274744710762,
+        0.361355271060283
+      ],
+      [
+        -0.21438065877302337,
+        0.0028042186197997144,
+        0.36142096824229286
+      ],
+      [
+        -0.2141742457609816,
+        0.002400589933531345,
+        0.3614209682285892
+      ],
+      [
+        -0.2139678327564421,
+        0.0019969612456567573,
+        0.36135527526685673
+      ],
+      [
+        -0.21542722462229574,
+        0.003051079118174994,
+        0.3614209531785911
+      ],
+      [
+        -0.21522114831818492,
+        0.002648108844758062,
+        0.3614209531649097
+      ]
+    ],
+    "normal": [
+      9.339952669152998e-06,
+      2.0334927073596803e-06,
+      0.9999999999543151
+    ],
+    "normal_height_mm": 0.6138229661500232,
+    "machining_required": true,
+    "coordinate_frame": "workpiece_097",
+    "clearance_mm": 7.0,
+    "material_allowance_mm": 0.08,
+    "tool_diameter_mm": 10.0,
+    "tool_width_mm": 10.0,
+    "recipe": {
+      "tool": "mounted_head",
+      "feed_mm_s": 10,
+      "force_target_n": null,
+      "overlap": null
+    },
+    "filter": {
+      "implementation": "local selection of the previously filtered nominal trace",
+      "nominal_points_unchanged": true,
+      "source_segment_id": 4
+    },
+    "root_source": "remeasured registered CAD anchors on a previously permitted nominal trace",
+    "view_index": 1,
+    "segment_id": 4,
+    "regrind": {
+      "registered_target_ids": [
+        1
+      ],
+      "support_anchor_count": 15,
+      "minimum_observations": 25,
+      "minimum_lower_mm": 0.3467147980599515,
+      "source_segment_id": 4,
+      "truth_used_for_control": false
+    },
+    "followup": true,
+    "tip_normals": [
+      [
+        3.367682543026345e-05,
+        -3.1796259809966683e-06,
+        0.9999999994278809
+      ],
+      [
+        3.3633771994669615e-05,
+        -2.871473814284857e-06,
+        0.9999999994302621
+      ],
+      [
+        -2.5969841703795604e-06,
+        -1.3620316082198998e-06,
+        0.9999999999957003
+      ],
+      [
+        1.1420226140088566e-07,
+        2.445107598016703e-08,
+        0.9999999999999932
+      ],
+      [
+        1.1420226140088566e-07,
+        2.4451032898563995e-08,
+        0.9999999999999932
+      ]
+    ]
+  }
+]

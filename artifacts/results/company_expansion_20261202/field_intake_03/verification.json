@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "original_archive_sha256": "3d39f7dbb5dc7a910028d142dcef862225a290a4ea05e13c646af678b7133ac0",
+  "sha256": "8b0e973ceeee7e33765d34ceb05dca2770a36408542858a18c2bfcb398ba1d32",
+  "archive_files": [
+    "加工与轨迹.csv",
+    "同点量测.csv",
+    "填写说明.md",
+    "工件清单.csv",
+    "逐视角原始数据.csv",
+    "site_acceptance.example.json"
+  ],
+  "blank_intake_rejected": "现场验收必须使用独立实测记录",
+  "offline_fixture_rejected_by_real_interface": "现场验收必须使用独立实测记录",
+  "offline_fixture_covered_zones": {
+    "machined_zone_id": "machined",
+    "protected_zone_id": "protected"
+  },
+  "field_measurements": 0,
+  "cli_checked": [
+    "-m",
+    "daiyi_grinding.workstation_delivery",
+    "--manifest",
+    "site_acceptance.json",
+    "--output",
+    "site_result.json"
+  ],
+  "blank_cli_exit": 1,
+  "blank_report_created": false
+}

@@ -1,0 +1,148 @@
+{
+  "variant": "regrip",
+  "episode": "casting_interrupted_9901",
+  "path_sha256": "b782e9e451c706823dbc8776e0bcd71b4e20dbe76fedf94b13882b7e8595effa",
+  "tool": {
+    "key": "belt",
+    "label": "固定砂带加工面 · 75 × 140 mm",
+    "geom": "abrasive_belt",
+    "contact_world_m": [
+      -1.2608838,
+      -0.0024748,
+      1.1165946
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.0005,
+      0.037596,
+      0.069995
+    ],
+    "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+    "real_process_calibrated": false
+  },
+  "baseline_admitted": 0,
+  "baseline_search_seconds": 12,
+  "search_seconds": 24,
+  "grip_transform": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.421
+    ],
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0,
+      -0.09
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "loading_rotation": [
+    [
+      1.0,
+      2.4492935982947064e-16,
+      0.0
+    ],
+    [
+      -2.4492935982947064e-16,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "preflight": {
+    "passed": false,
+    "reason": "所有加工段均被安全门拒绝",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 9,
+        "status": "blocked",
+        "reason": "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_666（23.809 mm）",
+        "coverage": 0,
+        "attempts": 1344,
+        "seconds": 10.18007026399573,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_91（4.543 mm）",
+          "加工姿态干涉：gripper_proxy_12 / belt_front_proxy_665（30.314 mm）",
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_93（29.136 mm）",
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_91（8.426 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_664（17.657 mm）"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 9,
+        "status": "blocked",
+        "reason": "加工姿态干涉：rob_link4_col / belt_front_proxy_680（14.519 mm）",
+        "coverage": 0,
+        "attempts": 1344,
+        "seconds": 10.528256526995392,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_664（10.883 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_666（5.881 mm）",
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_91（6.524 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_664（14.119 mm）",
+          "加工姿态干涉：gripper_proxy_12 / belt_front_proxy_665（38.790 mm）"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 3,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 7,
+        "status": "blocked",
+        "reason": "加工姿态干涉：rob_link4_col / belt_front_proxy_680（34.565 mm）",
+        "coverage": 0,
+        "attempts": 1344,
+        "seconds": 10.506912324999576,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_664（13.974 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_666（25.974 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_664（11.028 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_667（0.974 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_664（1.028 mm）"
+        ]
+      }
+    ],
+    "segment_count": 3,
+    "admitted_count": 0,
+    "blocked_count": 3,
+    "complete_segment_rate": 0,
+    "all_paths_passed": false,
+    "seconds": 31.582320419001917,
+    "duration_s": 29.89139973715436,
+    "sample_count": 0,
+    "ik_max_mm": 1.3009453937030015e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  }
+}

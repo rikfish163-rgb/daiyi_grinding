@@ -1,0 +1,14 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/shape_sampling_20261202/root_localization_01",
+  "summary_sha256": "bd73cbd2f6cf493e353d8af7a1cc37126be0866eec22a6a2deb2db21bed17816",
+  "case_metrics_sha256": "4b169de46e065584c44dbf008f979e42c383a96248547aa3abc211ccd45e64d9",
+  "original_source_sha256": "7c41b16064d9eb522018f17e7f36f46c665d8cd00484938606e6bea1c038f3f2",
+  "current_source_sha256": "0fa9048b11167a0cce18292782d1c4dd6c9935717eccc21fd8d5402fce35ad3c",
+  "changed_functions": [
+    "_plots"
+  ],
+  "model_retrained": false,
+  "metrics_recomputed": false,
+  "root_metrics_png_identical": true,
+  "correction": "Fix full reference-arc bounds and show missing counts; preserve all values."
+}

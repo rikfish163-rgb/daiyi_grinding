@@ -1,0 +1,18 @@
+{
+  "simulation_steps": 75435,
+  "simulated_seconds": 150.8700000001715,
+  "simulation_start_s": 37.51199999999988,
+  "tracking_trace_p95_mm": 0.07832292725957656,
+  "surface_tracking_p95_mm": 0.11857290781628113,
+  "unexpected_contact_count": 0,
+  "unexpected_contacts": [],
+  "joint_positions_teleported_during_execution": false,
+  "round_index": 0,
+  "plan_index": 1,
+  "motion_gate_passed": true,
+  "execution_complete": true,
+  "safe_retracted": true,
+  "new_motion_executed": true,
+  "replay_only": false,
+  "truth_used_for_control": false
+}

@@ -1,0 +1,11 @@
+{
+  "workpiece_id": "021",
+  "case": "seam",
+  "seed": 1211,
+  "mode": "clearance",
+  "views": "multi",
+  "detector": "plane",
+  "max_passes": 3,
+  "removal_rate_mm_s": 2.0,
+  "output": "runs/enterprise_offline_20261123/turntable_20261213/validation_02/021_plane"
+}

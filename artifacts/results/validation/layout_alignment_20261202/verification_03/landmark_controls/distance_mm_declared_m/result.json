@@ -1,0 +1,9 @@
+{
+  "alignment_passed": false,
+  "enterprise_measured": false,
+  "name": "distance_mm_declared_m",
+  "verdict": "rejected",
+  "rejection_reason": "landmark_distance_scale_mismatch",
+  "expected": "landmark_distance_scale_mismatch",
+  "behaved_as_expected": true
+}

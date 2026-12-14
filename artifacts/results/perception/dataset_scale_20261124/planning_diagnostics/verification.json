@@ -1,0 +1,22 @@
+{
+  "scope": [
+    "src/daiyi_grinding/planning_alternatives.py",
+    "tests/test_planning_alternatives.py"
+  ],
+  "ruff_format_check": {
+    "exit_code": 0,
+    "output": "2 files already formatted"
+  },
+  "ruff_check": {
+    "exit_code": 0,
+    "output": "All checks passed!"
+  },
+  "unittest": {
+    "exit_code": 0,
+    "tests": 18,
+    "errors": 0,
+    "failures": 0,
+    "seconds": 0.618
+  },
+  "repository_wide_verification": "not_run_in_subtask"
+}

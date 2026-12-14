@@ -1,0 +1,44 @@
+{
+  "scope": "real MuJoCo sphere collision fixture, no grinding or ESTUN success claim",
+  "scene": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/closed_loop_regression_01/mujoco_fixture/scene.xml",
+    "sha256": "93db7b1f114950defe041e9140d4fd28ce1179f3771ecd6dd48a02a540837705"
+  },
+  "legacy_four": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 1,
+    "samples_per_command": 4,
+    "sampling_policy": "legacy_four",
+    "max_samples_per_command": 4,
+    "checked_interpolated_samples": 4,
+    "joint_step_bound_rad": null,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+  },
+  "bounded_joint": {
+    "passed": false,
+    "contact_count": 1,
+    "unexpected_contacts": [
+      {
+        "command": 0,
+        "phase": "transfer",
+        "fraction": 0.14705882352941177,
+        "pair": [
+          "fixed_obstacle",
+          "robot_tip"
+        ],
+        "penetration_mm": 5.823529479611919
+      }
+    ],
+    "checked_commands": 1,
+    "samples_per_command": 4,
+    "sampling_policy": "bounded_joint",
+    "max_samples_per_command": 34,
+    "checked_interpolated_samples": 35,
+    "joint_step_bound_rad": 0.012,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; bounded joint spacing is not continuous collision certification or real-controller certification"
+  },
+  "collision_geometry_modified_between_policies": false,
+  "guard_passed": true
+}

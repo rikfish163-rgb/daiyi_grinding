@@ -1,0 +1,14 @@
+{
+  "original_station_sha256_unchanged": true,
+  "original_physics_tags_unchanged": true,
+  "all_original_joint_parameters_unchanged": true,
+  "original_inertials_unchanged": true,
+  "robot_not_stepped": true,
+  "original_fences_visible": true,
+  "public_shape_match": true,
+  "truth_not_in_public_observation": true,
+  "K_principal_point_correct": true,
+  "visible_parting_seam": true,
+  "visible_burrs": true,
+  "all_checks_pass": true
+}

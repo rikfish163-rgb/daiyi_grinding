@@ -19,17 +19,17 @@
 | 021 离线识别 | 看模型能否识别训练时没见过的工件 | 三版按 v1、v2、v2.1 排列。飞边和毛刺的平均 F1：0.1382／0.7248／0.7461。只分有无缺陷的 F1：0.5240／0.8576／0.8321。正常图像误报像素：1,088,876／23,075／14,340。F1 兼顾圈错和漏掉的像素，越高越好。 |
 | 097 离线识别 | 看新版在 097 上的识别表现有没有退步 | 用固定的 097 历史测试集，三版也按 v1、v2、v2.1 排列。找到的毛刺像素占比：0.4699／0／0.7923。毛刺 F1：0.6277／0／0.6473。飞边 F1：0.9425／0.7365／0.6220。两类平均 F1：0.7851／0.3682／0.6347。正常图像误报像素：0／0／3。 |
 
-![097 初始识别](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/detected_view.jpg)
+![097 初始识别](../artifacts/results/process/work_report_20261125_01/detected_view.jpg)
 
 | 磨前（同视角） | 回磨后（同视角） |
 | --- | --- |
-| ![磨前](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/before_view.jpg) | ![回磨后](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/after_view.jpg) |
+| ![磨前](../artifacts/results/process/work_report_20261125_01/before_view.jpg) | ![回磨后](../artifacts/results/process/work_report_20261125_01/after_view.jpg) |
 
-[097 仿真磨削回放（约 33 秒）](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/estun_closed_loop_replay.mp4)
+[097 仿真磨削回放（约 33 秒）](../artifacts/videos/grasp/097-closed-loop.mp4)
 
-![合成缺陷样本](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/dataset_gallery.jpg)
+![合成缺陷样本](../artifacts/results/process/work_report_20261125_01/dataset_gallery.jpg)
 
-![离线识别对照](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/detector_comparison.jpg)
+![离线识别对照](../artifacts/results/process/work_report_20261125_01/detector_comparison.jpg)
 
 如果一整段路径走不了，先拆成短段或调整装夹，再检查从靠近砂带到离开砂带的全过程。
 

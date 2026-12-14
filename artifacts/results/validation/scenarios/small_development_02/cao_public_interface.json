@@ -1,0 +1,50 @@
+{
+  "source": "Cao WeldGrind public synthetic train state",
+  "source_sample_id": "primitive_box_001_state_01",
+  "source_base_id": "primitive_box_001",
+  "source_split": "train",
+  "source_is_new_holdout": false,
+  "inputs": {
+    "metadata": {
+      "path": "/home/dianrobot/daiyi_grinding/external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/metadata.json",
+      "sha256": "6f3a155fa9cb8cf072d1cd612fa9b4623b6d229e0475ab04d6124e23ce32196d"
+    },
+    "program_input": {
+      "path": "/home/dianrobot/daiyi_grinding/external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/program_inputs/train/primitive_box_001_state_01.npz",
+      "sha256": "4e870eb32f7d99a37fda046571f652a0bd66fb94822300fd1f46b1057baf061f"
+    },
+    "camera": {
+      "path": "/home/dianrobot/daiyi_grinding/external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/rendered/camera.json",
+      "sha256": "4ff093443e5c01777121ab841987d89763544c8f64833e9b55472b4e9b0237fe"
+    },
+    "depth": {
+      "path": "/home/dianrobot/daiyi_grinding/external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/rendered/depth.npz",
+      "sha256": "1b7b77eec962334195f63e8471db8e465d9f29400bc8c254d6e6a6396946964d"
+    },
+    "rgb": {
+      "path": "/home/dianrobot/daiyi_grinding/external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/rendered/rgb.png",
+      "sha256": "8b9e0da7f12843cd876a962ae553876132ec1012520f16351c2e87263cb1de7c"
+    }
+  },
+  "nominal_mesh_path_declared_by_manifest": "external/datasets/weldgrind_public_v1/weldgrind_dataset_20261110_public_v1/raw/new/train/primitive_box_001_state_01/mesh_target.ply",
+  "nominal_mesh_available_in_release": false,
+  "nominal_mesh_limitation": "The release retains analytic metadata and program inputs but not this raw mesh_target.ply; do not synthesize or rename a CAD stand-in",
+  "readable_public_io": {
+    "point_rows": 10258,
+    "roi_points": 2066,
+    "trajectory_rows": 1024,
+    "image_size_wh": [
+      512,
+      512
+    ],
+    "array_contract": "world-mm XYZ, normalized RGB, ROI mask and 1024-point world-mm trajectory",
+    "sampled_noisy_depth_and_rgb_match_raw_files": true,
+    "backprojection_numeric_max_mm": 1.2578125853228596e-06,
+    "world_frame_numeric_max_mm": 3.524051526794467e-06,
+    "pixel_center_offset": 0.5,
+    "camera_transform_convention": "The raw JSON world_from_camera_cv_mm maps camera XYZ to world. It equals the inverse of this release's program NPZ camera_from_world, and reproduces the exported world XYZ."
+  },
+  "main_station_changeover_accepted": false,
+  "rejection_reason": "world-mm RGB-D/point/trajectory schema can be read, but this mesh and its FRANKA/world trajectory have no registered 097 grasp, fixture, camera or ESTUN changeover binding",
+  "trajectory_sent_to_robot": false
+}

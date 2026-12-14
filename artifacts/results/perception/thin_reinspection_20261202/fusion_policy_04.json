@@ -1,0 +1,102 @@
+{
+  "budgets": {
+    "one_exposure_singleview": {
+      "mode": "single",
+      "threshold": 0.65,
+      "min_area": 48,
+      "mean_group_f1": 0.8752248703534696,
+      "worst_normal_pixel_rate": 0.00033696318086991314,
+      "worst_normal_alarm_rate": 0.18333333333333332,
+      "target_excess": 0.0
+    },
+    "one_exposure_multiview": {
+      "mode": "views",
+      "threshold": 0.52,
+      "min_area": 12,
+      "mean_group_f1": 0.8865686118843046,
+      "worst_normal_pixel_rate": 0.00025474572759487884,
+      "worst_normal_alarm_rate": 0.12777777777777777,
+      "target_excess": 0.0
+    },
+    "three_exposures_singleview": {
+      "mode": "repeat",
+      "threshold": 0.65,
+      "min_area": 12,
+      "mean_group_f1": 0.8714989585613828,
+      "worst_normal_pixel_rate": 0.00015288092635459534,
+      "worst_normal_alarm_rate": 0.1728395061728395,
+      "target_excess": 0.0
+    },
+    "three_exposures_multiview": {
+      "mode": "repeat_views",
+      "threshold": 0.52,
+      "min_area": 12,
+      "mean_group_f1": 0.8899281764256494,
+      "worst_normal_pixel_rate": 9.287837219935985e-05,
+      "worst_normal_alarm_rate": 0.04938271604938271,
+      "target_excess": 0.0
+    }
+  },
+  "rankings": {
+    "all/single": {
+      "mode": "single",
+      "threshold": 0.65,
+      "min_area": 48,
+      "mean_group_f1": 0.8752248703534696,
+      "worst_normal_pixel_rate": 0.00033696318086991314,
+      "worst_normal_alarm_rate": 0.18333333333333332,
+      "target_excess": 0.0
+    },
+    "all/views": {
+      "mode": "views",
+      "threshold": 0.52,
+      "min_area": 12,
+      "mean_group_f1": 0.8865686118843046,
+      "worst_normal_pixel_rate": 0.00025474572759487884,
+      "worst_normal_alarm_rate": 0.12777777777777777,
+      "target_excess": 0.0
+    },
+    "independent/single": {
+      "mode": "single",
+      "threshold": 0.76,
+      "min_area": 12,
+      "mean_group_f1": 0.8564622781480574,
+      "worst_normal_pixel_rate": 0.00034421930369798814,
+      "worst_normal_alarm_rate": 0.19753086419753085,
+      "target_excess": 0.0
+    },
+    "independent/views": {
+      "mode": "views",
+      "threshold": 0.65,
+      "min_area": 12,
+      "mean_group_f1": 0.8692449359950926,
+      "worst_normal_pixel_rate": 0.00022387929741083675,
+      "worst_normal_alarm_rate": 0.08024691358024691,
+      "target_excess": 0.0
+    },
+    "independent/repeat": {
+      "mode": "repeat",
+      "threshold": 0.65,
+      "min_area": 12,
+      "mean_group_f1": 0.8714989585613828,
+      "worst_normal_pixel_rate": 0.00015288092635459534,
+      "worst_normal_alarm_rate": 0.1728395061728395,
+      "target_excess": 0.0
+    },
+    "independent/repeat_views": {
+      "mode": "repeat_views",
+      "threshold": 0.52,
+      "min_area": 12,
+      "mean_group_f1": 0.8899281764256494,
+      "worst_normal_pixel_rate": 9.287837219935985e-05,
+      "worst_normal_alarm_rate": 0.04938271604938271,
+      "target_excess": 0.0
+    }
+  },
+  "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+  "selection_split": "val",
+  "validation_index_sha256": "13d5379393c46c3c2f2a327ac1dd9b7151f8e30afe291f99833a7f4f60654768",
+  "normal_pixel_fraction_target": 0.0012,
+  "normal_any_alarm_target": 0.25,
+  "scope": "Policies chosen by available observation budget; thresholds are recognition operating points"
+}

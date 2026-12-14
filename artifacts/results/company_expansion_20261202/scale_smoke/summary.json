@@ -1,0 +1,260 @@
+{
+  "schema": "daiyi-company-paired-dataset-v1",
+  "total_samples": 468,
+  "total_point_clouds": 468,
+  "independent_geometry_instances": 13,
+  "defect_instances": 39,
+  "unique_geometry_hashes": 13,
+  "master_cad_count": 13,
+  "pose_views": 117,
+  "physical_samples": 0,
+  "real_scans": 0,
+  "mujoco_used": false,
+  "planned_cases": 13,
+  "completed_cases": 13,
+  "complete": true,
+  "image_size": [
+    384,
+    288
+  ],
+  "counts": {
+    "by_split": {
+      "test": 72,
+      "train": 324,
+      "val": 72
+    },
+    "by_cad": {
+      "021": 36,
+      "097": 36,
+      "p01": 36,
+      "p02": 36,
+      "p03": 36,
+      "p04": 36,
+      "p05": 36,
+      "p06": 36,
+      "p07": 36,
+      "p08": 36,
+      "s01": 36,
+      "s02": 36,
+      "s03": 36
+    },
+    "by_state": {
+      "pre": 117,
+      "rough_residual": 117,
+      "thin_stock": 117,
+      "normal": 117
+    },
+    "by_regime": {
+      "standard_shop": 52,
+      "high_drift_warped": 104,
+      "harsh_specular_oxide": 156,
+      "grazing_noisy": 104,
+      "nominal_clean": 52
+    },
+    "by_source_kind": {
+      "enterprise_cad": 72,
+      "research_procedural_geometry": 288,
+      "company_sample_dimension_photo_proxy": 108
+    },
+    "by_draft": {
+      "[0.0, 0.0, 1.0]": 12,
+      "[1.0, 0.0, 0.0]": 1
+    }
+  },
+  "per_cad_units": {
+    "097": {
+      "source_kind": "enterprise_cad",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p01": {
+      "source_kind": "research_procedural_geometry",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p02": {
+      "source_kind": "research_procedural_geometry",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p03": {
+      "source_kind": "research_procedural_geometry",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p04": {
+      "source_kind": "research_procedural_geometry",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p05": {
+      "source_kind": "research_procedural_geometry",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p06": {
+      "source_kind": "research_procedural_geometry",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p07": {
+      "source_kind": "research_procedural_geometry",
+      "split": "val",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "p08": {
+      "source_kind": "research_procedural_geometry",
+      "split": "val",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "021": {
+      "source_kind": "enterprise_cad",
+      "split": "test",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "s01": {
+      "source_kind": "company_sample_dimension_photo_proxy",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "s02": {
+      "source_kind": "company_sample_dimension_photo_proxy",
+      "split": "train",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    },
+    "s03": {
+      "source_kind": "company_sample_dimension_photo_proxy",
+      "split": "test",
+      "master_cad_count": 1,
+      "independent_geometry_instances": 1,
+      "defect_instances": 3,
+      "pose_views": 9,
+      "rgbd_records": 36,
+      "point_clouds": 36,
+      "physical_samples": 0,
+      "real_scans": 0
+    }
+  },
+  "split_policy": {
+    "group_by": [
+      "source_family_id",
+      "geometry_id",
+      "defect_instance_id",
+      "trajectory_id"
+    ],
+    "family_splits": {
+      "097": "train",
+      "p01": "train",
+      "p02": "train",
+      "p03": "train",
+      "p04": "train",
+      "p05": "train",
+      "p06": "train",
+      "p07": "val",
+      "p08": "val",
+      "021": "test",
+      "s01": "train",
+      "s02": "train",
+      "s03": "test"
+    },
+    "unseen_enterprise_cad_test": "021",
+    "unseen_company_sample_family_test": "s03",
+    "old_frozen_097_test_seeds_excluded": [
+      9601,
+      9602
+    ],
+    "old_v2_and_weights_untouched": true
+  },
+  "limitations": [
+    "All observations are synthetic; no new physical samples or scans.",
+    "Independent instances vary affine dimensions, not the parent topology.",
+    "Clouds are unprojected observed pixels; they are not uniform submillimetre surface scans.",
+    "Material removal is geometric contraction with matched vertex identity, not measured grinding physics.",
+    "Nominal root trajectories are supervision; reachability, collisions and TCP execution are unreviewed.",
+    "RGB is geometry-only shading, not photorealistic or calibrated to the sample photos."
+  ]
+}

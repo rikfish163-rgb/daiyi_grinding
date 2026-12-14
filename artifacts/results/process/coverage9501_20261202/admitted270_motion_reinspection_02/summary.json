@@ -1,0 +1,1422 @@
+{
+  "seed": 9501,
+  "case": "casting_interrupted",
+  "source_input_sha256": "dbf9fc944eab5ced6fcc10ad19850f64bfffe021794c8b234d084b4f715c2e73",
+  "admitted_input_sha256": "45bd2688a62ec577fd8fab2bb4882112403844ec141b476b033913e2ee4a2a12",
+  "requested_source_coverage": {
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "length_mm": 9.05125943609612,
+        "covered_mm": 0.0,
+        "coverage_ratio": 0.0,
+        "intervals_mm": []
+      },
+      {
+        "source_segment_id": 2,
+        "length_mm": 9.360332812156683,
+        "covered_mm": 6.1801664060783414,
+        "coverage_ratio": 0.6602507122451761,
+        "intervals_mm": [
+          [
+            0.0,
+            6.1801664060783414
+          ]
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "length_mm": 10.448170961487293,
+        "covered_mm": 10.448170961487293,
+        "coverage_ratio": 1.0,
+        "intervals_mm": [
+          [
+            0.0,
+            10.448170961487293
+          ]
+        ]
+      }
+    ],
+    "complete_source_segment_count": 1,
+    "source_coverage_ratio": 0.576177193371899
+  },
+  "original_source_segment_count": 3,
+  "simulation_motion_passed": true,
+  "complete_original_source_coverage": false,
+  "physical_controller_used": false,
+  "truth_used_for_control": false,
+  "enterprise_acceptance_passed": false,
+  "command": [
+    "runs/enterprise_offline_20261123/coverage9501_20261202/execute_covered.py",
+    "--output",
+    "runs/enterprise_offline_20261123/coverage9501_20261202/admitted270_motion_reinspection_02"
+  ],
+  "executed_source_coverage": {
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "length_mm": 9.05125943609612,
+        "covered_mm": 0.0,
+        "coverage_ratio": 0.0,
+        "intervals_mm": []
+      },
+      {
+        "source_segment_id": 2,
+        "length_mm": 9.360332812156683,
+        "covered_mm": 6.1801664060783414,
+        "coverage_ratio": 0.6602507122451761,
+        "intervals_mm": [
+          [
+            0.0,
+            6.1801664060783414
+          ]
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "length_mm": 10.448170961487293,
+        "covered_mm": 10.448170961487293,
+        "coverage_ratio": 1.0,
+        "intervals_mm": [
+          [
+            0.0,
+            10.448170961487293
+          ]
+        ]
+      }
+    ],
+    "complete_source_segment_count": 1,
+    "source_coverage_ratio": 0.576177193371899
+  },
+  "execution": {
+    "simulation_steps": 81950,
+    "simulated_seconds": 163.90000000019054,
+    "simulation_start_s": 27.5699999999956,
+    "tracking_trace_rms_mm": 0.05793482629976469,
+    "tracking_trace_p95_mm": 0.0755853698127288,
+    "tracking_trace_max_mm": 0.09485268277380425,
+    "tracking_trace_orientation_p95_deg": 0.008999248461107744,
+    "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+    "unexpected_contact_count": 0,
+    "unexpected_contacts": [],
+    "tool_contact_steps": 3,
+    "contact_duration_s": 0.006,
+    "stock_engagement_duration_s": 0.81,
+    "phase_duration_s": {
+      "grasp": 8.1,
+      "lift": 7.126,
+      "transfer": 57.644,
+      "approach": 7.2,
+      "trace": 2.492,
+      "retract": 4.5,
+      "return": 63.32,
+      "release": 8.742,
+      "home": 4.776
+    },
+    "segment_phase_timing": [
+      {
+        "segment_id": 0,
+        "phase": "grasp",
+        "duration_s": 8.1,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      },
+      {
+        "segment_id": 0,
+        "phase": "lift",
+        "duration_s": 7.126,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      },
+      {
+        "segment_id": 0,
+        "phase": "transfer",
+        "duration_s": 57.644,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      },
+      {
+        "segment_id": 3,
+        "phase": "approach",
+        "duration_s": 3.6,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.31
+      },
+      {
+        "segment_id": 3,
+        "phase": "trace",
+        "duration_s": 1.566,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.19
+      },
+      {
+        "segment_id": 3,
+        "phase": "retract",
+        "duration_s": 2.25,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      },
+      {
+        "segment_id": 0,
+        "phase": "return",
+        "duration_s": 63.32,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      },
+      {
+        "segment_id": 6,
+        "phase": "approach",
+        "duration_s": 3.6,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.06
+      },
+      {
+        "segment_id": 6,
+        "phase": "trace",
+        "duration_s": 0.926,
+        "tool_contact_duration_s": 0.006,
+        "stock_engagement_duration_s": 0.25
+      },
+      {
+        "segment_id": 6,
+        "phase": "retract",
+        "duration_s": 2.25,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      },
+      {
+        "segment_id": 0,
+        "phase": "release",
+        "duration_s": 8.742,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      },
+      {
+        "segment_id": 0,
+        "phase": "home",
+        "duration_s": 4.776,
+        "tool_contact_duration_s": 0.0,
+        "stock_engagement_duration_s": 0.0
+      }
+    ],
+    "stock_engagement_sample_interval_s": 0.01,
+    "max_contact_force_n": 91.16467834788915,
+    "interrupted": false,
+    "last_phase": "home",
+    "rigid_grasp_constraint": true,
+    "joint_positions_teleported_during_execution": false,
+    "material_removal_simulated": true,
+    "material_removal_model": "geometric swept-belt clipping of generated excess",
+    "tool": {
+      "key": "belt",
+      "label": "固定砂带加工面 · 75 × 140 mm",
+      "geom": "abrasive_belt",
+      "contact_world_m": [
+        -1.2608838,
+        -0.0024748,
+        1.1165946
+      ],
+      "normal_world": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "half_size_m": [
+        0.0005,
+        0.037596,
+        0.069995
+      ],
+      "geometry_source": "functional abrasive layer on the supplied CAD backing plate",
+      "real_process_calibrated": false
+    },
+    "force_control_validated": false,
+    "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+    "surface_tracking_p95_mm": 0.11054982676437027,
+    "surface_tracking_max_mm": 0.13996239551576858,
+    "grasp_surface_deflection_p95_mm": 0.00028930176636084344,
+    "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+    "removal": {
+      "initial_peak_mm": 4.9916208132061435,
+      "remaining_peak_mm": 3.410041398308694,
+      "modified_vertices": 305,
+      "vertex_completion_rate": 0.6709844559585493,
+      "residual_regions": [
+        {
+          "name": "added_defect_0",
+          "kind": "seam",
+          "region": "top_flange",
+          "remaining_peak_mm": 3.410041398308694,
+          "vertices_above_0_3mm": 127
+        }
+      ],
+      "nominal_cad_modified": false,
+      "rate_mm_s": null,
+      "rate_calibrated": false,
+      "scope": "generated excess removed inside the actual swept tool footprint along CAD surface normals; a configured synthetic rate limits depth per engaged second; vertex statistics do not measure material volume, force or surface finish"
+    }
+  },
+  "after_original_source_anchors": {
+    "original_source_segment_count": 3,
+    "original_anchor_count": 25,
+    "signed_limits_mm": {
+      "lower": -0.3,
+      "upper": 0.3
+    },
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "registered_anchor_count": 8,
+        "observed_anchor_count": 8,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 8,
+        "negative_risk_anchor_count": 0,
+        "region_status": "needs_rework",
+        "region_status_reason": "positive_excess",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.10180271022660908,
+              -0.10938960208182039,
+              0.3611687379438788
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.03697259343553241,
+              1.3836700838036815
+            ],
+            "estimate_mm": 1.34597175674075,
+            "strongest_positive_estimate_mm": 1.34597175674075,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.261159235986746,
+            "nominal_xyz_m": [
+              0.10243626638699918,
+              -0.10829913007494557,
+              0.36116884915917846
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.04020362143885802,
+              1.6410080578864898
+            ],
+            "estimate_mm": 1.6033097341537172,
+            "strongest_positive_estimate_mm": 1.6033097341537172,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.5646546679277726,
+            "nominal_xyz_m": [
+              0.1031543498196368,
+              -0.10721126219793722,
+              0.3611689330391882
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.04873512359801037,
+              1.8965921062958164
+            ],
+            "estimate_mm": 1.8588937858932029,
+            "strongest_positive_estimate_mm": 1.8588937858932029,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.8889900454390207,
+            "nominal_xyz_m": [
+              0.1039850555065335,
+              -0.10617985914882003,
+              0.36116886856377006
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.050319169971871254,
+              2.221342251211687
+            ],
+            "estimate_mm": 2.1844413633153588,
+            "strongest_positive_estimate_mm": 2.1844413633153588,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 5.223405185943082,
+            "nominal_xyz_m": [
+              0.10493291769054201,
+              -0.10524059293142306,
+              0.36116872647268206
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.061014674557491544,
+              2.4172324397894283
+            ],
+            "estimate_mm": 2.3803716156733725,
+            "strongest_positive_estimate_mm": 2.3803716156733725,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.543885468231388,
+            "nominal_xyz_m": [
+              0.10595768513901732,
+              -0.10440781454660145,
+              0.36116860717673915
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.027049880930321856,
+              2.608870226934608
+            ],
+            "estimate_mm": 2.572049466598825,
+            "strongest_positive_estimate_mm": 2.572049466598825,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.822677910792814,
+            "nominal_xyz_m": [
+              0.10700162948054583,
+              -0.10366924138891448,
+              0.36116849018470304
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.05426114821255826,
+              2.0444495461529058
+            ],
+            "estimate_mm": 2.0076688593269587,
+            "strongest_positive_estimate_mm": 2.0076688593269587,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.05125943609612,
+            "nominal_xyz_m": [
+              0.10803228029879493,
+              -0.10300053260576533,
+              0.36116835417647836
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": true,
+            "negative_limit_risk": false,
+            "uncertain_measurement": true,
+            "signed_bounds_mm": [
+              -0.05654496541945281,
+              1.2953698121884354
+            ],
+            "estimate_mm": 1.258589135092051,
+            "strongest_positive_estimate_mm": 1.258589135092051,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 0
+          }
+        ]
+      },
+      {
+        "source_segment_id": 2,
+        "registered_anchor_count": 8,
+        "observed_anchor_count": 8,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.09126651914021376,
+              -0.1235558701124299,
+              0.3611696163629878
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.03676545117909082,
+              0.05115417885259246
+            ],
+            "estimate_mm": 0.019100717035450947,
+            "strongest_positive_estimate_mm": 0.019100717035450947,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.0173326513165497,
+            "nominal_xyz_m": [
+              0.09183064895527189,
+              -0.12270927500768171,
+              0.36116955460825706
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.07393278976812054,
+              0.05964003518147855
+            ],
+            "estimate_mm": 0.026563233241209235,
+            "strongest_positive_estimate_mm": 0.026563233241209235,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.196203028134485,
+            "nominal_xyz_m": [
+              0.09250329499584903,
+              -0.12174114141660229,
+              0.3611694158335039
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.056409998364713346,
+              0.05964968690088346
+            ],
+            "estimate_mm": 0.022277975762512076,
+            "strongest_positive_estimate_mm": 0.022277975762512076,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 1
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.538570064784721,
+            "nominal_xyz_m": [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.04896391454409785,
+              0.1298330039186123
+            ],
+            "estimate_mm": 0.09867653045840875,
+            "strongest_positive_estimate_mm": 0.09867653045840875,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 1
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 4.9921193046217125,
+            "nominal_xyz_m": [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.06756399090716304,
+              0.07064739049650703
+            ],
+            "estimate_mm": 0.03298517428900749,
+            "strongest_positive_estimate_mm": 0.029311347372583074,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.473254529877959,
+            "nominal_xyz_m": [
+              0.09503142299228662,
+              -0.11829129196432205,
+              0.3611691363302819
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.028078525939713012,
+              0.2132333232291465
+            ],
+            "estimate_mm": 0.17553227276183297,
+            "strongest_positive_estimate_mm": 0.17553227276183297,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.93512547077807,
+            "nominal_xyz_m": [
+              0.09590533191669912,
+              -0.11711939186770928,
+              0.3611690794148588
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.04732224035522165,
+              0.2070942761752933
+            ],
+            "estimate_mm": 0.1693932296722846,
+            "strongest_positive_estimate_mm": 0.1693932296722846,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.360332812156683,
+            "nominal_xyz_m": [
+              0.09677155856724996,
+              -0.11598763776255508,
+              0.36116904389637905
+            ],
+            "executed_interval_contains_point": false,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.034277272326594645,
+              0.2120054735884119
+            ],
+            "estimate_mm": 0.17465377883771643,
+            "strongest_positive_estimate_mm": 0.17465377883771643,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 3
+          }
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "registered_anchor_count": 9,
+        "observed_anchor_count": 9,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.08567690710708573,
+              -0.1404664214272068,
+              0.36116847249733863
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.0646529223805122,
+              0.062326357495474674
+            ],
+            "estimate_mm": 0.023863658371894334,
+            "strongest_positive_estimate_mm": 0.023863658371894334,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.18698505922429,
+            "nominal_xyz_m": [
+              0.08563058197117739,
+              -0.13928034069479378,
+              0.36116856632349187
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.05060807874579183,
+              0.07007464341647118
+            ],
+            "estimate_mm": 0.03841130034736605,
+            "strongest_positive_estimate_mm": 0.03841130034736605,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 1
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.441126457908276,
+            "nominal_xyz_m": [
+              0.08567332108213185,
+              -0.13802692774916533,
+              0.36116862971803587
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.04539277294252816,
+              0.04625972394384753
+            ],
+            "estimate_mm": 0.01184423488916486,
+            "strongest_positive_estimate_mm": 0.01184423488916486,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 3
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.7721129442784056,
+            "nominal_xyz_m": [
+              0.08583800227525012,
+              -0.13670616844884823,
+              0.3611686761820671
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.06263220802421846,
+              0.0735853078855857
+            ],
+            "estimate_mm": 0.03580912105057568,
+            "strongest_positive_estimate_mm": 0.03580912105057568,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 5.157022635818072,
+            "nominal_xyz_m": [
+              0.08614128127885796,
+              -0.1353548739961306,
+              0.36116871796397476
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.04775130946209681,
+              0.03272452851601363
+            ],
+            "estimate_mm": 0.0012977216709471981,
+            "strongest_positive_estimate_mm": 0.0012977216709471981,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.552213622380826,
+            "nominal_xyz_m": [
+              0.08659345223231382,
+              -0.13403498789657722,
+              0.36116867276973363
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.04395398950875494,
+              0.041343645311655325
+            ],
+            "estimate_mm": 0.009796815324436397,
+            "strongest_positive_estimate_mm": 0.009796815324436397,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 1
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.909996500717224,
+            "nominal_xyz_m": [
+              0.0871778386824274,
+              -0.13280939954071344,
+              0.36116861278443135
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.05929222594124774,
+              0.05220466309325808
+            ],
+            "estimate_mm": 0.019440101005049577,
+            "strongest_positive_estimate_mm": 0.019440101005049577,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.209134005159907,
+            "nominal_xyz_m": [
+              0.08786531456182269,
+              -0.1317070678511462,
+              0.36116848288040637
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.04871041694002769,
+              0.042117020795277654
+            ],
+            "estimate_mm": 0.00931346346574659,
+            "strongest_positive_estimate_mm": 0.009150456253164923,
+            "observation_count": 149,
+            "positive_observation_count": 25,
+            "positive_view_indices": 1
+          },
+          {
+            "anchor_index": 8,
+            "source_arc_mm": 10.44817096148729,
+            "nominal_xyz_m": [
+              0.08860029313733844,
+              -0.13070956143079715,
+              0.3611686013721594
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.05012147528256033,
+              0.04539940339549897
+            ],
+            "estimate_mm": 0.00979779348342701,
+            "strongest_positive_estimate_mm": 0.00979779348342701,
+            "observation_count": 150,
+            "positive_observation_count": 25,
+            "positive_view_indices": 2
+          }
+        ]
+      }
+    ],
+    "truth_used_for_decision": false
+  },
+  "registered_source_reinspection": {
+    "regions": [
+      {
+        "id": 1,
+        "kind": "seam",
+        "status": "needs_rework",
+        "status_reason": "positive_excess",
+        "positive_excess": true,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": 8,
+        "observed_anchors": 8,
+        "anchor_coverage": 1.0,
+        "peak_mm": 2.572049466598825,
+        "trough_mm": -0.03202019616130374,
+        "signed_peak_mm": 2.572049466598825,
+        "lower_peak_mm": -0.061014674557491544,
+        "upper_peak_mm": 2.608870226934608,
+        "anchor_bounds_mm": [
+          [
+            -0.03697259343553241,
+            1.3836700838036815
+          ],
+          [
+            -0.04020362143885802,
+            1.6410080578864898
+          ],
+          [
+            -0.04873512359801037,
+            1.8965921062958164
+          ],
+          [
+            -0.050319169971871254,
+            2.221342251211687
+          ],
+          [
+            -0.061014674557491544,
+            2.4172324397894283
+          ],
+          [
+            -0.027049880930321856,
+            2.608870226934608
+          ],
+          [
+            -0.05426114821255826,
+            2.0444495461529058
+          ],
+          [
+            -0.05654496541945281,
+            1.2953698121884354
+          ]
+        ],
+        "anchor_estimates_mm": [
+          1.34597175674075,
+          1.6033097341537172,
+          1.8588937858932029,
+          2.1844413633153588,
+          2.3803716156733725,
+          2.572049466598825,
+          2.0076688593269587,
+          1.258589135092051
+        ],
+        "anchor_observation_counts": [
+          150,
+          150,
+          149,
+          150,
+          150,
+          149,
+          150,
+          150
+        ],
+        "anchor_positive_lower_mm": [
+          1.3082734296778187,
+          1.5656114104209446,
+          1.8211954654905893,
+          2.1475404754190306,
+          2.343510791557317,
+          2.5352287062630423,
+          1.9708881725010114,
+          1.2218084579956667
+        ],
+        "anchor_positive_estimates_mm": [
+          1.34597175674075,
+          1.6033097341537172,
+          1.8588937858932029,
+          2.1844413633153588,
+          2.3803716156733725,
+          2.572049466598825,
+          2.0076688593269587,
+          1.258589135092051
+        ],
+        "anchor_positive_observation_counts": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "anchor_positive_view_indices": [
+          5,
+          5,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "points_m": [
+          [
+            0.10180271022660908,
+            -0.10938960208182039,
+            0.3611687379438788
+          ],
+          [
+            0.10243626638699918,
+            -0.10829913007494557,
+            0.36116884915917846
+          ],
+          [
+            0.1031543498196368,
+            -0.10721126219793722,
+            0.3611689330391882
+          ],
+          [
+            0.1039850555065335,
+            -0.10617985914882003,
+            0.36116886856377006
+          ],
+          [
+            0.10493291769054201,
+            -0.10524059293142306,
+            0.36116872647268206
+          ],
+          [
+            0.10595768513901732,
+            -0.10440781454660145,
+            0.36116860717673915
+          ],
+          [
+            0.10700162948054583,
+            -0.10366924138891448,
+            0.36116849018470304
+          ],
+          [
+            0.10803228029879493,
+            -0.10300053260576533,
+            0.36116835417647836
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "kind": "seam",
+        "status": "verified",
+        "status_reason": "signed_interval_within_limits",
+        "positive_excess": false,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": 8,
+        "observed_anchors": 8,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.17553227276183297,
+        "trough_mm": -0.0364463511084091,
+        "signed_peak_mm": 0.17553227276183297,
+        "lower_peak_mm": -0.07393278976812054,
+        "upper_peak_mm": 0.2132333232291465,
+        "anchor_bounds_mm": [
+          [
+            -0.03676545117909082,
+            0.05115417885259246
+          ],
+          [
+            -0.07393278976812054,
+            0.05964003518147855
+          ],
+          [
+            -0.056409998364713346,
+            0.05964968690088346
+          ],
+          [
+            -0.04896391454409785,
+            0.1298330039186123
+          ],
+          [
+            -0.06756399090716304,
+            0.07064739049650703
+          ],
+          [
+            -0.028078525939713012,
+            0.2132333232291465
+          ],
+          [
+            -0.04732224035522165,
+            0.2070942761752933
+          ],
+          [
+            -0.034277272326594645,
+            0.2120054735884119
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.019100717035450947,
+          0.026563233241209235,
+          0.022277975762512076,
+          0.09867653045840875,
+          0.03298517428900749,
+          0.17553227276183297,
+          0.1693932296722846,
+          0.17465377883771643
+        ],
+        "anchor_observation_counts": [
+          149,
+          150,
+          150,
+          149,
+          149,
+          150,
+          150,
+          150
+        ],
+        "anchor_positive_lower_mm": [
+          -0.008828220196473502,
+          -0.0065135686990600815,
+          -0.008917342530687385,
+          0.06752005699820521,
+          -0.0038824258621997475,
+          0.13783122229451944,
+          0.1316921831692759,
+          0.1459708924712182
+        ],
+        "anchor_positive_estimates_mm": [
+          0.019100717035450947,
+          0.026563233241209235,
+          0.022277975762512076,
+          0.09867653045840875,
+          0.029311347372583074,
+          0.17553227276183297,
+          0.1693932296722846,
+          0.17465377883771643
+        ],
+        "anchor_positive_observation_counts": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "anchor_positive_view_indices": [
+          2,
+          4,
+          1,
+          1,
+          4,
+          5,
+          5,
+          3
+        ],
+        "points_m": [
+          [
+            0.09126651914021376,
+            -0.1235558701124299,
+            0.3611696163629878
+          ],
+          [
+            0.09183064895527189,
+            -0.12270927500768171,
+            0.36116955460825706
+          ],
+          [
+            0.09250329499584903,
+            -0.12174114141660229,
+            0.3611694158335039
+          ],
+          [
+            0.09329053244940345,
+            -0.12065384825033412,
+            0.36116926288639467
+          ],
+          [
+            0.09415315696116706,
+            -0.11948394041562256,
+            0.3611692117415691
+          ],
+          [
+            0.09503142299228662,
+            -0.11829129196432205,
+            0.3611691363302819
+          ],
+          [
+            0.09590533191669912,
+            -0.11711939186770928,
+            0.3611690794148588
+          ],
+          [
+            0.09677155856724996,
+            -0.11598763776255508,
+            0.36116904389637905
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "kind": "seam",
+        "status": "verified",
+        "status_reason": "signed_interval_within_limits",
+        "positive_excess": false,
+        "overgrind": false,
+        "negative_limit_risk": false,
+        "observations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchors": 9,
+        "observed_anchors": 9,
+        "anchor_coverage": 1.0,
+        "peak_mm": 0.03841130034736605,
+        "trough_mm": -0.03204436337925188,
+        "signed_peak_mm": 0.03841130034736605,
+        "lower_peak_mm": -0.0646529223805122,
+        "upper_peak_mm": 0.0735853078855857,
+        "anchor_bounds_mm": [
+          [
+            -0.0646529223805122,
+            0.062326357495474674
+          ],
+          [
+            -0.05060807874579183,
+            0.07007464341647118
+          ],
+          [
+            -0.04539277294252816,
+            0.04625972394384753
+          ],
+          [
+            -0.06263220802421846,
+            0.0735853078855857
+          ],
+          [
+            -0.04775130946209681,
+            0.03272452851601363
+          ],
+          [
+            -0.04395398950875494,
+            0.041343645311655325
+          ],
+          [
+            -0.05929222594124774,
+            0.05220466309325808
+          ],
+          [
+            -0.04871041694002769,
+            0.042117020795277654
+          ],
+          [
+            -0.05012147528256033,
+            0.04539940339549897
+          ]
+        ],
+        "anchor_estimates_mm": [
+          0.023863658371894334,
+          0.03841130034736605,
+          0.01184423488916486,
+          0.03580912105057568,
+          0.0012977216709471981,
+          0.009796815324436397,
+          0.019440101005049577,
+          0.00931346346574659,
+          0.00979779348342701
+        ],
+        "anchor_observation_counts": [
+          149,
+          150,
+          150,
+          150,
+          150,
+          149,
+          150,
+          149,
+          150
+        ],
+        "anchor_positive_lower_mm": [
+          -0.014599040751686002,
+          0.006747957278260913,
+          -0.016260678946165466,
+          -0.001967065784434341,
+          -0.026595818098487444,
+          -0.021750014662782535,
+          -0.01332446108315893,
+          -0.02231867875446223,
+          -0.018095731675321896
+        ],
+        "anchor_positive_estimates_mm": [
+          0.023863658371894334,
+          0.03841130034736605,
+          0.01184423488916486,
+          0.03580912105057568,
+          0.0012977216709471981,
+          0.009796815324436397,
+          0.019440101005049577,
+          0.009150456253164923,
+          0.00979779348342701
+        ],
+        "anchor_positive_observation_counts": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "anchor_positive_view_indices": [
+          0,
+          1,
+          3,
+          5,
+          2,
+          1,
+          4,
+          1,
+          2
+        ],
+        "points_m": [
+          [
+            0.08567690710708573,
+            -0.1404664214272068,
+            0.36116847249733863
+          ],
+          [
+            0.08563058197117739,
+            -0.13928034069479378,
+            0.36116856632349187
+          ],
+          [
+            0.08567332108213185,
+            -0.13802692774916533,
+            0.36116862971803587
+          ],
+          [
+            0.08583800227525012,
+            -0.13670616844884823,
+            0.3611686761820671
+          ],
+          [
+            0.08614128127885796,
+            -0.1353548739961306,
+            0.36116871796397476
+          ],
+          [
+            0.08659345223231382,
+            -0.13403498789657722,
+            0.36116867276973363
+          ],
+          [
+            0.0871778386824274,
+            -0.13280939954071344,
+            0.36116861278443135
+          ],
+          [
+            0.08786531456182269,
+            -0.1317070678511462,
+            0.36116848288040637
+          ],
+          [
+            0.08860029313733844,
+            -0.13070956143079715,
+            0.3611686013721594
+          ]
+        ]
+      }
+    ],
+    "verified": 2,
+    "needs_rework": 1,
+    "uncertain": 0,
+    "overgrind": 0,
+    "negative_limit_risk": 0,
+    "automatic_regrind_allowed": true,
+    "insufficient": 0,
+    "coverage_scope": "limited_view_or_roi",
+    "signed_limits_mm": {
+      "lower": -0.3,
+      "upper": 0.3
+    },
+    "uncertainty_model": {
+      "sigma_multiplier": 2,
+      "source": "reported effective camera-depth noise projected onto each CAD normal",
+      "cross_view_fusion": "extreme interval envelope",
+      "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+      "calibrated": false
+    },
+    "invalid_observations": [],
+    "truth_used_for_decision": false,
+    "local_baseline": {
+      "baseline": [],
+      "protected": [
+        {
+          "height_mm": -0.009781473097969551,
+          "sigma_mm": 0.00768721465018059,
+          "point_m": [
+            -0.22992532310996786,
+            -0.02657860597639322,
+            0.08120610831987529
+          ]
+        }
+      ],
+      "source": "untouched outside-band bilateral nominal anchors from observed depth frames",
+      "frame": "workpiece_097"
+    },
+    "observational_release": false
+  },
+  "observational_release": false,
+  "whole_workpiece_observational_release": false
+}

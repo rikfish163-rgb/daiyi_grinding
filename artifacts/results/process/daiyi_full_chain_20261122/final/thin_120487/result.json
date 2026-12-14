@@ -1,0 +1,1105 @@
+{
+  "schema_version": 3,
+  "scene": "workstation",
+  "robot": "ESTUN iER220-2700",
+  "seed": 120487,
+  "case": "thin",
+  "casting_profile": null,
+  "casting_profile_provenance": null,
+  "synthetic_sensor_prior": null,
+  "roi": null,
+  "mode": "removal",
+  "planner": "segmented",
+  "views": "multi",
+  "width": 1024,
+  "height": 768,
+  "cad_workpiece": "097",
+  "workpiece_profile": {
+    "label": "097 底座 · 低矮薄批缝",
+    "cad_id": "097",
+    "case": "thin",
+    "detector": "geometric",
+    "tool": "belt",
+    "views": "multi",
+    "id": "097_thin_seam",
+    "sha256": "daa5492a9f8d49138c0f9e92de979fdcecb7839bdaab2caa1fae2f7f55214025"
+  },
+  "components_separate": true,
+  "tool": {
+    "key": "belt",
+    "label": "固定砂带加工面 · 75 × 140 mm",
+    "geom": "abrasive_belt",
+    "contact_world_m": [
+      -1.2608838,
+      -0.0024748,
+      1.1165946
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.0005,
+      0.037596,
+      0.069995
+    ],
+    "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+    "real_process_calibrated": false
+  },
+  "operation": "robot grasps and carries workpiece to fixed tool",
+  "gripper_is_grinding_tool": false,
+  "grasp_setup": "original",
+  "fixture_loading_yaw_deg": 180,
+  "grasp_real_validated": false,
+  "perception": {
+    "metrics": {
+      "tp": 332,
+      "fp": 8,
+      "fn": 92,
+      "tn": 1269953,
+      "precision": 0.9764705882352941,
+      "recall": 0.7830188679245284,
+      "f1": 0.8691099476439791,
+      "iou": 0.7685185185185185,
+      "accuracy": 0.9999212837053334,
+      "visible_defect_count": 1,
+      "matched_defect_count": 1,
+      "object_recall": 1.0,
+      "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+      "truth_used_for_inference": false
+    },
+    "view_count": 6,
+    "supplementary_view_deg": null,
+    "seconds": 4.342482206999989,
+    "prediction_revision": 5,
+    "camera_fixed": true,
+    "encoder_fusion": true,
+    "review_path_guard": {
+      "blocked_paths": [],
+      "blocked_paths_count": 0,
+      "protected_observations": []
+    },
+    "generated_defects": 1,
+    "active_defects_for_evaluation": 1,
+    "unobserved_defects": 0,
+    "learned_detector": null,
+    "auto_regions": 4,
+    "detected_defect_signals": 4
+  },
+  "path_count": 6,
+  "admitted_path_count": 6,
+  "path_length_mm": 107.36381687374922,
+  "coordinate_frame": "workpiece_097",
+  "clearance_mm": 0.08,
+  "preflight": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 1164,
+    "samples_per_command": 4,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "burr",
+        "view_index": 4,
+        "point_count": 10,
+        "status": "passed",
+        "roll_deg": 30,
+        "attempts": 31,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0024748,
+          1.1165946
+        ],
+        "workpiece_rotation_world": [
+          [
+            -0.0001829727700007333,
+            -9.405029469378157e-05,
+            -0.9999999788377535
+          ],
+          [
+            0.500081439363315,
+            0.8659783623703978,
+            -0.0001729468100256093
+          ],
+          [
+            0.8659783603100487,
+            -0.5000814604250252,
+            -0.00011141765298061657
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 1.7786252629999808,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（2.364 mm）",
+          "加工姿态干涉：wp_proxy_314 / belt_front_proxy_93（0.611 mm）",
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（20.039 mm）",
+          "加工姿态干涉：abrasive_belt / wp_proxy_314（0.925 mm）",
+          "加工姿态干涉：wp_proxy_314 / belt_front_proxy_94（0.611 mm）"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 2,
+        "kind": "burr",
+        "view_index": 3,
+        "point_count": 5,
+        "status": "passed",
+        "roll_deg": 45,
+        "attempts": 4,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0024748,
+          1.1715946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00011300595311114492,
+            -0.00021239410246437496,
+            -0.9999999710591994
+          ],
+          [
+            0.7072569460324478,
+            0.7069565809558036,
+            -7.022916524496159e-05
+          ],
+          [
+            0.7069565754121747,
+            -0.7072569176275518,
+            0.0002301075065034297
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 2.0419122839999773,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（4.001 mm）",
+          "加工姿态干涉：abrasive_belt / wp_proxy_330（1.006 mm）",
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（21.675 mm）"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 3,
+        "kind": "seam",
+        "view_index": 2,
+        "point_count": 23,
+        "status": "passed",
+        "roll_deg": 30,
+        "attempts": 31,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0024748,
+          1.1165946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00017804940073629094,
+            -0.00011613925878886655,
+            -0.9999999774050417
+          ],
+          [
+            0.5001005682510087,
+            0.8659673328146236,
+            -1.1530197944031872e-05
+          ],
+          [
+            0.8659673145872362,
+            -0.5001005548983122,
+            0.00021226627398140963
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 2.6936592199999723,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（0.471 mm）",
+          "加工姿态干涉：wp_proxy_314 / belt_front_proxy_93（1.850 mm）",
+          "加工姿态干涉：gripper_proxy_0 / belt_front_proxy_96（14.779 mm）",
+          "加工姿态干涉：wp_proxy_314 / belt_front_proxy_670（0.850 mm）",
+          "加工姿态干涉：wp_proxy_314 / belt_front_proxy_94（0.974 mm）"
+        ]
+      },
+      {
+        "segment_id": 4,
+        "detection_id": 3,
+        "kind": "seam",
+        "view_index": 2,
+        "point_count": 24,
+        "status": "passed",
+        "roll_deg": 45,
+        "attempts": 4,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0024748,
+          1.1715946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00017804940073623543,
+            -0.0001161392587888943,
+            -0.9999999774050417
+          ],
+          [
+            0.7071888880669508,
+            0.7070246634142838,
+            4.380123836295047e-05
+          ],
+          [
+            0.7070246423520476,
+            -0.7071888798868315,
+            0.0002080177109104464
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 3.0867032869999775,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（2.585 mm）",
+          "加工姿态干涉：wp_proxy_376 / belt_front_proxy_670（1.051 mm）",
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（20.261 mm）"
+        ]
+      },
+      {
+        "segment_id": 5,
+        "detection_id": 3,
+        "kind": "seam",
+        "view_index": 2,
+        "point_count": 12,
+        "status": "passed",
+        "roll_deg": 45,
+        "attempts": 2,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0274748,
+          1.1165946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00017804940073623543,
+            -0.0001161392587888943,
+            -0.9999999774050417
+          ],
+          [
+            0.7071888880669508,
+            0.7070246634142838,
+            4.380123836295047e-05
+          ],
+          [
+            0.7070246423520476,
+            -0.7071888798868315,
+            0.0002080177109104464
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 3.5021339880000824,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（4.294 mm）"
+        ]
+      },
+      {
+        "segment_id": 6,
+        "detection_id": 4,
+        "kind": "burr",
+        "view_index": 1,
+        "point_count": 5,
+        "status": "passed",
+        "roll_deg": 45,
+        "attempts": 2,
+        "tool_contact_world": [
+          -1.2608838,
+          -0.0274748,
+          1.1165946
+        ],
+        "workpiece_rotation_world": [
+          [
+            0.00019299541200334946,
+            9.876602005104429e-05,
+            -0.9999999764990218
+          ],
+          [
+            0.7070369264463177,
+            0.7071765989352966,
+            0.00020629990591947145
+          ],
+          [
+            0.7071766026913754,
+            -0.7070369496451936,
+            6.665061581645482e-05
+          ]
+        ],
+        "tool": "belt",
+        "coverage": 1.0,
+        "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+        "seconds": 4.019469003999916,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（3.955 mm）"
+        ]
+      }
+    ],
+    "segment_count": 6,
+    "admitted_count": 6,
+    "blocked_count": 0,
+    "complete_segment_rate": 1.0,
+    "all_paths_passed": true,
+    "seconds": 21.40439767099997,
+    "duration_s": 205.11898539073445,
+    "sample_count": 1164,
+    "ik_max_mm": 2.832994745202711e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+    "transfer_optimization": {
+      "original_duration_s": 459.74823309417525,
+      "optimized_duration_s": 205.11898539073445,
+      "direct_transfers": 5,
+      "merged_traces": 0,
+      "candidate_shortcuts": 5,
+      "preserved_original_transfers": {},
+      "original_samples": 2854,
+      "optimized_samples": 1164
+    },
+    "orientation": {
+      "passed": true,
+      "per_segment": true,
+      "tool": "固定砂带加工面 · 75 × 140 mm"
+    }
+  },
+  "targeted_rescan": false,
+  "robot_executed": true,
+  "material_removal_simulated": true,
+  "prediction_revision": 17,
+  "detector": "full-CAD registered-reference detector, fixed-camera multi-view observations",
+  "detector_kind": "geometric",
+  "learned_detector": null,
+  "detector_configuration": {
+    "support_mm": 0.16,
+    "seed_mm": 0.4,
+    "support_noise_multiplier": 2.5,
+    "seed_noise_multiplier": 4.0,
+    "minimum_pixels": 6,
+    "component_join_mm": 2.0,
+    "reference_jump_mm": 2.0,
+    "reference_guard_pixels": 1,
+    "closing_pixels": 1,
+    "seam_min_length_mm": 16.0,
+    "seam_max_width_mm": 4.5,
+    "seam_min_aspect": 4.0,
+    "burr_max_length_mm": 16.0,
+    "burr_max_width_mm": 12.0,
+    "review_height_mm": 5.0
+  },
+  "force_control_validated": false,
+  "camera": "fixed virtual 3D inspection camera",
+  "source_reuse": {
+    "repository": "https://github.com/CharlesH777/WeldGrind-V1",
+    "commit": "0e110bf14952cf89ef127342d6a10932d151fa62",
+    "available": true,
+    "module_sha256": {
+      "physical_trajectory_filter.py": "5084bbcc28e7dbd244ac7718b63358ccb503ae12df7999870ee01c963330fca1",
+      "background_surface.py": "71ad586dc012c2e4def0e2a34afb710b99428df7220a5aabd5309bf26b3a145c",
+      "pointcloud_surface.py": "1ca32aa4dd54e5ffd228ebec600c2dbdd19b0bb2cf5316e9bf6a285ebb884b05",
+      "predicted_rgbd_cloud.py": "c78aa36572a10a65bd951b07d9a347c6fe8199682d57d6e03421edac0f5d27d3"
+    },
+    "reused": "original CPU physical_trajectory_filter, local surface constraints and optional original RGB-D backprojection",
+    "trained_trajectory_checkpoint_available": false,
+    "sam3_weights_available": false,
+    "reported_phase_accuracy_percent": 95.42,
+    "reported_parameter_count_million": 14.91,
+    "reported_scores_reproduced": false,
+    "score_scope": "95.42% is motion-phase accuracy; it is not defect detection accuracy"
+  },
+  "executions": [
+    {
+      "simulation_steps": 102760,
+      "simulated_seconds": 205.5200000003154,
+      "simulation_start_s": 13.256000000001096,
+      "tracking_trace_rms_mm": 0.06904481877521579,
+      "tracking_trace_p95_mm": 0.07389325635290563,
+      "tracking_trace_max_mm": 0.07834200964797912,
+      "tracking_trace_orientation_p95_deg": 0.007613880606815994,
+      "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+      "unexpected_contact_count": 0,
+      "unexpected_contacts": [],
+      "tool_contact_steps": 0,
+      "max_contact_force_n": 0.0,
+      "rigid_grasp_constraint": true,
+      "joint_positions_teleported_during_execution": false,
+      "material_removal_simulated": true,
+      "material_removal_model": "geometric swept-belt clipping of generated excess",
+      "tool": {
+        "key": "belt",
+        "label": "固定砂带加工面 · 75 × 140 mm",
+        "geom": "abrasive_belt",
+        "contact_world_m": [
+          -1.2608838,
+          -0.0024748,
+          1.1165946
+        ],
+        "normal_world": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "half_size_m": [
+          0.0005,
+          0.037596,
+          0.069995
+        ],
+        "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+        "real_process_calibrated": false
+      },
+      "force_control_validated": false,
+      "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+      "surface_tracking_p95_mm": 0.11800291416014555,
+      "surface_tracking_max_mm": 0.12130987667891867,
+      "grasp_surface_deflection_p95_mm": 0.00028382746772925784,
+      "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+      "removal": {
+        "initial_peak_mm": 0.43371463139080246,
+        "remaining_peak_mm": 0.13886924257067168,
+        "modified_vertices": 124,
+        "vertex_completion_rate": 1.0,
+        "residual_regions": [
+          {
+            "name": "added_defect_0",
+            "kind": "seam",
+            "region": "top_flange",
+            "remaining_peak_mm": 0.13886924257067168,
+            "vertices_above_0_3mm": 0
+          }
+        ],
+        "nominal_cad_modified": false,
+        "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+      }
+    },
+    {
+      "simulation_steps": 61594,
+      "simulated_seconds": 123.1880000005882,
+      "simulation_start_s": 243.03400000043234,
+      "tracking_trace_rms_mm": 0.06832915747342216,
+      "tracking_trace_p95_mm": 0.07355125587121374,
+      "tracking_trace_max_mm": 0.07382576664153989,
+      "tracking_trace_orientation_p95_deg": 0.008256294462685694,
+      "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+      "unexpected_contact_count": 0,
+      "unexpected_contacts": [],
+      "tool_contact_steps": 0,
+      "max_contact_force_n": 0.0,
+      "rigid_grasp_constraint": true,
+      "joint_positions_teleported_during_execution": false,
+      "material_removal_simulated": true,
+      "material_removal_model": "geometric swept-belt clipping of generated excess",
+      "tool": {
+        "key": "belt",
+        "label": "固定砂带加工面 · 75 × 140 mm",
+        "geom": "abrasive_belt",
+        "contact_world_m": [
+          -1.2608838,
+          -0.0024748,
+          1.1165946
+        ],
+        "normal_world": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "half_size_m": [
+          0.0005,
+          0.037596,
+          0.069995
+        ],
+        "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+        "real_process_calibrated": false
+      },
+      "force_control_validated": false,
+      "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+      "surface_tracking_p95_mm": 0.1178323552326339,
+      "surface_tracking_max_mm": 0.11802680472743651,
+      "grasp_surface_deflection_p95_mm": 0.00029429450680441,
+      "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+      "removal": {
+        "initial_peak_mm": 0.43371463139080246,
+        "remaining_peak_mm": 0.13886924257067168,
+        "modified_vertices": 124,
+        "vertex_completion_rate": 1.0,
+        "residual_regions": [
+          {
+            "name": "added_defect_0",
+            "kind": "seam",
+            "region": "top_flange",
+            "remaining_peak_mm": 0.13886924257067168,
+            "vertices_above_0_3mm": 0
+          }
+        ],
+        "nominal_cad_modified": false,
+        "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+      }
+    }
+  ],
+  "reinspections": [
+    {
+      "metrics": {
+        "tp": 56,
+        "fp": 4,
+        "fn": 186,
+        "tn": 1270042,
+        "precision": 0.9333333333333333,
+        "recall": 0.23140495867768596,
+        "f1": 0.3708609271523179,
+        "iou": 0.22764227642276422,
+        "accuracy": 0.9998504276195634,
+        "visible_defect_count": 1,
+        "matched_defect_count": 1,
+        "object_recall": 1.0,
+        "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+        "truth_used_for_inference": false
+      },
+      "view_count": 6,
+      "supplementary_view_deg": null,
+      "seconds": 4.406063513999925,
+      "prediction_revision": 11,
+      "camera_fixed": true,
+      "encoder_fusion": true,
+      "review_path_guard": {
+        "blocked_paths": [],
+        "blocked_paths_count": 0,
+        "protected_observations": []
+      },
+      "generated_defects": 1,
+      "active_defects_for_evaluation": 1,
+      "unobserved_defects": 0,
+      "learned_detector": null,
+      "region_reinspection": {
+        "regions": [
+          {
+            "id": 1,
+            "kind": "burr",
+            "status": "uncertain_measurement",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 14,
+            "observed_anchors": 14,
+            "peak_mm": 0.23367181776637208,
+            "upper_peak_mm": 0.35367821030165997
+          },
+          {
+            "id": 2,
+            "kind": "burr",
+            "status": "uncertain_measurement",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 10,
+            "observed_anchors": 10,
+            "peak_mm": 0.2801321152077874,
+            "upper_peak_mm": 0.4001385077430753
+          },
+          {
+            "id": 3,
+            "kind": "seam",
+            "status": "needs_rework",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 96,
+            "observed_anchors": 96,
+            "peak_mm": 0.37316950979604574,
+            "upper_peak_mm": 0.4931759023313336
+          },
+          {
+            "id": 4,
+            "kind": "burr",
+            "status": "needs_rework",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 8,
+            "observed_anchors": 8,
+            "peak_mm": 0.3675285766823456,
+            "upper_peak_mm": 0.4875349692176335
+          }
+        ],
+        "verified": 0,
+        "needs_rework": 2,
+        "insufficient": 2,
+        "coverage_scope": "six_view",
+        "observational_release": false,
+        "independent_geometric_signals": [
+          {
+            "view": 0,
+            "kind": "burr",
+            "normal_height_mm": 0.3039601082694571
+          },
+          {
+            "view": 0,
+            "kind": "burr",
+            "normal_height_mm": 0.36170158703441296
+          }
+        ]
+      },
+      "remaining_regions": 1,
+      "detected_defect_signals": 4,
+      "remaining_paths": 1,
+      "revision": 11,
+      "pass_index": 0,
+      "source": "new fixed-camera RGB-D after actual integrated robot motion and stock update",
+      "machining_eligibility_source": "measured normal excess in best visible view; no evaluation labels",
+      "followup_preflight": {
+        "passed": true,
+        "contact_count": 0,
+        "unexpected_contacts": [],
+        "checked_commands": 869,
+        "samples_per_command": 4,
+        "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification",
+        "rows": [
+          {
+            "segment_id": 1,
+            "detection_id": 3,
+            "kind": "burr",
+            "view_index": 0,
+            "point_count": 7,
+            "status": "passed",
+            "roll_deg": 45,
+            "attempts": 2,
+            "tool_contact_world": [
+              -1.2608838,
+              -0.0274748,
+              1.1165946
+            ],
+            "workpiece_rotation_world": [
+              [
+                3.61428621549198e-05,
+                0.00021344068786299797,
+                -0.9999999765683829
+              ],
+              [
+                0.7069558392601232,
+                0.7072576688736552,
+                0.00017650897492466067
+              ],
+              [
+                0.7072576899756613,
+                -0.7069558290745441,
+                -0.00012533082418630936
+              ]
+            ],
+            "tool": "belt",
+            "coverage": 1.0,
+            "reason": "整段及进出段通过六轴可达性和携件碰撞检查",
+            "seconds": 1.5842956760000106,
+            "failure_reasons": [
+              "加工姿态干涉：gripper_proxy_18 / belt_front_proxy_96（3.615 mm）"
+            ]
+          }
+        ],
+        "segment_count": 1,
+        "admitted_count": 1,
+        "blocked_count": 0,
+        "complete_segment_rate": 1.0,
+        "all_paths_passed": true,
+        "seconds": 3.4184054620000097,
+        "duration_s": 122.78732179112238,
+        "sample_count": 869,
+        "ik_max_mm": 2.835548366799638e-09,
+        "connecting_motion_repairs": 0,
+        "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+        "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance",
+        "orientation": {
+          "passed": true,
+          "per_segment": true,
+          "tool": "固定砂带加工面 · 75 × 140 mm"
+        }
+      },
+      "next_round_registered_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "metrics": {
+        "tp": 52,
+        "fp": 3,
+        "fn": 190,
+        "tn": 1270102,
+        "precision": 0.9454545454545454,
+        "recall": 0.21487603305785125,
+        "f1": 0.3501683501683502,
+        "iou": 0.21224489795918366,
+        "accuracy": 0.9998480730068241,
+        "visible_defect_count": 1,
+        "matched_defect_count": 1,
+        "object_recall": 1.0,
+        "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+        "truth_used_for_inference": false
+      },
+      "view_count": 6,
+      "supplementary_view_deg": null,
+      "seconds": 4.03272111199999,
+      "prediction_revision": 17,
+      "camera_fixed": true,
+      "encoder_fusion": true,
+      "review_path_guard": {
+        "blocked_paths": [],
+        "blocked_paths_count": 0,
+        "protected_observations": []
+      },
+      "generated_defects": 1,
+      "active_defects_for_evaluation": 1,
+      "unobserved_defects": 0,
+      "learned_detector": null,
+      "region_reinspection": {
+        "regions": [
+          {
+            "id": 1,
+            "kind": "burr",
+            "status": "uncertain_measurement",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 14,
+            "observed_anchors": 14,
+            "peak_mm": 0.22541311229012503,
+            "upper_peak_mm": 0.3457729853982252
+          },
+          {
+            "id": 2,
+            "kind": "burr",
+            "status": "uncertain_measurement",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 10,
+            "observed_anchors": 10,
+            "peak_mm": 0.2879988903072245,
+            "upper_peak_mm": 0.40782854255610623
+          },
+          {
+            "id": 3,
+            "kind": "seam",
+            "status": "needs_rework",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 96,
+            "observed_anchors": 96,
+            "peak_mm": 0.40324974765773675,
+            "upper_peak_mm": 0.5230793999066186
+          },
+          {
+            "id": 4,
+            "kind": "burr",
+            "status": "needs_rework",
+            "observations": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "anchors": 8,
+            "observed_anchors": 8,
+            "peak_mm": 0.40335482867087363,
+            "upper_peak_mm": 0.5231844809197554
+          }
+        ],
+        "verified": 0,
+        "needs_rework": 2,
+        "insufficient": 2,
+        "coverage_scope": "six_view",
+        "observational_release": false,
+        "independent_geometric_signals": [
+          {
+            "view": 0,
+            "kind": "burr",
+            "normal_height_mm": 0.3263925982661395
+          },
+          {
+            "view": 0,
+            "kind": "burr",
+            "normal_height_mm": 0.34893166140967
+          }
+        ]
+      },
+      "remaining_regions": 1,
+      "detected_defect_signals": 3,
+      "remaining_paths": 1,
+      "revision": 17,
+      "pass_index": 1,
+      "source": "new fixed-camera RGB-D after actual integrated robot motion and stock update",
+      "machining_eligibility_source": "measured normal excess in best visible view; no evaluation labels"
+    }
+  ],
+  "goal_complete": false,
+  "observational_release": false,
+  "controller_stopping": {
+    "source": "observed normal excess, motion safety, path availability and pass budget",
+    "truth_used_for_control": false,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3,
+    "reason": "pass_budget_exhausted"
+  },
+  "execution": {
+    "simulation_steps": 61594,
+    "simulated_seconds": 123.1880000005882,
+    "simulation_start_s": 243.03400000043234,
+    "tracking_trace_rms_mm": 0.06832915747342216,
+    "tracking_trace_p95_mm": 0.07355125587121374,
+    "tracking_trace_max_mm": 0.07382576664153989,
+    "tracking_trace_orientation_p95_deg": 0.008256294462685694,
+    "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+    "unexpected_contact_count": 0,
+    "unexpected_contacts": [],
+    "tool_contact_steps": 0,
+    "max_contact_force_n": 0.0,
+    "rigid_grasp_constraint": true,
+    "joint_positions_teleported_during_execution": false,
+    "material_removal_simulated": true,
+    "material_removal_model": "geometric swept-belt clipping of generated excess",
+    "tool": {
+      "key": "belt",
+      "label": "固定砂带加工面 · 75 × 140 mm",
+      "geom": "abrasive_belt",
+      "contact_world_m": [
+        -1.2608838,
+        -0.0024748,
+        1.1165946
+      ],
+      "normal_world": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "half_size_m": [
+        0.0005,
+        0.037596,
+        0.069995
+      ],
+      "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+      "real_process_calibrated": false
+    },
+    "force_control_validated": false,
+    "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+    "surface_tracking_p95_mm": 0.1178323552326339,
+    "surface_tracking_max_mm": 0.11802680472743651,
+    "grasp_surface_deflection_p95_mm": 0.00029429450680441,
+    "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+    "removal": {
+      "initial_peak_mm": 0.43371463139080246,
+      "remaining_peak_mm": 0.13886924257067168,
+      "modified_vertices": 124,
+      "vertex_completion_rate": 1.0,
+      "residual_regions": [
+        {
+          "name": "added_defect_0",
+          "kind": "seam",
+          "region": "top_flange",
+          "remaining_peak_mm": 0.13886924257067168,
+          "vertices_above_0_3mm": 0
+        }
+      ],
+      "nominal_cad_modified": false,
+      "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+    }
+  },
+  "motion_gate_passed": true,
+  "reinspection": {
+    "metrics": {
+      "tp": 52,
+      "fp": 3,
+      "fn": 190,
+      "tn": 1270102,
+      "precision": 0.9454545454545454,
+      "recall": 0.21487603305785125,
+      "f1": 0.3501683501683502,
+      "iou": 0.21224489795918366,
+      "accuracy": 0.9998480730068241,
+      "visible_defect_count": 1,
+      "matched_defect_count": 1,
+      "object_recall": 1.0,
+      "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+      "truth_used_for_inference": false
+    },
+    "view_count": 6,
+    "supplementary_view_deg": null,
+    "seconds": 4.03272111199999,
+    "prediction_revision": 17,
+    "camera_fixed": true,
+    "encoder_fusion": true,
+    "review_path_guard": {
+      "blocked_paths": [],
+      "blocked_paths_count": 0,
+      "protected_observations": []
+    },
+    "generated_defects": 1,
+    "active_defects_for_evaluation": 1,
+    "unobserved_defects": 0,
+    "learned_detector": null,
+    "region_reinspection": {
+      "regions": [
+        {
+          "id": 1,
+          "kind": "burr",
+          "status": "uncertain_measurement",
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 14,
+          "observed_anchors": 14,
+          "peak_mm": 0.22541311229012503,
+          "upper_peak_mm": 0.3457729853982252
+        },
+        {
+          "id": 2,
+          "kind": "burr",
+          "status": "uncertain_measurement",
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 10,
+          "observed_anchors": 10,
+          "peak_mm": 0.2879988903072245,
+          "upper_peak_mm": 0.40782854255610623
+        },
+        {
+          "id": 3,
+          "kind": "seam",
+          "status": "needs_rework",
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 96,
+          "observed_anchors": 96,
+          "peak_mm": 0.40324974765773675,
+          "upper_peak_mm": 0.5230793999066186
+        },
+        {
+          "id": 4,
+          "kind": "burr",
+          "status": "needs_rework",
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 8,
+          "observed_anchors": 8,
+          "peak_mm": 0.40335482867087363,
+          "upper_peak_mm": 0.5231844809197554
+        }
+      ],
+      "verified": 0,
+      "needs_rework": 2,
+      "insufficient": 2,
+      "coverage_scope": "six_view",
+      "observational_release": false,
+      "independent_geometric_signals": [
+        {
+          "view": 0,
+          "kind": "burr",
+          "normal_height_mm": 0.3263925982661395
+        },
+        {
+          "view": 0,
+          "kind": "burr",
+          "normal_height_mm": 0.34893166140967
+        }
+      ]
+    },
+    "remaining_regions": 1,
+    "detected_defect_signals": 3,
+    "remaining_paths": 1,
+    "revision": 17,
+    "pass_index": 1,
+    "source": "new fixed-camera RGB-D after actual integrated robot motion and stock update",
+    "machining_eligibility_source": "measured normal excess in best visible view; no evaluation labels"
+  },
+  "geometric_goal_complete": true,
+  "wall_seconds": 128.06178737100004,
+  "simulation_seconds": 390.4800000011364,
+  "final_stock": {
+    "initial_peak_mm": 0.43371463139080246,
+    "remaining_peak_mm": 0.13886924257067168,
+    "modified_vertices": 124,
+    "vertex_completion_rate": 1.0,
+    "residual_regions": [
+      {
+        "name": "added_defect_0",
+        "kind": "seam",
+        "region": "top_flange",
+        "remaining_peak_mm": 0.13886924257067168,
+        "vertices_above_0_3mm": 0
+      }
+    ],
+    "nominal_cad_modified": false,
+    "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+  },
+  "task_status": "partial"
+}

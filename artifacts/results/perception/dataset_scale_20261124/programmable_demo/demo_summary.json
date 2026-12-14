@@ -1,0 +1,78 @@
+{
+  "baseline": {
+    "status": "DONE",
+    "stage": "POST_REINSPECTION",
+    "round_index": 1,
+    "completed_rounds": 2,
+    "regrind_budget": 2,
+    "max_regrinds": 2,
+    "feed_scale": 1.0,
+    "feed_scale_bounds": [
+      0.35,
+      1.75
+    ],
+    "masked_region_ids": [],
+    "excluded_path_ids": [],
+    "safety_hard_stop": false,
+    "stop_reason": "observed_regions_verified",
+    "replay_only": true,
+    "source_observational_release": true,
+    "observational_release": false,
+    "real_acceptance_pending": true,
+    "truth_used_for_control": false
+  },
+  "paused": {
+    "status": "PAUSED",
+    "stage": "PRE_REGRIND",
+    "round_index": 0,
+    "completed_rounds": 1,
+    "regrind_budget": 2,
+    "max_regrinds": 2,
+    "feed_scale": 0.8,
+    "feed_scale_bounds": [
+      0.35,
+      1.75
+    ],
+    "masked_region_ids": [],
+    "excluded_path_ids": [
+      4
+    ],
+    "safety_hard_stop": false,
+    "stop_reason": "operator_pause",
+    "replay_only": true,
+    "source_observational_release": false,
+    "observational_release": false,
+    "real_acceptance_pending": true,
+    "truth_used_for_control": false
+  },
+  "resumed": {
+    "status": "DONE",
+    "stage": "POST_REINSPECTION",
+    "round_index": 1,
+    "completed_rounds": 2,
+    "regrind_budget": 2,
+    "max_regrinds": 2,
+    "feed_scale": 0.8,
+    "feed_scale_bounds": [
+      0.35,
+      1.75
+    ],
+    "masked_region_ids": [],
+    "excluded_path_ids": [
+      4
+    ],
+    "safety_hard_stop": false,
+    "stop_reason": "observed_regions_verified",
+    "replay_only": true,
+    "source_observational_release": true,
+    "observational_release": false,
+    "real_acceptance_pending": true,
+    "truth_used_for_control": false
+  },
+  "hard_example_requests": 4,
+  "source_result": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_03/result.json",
+  "output": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/dataset_scale_20261124/programmable_demo",
+  "new_motion_executed": false,
+  "new_material_removal_measured": false,
+  "real_acceptance_pending": true
+}

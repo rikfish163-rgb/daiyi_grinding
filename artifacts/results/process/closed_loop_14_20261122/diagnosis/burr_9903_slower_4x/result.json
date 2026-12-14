@@ -1,0 +1,233 @@
+{
+  "source_episode": "/home/dianrobot/daiyi_grinding/runs/closed_loop_14_20261122/final/episodes/burr_9903",
+  "source_commands_sha256": "4c2f7ad7ac6bbc46dd219944fd0bfecb6e733cf03ee5c9b43f35537c5d396097",
+  "time_factor": 4.0,
+  "geometry_and_joint_waypoints_unchanged": true,
+  "safety_thresholds_unchanged": true,
+  "preflight": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 1757,
+    "samples_per_command": 4,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification"
+  },
+  "initial_perception": {
+    "metrics": {
+      "tp": 491,
+      "fp": 2,
+      "fn": 190,
+      "tn": 1269554,
+      "precision": 0.9959432048681541,
+      "recall": 0.7209985315712188,
+      "f1": 0.8364565587734242,
+      "iou": 0.718887262079063,
+      "accuracy": 0.9998488471049104,
+      "visible_defect_count": 3,
+      "matched_defect_count": 0,
+      "object_recall": 0.0,
+      "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+      "truth_used_for_inference": false
+    },
+    "view_count": 6,
+    "seconds": 9.250400062999688,
+    "prediction_revision": 5,
+    "camera_fixed": true,
+    "encoder_fusion": true,
+    "generated_defects": 3,
+    "active_defects_for_evaluation": 3,
+    "unobserved_defects": 0,
+    "learned_detector": {
+      "implementation": "trained RGB-D DefectUNet",
+      "checkpoint": "/home/dianrobot/daiyi_grinding/runs/closed_loop_14_20261122/final/episodes/burr_9903/detector_model.pt",
+      "checkpoint_sha256": "972f7fad8177f47ce47097d8c6eb277c8ddd31d1fe29c0f99a76a9d7c098b1c9",
+      "feature_version": "rgbd_registered_v1",
+      "features": [
+        "red",
+        "green",
+        "blue",
+        "signed_registered_depth_residual",
+        "local_median_residual",
+        "local_residual_spread",
+        "normal_x_magnitude",
+        "normal_y_magnitude",
+        "normal_z_magnitude",
+        "nominal_depth",
+        "measured_depth_valid"
+      ],
+      "model_config": {
+        "channels": 11,
+        "width": 16,
+        "classes": 3
+      },
+      "probability_threshold": 0.35,
+      "registered_nominal_depth_required": true,
+      "trained_on_real_scans": false,
+      "truth_used_for_inference": false
+    }
+  },
+  "execution": {
+    "simulation_steps": 524508,
+    "simulated_seconds": 1049.0159999887035,
+    "simulation_start_s": 13.256000000001096,
+    "tracking_trace_rms_mm": 0.4502900161634513,
+    "tracking_trace_p95_mm": 0.8823561831469585,
+    "tracking_trace_max_mm": 1.0042670676592629,
+    "tracking_trace_orientation_p95_deg": 0.07753689100259287,
+    "tracking_reference": "forward kinematics of the exact desired C1 joint curve at the feedback timestamp",
+    "unexpected_contact_count": 0,
+    "unexpected_contacts": [],
+    "tool_contact_steps": 2067,
+    "max_contact_force_n": 168.41134545330132,
+    "rigid_grasp_constraint": true,
+    "joint_positions_teleported_during_execution": false,
+    "material_removal_simulated": true,
+    "material_removal_model": "geometric swept-belt clipping of generated excess",
+    "tool": {
+      "key": "belt",
+      "label": "固定砂带加工面 · 75 × 140 mm",
+      "geom": "abrasive_belt",
+      "contact_world_m": [
+        -1.2608838,
+        -0.0024748,
+        1.1165946
+      ],
+      "normal_world": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "half_size_m": [
+        0.0005,
+        0.037596,
+        0.069995
+      ],
+      "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+      "real_process_calibrated": false
+    },
+    "force_control_validated": false,
+    "controller": "C1 joint interpolation, position servo, velocity and inverse-dynamics acceleration feedforward for robot/held payload; free-workpiece gravity remains active; imported approximate inertia",
+    "surface_tracking_p95_mm": 1.4312960678267777,
+    "surface_tracking_max_mm": 1.610625028467602,
+    "grasp_surface_deflection_p95_mm": 0.0002790575935314125,
+    "surface_tracking_scope": "actual nominal workpiece point against FK of the desired joint curve, including gripper and grasp orientation error",
+    "removal": {
+      "initial_peak_mm": 3.0080987726149866,
+      "remaining_peak_mm": 0.25026991253485065,
+      "modified_vertices": 1015,
+      "vertex_completion_rate": 1.0,
+      "residual_regions": [
+        {
+          "name": "added_defect_0",
+          "kind": "burr",
+          "region": "top_flange",
+          "remaining_peak_mm": 0.13156257236451863,
+          "vertices_above_0_3mm": 0
+        },
+        {
+          "name": "added_defect_1",
+          "kind": "burr",
+          "region": "top_flange",
+          "remaining_peak_mm": 0.25026991253485065,
+          "vertices_above_0_3mm": 0
+        },
+        {
+          "name": "added_defect_2",
+          "kind": "burr",
+          "region": "outer_wall",
+          "remaining_peak_mm": 0.003502723834754681,
+          "vertices_above_0_3mm": 0
+        }
+      ],
+      "nominal_cad_modified": false,
+      "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+    }
+  },
+  "final_stock": {
+    "initial_peak_mm": 3.0080987726149866,
+    "remaining_peak_mm": 0.25026991253485065,
+    "modified_vertices": 1015,
+    "vertex_completion_rate": 1.0,
+    "residual_regions": [
+      {
+        "name": "added_defect_0",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 0.13156257236451863,
+        "vertices_above_0_3mm": 0
+      },
+      {
+        "name": "added_defect_1",
+        "kind": "burr",
+        "region": "top_flange",
+        "remaining_peak_mm": 0.25026991253485065,
+        "vertices_above_0_3mm": 0
+      },
+      {
+        "name": "added_defect_2",
+        "kind": "burr",
+        "region": "outer_wall",
+        "remaining_peak_mm": 0.003502723834754681,
+        "vertices_above_0_3mm": 0
+      }
+    ],
+    "nominal_cad_modified": false,
+    "scope": "generated excess clipped by the actual swept tool along its own CAD surface normals; vertex statistics, not measured material volume, rate, force or surface finish"
+  },
+  "reinspection": {
+    "metrics": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 553,
+      "tn": 1269759,
+      "precision": 1.0,
+      "recall": 0.022968197879858657,
+      "f1": 0.044905008635578586,
+      "iou": 0.022968197879858657,
+      "accuracy": 0.9995646783303486,
+      "visible_defect_count": 2,
+      "matched_defect_count": 1,
+      "object_recall": 0.5,
+      "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+      "truth_used_for_inference": false
+    },
+    "view_count": 6,
+    "seconds": 8.406769653003721,
+    "prediction_revision": 11,
+    "camera_fixed": true,
+    "encoder_fusion": true,
+    "generated_defects": 3,
+    "active_defects_for_evaluation": 2,
+    "unobserved_defects": 0,
+    "learned_detector": {
+      "implementation": "trained RGB-D DefectUNet",
+      "checkpoint": "/home/dianrobot/daiyi_grinding/runs/closed_loop_14_20261122/final/episodes/burr_9903/detector_model.pt",
+      "checkpoint_sha256": "972f7fad8177f47ce47097d8c6eb277c8ddd31d1fe29c0f99a76a9d7c098b1c9",
+      "feature_version": "rgbd_registered_v1",
+      "features": [
+        "red",
+        "green",
+        "blue",
+        "signed_registered_depth_residual",
+        "local_median_residual",
+        "local_residual_spread",
+        "normal_x_magnitude",
+        "normal_y_magnitude",
+        "normal_z_magnitude",
+        "nominal_depth",
+        "measured_depth_valid"
+      ],
+      "model_config": {
+        "channels": 11,
+        "width": 16,
+        "classes": 3
+      },
+      "probability_threshold": 0.35,
+      "registered_nominal_depth_required": true,
+      "trained_on_real_scans": false,
+      "truth_used_for_inference": false
+    }
+  },
+  "motion_gate_passed": false,
+  "scope": "Paired timing diagnosis on a previously observed failure. Development evidence, no new perception/planning claim."
+}

@@ -1,0 +1,36 @@
+{
+  "status": "complete_and_verified",
+  "archives": {
+    "kaggle_casting": {
+      "bytes": 104965698,
+      "sha256": "a11236976a65d77edd41fa3f8a2803a583157bd7401efc5e7ef5532cf3a00437",
+      "license": "CC-BY-NC-ND-4.0",
+      "commercial_use": false
+    },
+    "btad": {
+      "bytes": 1229193337,
+      "sha256": "461c9387e515bfed41ecaae07c50cf6b10def647b36c9e31d239ab2736b10d2a",
+      "license": "CC-BY-SA-4.0",
+      "commercial_use": true
+    },
+    "msdd": {
+      "bytes": 9785811363,
+      "sha256": "33134875bd3b955812618eb2f323d1086b43a14554de4938283bb2e9597ba8cd",
+      "license": "CC-BY-4.0",
+      "commercial_use": true
+    }
+  },
+  "original_archive_bytes": 11119970398,
+  "indexed_observations": 20427,
+  "observations_by_dataset": {
+    "kaggle_casting": 8648,
+    "btad": 2540,
+    "msdd": 9239
+  },
+  "msdd_original_light_members": 138585,
+  "msdd_spatial_supervision_quarantined": true,
+  "fixed_test_predictions_replayed": 2383,
+  "enterprise_paired_measurements": 0,
+  "gpu_used": false,
+  "completed_at": "2026-12-02T12:04:09.513572+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "daiyi-intervention-hard-examples-v1",
+  "requests": [
+    {
+      "source": {
+        "timestamp": "2026-11-24T12:22:06.703865+00:00",
+        "stage": "POST_PLANNING",
+        "action": "skip_segment",
+        "target_id": 4,
+        "reason": "Withhold one candidate for local review"
+      },
+      "changed": {},
+      "requested_kind": "skipped_segment_review",
+      "requested_intermediate_state": null,
+      "requested_defect_kind": "flash",
+      "severity": "medium",
+      "truth_used_for_control": false
+    },
+    {
+      "source": {
+        "timestamp": "2026-11-24T12:22:06.710328+00:00",
+        "stage": "PRE_EXECUTION",
+        "action": "set_segment_params",
+        "target_id": 1,
+        "reason": "Propose a slower recipe within the process envelope"
+      },
+      "changed": {
+        "feed_scale": {
+          "before": 1.0,
+          "after": 0.8
+        }
+      },
+      "requested_kind": "over_removal_risk",
+      "requested_intermediate_state": "thin_stock",
+      "requested_defect_kind": "flash",
+      "severity": "high",
+      "truth_used_for_control": false
+    },
+    {
+      "source": {
+        "timestamp": "2026-11-24T12:22:06.710356+00:00",
+        "stage": "PRE_EXECUTION",
+        "action": "set_segment_params",
+        "target_id": 2,
+        "reason": "Propose a slower recipe within the process envelope"
+      },
+      "changed": {
+        "feed_scale": {
+          "before": 1.0,
+          "after": 0.8
+        }
+      },
+      "requested_kind": "over_removal_risk",
+      "requested_intermediate_state": "thin_stock",
+      "requested_defect_kind": "flash",
+      "severity": "high",
+      "truth_used_for_control": false
+    },
+    {
+      "source": {
+        "timestamp": "2026-11-24T12:22:06.710370+00:00",
+        "stage": "PRE_EXECUTION",
+        "action": "set_segment_params",
+        "target_id": 3,
+        "reason": "Propose a slower recipe within the process envelope"
+      },
+      "changed": {
+        "feed_scale": {
+          "before": 1.0,
+          "after": 0.8
+        }
+      },
+      "requested_kind": "over_removal_risk",
+      "requested_intermediate_state": "thin_stock",
+      "requested_defect_kind": "flash",
+      "severity": "high",
+      "truth_used_for_control": false
+    }
+  ],
+  "usage": "pass requested_defect_kind and an unused seed to synthesize_defect; pass requested_intermediate_state to intermediate_height",
+  "truth_used_for_control": false
+}

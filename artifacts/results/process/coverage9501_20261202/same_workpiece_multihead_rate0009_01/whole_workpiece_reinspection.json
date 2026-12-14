@@ -1,0 +1,1721 @@
+{
+  "native_standard_six_view": true,
+  "targeted_rescan": false,
+  "whole_workpiece": true,
+  "same_machined_model_and_stock": true,
+  "state_before_scan": {
+    "station_identity": 139841804666544,
+    "model_identity": 139841903675824,
+    "data_identity": 139841763674224,
+    "workpiece_body_id": 10,
+    "qpos_sha256": "b0ca760964bb6ac6d634be4f94e98dfb68052c15064299fc6ba48dba73b5d0cc",
+    "qvel_sha256": "c56cee54e8221e8158748842beea4f948bcb46490def8169110139baca09878c",
+    "mesh_vertices_sha256": "8e2f07b19d8d19c4ad74f18ae98c7ba352bf237c6175ac4b1fd812a876dee0ab",
+    "simulation_time_s": 2007.831999966345,
+    "tool": "wheel",
+    "grasp_setup": "original",
+    "fixture_attached": true,
+    "grasp_attached": false
+  },
+  "state_after_scan": {
+    "station_identity": 139841804666544,
+    "model_identity": 139841903675824,
+    "data_identity": 139841763674224,
+    "workpiece_body_id": 10,
+    "qpos_sha256": "e7930106214341b0cb307c9721cd738dc961a9014e5c0b6628938dd47d18cfd1",
+    "qvel_sha256": "c61ea9e19c047e13931f1fbca4ae6de0d34500e658d1b8435a31def1f9f90306",
+    "mesh_vertices_sha256": "8e2f07b19d8d19c4ad74f18ae98c7ba352bf237c6175ac4b1fd812a876dee0ab",
+    "simulation_time_s": 2032.0879999657714,
+    "tool": "wheel",
+    "grasp_setup": "original",
+    "fixture_attached": true,
+    "grasp_attached": false
+  },
+  "native_scan": {
+    "metrics": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1276761,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "iou": null,
+      "accuracy": 1.0,
+      "visible_defect_count": 0,
+      "matched_defect_count": 0,
+      "object_recall": null,
+      "scope": "pooled visible simulated pixels across views; repeated observations are not independent samples; synthetic defects only",
+      "truth_used_for_inference": false
+    },
+    "view_count": 6,
+    "supplementary_view_deg": null,
+    "seconds": 11.103227084000537,
+    "prediction_revision": 5,
+    "camera_fixed": true,
+    "encoder_fusion": true,
+    "review_path_guard": {
+      "blocked_paths": [],
+      "blocked_paths_count": 0,
+      "protected_observations": []
+    },
+    "generated_defects": 1,
+    "active_defects_for_evaluation": 0,
+    "unobserved_defects": 0,
+    "learned_detector": null,
+    "region_reinspection": {
+      "regions": [
+        {
+          "id": 1,
+          "kind": "seam",
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "positive_excess": false,
+          "overgrind": false,
+          "negative_limit_risk": false,
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 8,
+          "observed_anchors": 8,
+          "anchor_coverage": 1.0,
+          "peak_mm": 0.051158462567183434,
+          "trough_mm": -0.04535630323059083,
+          "signed_peak_mm": 0.051158462567183434,
+          "lower_peak_mm": -0.1029352908141438,
+          "upper_peak_mm": 0.1195670141903788,
+          "anchor_bounds_mm": [
+            [
+              -0.10207187847462623,
+              0.08305778313019985
+            ],
+            [
+              -0.08927736394220248,
+              0.09107310751969025
+            ],
+            [
+              -0.10017457258226445,
+              0.08899725026280828
+            ],
+            [
+              -0.1029352908141438,
+              0.06775795459066723
+            ],
+            [
+              -0.09702356486592559,
+              0.08570556892434418
+            ],
+            [
+              -0.09195106795482302,
+              0.10523757791925778
+            ],
+            [
+              -0.09914502609680267,
+              0.1195670141903788
+            ],
+            [
+              -0.10218013509189688,
+              0.0940686968178634
+            ]
+          ],
+          "anchor_estimates_mm": [
+            0.02968524403043484,
+            0.026759195622611594,
+            0.0354276291540449,
+            -0.0008741595045126906,
+            0.028971488352035262,
+            0.03897624877216741,
+            0.051158462567183434,
+            0.04233252297900665
+          ],
+          "anchor_observation_counts": [
+            54,
+            54,
+            53,
+            54,
+            54,
+            54,
+            54,
+            54
+          ],
+          "anchor_positive_lower_mm": [
+            -0.023687295069330164,
+            -0.03755471627446707,
+            -0.017944900387600132,
+            -0.05541642460751211,
+            -0.024401028445449818,
+            -0.027285080374922964,
+            -0.01725008905601192,
+            -0.0094036508598501
+          ],
+          "anchor_positive_estimates_mm": [
+            0.02968524403043484,
+            0.026759195622611594,
+            0.0354276291540449,
+            -0.0020439014379470552,
+            0.028971488352035262,
+            0.03897624877216741,
+            0.051158462567183434,
+            0.04233252297900665
+          ],
+          "anchor_positive_observation_counts": [
+            9,
+            9,
+            8,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "anchor_positive_view_indices": [
+            2,
+            4,
+            2,
+            2,
+            2,
+            5,
+            0,
+            3
+          ],
+          "points_m": [
+            [
+              0.10180271022660908,
+              -0.10938960208182039,
+              0.3611687379438788
+            ],
+            [
+              0.10243626638699918,
+              -0.10829913007494557,
+              0.36116884915917846
+            ],
+            [
+              0.1031543498196368,
+              -0.10721126219793722,
+              0.3611689330391882
+            ],
+            [
+              0.1039850555065335,
+              -0.10617985914882003,
+              0.36116886856377006
+            ],
+            [
+              0.10493291769054201,
+              -0.10524059293142306,
+              0.36116872647268206
+            ],
+            [
+              0.10595768513901732,
+              -0.10440781454660145,
+              0.36116860717673915
+            ],
+            [
+              0.10700162948054583,
+              -0.10366924138891448,
+              0.36116849018470304
+            ],
+            [
+              0.10803228029879493,
+              -0.10300053260576533,
+              0.36116835417647836
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "kind": "seam",
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "positive_excess": false,
+          "overgrind": false,
+          "negative_limit_risk": false,
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 8,
+          "observed_anchors": 8,
+          "anchor_coverage": 1.0,
+          "peak_mm": 0.08857745389597656,
+          "trough_mm": -0.06653983475021542,
+          "signed_peak_mm": 0.08857745389597656,
+          "lower_peak_mm": -0.13266960510128573,
+          "upper_peak_mm": 0.1582542065668969,
+          "anchor_bounds_mm": [
+            [
+              -0.101554553228331,
+              0.1056751344359672
+            ],
+            [
+              -0.13266960510128573,
+              0.09217612415330603
+            ],
+            [
+              -0.08096386037512113,
+              0.10397005488095609
+            ],
+            [
+              -0.07600898384340987,
+              0.12397563619982499
+            ],
+            [
+              -0.09301092874626682,
+              0.11535109466670881
+            ],
+            [
+              -0.05746853432002443,
+              0.1582542065668969
+            ],
+            [
+              -0.08965777433732801,
+              0.09908880782681084
+            ],
+            [
+              -0.09247297074025627,
+              0.0953112067954778
+            ]
+          ],
+          "anchor_estimates_mm": [
+            0.0522346139336142,
+            0.028978072626803995,
+            0.03399524922595126,
+            0.06062858372659805,
+            0.0519295524317902,
+            0.08857745389597656,
+            0.029561069035572644,
+            0.04419919249729026
+          ],
+          "anchor_observation_counts": [
+            54,
+            54,
+            54,
+            54,
+            53,
+            54,
+            54,
+            54
+          ],
+          "anchor_positive_lower_mm": [
+            -0.0012059065687387988,
+            -0.03421997889969805,
+            -0.035979556429053566,
+            -0.0027184687466288784,
+            -0.011491989803128412,
+            0.018900701225056216,
+            -0.03449072090027594,
+            -0.006912821800897279
+          ],
+          "anchor_positive_estimates_mm": [
+            0.0522346139336142,
+            0.028978072626803995,
+            0.03399524922595126,
+            0.06062858372659805,
+            0.0519295524317902,
+            0.08857745389597656,
+            0.01655233534249253,
+            0.04419919249729026
+          ],
+          "anchor_positive_observation_counts": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "anchor_positive_view_indices": [
+            2,
+            4,
+            0,
+            4,
+            4,
+            0,
+            3,
+            3
+          ],
+          "points_m": [
+            [
+              0.09126651914021376,
+              -0.1235558701124299,
+              0.3611696163629878
+            ],
+            [
+              0.09183064895527189,
+              -0.12270927500768171,
+              0.36116955460825706
+            ],
+            [
+              0.09250329499584903,
+              -0.12174114141660229,
+              0.3611694158335039
+            ],
+            [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            [
+              0.09503142299228662,
+              -0.11829129196432205,
+              0.3611691363302819
+            ],
+            [
+              0.09590533191669912,
+              -0.11711939186770928,
+              0.3611690794148588
+            ],
+            [
+              0.09677155856724996,
+              -0.11598763776255508,
+              0.36116904389637905
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "kind": "seam",
+          "status": "verified",
+          "status_reason": "signed_interval_within_limits",
+          "positive_excess": false,
+          "overgrind": false,
+          "negative_limit_risk": false,
+          "observations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "anchors": 9,
+          "observed_anchors": 9,
+          "anchor_coverage": 1.0,
+          "peak_mm": 0.05163776829461262,
+          "trough_mm": -0.05484815501243257,
+          "signed_peak_mm": -0.05484815501243257,
+          "lower_peak_mm": -0.11730060051391106,
+          "upper_peak_mm": 0.1142392400703032,
+          "anchor_bounds_mm": [
+            [
+              -0.11373309683548423,
+              0.10082415019887052
+            ],
+            [
+              -0.09209383948914246,
+              0.08344641764660336
+            ],
+            [
+              -0.07263997286504585,
+              0.10215279711959278
+            ],
+            [
+              -0.11730060051391106,
+              0.09594378987171125
+            ],
+            [
+              -0.09089391615346189,
+              0.07489768330376345
+            ],
+            [
+              -0.09830308502565374,
+              0.07543405118055024
+            ],
+            [
+              -0.08053734113695979,
+              0.1142392400703032
+            ],
+            [
+              -0.0791216419776345,
+              0.08647282737677173
+            ],
+            [
+              -0.08970014341978169,
+              0.08826001314075274
+            ]
+          ],
+          "anchor_estimates_mm": [
+            0.029287216907915983,
+            0.02312780116789479,
+            0.03536213581824679,
+            0.02961392342095633,
+            0.008567825404470137,
+            0.022061266479885044,
+            0.05163776829461262,
+            0.02379684950841713,
+            0.017542591107306407
+          ],
+          "anchor_observation_counts": [
+            54,
+            54,
+            54,
+            54,
+            54,
+            53,
+            54,
+            53,
+            54
+          ],
+          "anchor_positive_lower_mm": [
+            -0.02556258375281067,
+            -0.03654876785958153,
+            -0.022882997289987005,
+            -0.036715943029798595,
+            -0.05776203249482317,
+            -0.031311518220780155,
+            -0.010963703481077954,
+            -0.03887912835993746,
+            -0.04746813089348921
+          ],
+          "anchor_positive_estimates_mm": [
+            0.027661532754923907,
+            0.016749694393269204,
+            0.027199087875562116,
+            0.02961392342095633,
+            0.008567825404470137,
+            0.022061266479885044,
+            0.05163776829461262,
+            0.02379684950841713,
+            0.005904630509874334
+          ],
+          "anchor_positive_observation_counts": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            8,
+            9,
+            9,
+            9
+          ],
+          "anchor_positive_view_indices": [
+            2,
+            2,
+            3,
+            5,
+            5,
+            2,
+            4,
+            4,
+            2
+          ],
+          "points_m": [
+            [
+              0.08567690710708573,
+              -0.1404664214272068,
+              0.36116847249733863
+            ],
+            [
+              0.08563058197117739,
+              -0.13928034069479378,
+              0.36116856632349187
+            ],
+            [
+              0.08567332108213185,
+              -0.13802692774916533,
+              0.36116862971803587
+            ],
+            [
+              0.08583800227525012,
+              -0.13670616844884823,
+              0.3611686761820671
+            ],
+            [
+              0.08614128127885796,
+              -0.1353548739961306,
+              0.36116871796397476
+            ],
+            [
+              0.08659345223231382,
+              -0.13403498789657722,
+              0.36116867276973363
+            ],
+            [
+              0.0871778386824274,
+              -0.13280939954071344,
+              0.36116861278443135
+            ],
+            [
+              0.08786531456182269,
+              -0.1317070678511462,
+              0.36116848288040637
+            ],
+            [
+              0.08860029313733844,
+              -0.13070956143079715,
+              0.3611686013721594
+            ]
+          ]
+        }
+      ],
+      "verified": 3,
+      "needs_rework": 0,
+      "uncertain": 0,
+      "overgrind": 0,
+      "negative_limit_risk": 0,
+      "automatic_regrind_allowed": true,
+      "insufficient": 0,
+      "coverage_scope": "six_view",
+      "signed_limits_mm": {
+        "lower": -0.3,
+        "upper": 0.3
+      },
+      "uncertainty_model": {
+        "sigma_multiplier": 2,
+        "source": "reported effective camera-depth noise projected onto each CAD normal",
+        "cross_view_fusion": "extreme interval envelope",
+        "positive_confirmation": "same-pixel independent depth samples in the strongest positive view",
+        "calibrated": false
+      },
+      "invalid_observations": [],
+      "truth_used_for_decision": false,
+      "local_baseline": {
+        "baseline": [
+          {
+            "height_mm": -0.026039298065667425,
+            "sigma_mm": 0.032974200646625866,
+            "side": -1,
+            "point_m": [
+              0.14773355248726877,
+              -0.07256340550495272,
+              0.3609997737949363
+            ]
+          },
+          {
+            "height_mm": -0.01616573736056795,
+            "sigma_mm": 0.033233580840077145,
+            "side": -1,
+            "point_m": [
+              0.15729364773951457,
+              -0.08016668046153458,
+              0.3609997445021335
+            ]
+          },
+          {
+            "height_mm": -8.117023477529088e-05,
+            "sigma_mm": 0.03345744697124995,
+            "side": -1,
+            "point_m": [
+              0.1527200555225207,
+              -0.08594532386313591,
+              0.36099973832057897
+            ]
+          },
+          {
+            "height_mm": -0.013626504561320037,
+            "sigma_mm": 0.033532478193971496,
+            "side": -1,
+            "point_m": [
+              0.16514705774958224,
+              -0.08856413955461184,
+              0.3609996936595797
+            ]
+          },
+          {
+            "height_mm": -0.0019818314912087008,
+            "sigma_mm": 0.03203483864868454,
+            "side": -1,
+            "point_m": [
+              0.1470503750404305,
+              -0.09060606691192769,
+              0.36100053295124873
+            ]
+          },
+          {
+            "height_mm": -0.04678621233184625,
+            "sigma_mm": 0.033981928196021895,
+            "side": -1,
+            "point_m": [
+              0.15348239045957343,
+              -0.10911686932726589,
+              0.3699997856032086
+            ]
+          },
+          {
+            "height_mm": -0.008289206316123843,
+            "sigma_mm": 0.03416716504403737,
+            "side": -1,
+            "point_m": [
+              0.16095927188767636,
+              -0.11419737606987906,
+              0.3699998524094522
+            ]
+          },
+          {
+            "height_mm": -0.00421294142744395,
+            "sigma_mm": 0.03438666354614888,
+            "side": -1,
+            "point_m": [
+              0.15140327858159475,
+              -0.11928328349039091,
+              0.3699999467502276
+            ]
+          },
+          {
+            "height_mm": 0.034142819745461274,
+            "sigma_mm": 0.0345780877667234,
+            "side": -1,
+            "point_m": [
+              0.16200607882652568,
+              -0.12441149150238934,
+              0.3699995723103426
+            ]
+          },
+          {
+            "height_mm": -0.017906478428326066,
+            "sigma_mm": 0.03465186204347851,
+            "side": -1,
+            "point_m": [
+              0.14243479737919867,
+              -0.1252368375418268,
+              0.36999989325522087
+            ]
+          },
+          {
+            "height_mm": -0.006472174590784452,
+            "sigma_mm": 0.03487263668976584,
+            "side": -1,
+            "point_m": [
+              0.13757650770843982,
+              -0.13040725537680337,
+              0.36999945297566084
+            ]
+          },
+          {
+            "height_mm": -0.04023501218414474,
+            "sigma_mm": 0.03495134691102719,
+            "side": -1,
+            "point_m": [
+              0.14484412090792145,
+              -0.1325680060215419,
+              0.369999428007111
+            ]
+          },
+          {
+            "height_mm": 0.007435012792057876,
+            "sigma_mm": 0.03502431606070865,
+            "side": -1,
+            "point_m": [
+              0.1539781106582396,
+              -0.13481638819413405,
+              0.3699996140847632
+            ]
+          },
+          {
+            "height_mm": -0.032954574911995355,
+            "sigma_mm": 0.0352818200624749,
+            "side": -1,
+            "point_m": [
+              0.1338514808640688,
+              -0.13997282761135676,
+              0.3699995246253421
+            ]
+          },
+          {
+            "height_mm": 0.0839331941768996,
+            "sigma_mm": 0.035320375088834836,
+            "side": -1,
+            "point_m": [
+              0.14121364186252564,
+              -0.14122325641064448,
+              0.3699994348159982
+            ]
+          },
+          {
+            "height_mm": 0.04057377480010863,
+            "sigma_mm": 0.035357395780431775,
+            "side": -1,
+            "point_m": [
+              0.14918674978008536,
+              -0.14250296301183096,
+              0.3699993564929604
+            ]
+          },
+          {
+            "height_mm": -0.020134443221287653,
+            "sigma_mm": 0.03546661686556244,
+            "side": -1,
+            "point_m": [
+              0.12929126427618892,
+              -0.1441007173737508,
+              0.3699999839947011
+            ]
+          },
+          {
+            "height_mm": -0.012958363200351998,
+            "sigma_mm": 0.03572769118795427,
+            "side": -1,
+            "point_m": [
+              0.1343937483180207,
+              -0.1503876092617586,
+              0.3699998650441393
+            ]
+          },
+          {
+            "height_mm": -0.02485858962181472,
+            "sigma_mm": 0.035952377991281814,
+            "side": -1,
+            "point_m": [
+              0.14205288646831535,
+              -0.15587388489363874,
+              0.3699995267792234
+            ]
+          },
+          {
+            "height_mm": 0.0013097976919821041,
+            "sigma_mm": 0.035992246792379196,
+            "side": -1,
+            "point_m": [
+              0.12711343470462122,
+              -0.1559569821714366,
+              0.3700001543946984
+            ]
+          },
+          {
+            "height_mm": 0.0035909582121446725,
+            "sigma_mm": 0.036101270890325325,
+            "side": -1,
+            "point_m": [
+              0.13647155680434722,
+              -0.15895262261591914,
+              0.36999985086911225
+            ]
+          },
+          {
+            "height_mm": 0.03305381496226521,
+            "sigma_mm": 0.03613900886828492,
+            "side": -1,
+            "point_m": [
+              0.12098661000251318,
+              -0.1590008669839446,
+              0.3700003419841921
+            ]
+          },
+          {
+            "height_mm": 0.005804476282501239,
+            "sigma_mm": 0.03625059186575846,
+            "side": -1,
+            "point_m": [
+              0.13032514852625185,
+              -0.16197480722707602,
+              0.37000003349513283
+            ]
+          },
+          {
+            "height_mm": 0.017114231933548114,
+            "sigma_mm": 0.036550733816842526,
+            "side": -1,
+            "point_m": [
+              0.12848528131556333,
+              -0.16846952480540445,
+              0.3699999956330744
+            ]
+          },
+          {
+            "height_mm": 0.02739374765626553,
+            "sigma_mm": 0.02359747338936543,
+            "side": 1,
+            "point_m": [
+              0.11848608215198288,
+              -0.045977009751178355,
+              0.35460787630782603
+            ]
+          },
+          {
+            "height_mm": -0.019362580284085974,
+            "sigma_mm": 0.02682700917100814,
+            "side": 1,
+            "point_m": [
+              0.12239047756009708,
+              -0.05094967581616139,
+              0.3578334325680656
+            ]
+          },
+          {
+            "height_mm": -0.019397598230299337,
+            "sigma_mm": 0.031171419989337604,
+            "side": 1,
+            "point_m": [
+              0.12900158790593655,
+              -0.05644333128537282,
+              0.36048232707532574
+            ]
+          },
+          {
+            "height_mm": 0.04178346229584,
+            "sigma_mm": 0.03252628446175715,
+            "side": 1,
+            "point_m": [
+              0.13823890598124003,
+              -0.05961481604457469,
+              0.3609998088471103
+            ]
+          },
+          {
+            "height_mm": 0.0021873133139055363,
+            "sigma_mm": 0.0327849328821551,
+            "side": 1,
+            "point_m": [
+              0.1348996725651955,
+              -0.06675763457874634,
+              0.36100001473670446
+            ]
+          },
+          {
+            "height_mm": 0.011400463330618508,
+            "sigma_mm": 0.020885072163038858,
+            "side": 1,
+            "point_m": [
+              0.11177131204141154,
+              -0.06222557014735863,
+              0.35519663766533477
+            ]
+          },
+          {
+            "height_mm": 0.004613272993240081,
+            "sigma_mm": 0.01509157638364144,
+            "side": 1,
+            "point_m": [
+              0.1057845671502628,
+              -0.06245576335102154,
+              0.35096984325995
+            ]
+          },
+          {
+            "height_mm": 0.006188648129041818,
+            "sigma_mm": 0.024294193581222444,
+            "side": 1,
+            "point_m": [
+              0.04563054435219127,
+              -0.12756885332290485,
+              0.35909094881723524
+            ]
+          },
+          {
+            "height_mm": 0.0015809031467907215,
+            "sigma_mm": 0.020050162612455118,
+            "side": 1,
+            "point_m": [
+              0.03586411755287699,
+              -0.129266818871977,
+              0.3585951186292601
+            ]
+          },
+          {
+            "height_mm": -0.0052991602691762115,
+            "sigma_mm": 0.030336854908854974,
+            "side": 1,
+            "point_m": [
+              0.03921008875640549,
+              -0.1357333730089465,
+              0.3605716660518101
+            ]
+          },
+          {
+            "height_mm": -0.014362389303088995,
+            "sigma_mm": 0.03028139853185363,
+            "side": 1,
+            "point_m": [
+              0.02569991723517611,
+              -0.13844877797385946,
+              0.36048302003329297
+            ]
+          },
+          {
+            "height_mm": -0.017760927836747143,
+            "sigma_mm": 0.03606331191091027,
+            "side": 1,
+            "point_m": [
+              0.04042688363320715,
+              -0.14485617994841615,
+              0.3609995044595202
+            ]
+          },
+          {
+            "height_mm": -0.003953527697341554,
+            "sigma_mm": 0.03621331382003536,
+            "side": 1,
+            "point_m": [
+              0.033927572638057776,
+              -0.14793760774401643,
+              0.3609999288044679
+            ]
+          },
+          {
+            "height_mm": 0.026613773013631565,
+            "sigma_mm": 0.036324153463450394,
+            "side": 1,
+            "point_m": [
+              0.045585680082752995,
+              -0.15107176256003202,
+              0.3609997741442398
+            ]
+          },
+          {
+            "height_mm": -0.0002214612990512053,
+            "sigma_mm": 0.03651353081524518,
+            "side": 1,
+            "point_m": [
+              0.03161750952573655,
+              -0.15456050442158575,
+              0.36100001593190983
+            ]
+          },
+          {
+            "height_mm": 0.03993873678073083,
+            "sigma_mm": 0.036623565650478584,
+            "side": 1,
+            "point_m": [
+              0.04874513333653717,
+              -0.15793213963878372,
+              0.3610000763376258
+            ]
+          },
+          {
+            "height_mm": 0.049749305860340515,
+            "sigma_mm": 0.03684833365827077,
+            "side": 1,
+            "point_m": [
+              0.04034075183896778,
+              -0.16245785519188283,
+              0.3610005200192443
+            ]
+          },
+          {
+            "height_mm": -0.0010291272922820299,
+            "sigma_mm": 0.03688648325469865,
+            "side": 1,
+            "point_m": [
+              0.030468477687945365,
+              -0.16277475452825335,
+              0.3610004221498713
+            ]
+          },
+          {
+            "height_mm": -0.0469023884565495,
+            "sigma_mm": 0.037035691049105694,
+            "side": 1,
+            "point_m": [
+              0.05285369526739795,
+              -0.16717704585700766,
+              0.3610004289782372
+            ]
+          },
+          {
+            "height_mm": -0.021001208936273295,
+            "sigma_mm": 0.03707263087643997,
+            "side": 1,
+            "point_m": [
+              0.04545859766046198,
+              -0.16761188022742263,
+              0.3610003410334709
+            ]
+          },
+          {
+            "height_mm": -0.041324047796309084,
+            "sigma_mm": 0.03710959083738837,
+            "side": 1,
+            "point_m": [
+              0.03685949082248902,
+              -0.16798380025459048,
+              0.36100028317099647
+            ]
+          },
+          {
+            "height_mm": 0.05098247734045206,
+            "sigma_mm": 0.037259569025295834,
+            "side": 1,
+            "point_m": [
+              0.061512815115485724,
+              -0.17246253094965758,
+              0.3610003374192032
+            ]
+          },
+          {
+            "height_mm": -0.046465299533799805,
+            "sigma_mm": 0.03737066858181355,
+            "side": 1,
+            "point_m": [
+              0.038873359887156504,
+              -0.173710057864307,
+              0.3610001295577271
+            ]
+          },
+          {
+            "height_mm": 0.008171873409722093,
+            "sigma_mm": 0.03806048831338387,
+            "side": 1,
+            "point_m": [
+              0.056037205121955126,
+              -0.17855324942132944,
+              0.36100005978818495
+            ]
+          }
+        ],
+        "protected": [],
+        "source": "untouched outside-band bilateral nominal anchors from observed depth frames",
+        "frame": "workpiece_097"
+      },
+      "observational_release": true,
+      "independent_geometric_signals": [],
+      "local_regrind": {
+        "source": "current repeated signed measurements at registered CAD anchors",
+        "truth_used_for_control": false,
+        "requires_fresh_motion_plan": true,
+        "source_trace_count": 3,
+        "positive_anchor_count": 0,
+        "unmapped_anchors": [],
+        "path_count": 0,
+        "reason": "no_confirmed_positive_excess",
+        "review_blocked_paths": [],
+        "duplicate_trace_count": 0,
+        "candidate_path_count": 0
+      }
+    }
+  },
+  "original_25_anchor_reinspection": {
+    "original_source_segment_count": 3,
+    "original_anchor_count": 25,
+    "signed_limits_mm": {
+      "lower": -0.3,
+      "upper": 0.3
+    },
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "registered_anchor_count": 8,
+        "observed_anchor_count": 8,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.10180271022660908,
+              -0.10938960208182039,
+              0.3611687379438788
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.10207187847462623,
+              0.08305778313019985
+            ],
+            "estimate_mm": 0.02968524403043484,
+            "strongest_positive_estimate_mm": 0.02968524403043484,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.261159235986746,
+            "nominal_xyz_m": [
+              0.10243626638699918,
+              -0.10829913007494557,
+              0.36116884915917846
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08927736394220248,
+              0.09107310751969025
+            ],
+            "estimate_mm": 0.026759195622611594,
+            "strongest_positive_estimate_mm": 0.026759195622611594,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.5646546679277726,
+            "nominal_xyz_m": [
+              0.1031543498196368,
+              -0.10721126219793722,
+              0.3611689330391882
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.10017457258226445,
+              0.08899725026280828
+            ],
+            "estimate_mm": 0.0354276291540449,
+            "strongest_positive_estimate_mm": 0.0354276291540449,
+            "observation_count": 53,
+            "positive_observation_count": 8,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.8889900454390207,
+            "nominal_xyz_m": [
+              0.1039850555065335,
+              -0.10617985914882003,
+              0.36116886856377006
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.1029352908141438,
+              0.06775795459066723
+            ],
+            "estimate_mm": -0.0008741595045126906,
+            "strongest_positive_estimate_mm": -0.0020439014379470552,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 5.223405185943082,
+            "nominal_xyz_m": [
+              0.10493291769054201,
+              -0.10524059293142306,
+              0.36116872647268206
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09702356486592559,
+              0.08570556892434418
+            ],
+            "estimate_mm": 0.028971488352035262,
+            "strongest_positive_estimate_mm": 0.028971488352035262,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.543885468231388,
+            "nominal_xyz_m": [
+              0.10595768513901732,
+              -0.10440781454660145,
+              0.36116860717673915
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09195106795482302,
+              0.10523757791925778
+            ],
+            "estimate_mm": 0.03897624877216741,
+            "strongest_positive_estimate_mm": 0.03897624877216741,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.822677910792814,
+            "nominal_xyz_m": [
+              0.10700162948054583,
+              -0.10366924138891448,
+              0.36116849018470304
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09914502609680267,
+              0.1195670141903788
+            ],
+            "estimate_mm": 0.051158462567183434,
+            "strongest_positive_estimate_mm": 0.051158462567183434,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.05125943609612,
+            "nominal_xyz_m": [
+              0.10803228029879493,
+              -0.10300053260576533,
+              0.36116835417647836
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.10218013509189688,
+              0.0940686968178634
+            ],
+            "estimate_mm": 0.04233252297900665,
+            "strongest_positive_estimate_mm": 0.04233252297900665,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          }
+        ]
+      },
+      {
+        "source_segment_id": 2,
+        "registered_anchor_count": 8,
+        "observed_anchor_count": 8,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.09126651914021376,
+              -0.1235558701124299,
+              0.3611696163629878
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.101554553228331,
+              0.1056751344359672
+            ],
+            "estimate_mm": 0.0522346139336142,
+            "strongest_positive_estimate_mm": 0.0522346139336142,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.0173326513165497,
+            "nominal_xyz_m": [
+              0.09183064895527189,
+              -0.12270927500768171,
+              0.36116955460825706
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.13266960510128573,
+              0.09217612415330603
+            ],
+            "estimate_mm": 0.028978072626803995,
+            "strongest_positive_estimate_mm": 0.028978072626803995,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.196203028134485,
+            "nominal_xyz_m": [
+              0.09250329499584903,
+              -0.12174114141660229,
+              0.3611694158335039
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08096386037512113,
+              0.10397005488095609
+            ],
+            "estimate_mm": 0.03399524922595126,
+            "strongest_positive_estimate_mm": 0.03399524922595126,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.538570064784721,
+            "nominal_xyz_m": [
+              0.09329053244940345,
+              -0.12065384825033412,
+              0.36116926288639467
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.07600898384340987,
+              0.12397563619982499
+            ],
+            "estimate_mm": 0.06062858372659805,
+            "strongest_positive_estimate_mm": 0.06062858372659805,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 4.9921193046217125,
+            "nominal_xyz_m": [
+              0.09415315696116706,
+              -0.11948394041562256,
+              0.3611692117415691
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09301092874626682,
+              0.11535109466670881
+            ],
+            "estimate_mm": 0.0519295524317902,
+            "strongest_positive_estimate_mm": 0.0519295524317902,
+            "observation_count": 53,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.473254529877959,
+            "nominal_xyz_m": [
+              0.09503142299228662,
+              -0.11829129196432205,
+              0.3611691363302819
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.05746853432002443,
+              0.1582542065668969
+            ],
+            "estimate_mm": 0.08857745389597656,
+            "strongest_positive_estimate_mm": 0.08857745389597656,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 0
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.93512547077807,
+            "nominal_xyz_m": [
+              0.09590533191669912,
+              -0.11711939186770928,
+              0.3611690794148588
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08965777433732801,
+              0.09908880782681084
+            ],
+            "estimate_mm": 0.029561069035572644,
+            "strongest_positive_estimate_mm": 0.01655233534249253,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.360332812156683,
+            "nominal_xyz_m": [
+              0.09677155856724996,
+              -0.11598763776255508,
+              0.36116904389637905
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09247297074025627,
+              0.0953112067954778
+            ],
+            "estimate_mm": 0.04419919249729026,
+            "strongest_positive_estimate_mm": 0.04419919249729026,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          }
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "registered_anchor_count": 9,
+        "observed_anchor_count": 9,
+        "missing_anchor_count": 0,
+        "positive_excess_anchor_count": 0,
+        "negative_risk_anchor_count": 0,
+        "region_status": "verified",
+        "region_status_reason": "signed_interval_within_limits",
+        "anchors": [
+          {
+            "anchor_index": 0,
+            "source_arc_mm": 0.0,
+            "nominal_xyz_m": [
+              0.08567690710708573,
+              -0.1404664214272068,
+              0.36116847249733863
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.11373309683548423,
+              0.10082415019887052
+            ],
+            "estimate_mm": 0.029287216907915983,
+            "strongest_positive_estimate_mm": 0.027661532754923907,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 1,
+            "source_arc_mm": 1.18698505922429,
+            "nominal_xyz_m": [
+              0.08563058197117739,
+              -0.13928034069479378,
+              0.36116856632349187
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09209383948914246,
+              0.08344641764660336
+            ],
+            "estimate_mm": 0.02312780116789479,
+            "strongest_positive_estimate_mm": 0.016749694393269204,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 2,
+            "source_arc_mm": 2.441126457908276,
+            "nominal_xyz_m": [
+              0.08567332108213185,
+              -0.13802692774916533,
+              0.36116862971803587
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.07263997286504585,
+              0.10215279711959278
+            ],
+            "estimate_mm": 0.03536213581824679,
+            "strongest_positive_estimate_mm": 0.027199087875562116,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 3
+          },
+          {
+            "anchor_index": 3,
+            "source_arc_mm": 3.7721129442784056,
+            "nominal_xyz_m": [
+              0.08583800227525012,
+              -0.13670616844884823,
+              0.3611686761820671
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.11730060051391106,
+              0.09594378987171125
+            ],
+            "estimate_mm": 0.02961392342095633,
+            "strongest_positive_estimate_mm": 0.02961392342095633,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 4,
+            "source_arc_mm": 5.157022635818072,
+            "nominal_xyz_m": [
+              0.08614128127885796,
+              -0.1353548739961306,
+              0.36116871796397476
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09089391615346189,
+              0.07489768330376345
+            ],
+            "estimate_mm": 0.008567825404470137,
+            "strongest_positive_estimate_mm": 0.008567825404470137,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 5
+          },
+          {
+            "anchor_index": 5,
+            "source_arc_mm": 6.552213622380826,
+            "nominal_xyz_m": [
+              0.08659345223231382,
+              -0.13403498789657722,
+              0.36116867276973363
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.09830308502565374,
+              0.07543405118055024
+            ],
+            "estimate_mm": 0.022061266479885044,
+            "strongest_positive_estimate_mm": 0.022061266479885044,
+            "observation_count": 53,
+            "positive_observation_count": 8,
+            "positive_view_indices": 2
+          },
+          {
+            "anchor_index": 6,
+            "source_arc_mm": 7.909996500717224,
+            "nominal_xyz_m": [
+              0.0871778386824274,
+              -0.13280939954071344,
+              0.36116861278443135
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08053734113695979,
+              0.1142392400703032
+            ],
+            "estimate_mm": 0.05163776829461262,
+            "strongest_positive_estimate_mm": 0.05163776829461262,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 7,
+            "source_arc_mm": 9.209134005159907,
+            "nominal_xyz_m": [
+              0.08786531456182269,
+              -0.1317070678511462,
+              0.36116848288040637
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.0791216419776345,
+              0.08647282737677173
+            ],
+            "estimate_mm": 0.02379684950841713,
+            "strongest_positive_estimate_mm": 0.02379684950841713,
+            "observation_count": 53,
+            "positive_observation_count": 9,
+            "positive_view_indices": 4
+          },
+          {
+            "anchor_index": 8,
+            "source_arc_mm": 10.44817096148729,
+            "nominal_xyz_m": [
+              0.08860029313733844,
+              -0.13070956143079715,
+              0.3611686013721594
+            ],
+            "executed_interval_contains_point": true,
+            "missing_observation": false,
+            "positive_excess": false,
+            "negative_limit_risk": false,
+            "uncertain_measurement": false,
+            "signed_bounds_mm": [
+              -0.08970014341978169,
+              0.08826001314075274
+            ],
+            "estimate_mm": 0.017542591107306407,
+            "strongest_positive_estimate_mm": 0.005904630509874334,
+            "observation_count": 54,
+            "positive_observation_count": 9,
+            "positive_view_indices": 2
+          }
+        ]
+      }
+    ],
+    "truth_used_for_decision": false
+  },
+  "background_independent_geometric_signals": [],
+  "captured_depth_signal_locations": [],
+  "detected_regions": [],
+  "new_observed_paths_not_executed": [],
+  "native_whole_workpiece_observational_release": true,
+  "enterprise_acceptance_passed": false,
+  "truth_used_for_decision": false
+}

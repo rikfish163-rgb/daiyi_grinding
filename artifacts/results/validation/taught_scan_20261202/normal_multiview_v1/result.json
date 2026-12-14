@@ -1,0 +1,14 @@
+{
+  "acquisition": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/taught_scan_20261202/normal_multiview_v1",
+  "actual_reached_views": 5,
+  "complete_detections": 0,
+  "complete_paths": 0,
+  "complete_raw_points": 4044096,
+  "truth_used_for_control": false,
+  "truth_used_for_decision": false,
+  "enterprise_measured": false,
+  "observational_release": false,
+  "comparison_unavailable_reason": "完整输入没有通过原始根部支持检查的候选；未构造替代路径",
+  "exit_code": 0,
+  "seconds": 324.6024154100014
+}

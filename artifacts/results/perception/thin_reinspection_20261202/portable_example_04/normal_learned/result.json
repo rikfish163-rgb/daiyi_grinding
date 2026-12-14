@@ -1,0 +1,88 @@
+{
+  "instance": "s03_confirm_s2095000020",
+  "post_revision": "normal-01",
+  "policy": {
+    "mode": "repeat_views",
+    "threshold": 0.52,
+    "min_area": 12,
+    "mean_group_f1": 0.8899281764256494,
+    "worst_normal_pixel_rate": 9.287837219935985e-05,
+    "worst_normal_alarm_rate": 0.04938271604938271,
+    "target_excess": 0.0
+  },
+  "views": [
+    {
+      "view_id": "d01_local_fov",
+      "file": "view_00.png",
+      "points_file": "view_00_points.npz",
+      "status": "measured",
+      "candidate_pixels": 134,
+      "cross_frame_supported_pixels": 44535
+    },
+    {
+      "view_id": "d01_oblique_fov",
+      "file": "view_01.png",
+      "points_file": "view_01_points.npz",
+      "status": "measured",
+      "candidate_pixels": 0,
+      "cross_frame_supported_pixels": 26944
+    },
+    {
+      "view_id": "d01_overview",
+      "file": "view_02.png",
+      "points_file": "view_02_points.npz",
+      "status": "measured",
+      "candidate_pixels": 0,
+      "cross_frame_supported_pixels": 5123
+    },
+    {
+      "view_id": "d02_local_fov",
+      "file": "view_03.png",
+      "points_file": "view_03_points.npz",
+      "status": "measured",
+      "candidate_pixels": 0,
+      "cross_frame_supported_pixels": 61445
+    },
+    {
+      "view_id": "d02_oblique_fov",
+      "file": "view_04.png",
+      "points_file": "view_04_points.npz",
+      "status": "measured",
+      "candidate_pixels": 0,
+      "cross_frame_supported_pixels": 58644
+    },
+    {
+      "view_id": "d02_overview",
+      "file": "view_05.png",
+      "points_file": "view_05_points.npz",
+      "status": "measured",
+      "candidate_pixels": 0,
+      "cross_frame_supported_pixels": 11770
+    },
+    {
+      "view_id": "d03_local_fov",
+      "file": "view_06.png",
+      "points_file": "view_06_points.npz",
+      "status": "measured",
+      "candidate_pixels": 12,
+      "cross_frame_supported_pixels": 41124
+    },
+    {
+      "view_id": "d03_oblique_fov",
+      "file": "view_07.png",
+      "points_file": "view_07_points.npz",
+      "status": "measured",
+      "candidate_pixels": 0,
+      "cross_frame_supported_pixels": 70043
+    },
+    {
+      "view_id": "d03_overview",
+      "file": "view_08.png",
+      "points_file": "view_08_points.npz",
+      "status": "measured",
+      "candidate_pixels": 0,
+      "cross_frame_supported_pixels": 10418
+    }
+  ],
+  "physical_release": false
+}

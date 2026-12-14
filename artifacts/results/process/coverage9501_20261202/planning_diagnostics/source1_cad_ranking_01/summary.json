@@ -1,0 +1,22 @@
+{
+  "source_segment_id": 1,
+  "source_sha256": "dbf9fc944eab5ced6fcc10ad19850f64bfffe021794c8b234d084b4f715c2e73",
+  "candidate_count": 14040,
+  "ranked_count": 14040,
+  "retained_count": 128,
+  "nominal_sample_count": 8,
+  "workpiece_collision_piece_count": 924,
+  "first_rejecting_belt_pieces": [
+    94,
+    670
+  ],
+  "best_box_overlap_mm": 0.0,
+  "scope": "ranking by transformed STL axis-aligned boxes against only the named first-rejecting CAD pieces; full CAD, IK, approach, trace, return, interpolation and integration checks required",
+  "mujoco_model_created": false,
+  "truth_used_for_planning": false,
+  "command": [
+    "runs/enterprise_offline_20261123/coverage9501_20261202/planning_diagnostics/rank_cad.py",
+    "--output",
+    "runs/enterprise_offline_20261123/coverage9501_20261202/planning_diagnostics/source1_cad_ranking_01"
+  ]
+}

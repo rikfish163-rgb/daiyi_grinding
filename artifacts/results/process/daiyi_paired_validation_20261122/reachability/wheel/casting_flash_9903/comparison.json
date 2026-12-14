@@ -1,0 +1,148 @@
+{
+  "variant": "wheel",
+  "episode": "casting_flash_9903",
+  "path_sha256": "d6843f476715b2c7c7d5148f3b6af04259fd3082125448b656693d86b2e90607",
+  "tool": {
+    "key": "wheel",
+    "label": "固定主轴磨轮 · Ø45 × 18 mm",
+    "geom": "abrasive_wheel",
+    "contact_world_m": [
+      -1.642,
+      -1.125,
+      1.156
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.009,
+      0.0225,
+      0.0225
+    ],
+    "geometry_source": "supplied stiff_spindle_c8.stl; configured front abrasive face",
+    "real_process_calibrated": false
+  },
+  "baseline_admitted": 0,
+  "baseline_search_seconds": 12,
+  "search_seconds": 24,
+  "grip_transform": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -0.421
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.09
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.31
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "loading_rotation": [
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "preflight": {
+    "passed": false,
+    "reason": "所有加工段均被安全门拒绝",
+    "rows": [
+      {
+        "segment_id": 1,
+        "detection_id": 1,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 15,
+        "status": "blocked",
+        "reason": "加工姿态干涉：rob_link4_col / columns_col（156.493 mm）",
+        "coverage": 0,
+        "attempts": 384,
+        "seconds": 3.3544389189992216,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_21（1.463 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_21（1.461 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（13.709 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（14.180 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_21（5.422 mm）"
+        ]
+      },
+      {
+        "segment_id": 2,
+        "detection_id": 2,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 20,
+        "status": "blocked",
+        "reason": "加工姿态干涉：rob_link4_col / columns_col（120.506 mm）",
+        "coverage": 0,
+        "attempts": 384,
+        "seconds": 2.734186335997947,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（11.796 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（11.249 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（23.663 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（23.661 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（14.212 mm）"
+        ]
+      },
+      {
+        "segment_id": 3,
+        "detection_id": 3,
+        "kind": "seam",
+        "view_index": 4,
+        "point_count": 10,
+        "status": "blocked",
+        "reason": "加工姿态干涉：rob_link4_col / columns_col（101.718 mm）",
+        "coverage": 0,
+        "attempts": 384,
+        "seconds": 2.7038764669996453,
+        "failure_reasons": [
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（14.124 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（14.118 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（23.650 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（23.646 mm）",
+          "加工姿态干涉：gripper_proxy_12 / spindle_proxy_20（17.010 mm）"
+        ]
+      }
+    ],
+    "segment_count": 3,
+    "admitted_count": 0,
+    "blocked_count": 3,
+    "complete_segment_rate": 0,
+    "all_paths_passed": false,
+    "seconds": 9.340245590996346,
+    "duration_s": 29.89139973715436,
+    "sample_count": 0,
+    "ik_max_mm": 1.3009453937030015e-09,
+    "connecting_motion_repairs": 0,
+    "workpiece_normal_strategy": "each observed region is oriented against the fixed tool separately",
+    "source_strategy": "Wang Shiyu: screen, reason-specific repair, local repair, full acceptance"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_inputs_identical": true,
+  "command_count": 846,
+  "command_targets_and_timing_identical": true,
+  "motion_binding_differences": [
+    "/scene_sha256",
+    "/source_hashes/workstation_model.py",
+    "/sha256"
+  ],
+  "old_contacts": 0,
+  "new_contacts": 0,
+  "same_candidate_count": true,
+  "same_ik_and_collision_call_counts": true
+}

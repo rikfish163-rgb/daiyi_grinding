@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "geometry": {
+    "passed": true,
+    "macro_min_visible_pixels": null,
+    "counts": {
+      "episodes": 1,
+      "views": 6,
+      "objects": 0,
+      "fragments": 0,
+      "adapted_clouds_empty": 6,
+      "normal_false_positive_pixels": 0,
+      "normal_predicted_paths": 0
+    }
+  },
+  "sensor": {
+    "passed": true,
+    "raw_labels_isolated": true,
+    "fixed_camera_and_integrated_encoder_verified": true,
+    "expected_noise_sigma_mm": 0.11988341993255364,
+    "expected_dropout_probability": 0.002974885628788171,
+    "views": [
+      {
+        "index": 0,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.1198296919465065,
+        "measured_dropout_fraction": 0.002933502197265625
+      },
+      {
+        "index": 1,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.12000643461942673,
+        "measured_dropout_fraction": 0.003078460693359375
+      },
+      {
+        "index": 2,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.1198296919465065,
+        "measured_dropout_fraction": 0.0029474894205728797
+      },
+      {
+        "index": 3,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.12009480595588684,
+        "measured_dropout_fraction": 0.0030110677083333703
+      },
+      {
+        "index": 4,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.11991806328296661,
+        "measured_dropout_fraction": 0.003002166748046875
+      },
+      {
+        "index": 5,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.11965295672416687,
+        "measured_dropout_fraction": 0.0029500325520833703
+      }
+    ]
+  }
+}

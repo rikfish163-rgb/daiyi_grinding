@@ -1,0 +1,104 @@
+{
+  "checks": [
+    {
+      "name": "ruff_check",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "seconds": 0.038315347002935596,
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/verification_functional_01/ruff_check.log"
+    },
+    {
+      "name": "ruff_format",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "seconds": 0.025987977998738643,
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/verification_functional_01/ruff_format.log"
+    },
+    {
+      "name": "verify",
+      "command": [
+        "flock",
+        "runs/enterprise_offline_20261123/mujoco.lock",
+        "bash",
+        "scripts/verify.sh"
+      ],
+      "environment": {
+        "MUJOCO_GL": "egl",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      },
+      "started_at": "2026-11-24T12:39:38.291488+08:00",
+      "status": "finished",
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify.log",
+      "returncode": 1,
+      "seconds": 43.81035893000001,
+      "completed_at": "2026-11-24T12:40:22.102065+08:00"
+    },
+    {
+      "name": "ruff_check_after_rss",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "seconds": 0.04170329800001582,
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/verification_functional_01/ruff_check_after_rss.log"
+    },
+    {
+      "name": "ruff_format_after_rss",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "seconds": 0.027068305999932818,
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/verification_functional_01/ruff_format_after_rss.log"
+    },
+    {
+      "name": "verify_after_rss",
+      "command": [
+        "flock",
+        "runs/enterprise_offline_20261123/mujoco.lock",
+        "bash",
+        "scripts/verify.sh"
+      ],
+      "environment": {
+        "MUJOCO_GL": "egl",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      },
+      "started_at": "2026-11-24T12:46:34.321732+08:00",
+      "status": "finished",
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/verification_functional_01/verify_after_rss.log",
+      "returncode": 0,
+      "seconds": 44.23507259600001,
+      "completed_at": "2026-11-24T12:47:18.556989+08:00"
+    }
+  ]
+}

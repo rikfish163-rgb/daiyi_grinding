@@ -1,0 +1,9 @@
+{
+  "alignment_passed": false,
+  "enterprise_measured": false,
+  "name": "unobserved_landmark_rotation",
+  "verdict": "rejected",
+  "rejection_reason": "unobserved_landmark_rotation",
+  "expected": "unobserved_landmark_rotation",
+  "behaved_as_expected": true
+}

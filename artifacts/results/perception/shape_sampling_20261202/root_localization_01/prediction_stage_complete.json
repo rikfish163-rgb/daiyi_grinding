@@ -1,0 +1,198 @@
+{
+  "stage": "all predictions saved before any held-out root parse",
+  "model_sha256": "908fa993fad600ac9f2460f7dd80f6e344675720f119b5cb16654496a1626921",
+  "prediction_files": [
+    {
+      "path": "predictions/021_test_overview_d01_s6004/full/geometry.npz",
+      "sha256": "de0845d6d04f457bd26d75db6c05734fe2bf4beac1ee9856e766a9b73ce23e57"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6004/full/learning.npz",
+      "sha256": "410b64e2da3e740f8ac90713d34d41a48b4ece3c709f3ac41cff315c706e2803"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6004/voxel_2mm/geometry.npz",
+      "sha256": "ab622df3f5aa5991b8097819babbdcfceeb860b78fc9ad38ea5d9c7741c57b24"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6004/voxel_2mm/learning.npz",
+      "sha256": "3e306e65e1a2bb49d2b00e9da1bec8e7bd1cf8da5eebb46398fb669df80cd1d2"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6004/voxel_2mm_gap/geometry.npz",
+      "sha256": "0f9186ab5a866cdc2b2fcc3d6b54523a1055e622f6375e66c24491c24c36114d"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6004/voxel_2mm_gap/learning.npz",
+      "sha256": "0610fcf8224b53c922669ee75342d2cb34c5bda44e71a043c70655c43812255c"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6008/full/geometry.npz",
+      "sha256": "8f5c567d955a1c7a19902acffb31d8b531d1c099e3ae51c9aab2587996409c56"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6008/full/learning.npz",
+      "sha256": "668b54c02767164d7e6b40c73e6a1d428c325dcf2502e65a604b7ccab507ee58"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6008/voxel_2mm/geometry.npz",
+      "sha256": "13543747a954bdf39e28ad8e6dba69b28fc11c933bca3450c61879f1d9ff9c28"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6008/voxel_2mm/learning.npz",
+      "sha256": "9965aedc50660b8cab3d40f9b22114633b941470786a81d18fb36f9f51a28816"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6008/voxel_2mm_gap/geometry.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6008/voxel_2mm_gap/learning.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6012/full/geometry.npz",
+      "sha256": "a81b6d171dd6d18ecf675cee9f08a1b0feb4aa24a85ea9dcc4fcc832a95c9302"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6012/full/learning.npz",
+      "sha256": "a3baa5b170aa2ab76fb78a57e2e0ccbaeb7d76ec17d8c1a87411c710bb2b7847"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6012/voxel_2mm/geometry.npz",
+      "sha256": "45c9bc9792929e1e4ed04573f160eb7ec551b2fa91e5d0d881548b4ff8883e0d"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6012/voxel_2mm/learning.npz",
+      "sha256": "22befc9f3757b218ad0de7b30cad93be6f4dd7c909d687941655bb2f9ab868ae"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6012/voxel_2mm_gap/geometry.npz",
+      "sha256": "d28e19236ca213a6547110762aa9a27e099d0b9e3874e9f447b441e9b6d06aa6"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6012/voxel_2mm_gap/learning.npz",
+      "sha256": "a318b71c334665cb740ce0060f487a43abba2d78bce6b066a15c72f160150654"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6016/full/geometry.npz",
+      "sha256": "3e0c0c4c2f40a517807ebb807e5514a09898213974b5cae3c8aaf77d26c6abe2"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6016/full/learning.npz",
+      "sha256": "673cfa9fcb83b0db61e52a843c9c1e0359a2c84592e0a9931cd3759e87e24b5d"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6016/voxel_2mm/geometry.npz",
+      "sha256": "14be51750dafc1af47d52b765a960ce2f9e58189594e583b0a07fd3aca8375ec"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6016/voxel_2mm/learning.npz",
+      "sha256": "79e70a0e47c4e133a2e4f8a0ca5e2b2fd36843acbfdd5de444bcb5de4b606f38"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6016/voxel_2mm_gap/geometry.npz",
+      "sha256": "f870753d8fe12cf313f45d6c92b7909275411c724d9b4b573c8be26653ec6d17"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6016/voxel_2mm_gap/learning.npz",
+      "sha256": "90280b759b66fd3cff5d366fdc1efb3668e2ade14729cbf6a880dafee1f66d6a"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6020/full/geometry.npz",
+      "sha256": "74ec8c94d9c429ddfa4bf6d8ad42b3753817703da8152e0e990d9baab88ca0f8"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6020/full/learning.npz",
+      "sha256": "3658000f555bf42ad0bbee03f13c1dc6678b792057ef9c71dfc416190a86f701"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6020/voxel_2mm/geometry.npz",
+      "sha256": "1624ec8f7e3f026d87edf96a7d21982dc11acab3e7a0255881f5b58d9b1edff6"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6020/voxel_2mm/learning.npz",
+      "sha256": "662a6b4118db1170a776553511fb1ceecd13e4288961f04361777a820e16548b"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6020/voxel_2mm_gap/geometry.npz",
+      "sha256": "54a88cdf75057843d7442eb9000d15bc268177138654fa66c716a09365f43f7c"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6020/voxel_2mm_gap/learning.npz",
+      "sha256": "f1d3ea718fe2aff3bd4427c4b994b62ecce4067b41f29bb3181ef60b136c880d"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6024/full/geometry.npz",
+      "sha256": "8224e47420fcd9445be98e0410a4a8bce8e65c6d12444f2899bb486ce6cbb58e"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6024/full/learning.npz",
+      "sha256": "ff9bc786bfe48d52896055b7ae77e01a058b646c0d07b9270afa4a58fa046891"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6024/voxel_2mm/geometry.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6024/voxel_2mm/learning.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6024/voxel_2mm_gap/geometry.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "predictions/021_test_overview_d01_s6024/voxel_2mm_gap/learning.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/097_clean_CAD/geometry.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/097_clean_CAD/learning.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/097_noisy_CAD/geometry.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/097_noisy_CAD/learning.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/097_noisy_CAD_outward_1_2mm/geometry.npz",
+      "sha256": "13267df924d4521e24612428d1ae2a5479eea646bd6b49d54aa21865e7d5f944"
+    },
+    {
+      "path": "normal_controls/097_noisy_CAD_outward_1_2mm/learning.npz",
+      "sha256": "e09acb50b052317f88644964af0c5eeccc6d370a1cfe9bfd41d0af7a81933137"
+    },
+    {
+      "path": "normal_controls/021_clean_CAD/geometry.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/021_clean_CAD/learning.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/021_noisy_CAD/geometry.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/021_noisy_CAD/learning.npz",
+      "sha256": "562f1f64c4be99b40ef7d27231e8bfc79242904fc6ed6dc8451c126763cf8a14"
+    },
+    {
+      "path": "normal_controls/021_noisy_CAD_outward_1_2mm/geometry.npz",
+      "sha256": "cf353ef29173bcb9fe8b74de85dd6c0f1b2aa80c11692ca6aee55fb57bf6872f"
+    },
+    {
+      "path": "normal_controls/021_noisy_CAD_outward_1_2mm/learning.npz",
+      "sha256": "811b0efa4ecc84bbbdfee1bdc063ecdd21bbebfb251e0466476d3fe1d7f132a3"
+    }
+  ]
+}

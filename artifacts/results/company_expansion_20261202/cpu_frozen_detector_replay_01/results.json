@@ -1,0 +1,656 @@
+{
+  "scope": "CPU reload of frozen deployed detector on fixed local held-out views and every abstention; confusion-count comparison, not a pixel-identity proof",
+  "ontology": [
+    "background",
+    "seam",
+    "burr"
+  ],
+  "model_sha256": "cf8a421b894132188a90d4186539d87da05aba02efb002843edf129ce18d562c",
+  "threshold": 0.6,
+  "views": 16,
+  "abstentions": 8,
+  "eligible": 8,
+  "same_confusion_count_views": 16,
+  "records": [
+    {
+      "sample_id": "021_test_s2027090000_d01_local_fov_pre",
+      "state": "pre",
+      "abstained": false,
+      "cpu": [
+        [
+          109263,
+          0,
+          0
+        ],
+        [
+          861,
+          468,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          109263,
+          0,
+          0
+        ],
+        [
+          861,
+          468,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "021_test_s2027090000_d01_local_fov_rough_residual",
+      "state": "rough_residual",
+      "abstained": false,
+      "cpu": [
+        [
+          109796,
+          0,
+          0
+        ],
+        [
+          796,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          109796,
+          0,
+          0
+        ],
+        [
+          796,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "021_test_s2027090000_d01_local_fov_thin_stock",
+      "state": "thin_stock",
+      "abstained": false,
+      "cpu": [
+        [
+          110023,
+          0,
+          0
+        ],
+        [
+          569,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          110023,
+          0,
+          0
+        ],
+        [
+          569,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "021_test_s2027090000_d01_local_fov_normal",
+      "state": "normal",
+      "abstained": false,
+      "cpu": [
+        [
+          110592,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          110592,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03_test_s2027120000_d01_local_fov_pre",
+      "state": "pre",
+      "abstained": false,
+      "cpu": [
+        [
+          109752,
+          65,
+          41
+        ],
+        [
+          242,
+          437,
+          55
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          109752,
+          65,
+          41
+        ],
+        [
+          242,
+          437,
+          55
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03_test_s2027120000_d01_local_fov_rough_residual",
+      "state": "rough_residual",
+      "abstained": false,
+      "cpu": [
+        [
+          110089,
+          93,
+          1
+        ],
+        [
+          352,
+          57,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          110089,
+          93,
+          1
+        ],
+        [
+          352,
+          57,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03_test_s2027120000_d01_local_fov_thin_stock",
+      "state": "thin_stock",
+      "abstained": false,
+      "cpu": [
+        [
+          110375,
+          17,
+          0
+        ],
+        [
+          200,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          110375,
+          17,
+          0
+        ],
+        [
+          200,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03_test_s2027120000_d01_local_fov_normal",
+      "state": "normal",
+      "abstained": false,
+      "cpu": [
+        [
+          110576,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          110576,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120004_d03_local_fov_pre",
+      "state": "pre",
+      "abstained": true,
+      "cpu": [
+        [
+          100217,
+          0,
+          0
+        ],
+        [
+          10375,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          100217,
+          0,
+          0
+        ],
+        [
+          10375,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120004_d03_local_fov_rough_residual",
+      "state": "rough_residual",
+      "abstained": true,
+      "cpu": [
+        [
+          103067,
+          0,
+          0
+        ],
+        [
+          7525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          103067,
+          0,
+          0
+        ],
+        [
+          7525,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120004_d03_local_fov_thin_stock",
+      "state": "thin_stock",
+      "abstained": true,
+      "cpu": [
+        [
+          105275,
+          0,
+          0
+        ],
+        [
+          5317,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          105275,
+          0,
+          0
+        ],
+        [
+          5317,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120004_d03_local_fov_normal",
+      "state": "normal",
+      "abstained": true,
+      "cpu": [
+        [
+          110592,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          110592,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120044_d03_local_fov_pre",
+      "state": "pre",
+      "abstained": true,
+      "cpu": [
+        [
+          101581,
+          0,
+          0
+        ],
+        [
+          9011,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          101581,
+          0,
+          0
+        ],
+        [
+          9011,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120044_d03_local_fov_rough_residual",
+      "state": "rough_residual",
+      "abstained": true,
+      "cpu": [
+        [
+          103384,
+          0,
+          0
+        ],
+        [
+          7208,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          103384,
+          0,
+          0
+        ],
+        [
+          7208,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120044_d03_local_fov_thin_stock",
+      "state": "thin_stock",
+      "abstained": true,
+      "cpu": [
+        [
+          104934,
+          0,
+          0
+        ],
+        [
+          5658,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          104934,
+          0,
+          0
+        ],
+        [
+          5658,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    },
+    {
+      "sample_id": "s03v004_test_s2027120044_d03_local_fov_normal",
+      "state": "normal",
+      "abstained": true,
+      "cpu": [
+        [
+          110592,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "gpu": [
+        [
+          110592,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_absolute_count_difference": 0
+    }
+  ]
+}

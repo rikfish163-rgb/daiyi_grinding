@@ -1,0 +1,89 @@
+{
+  "scope": "archived synthetic RGB-D; detection and contact-path replay",
+  "new_mujoco_runs": 0,
+  "truth_used_for_inference": false,
+  "detectors": {
+    "before": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/scenarios/small_development_02/source_snapshot/thin_reference.py",
+    "after": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/perception_01/thin_reference_after.py"
+  },
+  "scenarios": [
+    {
+      "scenario": "normal_baseline_seed97101",
+      "frames": 6,
+      "before": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1685630,
+        "f1": null,
+        "detections": 0,
+        "review_detections": 0,
+        "candidate_paths": 0,
+        "missing_selected_pixels": 0
+      },
+      "after": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1685630,
+        "f1": null,
+        "detections": 0,
+        "review_detections": 0,
+        "candidate_paths": 0,
+        "missing_selected_pixels": 0
+      }
+    },
+    {
+      "scenario": "interrupted_low_seed97101",
+      "frames": 6,
+      "before": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 144,
+        "tn": 1685486,
+        "f1": 0.0,
+        "detections": 0,
+        "review_detections": 0,
+        "candidate_paths": 0,
+        "missing_selected_pixels": 0
+      },
+      "after": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 144,
+        "tn": 1685486,
+        "f1": 0.0,
+        "detections": 0,
+        "review_detections": 0,
+        "candidate_paths": 0,
+        "missing_selected_pixels": 0
+      }
+    },
+    {
+      "scenario": "flash_thick_seed97101",
+      "frames": 6,
+      "before": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2072,
+        "tn": 1683563,
+        "f1": 0.0,
+        "detections": 6,
+        "review_detections": 6,
+        "candidate_paths": 0,
+        "missing_selected_pixels": 0
+      },
+      "after": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2072,
+        "tn": 1683563,
+        "f1": 0.0,
+        "detections": 6,
+        "review_detections": 6,
+        "candidate_paths": 0,
+        "missing_selected_pixels": 0
+      }
+    }
+  ]
+}

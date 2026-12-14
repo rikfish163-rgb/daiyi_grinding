@@ -1,0 +1,35 @@
+[
+  {
+    "epoch": 1,
+    "step": 2518,
+    "mean_training_loss": 0.8947916401341569,
+    "train_views_presented": 30216,
+    "validation_views": 2880,
+    "selected_threshold": 0.75,
+    "validation_macro_class_f1": 0.5940504977193695,
+    "validation_foreground_f1": 0.6751676103166939,
+    "normal_fp_pixels": 38996
+  },
+  {
+    "epoch": 2,
+    "step": 5036,
+    "mean_training_loss": 0.6901891017014589,
+    "train_views_presented": 30216,
+    "validation_views": 2880,
+    "selected_threshold": 0.45,
+    "validation_macro_class_f1": 0.7156696751886422,
+    "validation_foreground_f1": 0.7683361382434983,
+    "normal_fp_pixels": 48488
+  },
+  {
+    "epoch": 3,
+    "step": 7554,
+    "mean_training_loss": 0.5938089667472506,
+    "train_views_presented": 30216,
+    "validation_views": 2880,
+    "selected_threshold": 0.6,
+    "validation_macro_class_f1": 0.7322481461986841,
+    "validation_foreground_f1": 0.7711571238399575,
+    "normal_fp_pixels": 71049
+  }
+]

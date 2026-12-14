@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "original_archive_count": 4,
+  "total_verified_bytes": 16305494551,
+  "originals": {
+    "public_data/downloads/kaggle_casting.zip": {
+      "bytes": 104965698,
+      "sha256": "a11236976a65d77edd41fa3f8a2803a583157bd7401efc5e7ef5532cf3a00437"
+    },
+    "public_data/downloads/btad.zip": {
+      "bytes": 1229193337,
+      "sha256": "461c9387e515bfed41ecaae07c50cf6b10def647b36c9e31d239ab2736b10d2a"
+    },
+    "public_data/downloads/msdd.rar": {
+      "bytes": 9785811363,
+      "sha256": "33134875bd3b955812618eb2f323d1086b43a14554de4938283bb2e9597ba8cd"
+    },
+    "public_3d_adam/adam3d_cropped.zip": {
+      "bytes": 5185524153,
+      "sha256": "ffc4c52afa1566a4165c42300c21758ec8292ff04305c65e81e830abb8200c36"
+    }
+  }
+}

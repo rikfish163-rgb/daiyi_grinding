@@ -1,0 +1,55 @@
+{
+  "lint_passed": true,
+  "ui_syntax_passed": true,
+  "team_tests": {
+    "passed": true,
+    "log": "test_ascii_binary_and_compressed_keep_units_nan_and_original_rows (test_team_data_reuse.PointCloudContractTests.test_ascii_binary_and_compressed_keep_units_nan_and_original_rows) ... ok\ntest_metric_scan_control_measures_added_stock_without_marking_it_real (test_team_data_reuse.PointCloudContractTests.test_metric_scan_control_measures_added_stock_without_marking_it_real) ... ok\ntest_planar_normal_anchors_cannot_verify_six_dof_registration (test_team_data_reuse.PointCloudContractTests.test_planar_normal_anchors_cannot_verify_six_dof_registration) ... ok\ntest_unknown_scan_cannot_be_called_real_097_calibration (test_team_data_reuse.PointCloudContractTests.test_unknown_scan_cannot_be_called_real_097_calibration) ... ok\ntest_joint_dimensions_and_train_only_sampling_are_preserved (test_team_data_reuse.TeamPriorTests.test_joint_dimensions_and_train_only_sampling_are_preserved) ... ok\ntest_original_backprojection_uses_current_pixel_convention_and_mm (test_team_data_reuse.TeamPriorTests.test_original_backprojection_uses_current_pixel_convention_and_mm) ... ok\ntest_sensor_component_is_shared_by_entity_and_legacy_has_no_prior (test_team_data_reuse.TeamPriorTests.test_sensor_component_is_shared_by_entity_and_legacy_has_no_prior) ... ok\ntest_verified_team_profile_remains_a_train_prior_with_unverified_mold_lines (test_team_data_reuse.TeamPriorTests.test_verified_team_profile_remains_a_train_prior_with_unverified_mold_lines) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 6.509s\n\nOK\n"
+  },
+  "full_suite_log": "verify_memory_fix.log",
+  "full_suite_tests": 87,
+  "full_suite_status": {
+    "pid": 507572,
+    "code": 0,
+    "signal": null
+  },
+  "memory_regression": {
+    "frames": 5000,
+    "mesh_vertices": 6000,
+    "stock_snapshot_count": 1,
+    "frames_dropped": 0,
+    "already_compact_roundtrip": "passed",
+    "immutable_stock_snapshots": "passed"
+  },
+  "final_source_lint_passed": true,
+  "final_ui_syntax_passed": true,
+  "local_document_links": {
+    "documents": [
+      "README.md",
+      "HANDOFF.md",
+      "docs/team_data_reuse_20261121.md",
+      "docs/workstation_simulation.md",
+      "docs/casting_synthesis_20261120.md"
+    ],
+    "broken_links": []
+  },
+  "final_batch_validation": "team_prior_batch_final_02/validation.json",
+  "complete_dynamics_record": "mixed_team_prior_closed_loop_02/result.json",
+  "ui_record": "ui_record.json",
+  "source_version_verification": {
+    "current_run": true,
+    "current_batch_with_generation_module": true,
+    "generation_extra_key": "casting_synthesis.py"
+  },
+  "browser_verification": "browser_verification.json",
+  "proof_screenshot": "workstation_team_prior_ui.png",
+  "current_server": {
+    "url": "http://127.0.0.1:8848/",
+    "record": "f016807998e04d75a720e7b37f74ac55",
+    "profile": "team_prior_20261121",
+    "robot_executed": true,
+    "task_status": "partial",
+    "motion_gate_passed": false
+  },
+  "real_097_calibration_completed": false,
+  "outstanding_input": "Yang raw point cloud with units, verified part identity, normal anchors/pose and confirmed roots"
+}

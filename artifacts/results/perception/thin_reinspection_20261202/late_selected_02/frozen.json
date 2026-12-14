@@ -1,0 +1,39 @@
+{
+  "completed": true,
+  "winner": "late_no_prior_ablation",
+  "model_sha256": "43602831a7760717b21381c503c6bfb6e5d2369273d3411327dd48a468b414ab",
+  "val_index_sha256": "928abd5e792824f36353efcfdae55886c80be97ba17368703988194ee23016b1",
+  "rankings": {
+    "early_temporal": {
+      "threshold": 0.65,
+      "min_area": 128,
+      "mean_group_f1": 0.3483359638880283,
+      "worst_normal_pixel_rate": 0.0011764965920781894,
+      "worst_normal_alarm_rate": 0.09259259259259259,
+      "target_excess": 0.0,
+      "model_sha256": "d3bce6c2cdcc6da2ba796dc64ead0e110756408d453cee5c7bc6286fc75141b2",
+      "file": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/fit_01/model.pt"
+    },
+    "late_specialist": {
+      "threshold": 0.93,
+      "min_area": 48,
+      "mean_group_f1": 0.37994028667095436,
+      "worst_normal_pixel_rate": 0.0010325741865997943,
+      "worst_normal_alarm_rate": 0.24074074074074073,
+      "target_excess": 0.0,
+      "model_sha256": "5f729e948c58651db4f51609ccf8ef6ddc057f881e712754692f6f8e0fac5123",
+      "file": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/late_fit_02/model.pt"
+    },
+    "late_no_prior_ablation": {
+      "threshold": 0.76,
+      "min_area": 12,
+      "mean_group_f1": 0.4214654099694348,
+      "worst_normal_pixel_rate": 0.0004386326249571331,
+      "worst_normal_alarm_rate": 0.11728395061728394,
+      "target_excess": 0.0,
+      "model_sha256": "9f54dce182b2f03cd28dd86e72c67d40b50d6e08eac7ed5eea76cd124ba3d914",
+      "file": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/thin_reinspection_20261202/fit_post_only/model.pt"
+    }
+  },
+  "scope": "only when the thick pre-grind observation is unavailable"
+}

@@ -1,0 +1,51 @@
+{
+  "dataset": "kaggle_casting",
+  "outcomes": [
+    {
+      "images": 210,
+      "positive": 114,
+      "negative": 96,
+      "tp": 113,
+      "fp": 0,
+      "fn": 1,
+      "tn": 96,
+      "accuracy": 0.9952380952380953,
+      "precision": 1.0,
+      "recall": 0.9912280701754386,
+      "f1": 0.9955947136563876,
+      "auroc": 0.9996345029239766,
+      "average_precision": 0.999702646446625,
+      "threshold": 0.3850971306844275,
+      "category": "impeller",
+      "train_images": 897,
+      "validation_images": 193
+    }
+  ],
+  "split_roles": {
+    "train": 897,
+    "validation": 193,
+    "test": 210
+  },
+  "duplicate_match_edges": 0,
+  "splits_sha256": "672aabd32fee15e286ccb81599782c72ef8ad96b1a027508a86f45afd2ab0c21",
+  "predictions_sha256": "8a4c8a59c619c256f611e99181b0e81a50990571dd08c3925377546e7c80b450",
+  "source_sha256": "c22f7ddc63fd1b19ab92acf4d5ff7808366e9b208862f639dbcac871691f2f15",
+  "elapsed_seconds": 14.896199182999908,
+  "runtime": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "numpy": "2.5.5"
+  },
+  "scope": {
+    "labels": "original_author_image_labels",
+    "real_image_holdout": true,
+    "synthetic_training_real_test": false,
+    "same_specimen_disjointness": "unknown",
+    "arbitrary_crop_disjointness": "unknown",
+    "no_detected_image_family_overlap": true,
+    "burr_segmentation": false,
+    "millimetre_geometry": false,
+    "enterprise_three_paired_measurements": false,
+    "commercial_eligible_data": false
+  }
+}

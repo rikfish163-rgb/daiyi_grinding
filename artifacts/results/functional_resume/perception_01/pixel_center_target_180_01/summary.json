@@ -1,0 +1,4349 @@
+{
+  "case": "casting_interrupted",
+  "seed": 97101,
+  "width": 3200,
+  "height": 2400,
+  "angle_deg": 180,
+  "raw_acquisitions": 9,
+  "raw_noise_sigma_mm": 0.11988341993255364,
+  "dropout_probability": 0.002974885628788171,
+  "runtime_framebuffer": {
+    "offwidth": 3200,
+    "offheight": 2400
+  },
+  "target_bounds_m": [
+    [
+      0.08403610265713994,
+      0.14288778301046007,
+      0.35899966043688214
+    ],
+    [
+      0.08816325193606608,
+      0.14851006564831343,
+      0.36299974750032354
+    ]
+  ],
+  "records": {
+    "single_before": {
+      "detections": [
+        {
+          "id": 48,
+          "kind": "burr",
+          "pixels": 47,
+          "length_mm": 6.32014491010891,
+          "width_mm": 0.6822344840319838,
+          "height_mm": 0.8986353874206543,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1022,
+            1290,
+            1036,
+            1309
+          ],
+          "normal_height_mm": 0.5311830493293523
+        },
+        {
+          "id": 51,
+          "kind": "burr",
+          "pixels": 25,
+          "length_mm": 3.536991078668633,
+          "width_mm": 0.48241263001832113,
+          "height_mm": 0.6810188293457031,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1050,
+            1335,
+            1056,
+            1348
+          ],
+          "normal_height_mm": 0.4546637988559917
+        },
+        {
+          "id": 54,
+          "kind": "burr",
+          "pixels": 9,
+          "length_mm": 2.6661568428237765,
+          "width_mm": 0.48241263001832113,
+          "height_mm": 0.5922555923461914,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1063,
+            1383,
+            1065,
+            1393
+          ],
+          "normal_height_mm": 0.3814364230764718
+        }
+      ],
+      "paths": [
+        {
+          "detection_id": 48,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.09668715384798472,
+              0.11696603115842062,
+              0.36099997797662764
+            ],
+            [
+              0.09611485861525688,
+              0.1179197917867782,
+              0.36099996169502707
+            ],
+            [
+              0.09552027862267147,
+              0.1189151687432144,
+              0.36099991053307295
+            ],
+            [
+              0.09491489897611809,
+              0.11993877964883153,
+              0.3609998179194452
+            ],
+            [
+              0.09431991522062898,
+              0.1209553446754289,
+              0.360999782363053
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09668715384798472,
+              0.11696603115842062,
+              0.36099997797662764
+            ],
+            [
+              0.09611485861525688,
+              0.1179197917867782,
+              0.36099996169502707
+            ],
+            [
+              0.09552027862267147,
+              0.1189151687432144,
+              0.36099991053307295
+            ],
+            [
+              0.09491489897611809,
+              0.11993877964883153,
+              0.3609998179194452
+            ],
+            [
+              0.09431991522062898,
+              0.1209553446754289,
+              0.360999782363053
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.0966871550618206,
+              0.11696605391182358,
+              0.3614500415960092
+            ],
+            [
+              0.09625658454067954,
+              0.11769737697721856,
+              0.36150920173621814
+            ],
+            [
+              0.09557356040085076,
+              0.1187951035330655,
+              0.3615165408821329
+            ],
+            [
+              0.09476245292437298,
+              0.1201543943738568,
+              0.3615265307931824
+            ],
+            [
+              0.09431991655146346,
+              0.12095536962197548,
+              0.3614932264897022
+            ]
+          ],
+          "normal": [
+            2.6970317634787124e-06,
+            5.055597017035187e-05,
+            0.9999999987184099
+          ],
+          "normal_height_mm": 0.5311830493293523,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 5,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": false,
+            "surface_eligible_points": 0,
+            "surface_cloud": {
+              "input_points": 1229,
+              "roi_points": 47,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 44,
+              "statistical_outliers_removed": 0,
+              "retained_points": 44,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.13183512499484004,
+            "correction_max_mm": 0.2640425327503458,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 24,
+            "converged": true,
+            "primal_residual_mm": 3.306752130978604e-05,
+            "dual_residual_mm": 0.0001462649721950446,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 5,
+              "step_rms_mm": 1.1973630337258687,
+              "step_max_mm": 1.5828978471943878,
+              "step_p95_mm": 1.5393943627399354,
+              "step_within_phase_rms_mm": 1.1973630337258687,
+              "second_difference_rms_mm": 0.49341191223315434,
+              "second_difference_max_mm": 0.6689982069851915,
+              "second_difference_p95_mm": 0.6465940261196388,
+              "second_difference_within_phase_rms_mm": 0.49341191223315434,
+              "third_difference_rms_mm": 0.6875044462665602,
+              "third_difference_max_mm": 0.9585744416994914,
+              "third_difference_p95_mm": 0.9187789488306841,
+              "third_difference_within_phase_rms_mm": 0.6875044462665602
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 5,
+              "step_rms_mm": 1.160081436532382,
+              "step_max_mm": 1.1892282410583397,
+              "step_p95_mm": 1.1875265670904296,
+              "step_within_phase_rms_mm": 1.160081436532382,
+              "second_difference_rms_mm": 0.033166433600044294,
+              "second_difference_max_mm": 0.047207302669072145,
+              "second_difference_p95_mm": 0.045509465930441285,
+              "second_difference_within_phase_rms_mm": 0.033166433600044294,
+              "third_difference_rms_mm": 0.031661597077206075,
+              "third_difference_max_mm": 0.0411572319963648,
+              "third_difference_p95_mm": 0.03998112392412115,
+              "third_difference_within_phase_rms_mm": 0.031661597077206075
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 5,
+                "step_rms_mm": 1.160081436532382,
+                "step_max_mm": 1.1892282410583397,
+                "step_p95_mm": 1.1875265670904296,
+                "step_within_phase_rms_mm": 1.160081436532382,
+                "second_difference_rms_mm": 0.033166433600044294,
+                "second_difference_max_mm": 0.047207302669072145,
+                "second_difference_p95_mm": 0.045509465930441285,
+                "second_difference_within_phase_rms_mm": 0.033166433600044294,
+                "third_difference_rms_mm": 0.031661597077206075,
+                "third_difference_max_mm": 0.0411572319963648,
+                "third_difference_p95_mm": 0.03998112392412115,
+                "third_difference_within_phase_rms_mm": 0.031661597077206075
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1229,
+              "roi_points": 47,
+              "nonroi_points": 1182,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 0,
+            "surface_final_query_exterior_violation_mean_mm": null,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 1
+        },
+        {
+          "detection_id": 51,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.08997700006826341,
+              0.13027984084420857,
+              0.3610000058915063
+            ],
+            [
+              0.08967639677417326,
+              0.13106596310869037,
+              0.3610000121032995
+            ],
+            [
+              0.08936944971640665,
+              0.13186867828138155,
+              0.3610000270756864
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.08997700006826341,
+              0.13027984084420857,
+              0.3610000058915063
+            ],
+            [
+              0.08967639677417326,
+              0.13106596310869037,
+              0.3610000121032995
+            ],
+            [
+              0.08936944971640665,
+              0.13186867828138155,
+              0.3610000270756864
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.08997699978062493,
+              0.1302798352395295,
+              0.3614949243338677
+            ],
+            [
+              0.08972683014483361,
+              0.13093404235799277,
+              0.36146355216246834
+            ],
+            [
+              0.08936944946652574,
+              0.13186867341241432,
+              0.36142997884377526
+            ]
+          ],
+          "normal": [
+            -5.81183577583864e-07,
+            -1.1324449863024811e-05,
+            0.9999999999357095
+          ],
+          "normal_height_mm": 0.4546637988559917,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 3,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": false,
+            "surface_eligible_points": 0,
+            "surface_cloud": {
+              "input_points": 982,
+              "roi_points": 25,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 24,
+              "statistical_outliers_removed": 0,
+              "retained_points": 24,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.04707588619674446,
+            "correction_max_mm": 0.14122765859023337,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 22,
+            "converged": true,
+            "primal_residual_mm": 7.832010689761925e-05,
+            "dual_residual_mm": 0.0001834615725964295,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 3,
+              "step_rms_mm": 0.8636627828707588,
+              "step_max_mm": 1.000627533243711,
+              "step_p95_mm": 0.9856165558063604,
+              "step_within_phase_rms_mm": 0.8636627828707588,
+              "second_difference_rms_mm": 0.3002195493248542,
+              "second_difference_max_mm": 0.3002195493248542,
+              "second_difference_p95_mm": 0.3002195493248542,
+              "second_difference_within_phase_rms_mm": 0.3002195493248542,
+              "third_difference_rms_mm": 0.0,
+              "third_difference_max_mm": 0.0,
+              "third_difference_p95_mm": 0.0,
+              "third_difference_within_phase_rms_mm": 0.0
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 3,
+              "step_rms_mm": 0.8505641363546776,
+              "step_max_mm": 0.8593998748750157,
+              "step_p95_mm": 0.8585116632694528,
+              "step_within_phase_rms_mm": 0.8505641363546776,
+              "second_difference_rms_mm": 0.017764232144387385,
+              "second_difference_max_mm": 0.017764232144387385,
+              "second_difference_p95_mm": 0.017764232144387385,
+              "second_difference_within_phase_rms_mm": 0.017764232144387385,
+              "third_difference_rms_mm": 0.0,
+              "third_difference_max_mm": 0.0,
+              "third_difference_p95_mm": 0.0,
+              "third_difference_within_phase_rms_mm": 0.0
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 3,
+                "step_rms_mm": 0.8505641363546776,
+                "step_max_mm": 0.8593998748750157,
+                "step_p95_mm": 0.8585116632694528,
+                "step_within_phase_rms_mm": 0.8505641363546776,
+                "second_difference_rms_mm": 0.017764232144387385,
+                "second_difference_max_mm": 0.017764232144387385,
+                "second_difference_p95_mm": 0.017764232144387385,
+                "second_difference_within_phase_rms_mm": 0.017764232144387385,
+                "third_difference_rms_mm": 0.0,
+                "third_difference_max_mm": 0.0,
+                "third_difference_p95_mm": 0.0,
+                "third_difference_within_phase_rms_mm": 0.0
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 982,
+              "roi_points": 25,
+              "nonroi_points": 957,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 0,
+            "surface_final_query_exterior_violation_mean_mm": null,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 2
+        },
+        {
+          "detection_id": 54,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.08643418950292672,
+              0.14371177038574426,
+              0.36099982505658096
+            ],
+            [
+              0.08630434985833078,
+              0.1443547934973762,
+              0.36099978638163505
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.08643418950292672,
+              0.14371177038574426,
+              0.36099982505658096
+            ],
+            [
+              0.08630434985833078,
+              0.1443547934973762,
+              0.36099978638163505
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.0864341901730279,
+              0.14371179421273372,
+              0.3613930799867551
+            ],
+            [
+              0.08630435050826997,
+              0.14435481660745944,
+              0.3613812090611718
+            ]
+          ],
+          "normal": [
+            1.7039867239903648e-06,
+            6.058916902037945e-05,
+            0.9999999981630245
+          ],
+          "normal_height_mm": 0.3814364230764718,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 2,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": false,
+            "surface_eligible_points": 0,
+            "surface_cloud": {
+              "input_points": 871,
+              "roi_points": 9,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 8,
+              "statistical_outliers_removed": 0,
+              "retained_points": 8,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.0,
+            "correction_max_mm": 0.0,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 1,
+            "converged": true,
+            "primal_residual_mm": 0.0,
+            "dual_residual_mm": 0.0,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 2,
+              "step_rms_mm": 0.656000805760442,
+              "step_max_mm": 0.656000805760442,
+              "step_p95_mm": 0.656000805760442,
+              "step_within_phase_rms_mm": 0.656000805760442,
+              "second_difference_rms_mm": 0.0,
+              "second_difference_max_mm": 0.0,
+              "second_difference_p95_mm": 0.0,
+              "second_difference_within_phase_rms_mm": 0.0,
+              "third_difference_rms_mm": 0.0,
+              "third_difference_max_mm": 0.0,
+              "third_difference_p95_mm": 0.0,
+              "third_difference_within_phase_rms_mm": 0.0
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 2,
+              "step_rms_mm": 0.656000805760442,
+              "step_max_mm": 0.656000805760442,
+              "step_p95_mm": 0.656000805760442,
+              "step_within_phase_rms_mm": 0.656000805760442,
+              "second_difference_rms_mm": 0.0,
+              "second_difference_max_mm": 0.0,
+              "second_difference_p95_mm": 0.0,
+              "second_difference_within_phase_rms_mm": 0.0,
+              "third_difference_rms_mm": 0.0,
+              "third_difference_max_mm": 0.0,
+              "third_difference_p95_mm": 0.0,
+              "third_difference_within_phase_rms_mm": 0.0
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 2,
+                "step_rms_mm": 0.656000805760442,
+                "step_max_mm": 0.656000805760442,
+                "step_p95_mm": 0.656000805760442,
+                "step_within_phase_rms_mm": 0.656000805760442,
+                "second_difference_rms_mm": 0.0,
+                "second_difference_max_mm": 0.0,
+                "second_difference_p95_mm": 0.0,
+                "second_difference_within_phase_rms_mm": 0.0,
+                "third_difference_rms_mm": 0.0,
+                "third_difference_max_mm": 0.0,
+                "third_difference_p95_mm": 0.0,
+                "third_difference_within_phase_rms_mm": 0.0
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 871,
+              "roi_points": 9,
+              "nonroi_points": 862,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 0,
+            "surface_final_query_exterior_violation_mean_mm": null,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 3
+        }
+      ],
+      "noise_sigma_mm": 0.11991801875410601,
+      "support_threshold_mm": 0.29979504688526504,
+      "seed_threshold_mm": 0.47967207501642406,
+      "target": {
+        "support_pixels": 10,
+        "strong_seed_pixels": 3,
+        "selected_pixels": 8,
+        "detection_ids": [
+          54
+        ],
+        "paths": [
+          {
+            "detection_id": 54,
+            "kind": "burr",
+            "xyz": [
+              [
+                0.08643418950292672,
+                0.14371177038574426,
+                0.36099982505658096
+              ],
+              [
+                0.08630434985833078,
+                0.1443547934973762,
+                0.36099978638163505
+              ]
+            ],
+            "nominal_xyz": [
+              [
+                0.08643418950292672,
+                0.14371177038574426,
+                0.36099982505658096
+              ],
+              [
+                0.08630434985833078,
+                0.1443547934973762,
+                0.36099978638163505
+              ]
+            ],
+            "observed_xyz": [
+              [
+                0.0864341901730279,
+                0.14371179421273372,
+                0.3613930799867551
+              ],
+              [
+                0.08630435050826997,
+                0.14435481660745944,
+                0.3613812090611718
+              ]
+            ],
+            "normal": [
+              1.7039867239903648e-06,
+              6.058916902037945e-05,
+              0.9999999981630245
+            ],
+            "normal_height_mm": 0.3814364230764718,
+            "machining_required": true,
+            "coordinate_frame": "workpiece_097",
+            "clearance_mm": 3,
+            "material_allowance_mm": 0.08,
+            "tool_diameter_mm": 158.90574868141178,
+            "tool_width_mm": 75.192,
+            "recipe": {
+              "tool": "belt",
+              "feed_mm_s": 7,
+              "force_target_n": null,
+              "overlap": null
+            },
+            "filter": {
+              "implementation": "original WeldGrind-V1 CPU filter",
+              "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+              "units": "mm",
+              "configuration": {
+                "smoothness_weight": 4.0,
+                "jerk_weight": 0.5,
+                "surface_weight": 2.0,
+                "surface_tolerance_mm": 0.3,
+                "max_removal_depth_mm": null,
+                "max_correction_mm": 0.35,
+                "huber_delta_mm": 0.75,
+                "outlier_mad_scale": 4.0,
+                "phase_switch_cost": 1.5,
+                "contact_probability_threshold": 0.65,
+                "corner_angle_degrees": 65.0,
+                "corner_window": 3,
+                "boundary_join_distance_mm": 0.5,
+                "boundary_join_weight": 4.0,
+                "admm_rho": 4.0,
+                "max_iterations": 160,
+                "tolerance_mm": 0.0002,
+                "surface": {
+                  "voxel_size_mm": 0.25,
+                  "neighbors": 24,
+                  "radius_mm": 2.5,
+                  "outlier_mad_scale": 4.0,
+                  "min_neighbors": 8,
+                  "max_normal_sigma_mm": 0.35,
+                  "max_planarity_ratio": 0.25,
+                  "min_tangent_ratio": 0.02,
+                  "robust_iterations": 3
+                },
+                "background": {
+                  "annulus_gap_mm": 0.25,
+                  "annulus_width_mm": 2.0,
+                  "annulus_width_scale": 0.5,
+                  "max_annulus_width_mm": 6.0,
+                  "min_points": 32,
+                  "min_quadratic_points": 60,
+                  "max_points": 4096,
+                  "robust_iterations": 6,
+                  "noise_floor_mm": 0.01,
+                  "max_residual_sigma_mm": 0.2,
+                  "model_residual_floor_mm": 0.04,
+                  "max_model_residual_noise_ratio": 4.0,
+                  "min_inlier_fraction": 0.7,
+                  "min_tangent_ratio": 0.025,
+                  "quadratic_min_relative_improvement": 0.25,
+                  "quadratic_min_absolute_improvement_mm": 0.015,
+                  "max_design_condition": 10000.0,
+                  "max_slope": 1.5,
+                  "min_view_cosine": 0.1,
+                  "max_query_normal_distance_mm": 20.0
+                },
+                "background_weight": 8.0,
+                "background_tolerance_mm": 0.15,
+                "preserve_air_normal_height": true,
+                "air_normal_tolerance_mm": 0.15,
+                "global_continuity_guard": true
+              },
+              "points": 2,
+              "uses_ground_truth": false,
+              "execution_time_available": false,
+              "robot_dynamics_validated": false,
+              "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+              "inward_depth_limit_enabled": false,
+              "surface_term_enabled": false,
+              "surface_eligible_points": 0,
+              "surface_cloud": {
+                "input_points": 871,
+                "roi_points": 9,
+                "nonfinite_roi_points_removed": 0,
+                "duplicate_points_removed": 0,
+                "voxel_points": 8,
+                "statistical_outliers_removed": 0,
+                "retained_points": 8,
+                "normal_orientation": "toward_observation_camera",
+                "source": "observed_point_cloud_only",
+                "units": "mm"
+              },
+              "spike_candidates": 0,
+              "protected_geometric_corners": 0,
+              "short_phase_boundary_joins": 0,
+              "phase_changes": 0,
+              "correction_mean_mm": 0.0,
+              "correction_max_mm": 0.0,
+              "endpoints_preserved": true,
+              "surface_exterior_violation_raw_mean_mm": 0.0,
+              "surface_exterior_violation_filtered_mean_mm": 0.0,
+              "iterations": 1,
+              "converged": true,
+              "primal_residual_mm": 0.0,
+              "dual_residual_mm": 0.0,
+              "raw_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 2,
+                "step_rms_mm": 0.656000805760442,
+                "step_max_mm": 0.656000805760442,
+                "step_p95_mm": 0.656000805760442,
+                "step_within_phase_rms_mm": 0.656000805760442,
+                "second_difference_rms_mm": 0.0,
+                "second_difference_max_mm": 0.0,
+                "second_difference_p95_mm": 0.0,
+                "second_difference_within_phase_rms_mm": 0.0,
+                "third_difference_rms_mm": 0.0,
+                "third_difference_max_mm": 0.0,
+                "third_difference_p95_mm": 0.0,
+                "third_difference_within_phase_rms_mm": 0.0
+              },
+              "filtered_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 2,
+                "step_rms_mm": 0.656000805760442,
+                "step_max_mm": 0.656000805760442,
+                "step_p95_mm": 0.656000805760442,
+                "step_within_phase_rms_mm": 0.656000805760442,
+                "second_difference_rms_mm": 0.0,
+                "second_difference_max_mm": 0.0,
+                "second_difference_p95_mm": 0.0,
+                "second_difference_within_phase_rms_mm": 0.0,
+                "third_difference_rms_mm": 0.0,
+                "third_difference_max_mm": 0.0,
+                "third_difference_p95_mm": 0.0,
+                "third_difference_within_phase_rms_mm": 0.0
+              },
+              "global_continuity_guard": {
+                "enabled": true,
+                "blend_fraction": 1.0,
+                "uses_ground_truth": false,
+                "orders": [
+                  2,
+                  3
+                ],
+                "candidate_continuity": {
+                  "domain": "spatial_sequence_not_execution_time",
+                  "points": 2,
+                  "step_rms_mm": 0.656000805760442,
+                  "step_max_mm": 0.656000805760442,
+                  "step_p95_mm": 0.656000805760442,
+                  "step_within_phase_rms_mm": 0.656000805760442,
+                  "second_difference_rms_mm": 0.0,
+                  "second_difference_max_mm": 0.0,
+                  "second_difference_p95_mm": 0.0,
+                  "second_difference_within_phase_rms_mm": 0.0,
+                  "third_difference_rms_mm": 0.0,
+                  "third_difference_max_mm": 0.0,
+                  "third_difference_p95_mm": 0.0,
+                  "third_difference_within_phase_rms_mm": 0.0
+                },
+                "solver_residuals_describe": "pre-guard ADMM candidate",
+                "physical_penalties": "soft; continuity blending can reduce the correction"
+              },
+              "limitations": [
+                "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+                "observed surface is pre-machining, not a later-pass target surface",
+                "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+              ],
+              "background_cloud": {
+                "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+                "units": "mm",
+                "source": "observed_nonroi_point_cloud_only",
+                "uses_ground_truth": false,
+                "input_points": 871,
+                "roi_points": 9,
+                "nonroi_points": 862,
+                "nonfinite_points_removed": 0,
+                "oriented": true,
+                "model": "unavailable",
+                "available": false,
+                "support_points": 0,
+                "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+                "normal_distance_limit_mm": 20.0,
+                "reason": "degenerate_roi_footprint"
+              },
+              "background_eligible_points": 0,
+              "inconsistent_corridor_points": 0,
+              "air_normal_height_preserved_points": 0,
+              "air_normal_height_tolerance_mm": 0.15,
+              "air_normal_height_max_change_mm": 0.0,
+              "air_final_curve_height_checked_points": 0,
+              "air_final_curve_height_max_change_mm": null,
+              "background_lower_violation_raw_mean_mm": 0.0,
+              "background_lower_violation_filtered_mean_mm": 0.0,
+              "background_final_curve_checked_points": 0,
+              "background_final_curve_lower_violation_mean_mm": 0.0,
+              "surface_final_query_checked_points": 0,
+              "surface_final_query_exterior_violation_mean_mm": null,
+              "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+            },
+            "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+            "segment_id": 3
+          }
+        ],
+        "unresolved_components": [],
+        "binary": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 26,
+          "tn": 397,
+          "precision": 1.0,
+          "recall": 0.23529411764705882,
+          "f1": 0.38095238095238093,
+          "iou": 0.23529411764705882,
+          "accuracy": 0.9396751740139211
+        }
+      },
+      "truth_used_for_inference": false,
+      "binary": {
+        "tp": 81,
+        "fp": 0,
+        "fn": 141,
+        "tn": 2200211,
+        "precision": 1.0,
+        "recall": 0.36486486486486486,
+        "f1": 0.5346534653465347,
+        "iou": 0.36486486486486486,
+        "accuracy": 0.9999359217026831
+      }
+    },
+    "single_after": {
+      "detections": [
+        {
+          "id": 36,
+          "kind": "burr",
+          "pixels": 7,
+          "length_mm": 6.51775616973946,
+          "width_mm": 0.48241263001832113,
+          "height_mm": 0.501483678817749,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            2415,
+            1149,
+            2439,
+            1167
+          ],
+          "normal_height_mm": 0.2982270396911838
+        },
+        {
+          "id": 38,
+          "kind": "burr",
+          "pixels": 7,
+          "length_mm": 4.3801614240618205,
+          "width_mm": 0.48241263001832113,
+          "height_mm": 0.4463374614715576,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            2484,
+            1149,
+            2503,
+            1163
+          ],
+          "normal_height_mm": 0.22230758691822605
+        },
+        {
+          "id": 48,
+          "kind": "burr",
+          "pixels": 48,
+          "length_mm": 6.315382669018953,
+          "width_mm": 0.6822344840319838,
+          "height_mm": 0.8983433246612549,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1022,
+            1290,
+            1036,
+            1309
+          ],
+          "normal_height_mm": 0.5263374399158999
+        },
+        {
+          "id": 51,
+          "kind": "burr",
+          "pixels": 39,
+          "length_mm": 6.550517419951613,
+          "width_mm": 0.48241263001832113,
+          "height_mm": 0.6809353828430176,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1037,
+            1324,
+            1072,
+            1356
+          ],
+          "normal_height_mm": 0.4263509551969218
+        },
+        {
+          "id": 54,
+          "kind": "burr",
+          "pixels": 26,
+          "length_mm": 9.537515408386882,
+          "width_mm": 0.48241263001832113,
+          "height_mm": 0.5238503217697144,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1037,
+            1368,
+            1065,
+            1402
+          ],
+          "normal_height_mm": 0.31028494543354335
+        },
+        {
+          "id": 58,
+          "kind": "burr",
+          "pixels": 17,
+          "length_mm": 6.172148849919828,
+          "width_mm": 0.48241263001832113,
+          "height_mm": 0.40105581283569336,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            2042,
+            1433,
+            2071,
+            1465
+          ],
+          "normal_height_mm": 0.348703906918639
+        }
+      ],
+      "paths": [
+        {
+          "detection_id": 48,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.09668715384798472,
+              0.11696603115842062,
+              0.36099997797662764
+            ],
+            [
+              0.09610437550810699,
+              0.11790887403555597,
+              0.3609999214613635
+            ],
+            [
+              0.09550784758479298,
+              0.1188999198162736,
+              0.3609999113375242
+            ],
+            [
+              0.09490720236407008,
+              0.11992881577019641,
+              0.36099981844393675
+            ],
+            [
+              0.09431991522062898,
+              0.1209553446754289,
+              0.360999782363053
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09668715384798472,
+              0.11696603115842062,
+              0.36099997797662764
+            ],
+            [
+              0.09610437550810699,
+              0.11790887403555597,
+              0.3609999214613635
+            ],
+            [
+              0.09550784758479298,
+              0.1188999198162736,
+              0.3609999113375242
+            ],
+            [
+              0.09490720236407008,
+              0.11992881577019641,
+              0.36099981844393675
+            ],
+            [
+              0.09431991522062898,
+              0.1209553446754289,
+              0.360999782363053
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.09668715506182063,
+              0.11696605391182359,
+              0.3614500415960092
+            ],
+            [
+              0.09620363322664162,
+              0.11767925006390047,
+              0.361495786276783
+            ],
+            [
+              0.09555095244509777,
+              0.11873615114027677,
+              0.3615116828846959
+            ],
+            [
+              0.094762452924373,
+              0.12015439437385682,
+              0.3615265307931825
+            ],
+            [
+              0.0943199165514635,
+              0.12095536962197549,
+              0.3614932264897022
+            ]
+          ],
+          "normal": [
+            2.6970318310752577e-06,
+            5.055597020104641e-05,
+            0.9999999987184099
+          ],
+          "normal_height_mm": 0.5263374399158999,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 5,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 2,
+            "surface_cloud": {
+              "input_points": 1335,
+              "roi_points": 48,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 45,
+              "statistical_outliers_removed": 0,
+              "retained_points": 45,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.13751134286525815,
+            "correction_max_mm": 0.26800467340776074,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 24,
+            "converged": true,
+            "primal_residual_mm": 3.5363440468329555e-05,
+            "dual_residual_mm": 0.00016160295121407607,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 5,
+              "step_rms_mm": 1.199584832020387,
+              "step_max_mm": 1.622696303377773,
+              "step_p95_mm": 1.565620022550571,
+              "step_within_phase_rms_mm": 1.199584832020387,
+              "second_difference_rms_mm": 0.5152575748094403,
+              "second_difference_max_mm": 0.7076067759574959,
+              "second_difference_p95_mm": 0.6754485493048287,
+              "second_difference_within_phase_rms_mm": 0.5152575748094403,
+              "third_difference_rms_mm": 0.7717543789784751,
+              "third_difference_max_mm": 1.0907736053022725,
+              "third_difference_p95_mm": 1.0381207835424462,
+              "third_difference_within_phase_rms_mm": 0.7717543789784751
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 5,
+              "step_rms_mm": 1.1602445802630934,
+              "step_max_mm": 1.1913864075098837,
+              "step_p95_mm": 1.1900763751273322,
+              "step_within_phase_rms_mm": 1.1602445802630934,
+              "second_difference_rms_mm": 0.03717615701938901,
+              "second_difference_max_mm": 0.050125549690755,
+              "second_difference_p95_mm": 0.048920340335973464,
+              "second_difference_within_phase_rms_mm": 0.03717615701938901,
+              "third_difference_rms_mm": 0.03257893522572603,
+              "third_difference_max_mm": 0.04384990546456782,
+              "third_difference_p95_mm": 0.04236444596064776,
+              "third_difference_within_phase_rms_mm": 0.03257893522572603
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 5,
+                "step_rms_mm": 1.1602445802630934,
+                "step_max_mm": 1.1913864075098837,
+                "step_p95_mm": 1.1900763751273322,
+                "step_within_phase_rms_mm": 1.1602445802630934,
+                "second_difference_rms_mm": 0.03717615701938901,
+                "second_difference_max_mm": 0.050125549690755,
+                "second_difference_p95_mm": 0.048920340335973464,
+                "second_difference_within_phase_rms_mm": 0.03717615701938901,
+                "third_difference_rms_mm": 0.03257893522572603,
+                "third_difference_max_mm": 0.04384990546456782,
+                "third_difference_p95_mm": 0.04236444596064776,
+                "third_difference_within_phase_rms_mm": 0.03257893522572603
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1335,
+              "roi_points": 48,
+              "nonroi_points": 1287,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 2,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 1
+        },
+        {
+          "detection_id": 51,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.08634338669805171,
+              0.13491066699763626,
+              0.360999986845639
+            ],
+            [
+              0.08726291560714049,
+              0.1344022370189074,
+              0.3609999815838316
+            ],
+            [
+              0.08863178992918243,
+              0.13291254023566673,
+              0.3610000070025323
+            ],
+            [
+              0.08943917156430163,
+              0.13166629554208562,
+              0.36099999789479986
+            ],
+            [
+              0.08978373589120181,
+              0.13064337604819903,
+              0.36099998388271076
+            ],
+            [
+              0.08986082057081535,
+              0.12972531471026275,
+              0.36099999766027374
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.08634338669805171,
+              0.13491066699763626,
+              0.360999986845639
+            ],
+            [
+              0.08726291560714049,
+              0.1344022370189074,
+              0.3609999815838316
+            ],
+            [
+              0.08863178992918243,
+              0.13291254023566673,
+              0.3610000070025323
+            ],
+            [
+              0.08943917156430163,
+              0.13166629554208562,
+              0.36099999789479986
+            ],
+            [
+              0.08978373589120181,
+              0.13064337604819903,
+              0.36099998388271076
+            ],
+            [
+              0.08986082057081535,
+              0.12972531471026275,
+              0.36099999766027374
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.08634338657400586,
+              0.1349106643927664,
+              0.361230008605199
+            ],
+            [
+              0.08706335978364502,
+              0.13468977112455063,
+              0.3612558726585324
+            ],
+            [
+              0.08886371755868672,
+              0.13265041119876528,
+              0.3613617886433917
+            ],
+            [
+              0.08946805482174701,
+              0.13173430765216357,
+              0.36142635222851266
+            ],
+            [
+              0.08982817487045197,
+              0.13086605937476337,
+              0.3614537047633727
+            ],
+            [
+              0.08986082033233737,
+              0.1297253097024041,
+              0.36144221417126576
+            ]
+          ],
+          "normal": [
+            -5.392787647147907e-07,
+            -1.1324449791324458e-05,
+            0.9999999999357331
+          ],
+          "normal_height_mm": 0.4263509551969218,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 6,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 4,
+            "surface_cloud": {
+              "input_points": 1839,
+              "roi_points": 39,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 36,
+              "statistical_outliers_removed": 2,
+              "retained_points": 34,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.16682914581216754,
+            "correction_max_mm": 0.3500000000000028,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 70,
+            "converged": true,
+            "primal_residual_mm": 0.00018110360077449935,
+            "dual_residual_mm": 0.0001095785613343467,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 6,
+              "step_rms_mm": 1.5071703459902999,
+              "step_max_mm": 2.720344158477373,
+              "step_p95_mm": 2.404518691418044,
+              "step_within_phase_rms_mm": 1.5071703459902999,
+              "second_difference_rms_mm": 1.3610332990813632,
+              "second_difference_max_mm": 2.115194693284632,
+              "second_difference_p95_mm": 2.0440329442459273,
+              "second_difference_within_phase_rms_mm": 1.3610332990813632,
+              "third_difference_rms_mm": 2.3099584324236018,
+              "third_difference_max_mm": 3.719643358529476,
+              "third_difference_p95_mm": 3.4912901980619337,
+              "third_difference_within_phase_rms_mm": 2.3099584324236018
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 6,
+              "step_rms_mm": 1.3722905195441972,
+              "step_max_mm": 2.023119723559703,
+              "step_p95_mm": 1.9154800169056785,
+              "step_within_phase_rms_mm": 1.3722905195441972,
+              "second_difference_rms_mm": 0.6866500927089938,
+              "second_difference_max_mm": 1.0792570783154962,
+              "second_difference_p95_mm": 1.0091683888290623,
+              "second_difference_within_phase_rms_mm": 0.6866500927089938,
+              "third_difference_rms_mm": 0.9280918052922789,
+              "third_difference_max_mm": 1.5879956022872261,
+              "third_difference_p95_mm": 1.4520414447022854,
+              "third_difference_within_phase_rms_mm": 0.9280918052922789
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 6,
+                "step_rms_mm": 1.3722905195441972,
+                "step_max_mm": 2.023119723559703,
+                "step_p95_mm": 1.9154800169056785,
+                "step_within_phase_rms_mm": 1.3722905195441972,
+                "second_difference_rms_mm": 0.6866500927089938,
+                "second_difference_max_mm": 1.0792570783154962,
+                "second_difference_p95_mm": 1.0091683888290623,
+                "second_difference_within_phase_rms_mm": 0.6866500927089938,
+                "third_difference_rms_mm": 0.9280918052922789,
+                "third_difference_max_mm": 1.5879956022872261,
+                "third_difference_p95_mm": 1.4520414447022854,
+                "third_difference_within_phase_rms_mm": 0.9280918052922789
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1839,
+              "roi_points": 39,
+              "nonroi_points": 1800,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "plane",
+              "available": true,
+              "support_points": 772,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "annulus_width_mm": 2.0,
+              "annulus_gap_mm": 0.25,
+              "annulus_candidate_points": 774,
+              "roi_tangent_radius_mm": 3.6134823807804173,
+              "plane_sigma_mm": 0.08419195460312608,
+              "plane_rms_mm": 0.08356952446154672,
+              "quadratic_sigma_mm": 0.08488777446401131,
+              "quadratic_rms_mm": 0.08334863422049883,
+              "fit_sigma_mm": 0.08419195460312608,
+              "inlier_fraction": 0.9974160206718347,
+              "design_condition": 1.583906324092821,
+              "tangent_ratio": 0.784183717133959,
+              "local_measurement_noise_sigma_mm": 0.08745826240849877,
+              "model_residual_limit_mm": 0.3498330496339951,
+              "occupied_ring_sectors": 8,
+              "roi_center_inside_support": true,
+              "reason": "supported_observed_annulus",
+              "fit_confidence": 0.835441915456021
+            },
+            "background_eligible_points": 6,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 6,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 4,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 2
+        },
+        {
+          "detection_id": 54,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.09084396426026817,
+              0.13908064789531563,
+              0.3610000628037382
+            ],
+            [
+              0.08986292291792915,
+              0.139855483600953,
+              0.3610000423626311
+            ],
+            [
+              0.08889782027322693,
+              0.14076199860108105,
+              0.36099998784308507
+            ],
+            [
+              0.08800369275822546,
+              0.14180559653009017,
+              0.3609999018759677
+            ],
+            [
+              0.08722145594008056,
+              0.14296244581882822,
+              0.3609998195942126
+            ],
+            [
+              0.08661596500797775,
+              0.1441954324776537,
+              0.36099977092841373
+            ],
+            [
+              0.08628445917239769,
+              0.14541620716528675,
+              0.36099975127002865
+            ],
+            [
+              0.0861246289934038,
+              0.1466387200578165,
+              0.36099973704823196
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09084396426026817,
+              0.13908064789531563,
+              0.3610000628037382
+            ],
+            [
+              0.08986292291792915,
+              0.139855483600953,
+              0.3610000423626311
+            ],
+            [
+              0.08889782027322693,
+              0.14076199860108105,
+              0.36099998784308507
+            ],
+            [
+              0.08800369275822546,
+              0.14180559653009017,
+              0.3609999018759677
+            ],
+            [
+              0.08722145594008056,
+              0.14296244581882822,
+              0.3609998195942126
+            ],
+            [
+              0.08661596500797775,
+              0.1441954324776537,
+              0.36099977092841373
+            ],
+            [
+              0.08628445917239769,
+              0.14541620716528675,
+              0.36099975127002865
+            ],
+            [
+              0.0861246289934038,
+              0.1466387200578165,
+              0.36099973704823196
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.09084396385915239,
+              0.13908065477400597,
+              0.36128005576170813
+            ],
+            [
+              0.09000683583703373,
+              0.13953645805365952,
+              0.36126915228820383
+            ],
+            [
+              0.08878786304443176,
+              0.14062044595422213,
+              0.3612851806980586
+            ],
+            [
+              0.08811502795709542,
+              0.14177954569721424,
+              0.36128632364737756
+            ],
+            [
+              0.0874451036652607,
+              0.14269323101953194,
+              0.36134053731102456
+            ],
+            [
+              0.08630434931191329,
+              0.1443548028674813,
+              0.3613811965713611
+            ],
+            [
+              0.08620880968510282,
+              0.14528841817190247,
+              0.3613479946718388
+            ],
+            [
+              0.08612462853132602,
+              0.14663872798193744,
+              0.3613222836312962
+            ]
+          ],
+          "normal": [
+            -1.4325923657754614e-06,
+            2.456736907700729e-05,
+            0.9999999996971961
+          ],
+          "normal_height_mm": 0.31028494543354335,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 8,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 2,
+            "surface_cloud": {
+              "input_points": 1826,
+              "roi_points": 26,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 25,
+              "statistical_outliers_removed": 0,
+              "retained_points": 25,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.1865140244538026,
+            "correction_max_mm": 0.35000000000001047,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 41,
+            "converged": true,
+            "primal_residual_mm": 2.5285712403061567e-05,
+            "dual_residual_mm": 0.00019744075823800887,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.3847461766668243,
+              "step_max_mm": 2.0154746462012576,
+              "step_p95_mm": 1.9002024588994908,
+              "step_within_phase_rms_mm": 1.3847461766668243,
+              "second_difference_rms_mm": 0.761771167370507,
+              "second_difference_max_mm": 1.2737314057666178,
+              "second_difference_p95_mm": 1.1762362885198776,
+              "second_difference_within_phase_rms_mm": 0.761771167370507,
+              "third_difference_rms_mm": 1.387917394986534,
+              "third_difference_max_mm": 2.1157740742177333,
+              "third_difference_p95_mm": 2.0011045888329804,
+              "third_difference_within_phase_rms_mm": 1.387917394986534
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 8,
+              "step_rms_mm": 1.3181105613745412,
+              "step_max_mm": 1.3964938196261936,
+              "step_p95_mm": 1.3898204245408743,
+              "step_within_phase_rms_mm": 1.3181105613745412,
+              "second_difference_rms_mm": 0.18641254649975705,
+              "second_difference_max_mm": 0.2742572025768268,
+              "second_difference_p95_mm": 0.25380476393881113,
+              "second_difference_within_phase_rms_mm": 0.18641254649975705,
+              "third_difference_rms_mm": 0.08809896934647211,
+              "third_difference_max_mm": 0.1313814334545955,
+              "third_difference_p95_mm": 0.12575637952179958,
+              "third_difference_within_phase_rms_mm": 0.08809896934647211
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 8,
+                "step_rms_mm": 1.3181105613745412,
+                "step_max_mm": 1.3964938196261936,
+                "step_p95_mm": 1.3898204245408743,
+                "step_within_phase_rms_mm": 1.3181105613745412,
+                "second_difference_rms_mm": 0.18641254649975705,
+                "second_difference_max_mm": 0.2742572025768268,
+                "second_difference_p95_mm": 0.25380476393881113,
+                "second_difference_within_phase_rms_mm": 0.18641254649975705,
+                "third_difference_rms_mm": 0.08809896934647211,
+                "third_difference_max_mm": 0.1313814334545955,
+                "third_difference_p95_mm": 0.12575637952179958,
+                "third_difference_within_phase_rms_mm": 0.08809896934647211
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1826,
+              "roi_points": 26,
+              "nonroi_points": 1800,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "plane",
+              "available": true,
+              "support_points": 979,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "annulus_width_mm": 2.307625782347302,
+              "annulus_gap_mm": 0.25,
+              "annulus_candidate_points": 980,
+              "roi_tangent_radius_mm": 4.615251564694604,
+              "plane_sigma_mm": 0.09490107979806418,
+              "plane_rms_mm": 0.09183668564979255,
+              "quadratic_sigma_mm": 0.08841080756946997,
+              "quadratic_rms_mm": 0.08610384455777248,
+              "fit_sigma_mm": 0.09490107979806418,
+              "inlier_fraction": 0.9989795918367347,
+              "design_condition": 1.800472128486314,
+              "tangent_ratio": 0.4467491872360205,
+              "local_measurement_noise_sigma_mm": 0.08983184392650724,
+              "model_residual_limit_mm": 0.35932737570602896,
+              "occupied_ring_sectors": 8,
+              "roi_center_inside_support": true,
+              "reason": "supported_observed_annulus",
+              "fit_confidence": 0.7975774741235742
+            },
+            "background_eligible_points": 8,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 8,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 2,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 3
+        },
+        {
+          "detection_id": 58,
+          "kind": "burr",
+          "xyz": [
+            [
+              -0.1069466506017857,
+              0.17909375670366423,
+              0.36787466477060476
+            ],
+            [
+              -0.10709937795537416,
+              0.17837219172906726,
+              0.368524855229595
+            ],
+            [
+              -0.10737067146466502,
+              0.1774750784625508,
+              0.3691946650543519
+            ],
+            [
+              -0.10775287422689438,
+              0.17639443405877325,
+              0.3698257638199664
+            ],
+            [
+              -0.1083909441304241,
+              0.17488937210771172,
+              0.3699417484572551
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              -0.1069466506017857,
+              0.17909375670366423,
+              0.36787466477060476
+            ],
+            [
+              -0.10709937795537416,
+              0.17837219172906726,
+              0.368524855229595
+            ],
+            [
+              -0.10737067146466502,
+              0.1774750784625508,
+              0.3691946650543519
+            ],
+            [
+              -0.10775287422689438,
+              0.17639443405877325,
+              0.3698257638199664
+            ],
+            [
+              -0.1083909441304241,
+              0.17488937210771172,
+              0.3699417484572551
+            ]
+          ],
+          "observed_xyz": [
+            [
+              -0.10685654394754755,
+              0.17925043776723676,
+              0.3681166962908144
+            ],
+            [
+              -0.10686451154224583,
+              0.17869381504107767,
+              0.3684755087490791
+            ],
+            [
+              -0.10733574144949215,
+              0.1777478563147372,
+              0.36920245158758025
+            ],
+            [
+              -0.10763437786519513,
+              0.17649158140170335,
+              0.36980787872749
+            ],
+            [
+              -0.10828154603072411,
+              0.17507959791022024,
+              0.3702355978805003
+            ]
+          ],
+          "normal": [
+            0.2982954050194362,
+            0.5186880115837368,
+            0.8012381655809961
+          ],
+          "normal_height_mm": 0.348703906918639,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 5,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 3,
+            "surface_cloud": {
+              "input_points": 1817,
+              "roi_points": 17,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 17,
+              "statistical_outliers_removed": 0,
+              "retained_points": 17,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.15469041310901882,
+            "correction_max_mm": 0.3499999999999998,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 37,
+            "converged": true,
+            "primal_residual_mm": 4.509621952351411e-05,
+            "dual_residual_mm": 0.0001656837686980375,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 5,
+              "step_rms_mm": 1.2942472492353918,
+              "step_max_mm": 1.609843688589306,
+              "step_p95_mm": 1.58186536852971,
+              "step_within_phase_rms_mm": 1.2942472492353918,
+              "second_difference_rms_mm": 0.5248031153152356,
+              "second_difference_max_mm": 0.7074022973159266,
+              "second_difference_p95_mm": 0.6797910633021669,
+              "second_difference_within_phase_rms_mm": 0.5248031153152356,
+              "third_difference_rms_mm": 0.6921493335865158,
+              "third_difference_max_mm": 0.8096462435194155,
+              "third_difference_p95_mm": 0.7966691290487611,
+              "third_difference_within_phase_rms_mm": 0.6921493335865158
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 5,
+              "step_rms_mm": 1.244010350679284,
+              "step_max_mm": 1.4549825182552427,
+              "step_p95_mm": 1.4365625510799593,
+              "step_within_phase_rms_mm": 1.244010350679284,
+              "second_difference_rms_mm": 0.21241486919550798,
+              "second_difference_max_mm": 0.2331299582544742,
+              "second_difference_p95_mm": 0.2324366982089896,
+              "second_difference_within_phase_rms_mm": 0.21241486919550798,
+              "third_difference_rms_mm": 0.06240049260055037,
+              "third_difference_max_mm": 0.06794957374225034,
+              "third_difference_p95_mm": 0.06736745399398966,
+              "third_difference_within_phase_rms_mm": 0.06240049260055037
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 5,
+                "step_rms_mm": 1.244010350679284,
+                "step_max_mm": 1.4549825182552427,
+                "step_p95_mm": 1.4365625510799593,
+                "step_within_phase_rms_mm": 1.244010350679284,
+                "second_difference_rms_mm": 0.21241486919550798,
+                "second_difference_max_mm": 0.2331299582544742,
+                "second_difference_p95_mm": 0.2324366982089896,
+                "second_difference_within_phase_rms_mm": 0.21241486919550798,
+                "third_difference_rms_mm": 0.06240049260055037,
+                "third_difference_max_mm": 0.06794957374225034,
+                "third_difference_p95_mm": 0.06736745399398966,
+                "third_difference_within_phase_rms_mm": 0.06240049260055037
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1817,
+              "roi_points": 17,
+              "nonroi_points": 1800,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "quadratic",
+              "available": true,
+              "support_points": 1033,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "annulus_width_mm": 2.0,
+              "annulus_gap_mm": 0.25,
+              "annulus_candidate_points": 1036,
+              "roi_tangent_radius_mm": 3.3950011441904477,
+              "plane_sigma_mm": 0.3870010645937775,
+              "plane_rms_mm": 0.38657956818895806,
+              "quadratic_sigma_mm": 0.19902631607305216,
+              "quadratic_rms_mm": 0.19677187529960183,
+              "fit_sigma_mm": 0.19902631607305216,
+              "inlier_fraction": 0.997104247104247,
+              "design_condition": 6.307243829831986,
+              "tangent_ratio": 0.8723771760304297,
+              "local_measurement_noise_sigma_mm": 0.11465574847474024,
+              "model_residual_limit_mm": 0.45862299389896094,
+              "occupied_ring_sectors": 8,
+              "roi_center_inside_support": true,
+              "reason": "supported_observed_annulus",
+              "fit_confidence": 0.3703944293259216
+            },
+            "background_eligible_points": 5,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.07406166927291942,
+            "background_lower_violation_filtered_mean_mm": 0.09693908266532562,
+            "background_final_curve_checked_points": 5,
+            "background_final_curve_lower_violation_mean_mm": 0.09488884303972038,
+            "surface_final_query_checked_points": 3,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 4
+        }
+      ],
+      "noise_sigma_mm": 0.11991801875410601,
+      "support_threshold_mm": 0.29979504688526504,
+      "seed_threshold_mm": 0.47967207501642406,
+      "target": {
+        "support_pixels": 10,
+        "strong_seed_pixels": 3,
+        "selected_pixels": 10,
+        "detection_ids": [
+          54
+        ],
+        "paths": [
+          {
+            "detection_id": 54,
+            "kind": "burr",
+            "xyz": [
+              [
+                0.09084396426026817,
+                0.13908064789531563,
+                0.3610000628037382
+              ],
+              [
+                0.08986292291792915,
+                0.139855483600953,
+                0.3610000423626311
+              ],
+              [
+                0.08889782027322693,
+                0.14076199860108105,
+                0.36099998784308507
+              ],
+              [
+                0.08800369275822546,
+                0.14180559653009017,
+                0.3609999018759677
+              ],
+              [
+                0.08722145594008056,
+                0.14296244581882822,
+                0.3609998195942126
+              ],
+              [
+                0.08661596500797775,
+                0.1441954324776537,
+                0.36099977092841373
+              ],
+              [
+                0.08628445917239769,
+                0.14541620716528675,
+                0.36099975127002865
+              ],
+              [
+                0.0861246289934038,
+                0.1466387200578165,
+                0.36099973704823196
+              ]
+            ],
+            "nominal_xyz": [
+              [
+                0.09084396426026817,
+                0.13908064789531563,
+                0.3610000628037382
+              ],
+              [
+                0.08986292291792915,
+                0.139855483600953,
+                0.3610000423626311
+              ],
+              [
+                0.08889782027322693,
+                0.14076199860108105,
+                0.36099998784308507
+              ],
+              [
+                0.08800369275822546,
+                0.14180559653009017,
+                0.3609999018759677
+              ],
+              [
+                0.08722145594008056,
+                0.14296244581882822,
+                0.3609998195942126
+              ],
+              [
+                0.08661596500797775,
+                0.1441954324776537,
+                0.36099977092841373
+              ],
+              [
+                0.08628445917239769,
+                0.14541620716528675,
+                0.36099975127002865
+              ],
+              [
+                0.0861246289934038,
+                0.1466387200578165,
+                0.36099973704823196
+              ]
+            ],
+            "observed_xyz": [
+              [
+                0.09084396385915239,
+                0.13908065477400597,
+                0.36128005576170813
+              ],
+              [
+                0.09000683583703373,
+                0.13953645805365952,
+                0.36126915228820383
+              ],
+              [
+                0.08878786304443176,
+                0.14062044595422213,
+                0.3612851806980586
+              ],
+              [
+                0.08811502795709542,
+                0.14177954569721424,
+                0.36128632364737756
+              ],
+              [
+                0.0874451036652607,
+                0.14269323101953194,
+                0.36134053731102456
+              ],
+              [
+                0.08630434931191329,
+                0.1443548028674813,
+                0.3613811965713611
+              ],
+              [
+                0.08620880968510282,
+                0.14528841817190247,
+                0.3613479946718388
+              ],
+              [
+                0.08612462853132602,
+                0.14663872798193744,
+                0.3613222836312962
+              ]
+            ],
+            "normal": [
+              -1.4325923657754614e-06,
+              2.456736907700729e-05,
+              0.9999999996971961
+            ],
+            "normal_height_mm": 0.31028494543354335,
+            "machining_required": true,
+            "coordinate_frame": "workpiece_097",
+            "clearance_mm": 3,
+            "material_allowance_mm": 0.08,
+            "tool_diameter_mm": 158.90574868141178,
+            "tool_width_mm": 75.192,
+            "recipe": {
+              "tool": "belt",
+              "feed_mm_s": 7,
+              "force_target_n": null,
+              "overlap": null
+            },
+            "filter": {
+              "implementation": "original WeldGrind-V1 CPU filter",
+              "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+              "units": "mm",
+              "configuration": {
+                "smoothness_weight": 4.0,
+                "jerk_weight": 0.5,
+                "surface_weight": 2.0,
+                "surface_tolerance_mm": 0.3,
+                "max_removal_depth_mm": null,
+                "max_correction_mm": 0.35,
+                "huber_delta_mm": 0.75,
+                "outlier_mad_scale": 4.0,
+                "phase_switch_cost": 1.5,
+                "contact_probability_threshold": 0.65,
+                "corner_angle_degrees": 65.0,
+                "corner_window": 3,
+                "boundary_join_distance_mm": 0.5,
+                "boundary_join_weight": 4.0,
+                "admm_rho": 4.0,
+                "max_iterations": 160,
+                "tolerance_mm": 0.0002,
+                "surface": {
+                  "voxel_size_mm": 0.25,
+                  "neighbors": 24,
+                  "radius_mm": 2.5,
+                  "outlier_mad_scale": 4.0,
+                  "min_neighbors": 8,
+                  "max_normal_sigma_mm": 0.35,
+                  "max_planarity_ratio": 0.25,
+                  "min_tangent_ratio": 0.02,
+                  "robust_iterations": 3
+                },
+                "background": {
+                  "annulus_gap_mm": 0.25,
+                  "annulus_width_mm": 2.0,
+                  "annulus_width_scale": 0.5,
+                  "max_annulus_width_mm": 6.0,
+                  "min_points": 32,
+                  "min_quadratic_points": 60,
+                  "max_points": 4096,
+                  "robust_iterations": 6,
+                  "noise_floor_mm": 0.01,
+                  "max_residual_sigma_mm": 0.2,
+                  "model_residual_floor_mm": 0.04,
+                  "max_model_residual_noise_ratio": 4.0,
+                  "min_inlier_fraction": 0.7,
+                  "min_tangent_ratio": 0.025,
+                  "quadratic_min_relative_improvement": 0.25,
+                  "quadratic_min_absolute_improvement_mm": 0.015,
+                  "max_design_condition": 10000.0,
+                  "max_slope": 1.5,
+                  "min_view_cosine": 0.1,
+                  "max_query_normal_distance_mm": 20.0
+                },
+                "background_weight": 8.0,
+                "background_tolerance_mm": 0.15,
+                "preserve_air_normal_height": true,
+                "air_normal_tolerance_mm": 0.15,
+                "global_continuity_guard": true
+              },
+              "points": 8,
+              "uses_ground_truth": false,
+              "execution_time_available": false,
+              "robot_dynamics_validated": false,
+              "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+              "inward_depth_limit_enabled": false,
+              "surface_term_enabled": true,
+              "surface_eligible_points": 2,
+              "surface_cloud": {
+                "input_points": 1826,
+                "roi_points": 26,
+                "nonfinite_roi_points_removed": 0,
+                "duplicate_points_removed": 0,
+                "voxel_points": 25,
+                "statistical_outliers_removed": 0,
+                "retained_points": 25,
+                "normal_orientation": "toward_observation_camera",
+                "source": "observed_point_cloud_only",
+                "units": "mm"
+              },
+              "spike_candidates": 0,
+              "protected_geometric_corners": 0,
+              "short_phase_boundary_joins": 0,
+              "phase_changes": 0,
+              "correction_mean_mm": 0.1865140244538026,
+              "correction_max_mm": 0.35000000000001047,
+              "endpoints_preserved": true,
+              "surface_exterior_violation_raw_mean_mm": 0.0,
+              "surface_exterior_violation_filtered_mean_mm": 0.0,
+              "iterations": 41,
+              "converged": true,
+              "primal_residual_mm": 2.5285712403061567e-05,
+              "dual_residual_mm": 0.00019744075823800887,
+              "raw_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 8,
+                "step_rms_mm": 1.3847461766668243,
+                "step_max_mm": 2.0154746462012576,
+                "step_p95_mm": 1.9002024588994908,
+                "step_within_phase_rms_mm": 1.3847461766668243,
+                "second_difference_rms_mm": 0.761771167370507,
+                "second_difference_max_mm": 1.2737314057666178,
+                "second_difference_p95_mm": 1.1762362885198776,
+                "second_difference_within_phase_rms_mm": 0.761771167370507,
+                "third_difference_rms_mm": 1.387917394986534,
+                "third_difference_max_mm": 2.1157740742177333,
+                "third_difference_p95_mm": 2.0011045888329804,
+                "third_difference_within_phase_rms_mm": 1.387917394986534
+              },
+              "filtered_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 8,
+                "step_rms_mm": 1.3181105613745412,
+                "step_max_mm": 1.3964938196261936,
+                "step_p95_mm": 1.3898204245408743,
+                "step_within_phase_rms_mm": 1.3181105613745412,
+                "second_difference_rms_mm": 0.18641254649975705,
+                "second_difference_max_mm": 0.2742572025768268,
+                "second_difference_p95_mm": 0.25380476393881113,
+                "second_difference_within_phase_rms_mm": 0.18641254649975705,
+                "third_difference_rms_mm": 0.08809896934647211,
+                "third_difference_max_mm": 0.1313814334545955,
+                "third_difference_p95_mm": 0.12575637952179958,
+                "third_difference_within_phase_rms_mm": 0.08809896934647211
+              },
+              "global_continuity_guard": {
+                "enabled": true,
+                "blend_fraction": 1.0,
+                "uses_ground_truth": false,
+                "orders": [
+                  2,
+                  3
+                ],
+                "candidate_continuity": {
+                  "domain": "spatial_sequence_not_execution_time",
+                  "points": 8,
+                  "step_rms_mm": 1.3181105613745412,
+                  "step_max_mm": 1.3964938196261936,
+                  "step_p95_mm": 1.3898204245408743,
+                  "step_within_phase_rms_mm": 1.3181105613745412,
+                  "second_difference_rms_mm": 0.18641254649975705,
+                  "second_difference_max_mm": 0.2742572025768268,
+                  "second_difference_p95_mm": 0.25380476393881113,
+                  "second_difference_within_phase_rms_mm": 0.18641254649975705,
+                  "third_difference_rms_mm": 0.08809896934647211,
+                  "third_difference_max_mm": 0.1313814334545955,
+                  "third_difference_p95_mm": 0.12575637952179958,
+                  "third_difference_within_phase_rms_mm": 0.08809896934647211
+                },
+                "solver_residuals_describe": "pre-guard ADMM candidate",
+                "physical_penalties": "soft; continuity blending can reduce the correction"
+              },
+              "limitations": [
+                "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+                "observed surface is pre-machining, not a later-pass target surface",
+                "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+              ],
+              "background_cloud": {
+                "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+                "units": "mm",
+                "source": "observed_nonroi_point_cloud_only",
+                "uses_ground_truth": false,
+                "input_points": 1826,
+                "roi_points": 26,
+                "nonroi_points": 1800,
+                "nonfinite_points_removed": 0,
+                "oriented": true,
+                "model": "plane",
+                "available": true,
+                "support_points": 979,
+                "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+                "normal_distance_limit_mm": 20.0,
+                "annulus_width_mm": 2.307625782347302,
+                "annulus_gap_mm": 0.25,
+                "annulus_candidate_points": 980,
+                "roi_tangent_radius_mm": 4.615251564694604,
+                "plane_sigma_mm": 0.09490107979806418,
+                "plane_rms_mm": 0.09183668564979255,
+                "quadratic_sigma_mm": 0.08841080756946997,
+                "quadratic_rms_mm": 0.08610384455777248,
+                "fit_sigma_mm": 0.09490107979806418,
+                "inlier_fraction": 0.9989795918367347,
+                "design_condition": 1.800472128486314,
+                "tangent_ratio": 0.4467491872360205,
+                "local_measurement_noise_sigma_mm": 0.08983184392650724,
+                "model_residual_limit_mm": 0.35932737570602896,
+                "occupied_ring_sectors": 8,
+                "roi_center_inside_support": true,
+                "reason": "supported_observed_annulus",
+                "fit_confidence": 0.7975774741235742
+              },
+              "background_eligible_points": 8,
+              "inconsistent_corridor_points": 0,
+              "air_normal_height_preserved_points": 0,
+              "air_normal_height_tolerance_mm": 0.15,
+              "air_normal_height_max_change_mm": 0.0,
+              "air_final_curve_height_checked_points": 0,
+              "air_final_curve_height_max_change_mm": null,
+              "background_lower_violation_raw_mean_mm": 0.0,
+              "background_lower_violation_filtered_mean_mm": 0.0,
+              "background_final_curve_checked_points": 8,
+              "background_final_curve_lower_violation_mean_mm": 0.0,
+              "surface_final_query_checked_points": 2,
+              "surface_final_query_exterior_violation_mean_mm": 0.0,
+              "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+            },
+            "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+            "segment_id": 3
+          }
+        ],
+        "unresolved_components": [],
+        "binary": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 25,
+          "tn": 396,
+          "precision": 0.9,
+          "recall": 0.2647058823529412,
+          "f1": 0.4090909090909091,
+          "iou": 0.2571428571428571,
+          "accuracy": 0.9396751740139211
+        }
+      },
+      "truth_used_for_inference": false,
+      "binary": {
+        "tp": 90,
+        "fp": 54,
+        "fn": 132,
+        "tn": 2200157,
+        "precision": 0.625,
+        "recall": 0.40540540540540543,
+        "f1": 0.4918032786885246,
+        "iou": 0.32608695652173914,
+        "accuracy": 0.9999154711822628
+      }
+    },
+    "mean_before": {
+      "detections": [
+        {
+          "id": 1,
+          "kind": "burr",
+          "pixels": 70,
+          "length_mm": 7.525588195963754,
+          "width_mm": 0.6822428847251704,
+          "height_mm": 0.7455885410308838,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1020,
+            1288,
+            1037,
+            1312
+          ],
+          "normal_height_mm": 0.4565972865499178
+        },
+        {
+          "id": 2,
+          "kind": "burr",
+          "pixels": 45,
+          "length_mm": 5.099129305709474,
+          "width_mm": 0.6822428847251704,
+          "height_mm": 0.5979180335998535,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1048,
+            1331,
+            1056,
+            1350
+          ],
+          "normal_height_mm": 0.3872017223630225
+        },
+        {
+          "id": 3,
+          "kind": "burr",
+          "pixels": 29,
+          "length_mm": 5.977745140933813,
+          "width_mm": 0.48241857020544,
+          "height_mm": 0.4100322723388672,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1062,
+            1376,
+            1065,
+            1399
+          ],
+          "normal_height_mm": 0.27569947312532683
+        }
+      ],
+      "paths": [
+        {
+          "detection_id": 1,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.09713832857926334,
+              0.11638403510870476,
+              0.361000018075586
+            ],
+            [
+              0.09654858668935143,
+              0.11733134446390563,
+              0.3610000089678921
+            ],
+            [
+              0.09590890874192887,
+              0.1183798030083638,
+              0.3609999519575095
+            ],
+            [
+              0.09525749397554274,
+              0.11947552559534544,
+              0.3609998829588776
+            ],
+            [
+              0.09464213114903253,
+              0.12053939821985833,
+              0.3609998315450052
+            ],
+            [
+              0.09408938768452305,
+              0.12151915915583862,
+              0.3609997810234822
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09713832857926334,
+              0.11638403510870476,
+              0.361000018075586
+            ],
+            [
+              0.09654858668935143,
+              0.11733134446390563,
+              0.3610000089678921
+            ],
+            [
+              0.09590890874192887,
+              0.1183798030083638,
+              0.3609999519575095
+            ],
+            [
+              0.09525749397554274,
+              0.11947552559534544,
+              0.3609998829588776
+            ],
+            [
+              0.09464213114903253,
+              0.12053939821985833,
+              0.3609998315450052
+            ],
+            [
+              0.09408938768452305,
+              0.12151915915583862,
+              0.3609997810234822
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.0971383296532002,
+              0.11638405513452182,
+              0.36139918851133557
+            ],
+            [
+              0.096725065951411,
+              0.11702911550127623,
+              0.361433161256846
+            ],
+            [
+              0.09595063149383105,
+              0.1182636222312295,
+              0.3614586429390083
+            ],
+            [
+              0.09515929173428292,
+              0.11959763197698045,
+              0.36149717587641383
+            ],
+            [
+              0.09445399136988421,
+              0.12083455524142019,
+              0.36149783529513413
+            ],
+            [
+              0.094089388739218,
+              0.12151917882285002,
+              0.3613917994608208
+            ]
+          ],
+          "normal": [
+            2.6904218339837542e-06,
+            5.016858776193884e-05,
+            0.9999999987379372
+          ],
+          "normal_height_mm": 0.4565972865499178,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 6,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 2,
+            "surface_cloud": {
+              "input_points": 1400,
+              "roi_points": 70,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 63,
+              "statistical_outliers_removed": 0,
+              "retained_points": 63,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.16335734246509082,
+            "correction_max_mm": 0.3500000000000037,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 24,
+            "converged": true,
+            "primal_residual_mm": 0.00016497504456049406,
+            "dual_residual_mm": 0.00019435911070365925,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 6,
+              "step_rms_mm": 1.2446296706806994,
+              "step_max_mm": 1.5510627386031137,
+              "step_p95_mm": 1.5323121981401298,
+              "step_within_phase_rms_mm": 1.2446296706806994,
+              "second_difference_rms_mm": 0.4811472499812818,
+              "second_difference_max_mm": 0.6912971971587211,
+              "second_difference_p95_mm": 0.6849414268008205,
+              "second_difference_within_phase_rms_mm": 0.4811472499812818,
+              "third_difference_rms_mm": 0.4760515203624618,
+              "third_difference_max_mm": 0.5988023090783324,
+              "third_difference_p95_mm": 0.5910821087330902,
+              "third_difference_within_phase_rms_mm": 0.4760515203624618
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 6,
+              "step_rms_mm": 1.1962061781480438,
+              "step_max_mm": 1.274734948938334,
+              "step_p95_mm": 1.2655924645714067,
+              "step_within_phase_rms_mm": 1.1962061781480438,
+              "second_difference_rms_mm": 0.08427119116141261,
+              "second_difference_max_mm": 0.11280411686583937,
+              "second_difference_p95_mm": 0.11161274325802874,
+              "second_difference_within_phase_rms_mm": 0.08427119116141261,
+              "third_difference_rms_mm": 0.07380762914231481,
+              "third_difference_max_mm": 0.0924272225850313,
+              "third_difference_p95_mm": 0.0897896430533733,
+              "third_difference_within_phase_rms_mm": 0.07380762914231481
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 6,
+                "step_rms_mm": 1.1962061781480438,
+                "step_max_mm": 1.274734948938334,
+                "step_p95_mm": 1.2655924645714067,
+                "step_within_phase_rms_mm": 1.1962061781480438,
+                "second_difference_rms_mm": 0.08427119116141261,
+                "second_difference_max_mm": 0.11280411686583937,
+                "second_difference_p95_mm": 0.11161274325802874,
+                "second_difference_within_phase_rms_mm": 0.08427119116141261,
+                "third_difference_rms_mm": 0.07380762914231481,
+                "third_difference_max_mm": 0.0924272225850313,
+                "third_difference_p95_mm": 0.0897896430533733,
+                "third_difference_within_phase_rms_mm": 0.07380762914231481
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1400,
+              "roi_points": 70,
+              "nonroi_points": 1330,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 2,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 1
+        },
+        {
+          "detection_id": 2,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.09038995984453571,
+              0.12911190568963923,
+              0.3609999900229017
+            ],
+            [
+              0.09001942115814561,
+              0.13011906664638295,
+              0.36099999766774526
+            ],
+            [
+              0.0896334568637194,
+              0.13116511633667094,
+              0.3610000132241141
+            ],
+            [
+              0.08923438851951349,
+              0.13224499863107675,
+              0.3610000250609551
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09038995984453571,
+              0.12911190568963923,
+              0.3609999900229017
+            ],
+            [
+              0.09001942115814561,
+              0.13011906664638295,
+              0.36099999766774526
+            ],
+            [
+              0.0896334568637194,
+              0.13116511633667094,
+              0.3610000132241141
+            ],
+            [
+              0.08923438851951349,
+              0.13224499863107675,
+              0.3610000250609551
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.09038995963320211,
+              0.12911190125179187,
+              0.36139187196496075
+            ],
+            [
+              0.09009388717069791,
+              0.12993570319898018,
+              0.3614040777743752
+            ],
+            [
+              0.08967313932683485,
+              0.1310575081853172,
+              0.36139719761691097
+            ],
+            [
+              0.0892343883272588,
+              0.13224499459387248,
+              0.36135652840717225
+            ]
+          ],
+          "normal": [
+            -5.392787663655912e-07,
+            -1.1324449791324458e-05,
+            0.9999999999357331
+          ],
+          "normal_height_mm": 0.3872017223630225,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 4,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": false,
+            "surface_eligible_points": 0,
+            "surface_cloud": {
+              "input_points": 1197,
+              "roi_points": 45,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 37,
+              "statistical_outliers_removed": 0,
+              "retained_points": 37,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.07814772871991163,
+            "correction_max_mm": 0.19790324707666154,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 21,
+            "converged": true,
+            "primal_residual_mm": 6.470197855873075e-05,
+            "dual_residual_mm": 0.0001184626197119762,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 4,
+              "step_rms_mm": 1.1261156119083418,
+              "step_max_mm": 1.2659483936948999,
+              "step_p95_mm": 1.2591648644612048,
+              "step_within_phase_rms_mm": 1.1261156119083418,
+              "second_difference_rms_mm": 0.23343923103314865,
+              "second_difference_max_mm": 0.323031942395729,
+              "second_difference_p95_mm": 0.3102855300590116,
+              "second_difference_within_phase_rms_mm": 0.23343923103314865,
+              "third_difference_rms_mm": 0.25564110254898276,
+              "third_difference_max_mm": 0.25564110254898276,
+              "third_difference_p95_mm": 0.25564110254898276,
+              "third_difference_within_phase_rms_mm": 0.25564110254898276
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 4,
+              "step_rms_mm": 1.1135920581012546,
+              "step_max_mm": 1.1512607494740612,
+              "step_p95_mm": 1.147633032871677,
+              "step_within_phase_rms_mm": 1.1135920581012546,
+              "second_difference_rms_mm": 0.039157657022495636,
+              "second_difference_max_mm": 0.04183638353156079,
+              "second_difference_p95_mm": 0.04155864898640362,
+              "second_difference_within_phase_rms_mm": 0.039157657022495636,
+              "third_difference_rms_mm": 0.005563639000094718,
+              "third_difference_max_mm": 0.005563639000094718,
+              "third_difference_p95_mm": 0.005563639000094718,
+              "third_difference_within_phase_rms_mm": 0.005563639000094718
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 4,
+                "step_rms_mm": 1.1135920581012546,
+                "step_max_mm": 1.1512607494740612,
+                "step_p95_mm": 1.147633032871677,
+                "step_within_phase_rms_mm": 1.1135920581012546,
+                "second_difference_rms_mm": 0.039157657022495636,
+                "second_difference_max_mm": 0.04183638353156079,
+                "second_difference_p95_mm": 0.04155864898640362,
+                "second_difference_within_phase_rms_mm": 0.039157657022495636,
+                "third_difference_rms_mm": 0.005563639000094718,
+                "third_difference_max_mm": 0.005563639000094718,
+                "third_difference_p95_mm": 0.005563639000094718,
+                "third_difference_within_phase_rms_mm": 0.005563639000094718
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1197,
+              "roi_points": 45,
+              "nonroi_points": 1152,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 0,
+            "surface_final_query_exterior_violation_mean_mm": null,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 2
+        }
+      ],
+      "noise_sigma_mm": 0.040031587559496984,
+      "support_threshold_mm": 0.16,
+      "seed_threshold_mm": 0.4,
+      "target": {
+        "support_pixels": 20,
+        "strong_seed_pixels": 1,
+        "selected_pixels": 20,
+        "detection_ids": [
+          3
+        ],
+        "paths": [],
+        "unresolved_components": [],
+        "binary": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 14,
+          "tn": 397,
+          "precision": 1.0,
+          "recall": 0.5882352941176471,
+          "f1": 0.7407407407407407,
+          "iou": 0.5882352941176471,
+          "accuracy": 0.9675174013921114
+        }
+      },
+      "truth_used_for_inference": false,
+      "binary": {
+        "tp": 144,
+        "fp": 0,
+        "fn": 78,
+        "tn": 2206835,
+        "precision": 1.0,
+        "recall": 0.6486486486486487,
+        "f1": 0.7868852459016393,
+        "iou": 0.6486486486486487,
+        "accuracy": 0.9999646588194143
+      }
+    },
+    "mean_after": {
+      "detections": [
+        {
+          "id": 1,
+          "kind": "burr",
+          "pixels": 70,
+          "length_mm": 7.525588195963754,
+          "width_mm": 0.6822428847251704,
+          "height_mm": 0.7455885410308838,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1020,
+            1288,
+            1037,
+            1312
+          ],
+          "normal_height_mm": 0.4565972865499178
+        },
+        {
+          "id": 2,
+          "kind": "burr",
+          "pixels": 45,
+          "length_mm": 5.099129305709474,
+          "width_mm": 0.6822428847251704,
+          "height_mm": 0.5979180335998535,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1048,
+            1331,
+            1056,
+            1350
+          ],
+          "normal_height_mm": 0.3872017223630225
+        },
+        {
+          "id": 3,
+          "kind": "burr",
+          "pixels": 30,
+          "length_mm": 6.317239773573807,
+          "width_mm": 0.48241857020544,
+          "height_mm": 0.40996670722961426,
+          "confidence": 0.4,
+          "reason": "compact positive material against registered reference",
+          "bbox": [
+            1062,
+            1374,
+            1065,
+            1399
+          ],
+          "normal_height_mm": 0.2742314364029829
+        }
+      ],
+      "paths": [
+        {
+          "detection_id": 1,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.09713832857926334,
+              0.11638403510870476,
+              0.361000018075586
+            ],
+            [
+              0.09654858668935143,
+              0.11733134446390563,
+              0.3610000089678921
+            ],
+            [
+              0.09590890874192887,
+              0.1183798030083638,
+              0.3609999519575095
+            ],
+            [
+              0.09525749397554274,
+              0.11947552559534544,
+              0.3609998829588776
+            ],
+            [
+              0.09464213114903253,
+              0.12053939821985833,
+              0.3609998315450052
+            ],
+            [
+              0.09408938768452305,
+              0.12151915915583862,
+              0.3609997810234822
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09713832857926334,
+              0.11638403510870476,
+              0.361000018075586
+            ],
+            [
+              0.09654858668935143,
+              0.11733134446390563,
+              0.3610000089678921
+            ],
+            [
+              0.09590890874192887,
+              0.1183798030083638,
+              0.3609999519575095
+            ],
+            [
+              0.09525749397554274,
+              0.11947552559534544,
+              0.3609998829588776
+            ],
+            [
+              0.09464213114903253,
+              0.12053939821985833,
+              0.3609998315450052
+            ],
+            [
+              0.09408938768452305,
+              0.12151915915583862,
+              0.3609997810234822
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.0971383296532002,
+              0.11638405513452182,
+              0.36139918851133557
+            ],
+            [
+              0.096725065951411,
+              0.11702911550127623,
+              0.361433161256846
+            ],
+            [
+              0.09595063149383105,
+              0.1182636222312295,
+              0.3614586429390083
+            ],
+            [
+              0.09515929173428292,
+              0.11959763197698045,
+              0.36149717587641383
+            ],
+            [
+              0.09445399136988421,
+              0.12083455524142019,
+              0.36149783529513413
+            ],
+            [
+              0.094089388739218,
+              0.12151917882285002,
+              0.3613917994608208
+            ]
+          ],
+          "normal": [
+            2.6904218339837542e-06,
+            5.016858776193884e-05,
+            0.9999999987379372
+          ],
+          "normal_height_mm": 0.4565972865499178,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 6,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": true,
+            "surface_eligible_points": 2,
+            "surface_cloud": {
+              "input_points": 1400,
+              "roi_points": 70,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 63,
+              "statistical_outliers_removed": 0,
+              "retained_points": 63,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.16335734246509082,
+            "correction_max_mm": 0.3500000000000037,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 24,
+            "converged": true,
+            "primal_residual_mm": 0.00016497504456049406,
+            "dual_residual_mm": 0.00019435911070365925,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 6,
+              "step_rms_mm": 1.2446296706806994,
+              "step_max_mm": 1.5510627386031137,
+              "step_p95_mm": 1.5323121981401298,
+              "step_within_phase_rms_mm": 1.2446296706806994,
+              "second_difference_rms_mm": 0.4811472499812818,
+              "second_difference_max_mm": 0.6912971971587211,
+              "second_difference_p95_mm": 0.6849414268008205,
+              "second_difference_within_phase_rms_mm": 0.4811472499812818,
+              "third_difference_rms_mm": 0.4760515203624618,
+              "third_difference_max_mm": 0.5988023090783324,
+              "third_difference_p95_mm": 0.5910821087330902,
+              "third_difference_within_phase_rms_mm": 0.4760515203624618
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 6,
+              "step_rms_mm": 1.1962061781480438,
+              "step_max_mm": 1.274734948938334,
+              "step_p95_mm": 1.2655924645714067,
+              "step_within_phase_rms_mm": 1.1962061781480438,
+              "second_difference_rms_mm": 0.08427119116141261,
+              "second_difference_max_mm": 0.11280411686583937,
+              "second_difference_p95_mm": 0.11161274325802874,
+              "second_difference_within_phase_rms_mm": 0.08427119116141261,
+              "third_difference_rms_mm": 0.07380762914231481,
+              "third_difference_max_mm": 0.0924272225850313,
+              "third_difference_p95_mm": 0.0897896430533733,
+              "third_difference_within_phase_rms_mm": 0.07380762914231481
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 6,
+                "step_rms_mm": 1.1962061781480438,
+                "step_max_mm": 1.274734948938334,
+                "step_p95_mm": 1.2655924645714067,
+                "step_within_phase_rms_mm": 1.1962061781480438,
+                "second_difference_rms_mm": 0.08427119116141261,
+                "second_difference_max_mm": 0.11280411686583937,
+                "second_difference_p95_mm": 0.11161274325802874,
+                "second_difference_within_phase_rms_mm": 0.08427119116141261,
+                "third_difference_rms_mm": 0.07380762914231481,
+                "third_difference_max_mm": 0.0924272225850313,
+                "third_difference_p95_mm": 0.0897896430533733,
+                "third_difference_within_phase_rms_mm": 0.07380762914231481
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1400,
+              "roi_points": 70,
+              "nonroi_points": 1330,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 2,
+            "surface_final_query_exterior_violation_mean_mm": 0.0,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 1
+        },
+        {
+          "detection_id": 2,
+          "kind": "burr",
+          "xyz": [
+            [
+              0.09038995984453571,
+              0.12911190568963923,
+              0.3609999900229017
+            ],
+            [
+              0.09001942115814561,
+              0.13011906664638295,
+              0.36099999766774526
+            ],
+            [
+              0.0896334568637194,
+              0.13116511633667094,
+              0.3610000132241141
+            ],
+            [
+              0.08923438851951349,
+              0.13224499863107675,
+              0.3610000250609551
+            ]
+          ],
+          "nominal_xyz": [
+            [
+              0.09038995984453571,
+              0.12911190568963923,
+              0.3609999900229017
+            ],
+            [
+              0.09001942115814561,
+              0.13011906664638295,
+              0.36099999766774526
+            ],
+            [
+              0.0896334568637194,
+              0.13116511633667094,
+              0.3610000132241141
+            ],
+            [
+              0.08923438851951349,
+              0.13224499863107675,
+              0.3610000250609551
+            ]
+          ],
+          "observed_xyz": [
+            [
+              0.09038995963320211,
+              0.12911190125179187,
+              0.36139187196496075
+            ],
+            [
+              0.09009388717069791,
+              0.12993570319898018,
+              0.3614040777743752
+            ],
+            [
+              0.08967313932683485,
+              0.1310575081853172,
+              0.36139719761691097
+            ],
+            [
+              0.0892343883272588,
+              0.13224499459387248,
+              0.36135652840717225
+            ]
+          ],
+          "normal": [
+            -5.392787663655912e-07,
+            -1.1324449791324458e-05,
+            0.9999999999357331
+          ],
+          "normal_height_mm": 0.3872017223630225,
+          "machining_required": true,
+          "coordinate_frame": "workpiece_097",
+          "clearance_mm": 3,
+          "material_allowance_mm": 0.08,
+          "tool_diameter_mm": 158.90574868141178,
+          "tool_width_mm": 75.192,
+          "recipe": {
+            "tool": "belt",
+            "feed_mm_s": 7,
+            "force_target_n": null,
+            "overlap": null
+          },
+          "filter": {
+            "implementation": "original WeldGrind-V1 CPU filter",
+            "algorithm": "background_surface_corridor_phase_aware_bounded_spatial_ADMM_v2",
+            "units": "mm",
+            "configuration": {
+              "smoothness_weight": 4.0,
+              "jerk_weight": 0.5,
+              "surface_weight": 2.0,
+              "surface_tolerance_mm": 0.3,
+              "max_removal_depth_mm": null,
+              "max_correction_mm": 0.35,
+              "huber_delta_mm": 0.75,
+              "outlier_mad_scale": 4.0,
+              "phase_switch_cost": 1.5,
+              "contact_probability_threshold": 0.65,
+              "corner_angle_degrees": 65.0,
+              "corner_window": 3,
+              "boundary_join_distance_mm": 0.5,
+              "boundary_join_weight": 4.0,
+              "admm_rho": 4.0,
+              "max_iterations": 160,
+              "tolerance_mm": 0.0002,
+              "surface": {
+                "voxel_size_mm": 0.25,
+                "neighbors": 24,
+                "radius_mm": 2.5,
+                "outlier_mad_scale": 4.0,
+                "min_neighbors": 8,
+                "max_normal_sigma_mm": 0.35,
+                "max_planarity_ratio": 0.25,
+                "min_tangent_ratio": 0.02,
+                "robust_iterations": 3
+              },
+              "background": {
+                "annulus_gap_mm": 0.25,
+                "annulus_width_mm": 2.0,
+                "annulus_width_scale": 0.5,
+                "max_annulus_width_mm": 6.0,
+                "min_points": 32,
+                "min_quadratic_points": 60,
+                "max_points": 4096,
+                "robust_iterations": 6,
+                "noise_floor_mm": 0.01,
+                "max_residual_sigma_mm": 0.2,
+                "model_residual_floor_mm": 0.04,
+                "max_model_residual_noise_ratio": 4.0,
+                "min_inlier_fraction": 0.7,
+                "min_tangent_ratio": 0.025,
+                "quadratic_min_relative_improvement": 0.25,
+                "quadratic_min_absolute_improvement_mm": 0.015,
+                "max_design_condition": 10000.0,
+                "max_slope": 1.5,
+                "min_view_cosine": 0.1,
+                "max_query_normal_distance_mm": 20.0
+              },
+              "background_weight": 8.0,
+              "background_tolerance_mm": 0.15,
+              "preserve_air_normal_height": true,
+              "air_normal_tolerance_mm": 0.15,
+              "global_continuity_guard": true
+            },
+            "points": 4,
+            "uses_ground_truth": false,
+            "execution_time_available": false,
+            "robot_dynamics_validated": false,
+            "surface_mode": "nominal_background_lower_and_observed_defect_upper_contact_corridor",
+            "inward_depth_limit_enabled": false,
+            "surface_term_enabled": false,
+            "surface_eligible_points": 0,
+            "surface_cloud": {
+              "input_points": 1197,
+              "roi_points": 45,
+              "nonfinite_roi_points_removed": 0,
+              "duplicate_points_removed": 0,
+              "voxel_points": 37,
+              "statistical_outliers_removed": 0,
+              "retained_points": 37,
+              "normal_orientation": "toward_observation_camera",
+              "source": "observed_point_cloud_only",
+              "units": "mm"
+            },
+            "spike_candidates": 0,
+            "protected_geometric_corners": 0,
+            "short_phase_boundary_joins": 0,
+            "phase_changes": 0,
+            "correction_mean_mm": 0.07814772871991163,
+            "correction_max_mm": 0.19790324707666154,
+            "endpoints_preserved": true,
+            "surface_exterior_violation_raw_mean_mm": 0.0,
+            "surface_exterior_violation_filtered_mean_mm": 0.0,
+            "iterations": 21,
+            "converged": true,
+            "primal_residual_mm": 6.470197855873075e-05,
+            "dual_residual_mm": 0.0001184626197119762,
+            "raw_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 4,
+              "step_rms_mm": 1.1261156119083418,
+              "step_max_mm": 1.2659483936948999,
+              "step_p95_mm": 1.2591648644612048,
+              "step_within_phase_rms_mm": 1.1261156119083418,
+              "second_difference_rms_mm": 0.23343923103314865,
+              "second_difference_max_mm": 0.323031942395729,
+              "second_difference_p95_mm": 0.3102855300590116,
+              "second_difference_within_phase_rms_mm": 0.23343923103314865,
+              "third_difference_rms_mm": 0.25564110254898276,
+              "third_difference_max_mm": 0.25564110254898276,
+              "third_difference_p95_mm": 0.25564110254898276,
+              "third_difference_within_phase_rms_mm": 0.25564110254898276
+            },
+            "filtered_continuity": {
+              "domain": "spatial_sequence_not_execution_time",
+              "points": 4,
+              "step_rms_mm": 1.1135920581012546,
+              "step_max_mm": 1.1512607494740612,
+              "step_p95_mm": 1.147633032871677,
+              "step_within_phase_rms_mm": 1.1135920581012546,
+              "second_difference_rms_mm": 0.039157657022495636,
+              "second_difference_max_mm": 0.04183638353156079,
+              "second_difference_p95_mm": 0.04155864898640362,
+              "second_difference_within_phase_rms_mm": 0.039157657022495636,
+              "third_difference_rms_mm": 0.005563639000094718,
+              "third_difference_max_mm": 0.005563639000094718,
+              "third_difference_p95_mm": 0.005563639000094718,
+              "third_difference_within_phase_rms_mm": 0.005563639000094718
+            },
+            "global_continuity_guard": {
+              "enabled": true,
+              "blend_fraction": 1.0,
+              "uses_ground_truth": false,
+              "orders": [
+                2,
+                3
+              ],
+              "candidate_continuity": {
+                "domain": "spatial_sequence_not_execution_time",
+                "points": 4,
+                "step_rms_mm": 1.1135920581012546,
+                "step_max_mm": 1.1512607494740612,
+                "step_p95_mm": 1.147633032871677,
+                "step_within_phase_rms_mm": 1.1135920581012546,
+                "second_difference_rms_mm": 0.039157657022495636,
+                "second_difference_max_mm": 0.04183638353156079,
+                "second_difference_p95_mm": 0.04155864898640362,
+                "second_difference_within_phase_rms_mm": 0.039157657022495636,
+                "third_difference_rms_mm": 0.005563639000094718,
+                "third_difference_max_mm": 0.005563639000094718,
+                "third_difference_p95_mm": 0.005563639000094718,
+                "third_difference_within_phase_rms_mm": 0.005563639000094718
+              },
+              "solver_residuals_describe": "pre-guard ADMM candidate",
+              "physical_penalties": "soft; continuity blending can reduce the correction"
+            },
+            "limitations": [
+              "sequence index is not time; no velocity/acceleration/jerk limits are certified",
+              "observed surface is pre-machining, not a later-pass target surface",
+              "soft local surface evidence is not a collision or tool/TCP feasibility certificate"
+            ],
+            "background_cloud": {
+              "algorithm": "nonroi_annulus_robust_monge_plane_or_quadratic_v1",
+              "units": "mm",
+              "source": "observed_nonroi_point_cloud_only",
+              "uses_ground_truth": false,
+              "input_points": 1197,
+              "roi_points": 45,
+              "nonroi_points": 1152,
+              "nonfinite_points_removed": 0,
+              "oriented": true,
+              "model": "unavailable",
+              "available": false,
+              "support_points": 0,
+              "query_support": "inlier_ring_convex_hull_in_tangent_chart",
+              "normal_distance_limit_mm": 20.0,
+              "reason": "degenerate_roi_footprint"
+            },
+            "background_eligible_points": 0,
+            "inconsistent_corridor_points": 0,
+            "air_normal_height_preserved_points": 0,
+            "air_normal_height_tolerance_mm": 0.15,
+            "air_normal_height_max_change_mm": 0.0,
+            "air_final_curve_height_checked_points": 0,
+            "air_final_curve_height_max_change_mm": null,
+            "background_lower_violation_raw_mean_mm": 0.0,
+            "background_lower_violation_filtered_mean_mm": 0.0,
+            "background_final_curve_checked_points": 0,
+            "background_final_curve_lower_violation_mean_mm": 0.0,
+            "surface_final_query_checked_points": 0,
+            "surface_final_query_exterior_violation_mean_mm": null,
+            "contact_surface_constraints": "soft; original endpoints and bounded correction remain hard"
+          },
+          "root_source": "registered CAD depth at detected pixels; no generator coordinates",
+          "segment_id": 2
+        }
+      ],
+      "noise_sigma_mm": 0.040031587559496984,
+      "support_threshold_mm": 0.16,
+      "seed_threshold_mm": 0.4,
+      "target": {
+        "support_pixels": 20,
+        "strong_seed_pixels": 1,
+        "selected_pixels": 20,
+        "detection_ids": [
+          3
+        ],
+        "paths": [],
+        "unresolved_components": [],
+        "binary": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 14,
+          "tn": 397,
+          "precision": 1.0,
+          "recall": 0.5882352941176471,
+          "f1": 0.7407407407407407,
+          "iou": 0.5882352941176471,
+          "accuracy": 0.9675174013921114
+        }
+      },
+      "truth_used_for_inference": false,
+      "binary": {
+        "tp": 145,
+        "fp": 0,
+        "fn": 77,
+        "tn": 2206835,
+        "precision": 1.0,
+        "recall": 0.6531531531531531,
+        "f1": 0.7901907356948229,
+        "iou": 0.6531531531531531,
+        "accuracy": 0.9999651119114731
+      }
+    }
+  },
+  "motion_executed": false,
+  "enterprise_measurement": false,
+  "truth_used_for_inference": false,
+  "argv": [
+    "runs/enterprise_offline_20261123/functional_resume/perception_01/target_capture_180.py",
+    "--output",
+    "runs/enterprise_offline_20261123/functional_resume/perception_01/pixel_center_target_180_01"
+  ]
+}

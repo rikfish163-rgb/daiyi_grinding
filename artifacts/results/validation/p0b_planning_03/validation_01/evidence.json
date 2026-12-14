@@ -1,0 +1,84 @@
+{
+  "task": "same-input 9501 contact redundancy, bounded splitting and fixture regrasp validation",
+  "scope": {
+    "offline": true,
+    "simulation": true,
+    "physical_controller_used": false,
+    "truth_used_for_planning": false
+  },
+  "inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/p0b_planning_02/interrupted_9501_paths.json",
+      "sha256": "dbf9fc944eab5ced6fcc10ad19850f64bfffe021794c8b234d084b4f715c2e73"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/learned_grinding_20261121/interrupted_9501_closed_loop_01/paths.json",
+      "sha256": "dbf9fc944eab5ced6fcc10ad19850f64bfffe021794c8b234d084b4f715c2e73"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/learned_grinding_20261121/interrupted_9501_closed_loop_01/preflight.json",
+      "sha256": "1fa752007589578e26ec228fa433b05eed6854da891618732b01050d6bb88a83"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/perception_01/local_trace_admission_01/source_snapshot/workstation_planning.py",
+      "sha256": "b2bb8739fa98d5e3ed40f09327b79c5ea50bbb8dd104cd03d228091d45581765"
+    }
+  ],
+  "same_source_paths": true,
+  "source_segment_ids": [
+    1,
+    2,
+    3
+  ],
+  "environment": {
+    "MUJOCO_GL": "egl",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "commands": [
+    [
+      "flock",
+      "runs/enterprise_offline_20261123/mujoco.lock",
+      "env",
+      "MUJOCO_GL=egl",
+      "OMP_NUM_THREADS=1",
+      "MKL_NUM_THREADS=1",
+      "OPENBLAS_NUM_THREADS=1",
+      "/home/dianrobot/daiyi_grinding/.venv/bin/python",
+      "-I",
+      "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/p0b_planning_03/validate.py",
+      "--output",
+      "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/p0b_planning_03/validation_01"
+    ]
+  ],
+  "real_data_pending": [
+    "021 payload and jaw/fixture validation",
+    "physical regrasp and TCP calibration",
+    "independent before/after profile measurements"
+  ],
+  "failures": [],
+  "metrics": {
+    "historical_admitted_count": 0,
+    "fresh_legacy_admitted_count": 0,
+    "optimized_source_coverage_ratio": 0.576177193371899,
+    "executed_source_coverage_ratio": 0.36203245624555447,
+    "executed_path_count": 1,
+    "unexpected_contact_count": 0,
+    "021_admitted_path_count": 1
+  },
+  "artifacts": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/p0b_planning_03/validation_01/summary.json",
+      "sha256": "86034d23cd497217b72231ddf12893ef735db1e8c615db73d3591cb2a0859182"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/p0b_planning_03/validation_01/optimized_9501/preflight.json",
+      "sha256": "5ba6628f532cf542c4941ce18d934452c85b6dedddb6fdb93fb19e828efaa670"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/p0b_planning_03/validation_01/workpiece_021/result.json",
+      "sha256": "c23a1c6cc7587d57fda20afe7eb75a4301f49b74dae86927d99e49ebccda6fc6"
+    }
+  ]
+}

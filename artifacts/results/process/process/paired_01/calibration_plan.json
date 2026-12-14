@@ -1,0 +1,71 @@
+{
+  "schema": "daiyi-process-sandbox-calibration-v1",
+  "real_data_pending": true,
+  "required_measured_fields": {
+    "surface": [
+      "part_id",
+      "serial",
+      "cad_revision",
+      "fixture_revision",
+      "point_id",
+      "before_mm",
+      "after_mm",
+      "measurement_uncertainty_mm",
+      "measurement_device_id",
+      "protected_zone"
+    ],
+    "process": [
+      "timestamp_s",
+      "commanded_feed_mm_s",
+      "measured_actual_feed_mm_s",
+      "commanded_normal_force_n",
+      "measured_normal_force_n",
+      "tool_id",
+      "tool_diameter_mm",
+      "tool_wear_measurement",
+      "tool_temperature_k",
+      "ambient_temperature_k"
+    ],
+    "removal": [
+      "before_surface_mm",
+      "after_surface_mm",
+      "removed_volume_mm3_or_mass_g",
+      "material_density_g_cm3",
+      "surface_roughness_ra_um_or_sa_um"
+    ]
+  },
+  "identifiable_with_design": {
+    "base_removal_mm_per_n_s": "factorial force x feed x repeat passes",
+    "force_gain": "instrumented normal force versus command and stock",
+    "compliance_n_per_mm": "known load versus deflection sweep",
+    "wear_index_per_n_s": "paired force-energy and tool metrology blocks",
+    "temperature_rise_per_j_k_and_tau_s": "instrumented temperature time series",
+    "measurement_sigma_and_bias": "repeated calibrated signed measurements"
+  },
+  "not_identifiable_from_current_swept_geometry": [
+    "normal force",
+    "material removal rate",
+    "tool wear",
+    "workpiece temperature",
+    "surface roughness",
+    "fixture compliance",
+    "signed surface acceptance"
+  ],
+  "experiment_design": [
+    "Randomize a 3x3x3 grid of normal force, feed and repeated passes within the bounded recipe.",
+    "Run at least three fresh tools with tool metrology before, during and after each wear block.",
+    "Separately measure fixture/tool-stack deflection under static loads without material removal.",
+    "Record temperature at the tool and nominal surface and retain a cool-down time series.",
+    "Measure the same signed points before and after every pass with an independent device.",
+    "Hold out complete parts and tools for confirmation, not merely randomized point rows."
+  ],
+  "replacement_interface": {
+    "model_parameters": "config/process_sandbox_20261123.json:model_parameters",
+    "case_stressors": "config/process_sandbox_20261123.json:cases",
+    "python_api": [
+      "daiyi_grinding.process_sandbox.load_config",
+      "daiyi_grinding.process_sandbox.run_suite",
+      "daiyi_grinding.process_sandbox.write_suite_outputs"
+    ]
+  }
+}

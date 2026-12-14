@@ -1,0 +1,12 @@
+{
+  "ruff_check": "passed",
+  "ruff_format_check": "passed",
+  "unittest_cases": 15,
+  "unittest_log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/discovery/discovery_tests_02.log",
+  "prediction_sha256": "verified",
+  "artifact_manifest_sha256": "verified",
+  "report_local_links": "all present",
+  "executed_source_snapshot_sha256": "verified",
+  "full_repository_tests_run": false,
+  "physical_robot_used": false
+}

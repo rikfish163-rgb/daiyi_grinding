@@ -1,0 +1,63 @@
+{
+  "task": "planning continuous-curve collision sampling",
+  "created_at": "2026-11-23T17:31:17.414155+08:00",
+  "commands": [
+    "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -p test_planning_stress.py -v"
+  ],
+  "legacy_preflight": {
+    "passed": true,
+    "contact_count": 0,
+    "unexpected_contacts": [],
+    "checked_commands": 1,
+    "samples_per_command": 4,
+    "scope": "the same C1 joint curve used by the servo, sampled with CAD-derived collision pieces; not real-controller certification"
+  },
+  "missed_contact_same_classifier": [
+    {
+      "pair": [
+        "robot_tip",
+        "fixed_obstacle"
+      ],
+      "penetration_mm": 1.0
+    }
+  ],
+  "hypotheses": [
+    {
+      "rank": 1,
+      "cause": "fixed four time fractions have no joint-displacement bound",
+      "prediction": "sampling at q0=0.06 rad detects the same obstacle",
+      "confirmed": true
+    },
+    {
+      "rank": 2,
+      "cause": "different interpolation reference",
+      "prediction": "the 0.15 time fraction differs between checker and joint_curve",
+      "confirmed": false
+    },
+    {
+      "rank": 3,
+      "cause": "contact class exemption",
+      "prediction": "unexpected_contacts ignores robot_tip/fixed_obstacle",
+      "confirmed": false
+    }
+  ],
+  "scope": "deterministic software failure injection; not an enterprise CAD success sample",
+  "inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/tests/test_planning_stress.py",
+      "sha256": "314b0a203c63ceff88dfb5953f6ec1226fce8d0ffda078bf832bb437b64314f6"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_planning.py",
+      "sha256": "70af202094e94729c80b3da3051e11aab33894ac08cc2b77e0f8966468711d4e"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_transfers.py",
+      "sha256": "f8b1018b543a07d195e1857c692dc11abb39da1a5ae069b926635b287ab41317"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/planning/diagnosis_01/original_strategy/workstation_motion.py",
+      "sha256": "8a216c76bcfc392e9cf5759925f4ee86c0a55d393ead93783ff399891149e087"
+    }
+  ]
+}

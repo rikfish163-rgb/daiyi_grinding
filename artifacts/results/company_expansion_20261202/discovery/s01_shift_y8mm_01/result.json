@@ -1,0 +1,56 @@
+{
+  "scope": "photo_approximation_research_simulation",
+  "case": "process",
+  "physical_controller_used": false,
+  "enterprise_acceptance_passed": false,
+  "truth_used_for_control": false,
+  "nominal_candidates_used_for_control": false,
+  "package": {
+    "workpiece_id": "901",
+    "coordinate_frame": "workpiece_901",
+    "package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/package/wp_901.json",
+    "cad_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/sample_cads/wp_s01_c0.stl",
+    "source_scene": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/package/source_scene.xml",
+    "bounds_m": [
+      [
+        -0.05999999865889549,
+        -0.05999999865889549,
+        0.0
+      ],
+      [
+        0.05999999865889549,
+        0.05999999865889549,
+        0.0689999982714653
+      ]
+    ],
+    "fixture_id": "research_open_side_cradle_s01",
+    "grasp_setups": [
+      "original"
+    ],
+    "cell_package_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/company_expansion_20261202/station/s01_sidefork_04/package/cell.json",
+    "real_grasp_calibrated": false,
+    "physical_changeover_validated": false
+  },
+  "executions": [],
+  "seed": 20261219,
+  "rate_mm_s": 0.009,
+  "detector_source": {
+    "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/company_discovery.py",
+    "sha256": "ba84e136cffbfb45311744e55f70e3e3ad341b5bce1b18db2498aee74d8c4530"
+  },
+  "runner_source": {
+    "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/company_discovery_run.py",
+    "sha256": "6bc17c1b2c36e34d24c2cb05c61b8cebaf50ab6251860952ef031f8c05206344"
+  },
+  "prediction_sha256": "2b617f6eb94628a22b811c82ba82b2b398187877a071b57a22de2e8c9c7595bc",
+  "predicted_paths": 0,
+  "discovery_holds": [
+    {
+      "id": 1,
+      "reason": "insufficient_independent_views"
+    }
+  ],
+  "stop_reason": "no_admissible_discovery",
+  "normal_control_passed": false,
+  "global_workpiece_release": false
+}

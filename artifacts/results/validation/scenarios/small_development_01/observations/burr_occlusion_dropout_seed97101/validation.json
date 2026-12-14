@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "geometry": {
+    "passed": true,
+    "profile": "team_prior_20261121",
+    "counts": {
+      "episodes": 1,
+      "views": 6,
+      "objects": 2,
+      "fragments": 2,
+      "visible_objects": 1,
+      "root_samples": 162,
+      "depth_consistent_root_samples": 64,
+      "adapted_clouds_executed": 0,
+      "adapted_clouds_empty": 6,
+      "normal_false_positive_pixels": 0,
+      "normal_predicted_paths": 0
+    },
+    "source_hashes_match": true,
+    "hash_scope": "recorded frozen generation snapshots and unchanged CAD",
+    "raw_labels_isolated": true,
+    "shared_materials_verified": true,
+    "fixed_camera_and_integrated_encoder_verified": true,
+    "root_to_original_CAD_max_mm": 5.191211849275845e-06,
+    "backprojection_numeric_max_mm": 0.0,
+    "macro_min_visible_pixels": 3468,
+    "depth_noise_mad_sigma_mm_range": [
+      0.24955682456493378,
+      0.2504405379295349
+    ],
+    "source_kind": "team synthetic prior; real 097 scan not obtained",
+    "metric_scope": "synthetic file, geometry and numerical checks; no real metrology",
+    "samples": [
+      {
+        "case": "casting_burr",
+        "seed": 97101,
+        "counts_by_predicted_kind": {
+          "seam": 0,
+          "burr": 0,
+          "review": 0,
+          "preserve": 0
+        },
+        "f1": 0.0,
+        "predicted_paths": 0
+      }
+    ]
+  },
+  "sensor": {
+    "passed": true,
+    "raw_labels_isolated": true,
+    "fixed_camera_and_integrated_encoder_verified": true,
+    "expected_noise_sigma_mm": 0.25,
+    "expected_dropout_probability": 0.025,
+    "views": [
+      {
+        "index": 0,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.249844029545784,
+        "measured_dropout_fraction": 0.0250244140625
+      },
+      {
+        "index": 1,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.2502637803554535,
+        "measured_dropout_fraction": 0.024962107340494755
+      },
+      {
+        "index": 2,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.24991030991077423,
+        "measured_dropout_fraction": 0.024796803792317745
+      },
+      {
+        "index": 3,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.2504405379295349,
+        "measured_dropout_fraction": 0.02470143636067712
+      },
+      {
+        "index": 4,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.25008705258369446,
+        "measured_dropout_fraction": 0.0250091552734375
+      },
+      {
+        "index": 5,
+        "ideal_valid_pixels": 786432,
+        "measured_mad_sigma_mm": 0.24955682456493378,
+        "measured_dropout_fraction": 0.02491505940755212
+      }
+    ]
+  }
+}

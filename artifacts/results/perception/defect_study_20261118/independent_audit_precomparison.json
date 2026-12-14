@@ -1,0 +1,85 @@
+{
+  "audited_utc": "2026-11-18T13:35:14.192466+00:00",
+  "independent_auditor_sha256": "311e685385ca33638d89d4020c8246d7c164abc633b66d7edd784da2939610a4",
+  "comparison_complete": false,
+  "passed": false,
+  "dataset": {
+    "samples": 70,
+    "samples_per_split": {
+      "development": 28,
+      "holdout": 42
+    },
+    "independent_base_seeds_per_split": {
+      "development": 4,
+      "holdout": 6
+    },
+    "same_seed_cases_share_nominal_geometry": true,
+    "cross_split_duplicate_counts": {
+      "observation_files": 0,
+      "depth_arrays": 0,
+      "reference_arrays": 0
+    },
+    "target_pixels_by_case": {
+      "mixed": {
+        "minimum": 2519,
+        "maximum": 3694
+      },
+      "seam": {
+        "minimum": 1701,
+        "maximum": 2903
+      },
+      "burr": {
+        "minimum": 783,
+        "maximum": 1012
+      },
+      "normal": {
+        "minimum": 0,
+        "maximum": 0
+      },
+      "thin": {
+        "minimum": 1350,
+        "maximum": 2381
+      },
+      "coarse": {
+        "minimum": 1701,
+        "maximum": 2903
+      },
+      "noisy": {
+        "minimum": 2519,
+        "maximum": 3694
+      }
+    },
+    "issues": []
+  },
+  "default_detector": {
+    "default_geometry_matches_frozen_seed7": true,
+    "detections": 7,
+    "reproduced_detection_metrics": {
+      "tp": 2294,
+      "fp": 274,
+      "fn": 445,
+      "precision": 0.8933021806853583,
+      "recall": 0.8375319459656809,
+      "f1": 0.8645185603919352,
+      "normal_structure_selected_pixels": 0,
+      "selected_pixels": 2568,
+      "unsupported_stump_selected_pixels": 0,
+      "auto_regions": 5,
+      "review_regions": 0,
+      "wrong_type_pixels": 0,
+      "defect_footprint_coverage_3mm": 1.0,
+      "coverage_definition": "XY footprint within nominal 3 mm tool radius; not removal or finish quality"
+    },
+    "issues": []
+  },
+  "splits": {},
+  "selection": null,
+  "executions": [],
+  "issues": [],
+  "limitations": [
+    "CAD reference assumes exact pose registration and an extra input",
+    "Repeated seed cases share the same synthetic nominal workpiece",
+    "Selection chronology verified from file metadata and protocol UTC",
+    "CSV cannot independently reconstruct orientation/contact events"
+  ]
+}

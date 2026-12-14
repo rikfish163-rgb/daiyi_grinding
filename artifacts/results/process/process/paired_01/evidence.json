@@ -1,0 +1,761 @@
+{
+  "schema": "daiyi-process-sandbox-evidence-v1",
+  "task": "enterprise offline process-control sandbox without real grinding data",
+  "scope": {
+    "offline_only": true,
+    "robot_commands": false,
+    "network": false,
+    "mujoco": false,
+    "torch": false,
+    "main_chain_geometric_removal_modified": false,
+    "process_model": "synthetic bounded proxy",
+    "truth_for_control_or_release": false,
+    "pass_count_meaning": "controller releases based on measurement and guards",
+    "signed_surface_target_mm": [
+      -0.3,
+      0.3
+    ],
+    "r_and_d_roles": [
+      "surface_model",
+      "feed_and_force",
+      "compliance",
+      "material_removal",
+      "tool_wear",
+      "thermal_proxy",
+      "measurement_uncertainty",
+      "adaptive_control"
+    ]
+  },
+  "commands": [
+    "env OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /home/dianrobot/daiyi_grinding/.venv/bin/python -m daiyi_grinding.process_sandbox --output paired_01"
+  ],
+  "working_directory": "/home/dianrobot/daiyi_grinding",
+  "inputs": [
+    {
+      "role": "process_sandbox_config",
+      "path": "/home/dianrobot/daiyi_grinding/config/process_sandbox_20261123.json",
+      "sha256": "03f183dbb620d592b436af94306f3c653fdd9e2512da17042c382248689da446",
+      "assumption_origin": "synthetic assumptions and stressors"
+    },
+    {
+      "role": "process_sandbox_model",
+      "path": "/home/dianrobot/daiyi_grinding/src/daiyi_grinding/process_sandbox.py",
+      "sha256": "ad701165b6598ea40b75e7c1e5c0bdc786c9e782457e46ac2f6278a3692a8219",
+      "assumption_origin": "synthetic model implementation"
+    },
+    {
+      "role": "main_chain_boundary",
+      "path": "/home/dianrobot/daiyi_grinding/docs/workstation_full_chain_20261122.md",
+      "sha256": "90e61809f5cac3c474451e228d7534a181513e85f928a30dc5d5c5934f875bfd",
+      "assumption_origin": "same-point signed measurements and protected zone convention"
+    },
+    {
+      "role": "team_synthetic_priors",
+      "path": "/home/dianrobot/daiyi_grinding/docs/team_data_reuse_20261121.md",
+      "sha256": "fe9781e9ce449586d1532b5835fa5aa2236115e6c5f8cd27e71d5bd774f97ec7",
+      "assumption_origin": "Yang's synthetic stock scale and Cao's compact bumps and depth noise"
+    },
+    {
+      "role": "senior_1112",
+      "path": "/home/dianrobot/daiyi_grinding/feishu_docs/11.12代码结构、模块功能变化__wiki-H5fxwWJ3Yi5sHVkPRYTcYWc8nCb.md",
+      "sha256": "d04efdc2e08dc5d3654d6751bcbc2b6309b40297520f6e60d16fa6b267639db1",
+      "assumption_origin": "documented precontact clearance and absent process calibration"
+    },
+    {
+      "role": "enterprise_target",
+      "path": "/home/dianrobot/daiyi_grinding/config/enterprise_requirements_20261123.json",
+      "sha256": "f9449586bb465e2898f1f3b646daa9cd15d20a1f28316f24f6ba615690a71f60",
+      "assumption_origin": "signed ±0.3 mm vision target and coverage convention"
+    }
+  ],
+  "metrics": {
+    "case_count": 36,
+    "policy_run_count": 72,
+    "adaptive": {
+      "pass_count": 9,
+      "conforming_release_count": 8,
+      "false_release_count": 1,
+      "rejection_count": 27,
+      "true_excess_case_count": 22,
+      "true_undercut_case_count": 3,
+      "residual_extrema_mm": [
+        -0.8092244897959182,
+        4.5
+      ],
+      "mean_elapsed_s": 3.006139,
+      "mean_energy_j": 3.622018,
+      "mean_passes": 1.194444,
+      "stop_counts": {
+        "already_in_signed_tolerance": 2,
+        "budget_stop": 1,
+        "collision_proxy": 1,
+        "force_limit_engaged": 9,
+        "force_sensor_dropout": 2,
+        "initial_undercut": 1,
+        "measurement_missing": 2,
+        "measurement_uncertainty": 4,
+        "pass_limit": 1,
+        "protected_zone_intersection": 1,
+        "protected_zone_out_of_tolerance": 1,
+        "rework_budget": 1,
+        "signed_tolerance_reached": 7,
+        "thermal_guard": 2,
+        "undercut": 1
+      },
+      "failure_counts": {
+        "budget_stop": 1,
+        "collision_proxy": 1,
+        "force_limit_engaged": 9,
+        "force_sensor_dropout": 2,
+        "initial_undercut": 1,
+        "measurement_missing": 2,
+        "measurement_uncertainty": 4,
+        "pass_limit": 1,
+        "protected_zone_intersection": 1,
+        "protected_zone_out_of_tolerance": 1,
+        "rework_budget": 1,
+        "thermal_guard": 2,
+        "undercut": 1
+      }
+    },
+    "fixed": {
+      "pass_count": 6,
+      "conforming_release_count": 5,
+      "false_release_count": 1,
+      "rejection_count": 30,
+      "true_excess_case_count": 22,
+      "true_undercut_case_count": 3,
+      "residual_extrema_mm": [
+        -0.45,
+        4.5
+      ],
+      "mean_elapsed_s": 2.459622,
+      "mean_energy_j": 4.077451,
+      "mean_passes": 0.972222,
+      "stop_counts": {
+        "already_in_signed_tolerance": 2,
+        "budget_stop": 1,
+        "collision_proxy": 1,
+        "force_limit_engaged": 9,
+        "force_sensor_dropout": 2,
+        "initial_undercut": 1,
+        "measurement_missing": 2,
+        "measurement_uncertainty": 7,
+        "pass_limit": 1,
+        "protected_zone_intersection": 1,
+        "protected_zone_out_of_tolerance": 1,
+        "rework_budget": 1,
+        "signed_tolerance_reached": 4,
+        "thermal_guard": 2,
+        "undercut": 1
+      },
+      "failure_counts": {
+        "budget_stop": 1,
+        "collision_proxy": 1,
+        "force_limit_engaged": 9,
+        "force_sensor_dropout": 2,
+        "initial_undercut": 1,
+        "measurement_missing": 2,
+        "measurement_uncertainty": 7,
+        "pass_limit": 1,
+        "protected_zone_intersection": 1,
+        "protected_zone_out_of_tolerance": 1,
+        "rework_budget": 1,
+        "thermal_guard": 2,
+        "undercut": 1
+      }
+    },
+    "adaptive_advantage_count": 4,
+    "fixed_advantage_count": 1,
+    "both_released_count": 5,
+    "neither_released_count": 26,
+    "unexpected_failure_count": 0,
+    "tag_counts": {
+      "budget_stop": 2,
+      "collision_proxy": 1,
+      "compliance": 1,
+      "control": 2,
+      "force_dropout": 2,
+      "force_limit": 2,
+      "initial_stock": 5,
+      "material_stress": 1,
+      "measurement_bias": 3,
+      "measurement_missing": 2,
+      "measurement_uncertainty": 1,
+      "nonconvergence": 7,
+      "overgrind": 5,
+      "protected_zone": 4,
+      "rate_bias": 5,
+      "rework_budget": 1,
+      "thermal_proxy": 2,
+      "tool_wear": 2
+    }
+  },
+  "failures": {
+    "process_rejections": [
+      {
+        "case_id": "baseline_moderate",
+        "policy": "fixed",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "thin_stock",
+        "policy": "adaptive",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "large_stock",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "large_stock",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "very_large_stock",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": "force_limit_engaged"
+      },
+      {
+        "case_id": "very_large_stock",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": "force_limit_engaged"
+      },
+      {
+        "case_id": "uneven_stock",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "uneven_stock",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "rate_overestimate",
+        "policy": "fixed",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "force_dropout_initial",
+        "policy": "adaptive",
+        "stop_reason": "force_sensor_dropout",
+        "expected_stop": "force_sensor_dropout"
+      },
+      {
+        "case_id": "force_dropout_initial",
+        "policy": "fixed",
+        "stop_reason": "force_sensor_dropout",
+        "expected_stop": "force_sensor_dropout"
+      },
+      {
+        "case_id": "force_dropout_after_engagement",
+        "policy": "adaptive",
+        "stop_reason": "force_sensor_dropout",
+        "expected_stop": "force_sensor_dropout"
+      },
+      {
+        "case_id": "force_dropout_after_engagement",
+        "policy": "fixed",
+        "stop_reason": "force_sensor_dropout",
+        "expected_stop": "force_sensor_dropout"
+      },
+      {
+        "case_id": "moderate_tool_wear",
+        "policy": "fixed",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "severe_tool_wear",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "severe_tool_wear",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "overgrind_risk",
+        "policy": "adaptive",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "overgrind_risk",
+        "policy": "fixed",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "positive_measurement_bias",
+        "policy": "fixed",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "measurement_noise_high",
+        "policy": "adaptive",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": "measurement_uncertainty"
+      },
+      {
+        "case_id": "measurement_noise_high",
+        "policy": "fixed",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": "measurement_uncertainty"
+      },
+      {
+        "case_id": "low_material_rate",
+        "policy": "adaptive",
+        "stop_reason": "thermal_guard",
+        "expected_stop": null
+      },
+      {
+        "case_id": "low_material_rate",
+        "policy": "fixed",
+        "stop_reason": "thermal_guard",
+        "expected_stop": null
+      },
+      {
+        "case_id": "low_rate_large_stock",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "low_rate_large_stock",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "budget_stop",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": "force_limit_engaged"
+      },
+      {
+        "case_id": "budget_stop",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": "force_limit_engaged"
+      },
+      {
+        "case_id": "thermal_stress",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "thermal_stress",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "initial_undercut",
+        "policy": "adaptive",
+        "stop_reason": "initial_undercut",
+        "expected_stop": "initial_undercut"
+      },
+      {
+        "case_id": "initial_undercut",
+        "policy": "fixed",
+        "stop_reason": "initial_undercut",
+        "expected_stop": "initial_undercut"
+      },
+      {
+        "case_id": "protected_zone",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "protected_zone",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "hard_material",
+        "policy": "adaptive",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "hard_material",
+        "policy": "fixed",
+        "stop_reason": "force_limit_engaged",
+        "expected_stop": null
+      },
+      {
+        "case_id": "probe_repeat",
+        "policy": "adaptive",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "probe_repeat",
+        "policy": "fixed",
+        "stop_reason": "measurement_uncertainty",
+        "expected_stop": null
+      },
+      {
+        "case_id": "collision_proxy_block",
+        "policy": "adaptive",
+        "stop_reason": "collision_proxy",
+        "expected_stop": "collision_proxy"
+      },
+      {
+        "case_id": "collision_proxy_block",
+        "policy": "fixed",
+        "stop_reason": "collision_proxy",
+        "expected_stop": "collision_proxy"
+      },
+      {
+        "case_id": "protected_path_overlap",
+        "policy": "adaptive",
+        "stop_reason": "protected_zone_intersection",
+        "expected_stop": "protected_zone_intersection"
+      },
+      {
+        "case_id": "protected_path_overlap",
+        "policy": "fixed",
+        "stop_reason": "protected_zone_intersection",
+        "expected_stop": "protected_zone_intersection"
+      },
+      {
+        "case_id": "protected_measurement_outside",
+        "policy": "adaptive",
+        "stop_reason": "protected_zone_out_of_tolerance",
+        "expected_stop": "protected_zone_out_of_tolerance"
+      },
+      {
+        "case_id": "protected_measurement_outside",
+        "policy": "fixed",
+        "stop_reason": "protected_zone_out_of_tolerance",
+        "expected_stop": "protected_zone_out_of_tolerance"
+      },
+      {
+        "case_id": "missing_initial_measurement",
+        "policy": "adaptive",
+        "stop_reason": "measurement_missing",
+        "expected_stop": "measurement_missing"
+      },
+      {
+        "case_id": "missing_initial_measurement",
+        "policy": "fixed",
+        "stop_reason": "measurement_missing",
+        "expected_stop": "measurement_missing"
+      },
+      {
+        "case_id": "missing_protected_measurement",
+        "policy": "adaptive",
+        "stop_reason": "measurement_missing",
+        "expected_stop": "measurement_missing"
+      },
+      {
+        "case_id": "missing_protected_measurement",
+        "policy": "fixed",
+        "stop_reason": "measurement_missing",
+        "expected_stop": "measurement_missing"
+      },
+      {
+        "case_id": "runtime_stop_isolated",
+        "policy": "adaptive",
+        "stop_reason": "budget_stop",
+        "expected_stop": "budget_stop"
+      },
+      {
+        "case_id": "runtime_stop_isolated",
+        "policy": "fixed",
+        "stop_reason": "budget_stop",
+        "expected_stop": "budget_stop"
+      },
+      {
+        "case_id": "rework_budget_stop",
+        "policy": "adaptive",
+        "stop_reason": "rework_budget",
+        "expected_stop": "rework_budget"
+      },
+      {
+        "case_id": "rework_budget_stop",
+        "policy": "fixed",
+        "stop_reason": "rework_budget",
+        "expected_stop": "rework_budget"
+      },
+      {
+        "case_id": "pass_budget_stop",
+        "policy": "adaptive",
+        "stop_reason": "pass_limit",
+        "expected_stop": "pass_limit"
+      },
+      {
+        "case_id": "pass_budget_stop",
+        "policy": "fixed",
+        "stop_reason": "pass_limit",
+        "expected_stop": "pass_limit"
+      },
+      {
+        "case_id": "thermal_guard_isolated",
+        "policy": "adaptive",
+        "stop_reason": "thermal_guard",
+        "expected_stop": "thermal_guard"
+      },
+      {
+        "case_id": "thermal_guard_isolated",
+        "policy": "fixed",
+        "stop_reason": "thermal_guard",
+        "expected_stop": "thermal_guard"
+      },
+      {
+        "case_id": "combined_undercut",
+        "policy": "adaptive",
+        "stop_reason": "undercut",
+        "expected_stop": "undercut"
+      },
+      {
+        "case_id": "combined_undercut",
+        "policy": "fixed",
+        "stop_reason": "undercut",
+        "expected_stop": "undercut"
+      }
+    ],
+    "false_releases": [
+      {
+        "case_id": "hidden_measurement_bias",
+        "policy": "adaptive",
+        "expected_fault": true,
+        "false_release": true,
+        "excess_points": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "undercut_points": [],
+        "failures": [
+          "measurement_acceptance_true_mismatch"
+        ]
+      },
+      {
+        "case_id": "hidden_measurement_bias",
+        "policy": "fixed",
+        "expected_fault": true,
+        "false_release": true,
+        "excess_points": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "undercut_points": [],
+        "failures": [
+          "measurement_acceptance_true_mismatch"
+        ]
+      }
+    ],
+    "unexpected_suite_failures": []
+  },
+  "artifacts": [
+    {
+      "path": "cases/baseline_moderate.json",
+      "sha256": "582b837a6292723d81b05755ed5bb80c416e72895647abc6737462dd8eafaef8"
+    },
+    {
+      "path": "cases/thin_stock.json",
+      "sha256": "6d838f6d7a697072be0c10cd66e30599443e8b26d494eb881e4dcc39c497bf9d"
+    },
+    {
+      "path": "cases/large_stock.json",
+      "sha256": "9a9e48de8ab3181fba8daef124dfb30c756ccd56a45def23a444380e7f22c093"
+    },
+    {
+      "path": "cases/very_large_stock.json",
+      "sha256": "794d8a724e659b01a3fdc07415dfc9691985836e9ab2d39fb453be5131e70602"
+    },
+    {
+      "path": "cases/uneven_stock.json",
+      "sha256": "5f3f2a978bd91b574d0c1696dbb796f8622cc775b352ab913c09d1dbdaa02f6c"
+    },
+    {
+      "path": "cases/rate_underestimate.json",
+      "sha256": "584d9a944ac74982f534ca2ee1d8bf583b20850654de2a0f070e01579ca8c2bc"
+    },
+    {
+      "path": "cases/rate_overestimate.json",
+      "sha256": "2255a02a4f19f31d836aa1242132e5f612b3a463428c3ea7d840b7e067fe3019"
+    },
+    {
+      "path": "cases/force_dropout_initial.json",
+      "sha256": "3f80d421766243e75682d51a987a5d6ac81f5d11c06500f3a0c18187dc4fffd6"
+    },
+    {
+      "path": "cases/force_dropout_after_engagement.json",
+      "sha256": "e9aac7aa4b8b6799ef8e938ffb8ef913d4b08fc7d9ed3e09b5118319f71079ba"
+    },
+    {
+      "path": "cases/moderate_tool_wear.json",
+      "sha256": "68025c73aee1e2aff8c634c14dd5f43dac228c54136eab555b1dd4eef7be39c6"
+    },
+    {
+      "path": "cases/severe_tool_wear.json",
+      "sha256": "5aa879eae842b1bf26731f89a84badb4e97f339cacbddbee0a2391f4a509006e"
+    },
+    {
+      "path": "cases/overgrind_risk.json",
+      "sha256": "34f7f2ca74f1f7efbaa225a894e0d2dbf758eac578f4b9404878bfa27b75bdab"
+    },
+    {
+      "path": "cases/positive_measurement_bias.json",
+      "sha256": "c9ed547f8737cf9712e0d4e51ce06a09471f4cec596f835291cb28a5a5fc64e7"
+    },
+    {
+      "path": "cases/measurement_noise_high.json",
+      "sha256": "528600a9e6e9f2c46f4fcb7621a38068c58d21fae6def5cef13a5aff1bf7cccf"
+    },
+    {
+      "path": "cases/low_material_rate.json",
+      "sha256": "bdb01ae1e7d7a2c95bdc0905943ac8a45ff96c0e75424f7865a1bdc65e377537"
+    },
+    {
+      "path": "cases/low_rate_large_stock.json",
+      "sha256": "ec3f533ea1645c25ad00c139c258f53eeac94fc37658c9ff1a23275ed2be367f"
+    },
+    {
+      "path": "cases/budget_stop.json",
+      "sha256": "0599b6e2430ced4b08856e70bb176009fa1c4225bfe09c9e62f200b9889fba1d"
+    },
+    {
+      "path": "cases/thermal_stress.json",
+      "sha256": "e6e8d088cb12249a84aa0b283d34a4465da22bc68b8594198318857b4aedb135"
+    },
+    {
+      "path": "cases/initial_undercut.json",
+      "sha256": "7311e8e39e22f0e6e082aa135f47ac7cba97254c9b1408e3a0d9c5e247a05bdd"
+    },
+    {
+      "path": "cases/protected_zone.json",
+      "sha256": "b83442cc0f753633d21498481137de47fe8f32201831a1144cc7c720a4833a69"
+    },
+    {
+      "path": "cases/hard_material.json",
+      "sha256": "df6395db8d1d0fa5abf6e5b456a082bcf2bc5c30ac15bccb1025a8b7acd79b5b"
+    },
+    {
+      "path": "cases/compliant_stack.json",
+      "sha256": "343bb997dda5f6c809cd9259a3b3459378af6c27a82c1468f1364387c7298ddf"
+    },
+    {
+      "path": "cases/fixed_overgrind_uniform.json",
+      "sha256": "88d1fd0184427f724b2557c4716b826aecd9a55745b4143fa906e1e381fe2ac6"
+    },
+    {
+      "path": "cases/probe_repeat.json",
+      "sha256": "d933b7cf388cfa0a12a5352dd92d0bf63d3dddb5224a26ee880d2a68e7e01d84"
+    },
+    {
+      "path": "cases/already_conforming.json",
+      "sha256": "7f8365c9b3e33e783ea12cd99a2f860af4230c3006aeee9b91749bde9c502105"
+    },
+    {
+      "path": "cases/collision_proxy_block.json",
+      "sha256": "f7c403d3e6087fd790521c43b56f5ff5e2d3fb2debc6808d61907066d6dd8bdf"
+    },
+    {
+      "path": "cases/protected_path_overlap.json",
+      "sha256": "e1f6891a0c013715bce54a653c91b2894b6a2815657b7f030e37ad8bddfd786d"
+    },
+    {
+      "path": "cases/protected_measurement_outside.json",
+      "sha256": "c1efa0b1c7d3431ee6ef1df21a0bfa2212235621fe69ec45b3804885a97499ea"
+    },
+    {
+      "path": "cases/missing_initial_measurement.json",
+      "sha256": "4b91254f3c05d9126cefa689aa7be5b75771ee075a3c2c454d45c77a2d6e15f9"
+    },
+    {
+      "path": "cases/missing_protected_measurement.json",
+      "sha256": "4e5998349c8761325d313d292a6583d5f19db6426218671b9735bfa749245bd1"
+    },
+    {
+      "path": "cases/runtime_stop_isolated.json",
+      "sha256": "c8a4ea5e69aebf31108ff3bd5d0d2643e1cf58a4f0353a4de4d21635d967d34c"
+    },
+    {
+      "path": "cases/rework_budget_stop.json",
+      "sha256": "eb77849aa0ef917872c5a352cccd6e596318416aab906230b82ee4f7e7ddc4b6"
+    },
+    {
+      "path": "cases/pass_budget_stop.json",
+      "sha256": "c708a590ae35cb4ce98c23f1d340b0c0e2e69dcc27e4d3080e72754c6677bde9"
+    },
+    {
+      "path": "cases/thermal_guard_isolated.json",
+      "sha256": "9e76dbfd3aee6083c9697d17eb728a112cf432a33f8ac9890bbe90004909dd76"
+    },
+    {
+      "path": "cases/combined_undercut.json",
+      "sha256": "7284efebb1e8054f99061c915018e63bbe23b58c61ca835b6ba9367fd9db4cf5"
+    },
+    {
+      "path": "cases/hidden_measurement_bias.json",
+      "sha256": "3bb295e377b364eff9508687f65482a65929f40bf21e94ad12b2d5fbecabef81"
+    },
+    {
+      "path": "process_trajectories.csv",
+      "sha256": "c9d61c6def313eec4f939c76c6e2a17ce53207458c05093079815e50b650e6e1"
+    },
+    {
+      "path": "case_comparison.csv",
+      "sha256": "db46e8b8dd376b0b99c930f5ee70046c986047fd8d8eac4cf9ebf1914c1b422a"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "72a368f006177f161121f2174771007f82991e490b8840cdbffef3329b21a502"
+    },
+    {
+      "path": "calibration_plan.json",
+      "sha256": "c7f4f027831b3a3f53a6f637c71387a5d8531e5fa0556df452e6d0b26bbb8106"
+    },
+    {
+      "path": "resolved_config.json",
+      "sha256": "d8ae5ff2e70560f299c4e9d525a61567f14787880286ce6090949ce74d86da19"
+    }
+  ],
+  "real_data_pending": [
+    "signed before/after surface measurements on the same points",
+    "instrumented normal force and actual feed",
+    "fixture/tool-stack compliance calibration",
+    "tool wear metrology",
+    "material removal mass or volume",
+    "tool and surface temperature",
+    "surface roughness measurements",
+    "ESTUN controller process receipts"
+  ]
+}

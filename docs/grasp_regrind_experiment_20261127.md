@@ -18,7 +18,7 @@
 
 | 项目 | 本次配置 |
 | --- | --- |
-| 仿真工位 | MuJoCo 场景，包含 ESTUN iER220-2700 六轴机械臂、原夹持设置、固定砂带、工件转台和固定虚拟相机，场景文件见 [scene.xml](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/scene.xml)。 |
+| 仿真工位 | MuJoCo 场景，包含 ESTUN iER220-2700 六轴机械臂、原夹持设置、固定砂带、工件转台和固定虚拟相机，场景文件见 scene.xml（本地 `runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/scene.xml`）。 |
 | 抓取与运动 | 仿真里用刚性绑定模拟夹紧。机械臂到位后，把工件从转台绑定切到夹爪绑定，放回转台时再切回去。关节按位置伺服连续积分，步长 0.002 s。 |
 | 虚拟相机 | 分辨率 1024 × 768，深度噪声标准差设为 0.06 mm，随机丢点率 0.3%。转台按 0°、60°、120°、180°、240°、300° 拍六个视角，记录积分后的实际角度。 |
 | 材料去除 | 砂带扫过合成余料时，沿表面法向按 0.009 mm/s 的名义速率削减。这个速率是仿真设定值，还没有经过实物标定。 |
@@ -33,7 +33,7 @@
 | 待磨工件 | 在 097 CAD 表面生成的合成薄批缝（随机种子 120483）。识别阶段输入仿真扫描的 RGB-D、名义 CAD 参考和相机位姿，薄批缝用几何深度差检测出来。 |
 | 磨前观测 | 拍 6 个视角。初检每视角用 1 帧深度，检出 2 块批缝区域，生成 4 条候选路径。另外每视角连采 25 帧带噪深度，建立磨前基线。 |
 | 固定测点 | 初检锁定了 145 个工件坐标测点，其中区域 1 有 96 个点，区域 2 有 49 个点。磨前基线和两次复检都使用这同一批点。 |
-| 数据格式 | 每个视角存一份 NPZ（包含 RGB、深度、CAD 参考深度、相机内参和相机到工件的变换），再配一份视角 JSON 记录转台角度和采样次数，样例见 [磨前观测](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/initial_view_01_observation.npz)。 |
+| 数据格式 | 每个视角存一份 NPZ（包含 RGB、深度、CAD 参考深度、相机内参和相机到工件的变换），再配一份视角 JSON 记录转台角度和采样次数，样例见 磨前观测（本地 `runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/initial_view_01_observation.npz`）。 |
 
 ## 实验内容
 
@@ -69,7 +69,7 @@
 
 两轮运动均通过预检与跟踪误差门槛。终检所有登记测点均有观测，两个区域的偏差区间均在 ±0.30 mm 内，以 `observed_regions_verified` 停止。
 
-![两个区域的法向余量区间与双边容差](../runs/enterprise_offline_20261123/experiment_report_20261127_01/paired_residual_intervals.png)
+![两个区域的法向余量区间与双边容差](../artifacts/results/process/experiment_report_20261127_01/paired_residual_intervals.png)
 
 把磨前基线和终检结果按点配对，统计出的材料去除情况如下。
 
@@ -80,15 +80,15 @@
 | 最大观测去除量 / mm | 0.511 |
 | 最大保守去除下界 / mm | 0.275 |
 
-保守去除下界等于同点磨前区间下界减去终检区间上界，大于 0 才确认材料减少。同工况零回磨对照中，首磨运动通过、两区仍超差，程序以 `pass_budget_exhausted` 停止并保持待复核状态，见 [零回磨对照记录](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/budget_stop/simulation_o7kpgi34/summary.json)。
+保守去除下界等于同点磨前区间下界减去终检区间上界，大于 0 才确认材料减少。同工况零回磨对照中，首磨运动通过、两区仍超差，程序以 `pass_budget_exhausted` 停止并保持待复核状态，见 [零回磨对照记录](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/budget_stop/simulation_o7kpgi34/summary.json)。
 
-![097 磨前缺陷识别](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/detected_view.jpg)
+![097 磨前缺陷识别](../artifacts/results/process/work_report_20261125_01/detected_view.jpg)
 
 | 磨前（同视角） | 回磨后（同视角） |
 | --- | --- |
-| ![磨前](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/before_view.jpg) | ![回磨后](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/after_view.jpg) |
+| ![磨前](../artifacts/results/process/work_report_20261125_01/before_view.jpg) | ![回磨后](../artifacts/results/process/work_report_20261125_01/after_view.jpg) |
 
-[仿真回放 MP4（20 倍速，约 33 秒）](../runs/enterprise_offline_20261123/work_report_20261125_01/assets/estun_closed_loop_replay.mp4) 由已保存的关节、工件位姿和余料状态重建。[原始记录与媒体 ZIP](../runs/enterprise_offline_20261123/feishu_sync_20261127_01/097_simulation_evidence.zip) 随报告保存。
+[仿真回放 MP4（20 倍速，约 33 秒）](../artifacts/videos/grasp/097-closed-loop.mp4) 由已保存的关节、工件位姿和余料状态重建。原始记录与媒体 ZIP（本地 `runs/enterprise_offline_20261123/feishu_sync_20261127_01/097_simulation_evidence.zip`） 随报告保存。
 
 ## 思考问题
 
@@ -102,8 +102,8 @@
 
 ## 参考资料与复现
 
-- [组内实验报告模板](../feishu_docs/实验报告参考模板__wiki-AtS4wukSmiiluAkNLy6cotudnof.md)、[11.17-11.23 周报](https://hustdian.feishu.cn/wiki/M5uTwaqF2ipzuEkH6KMcJCRMn3c)、[原始运行摘要](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/summary.json)、[会话事件和检查点记录](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/session_trace.json)
-- [首磨运动回执](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/pass_00_receipt.json)、[回磨运动回执](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/pass_01_receipt.json)、[磨前基线](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/baseline_quality.json)、[首磨复检](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/reinspection_01_quality.json)、[终检](../runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/reinspection_02_quality.json)
+- [组内实验报告模板](../feishu_docs/实验报告参考模板__wiki-AtS4wukSmiiluAkNLy6cotudnof.md)、[11.17-11.23 周报](https://hustdian.feishu.cn/wiki/M5uTwaqF2ipzuEkH6KMcJCRMn3c)、[原始运行摘要](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/summary.json)、[会话事件和检查点记录](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/session_trace.json)
+- [首磨运动回执](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/pass_00_receipt.json)、[回磨运动回执](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/pass_01_receipt.json)、[磨前基线](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/baseline_quality.json)、[首磨复检](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/reinspection_01_quality.json)、[终检](../artifacts/results/perception/dataset_scale_20261124/closed_loop_demo/simulation_puu2ldu6/reinspection_02_quality.json)
 - [097 工件现场数据采集需求](https://hustdian.feishu.cn/wiki/DyJJwpiGbibiQgkgj0Hcryh2nve)
 
 在项目目录运行下面的命令，可用相同配置重跑仿真，每次结果单独保存。如果另一项使用同一把锁的仿真正在运行，命令会等它结束。报告中的数字来自上面列出的原始记录。

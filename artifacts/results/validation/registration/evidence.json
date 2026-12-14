@@ -1,0 +1,220 @@
+{
+  "schema": "enterprise-offline-registration-evidence-v1",
+  "task": "offline registration, coordinate and error-budget rehearsal",
+  "scope": {
+    "offline_software_only": true,
+    "mujoco_processes_started": 0,
+    "real_scan_used": false,
+    "robot_control": false,
+    "external_messages": false
+  },
+  "commands": [
+    "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m unittest tests.test_registration_stress -v",
+    ".venv/bin/python -m ruff check src/daiyi_grinding/registration_stress.py tests/test_registration_stress.py",
+    ".venv/bin/python -m ruff format --check src/daiyi_grinding/registration_stress.py tests/test_registration_stress.py",
+    "MUJOCO_GL=egl OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python -m daiyi_grinding.registration_stress --output /home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration"
+  ],
+  "inputs": [
+    {
+      "role": "nominal_cad",
+      "path": "/home/dianrobot/daiyi_grinding/assets/ier220_workstation/meshes/workpiece/wp_097_c0.stl",
+      "sha256": "498209ebc02335ee07b9362ccb578f17913e488fd232fde41d5b015b47337d1f",
+      "provenance": "supplied nominal 097 workpiece CAD"
+    },
+    {
+      "role": "known_transform",
+      "cloud_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/known_transform/synthetic_scan.pcd",
+      "cloud_sha256": "1622837b0e3e7a6f7d21163f3adb76187132b157356d78000316301d22c8dc4d",
+      "manifest_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/known_transform/manifest.json",
+      "manifest_sha256": "2a8cf75c039ac11f5be0d21274470c6dfa5ff01ae2f3fd3464c5f0ffbf003e2a",
+      "provenance": "synthetic control generated from nominal 097 CAD"
+    },
+    {
+      "role": "noisy",
+      "cloud_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/noisy/synthetic_scan.pcd",
+      "cloud_sha256": "ab90d3b369ac5077d0fe374f189ae12970d35d019db96041999f3b3a996d1834",
+      "manifest_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/noisy/manifest.json",
+      "manifest_sha256": "66089443f5b979fc1cccdefb1cc51bc2fcab0f41d475256592839fa7730d5870",
+      "provenance": "synthetic control generated from nominal 097 CAD"
+    },
+    {
+      "role": "dropout",
+      "cloud_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/dropout/synthetic_scan.pcd",
+      "cloud_sha256": "502383d9a06a1db6e9d26efe805ed3953532e9a11a278706001cd3bad742101a",
+      "manifest_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/dropout/manifest.json",
+      "manifest_sha256": "da2d553fd3f20652e512c1a6bf73bd3c96e49bc96efc1d88387a7b63f21caf9c",
+      "provenance": "synthetic control generated from nominal 097 CAD"
+    },
+    {
+      "role": "occluded",
+      "cloud_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/occluded/synthetic_scan.pcd",
+      "cloud_sha256": "52aa25337e8988bf2ebf4e5080fcda6601454b5cd8728158d318098dbc77660a",
+      "manifest_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/occluded/manifest.json",
+      "manifest_sha256": "c14f35c9a741f68433994ed28301af4e09d52952ce3d4a25facc61f36bd748ae",
+      "provenance": "synthetic control generated from nominal 097 CAD"
+    },
+    {
+      "role": "incorrect_units",
+      "cloud_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/incorrect_units/synthetic_scan.pcd",
+      "cloud_sha256": "1622837b0e3e7a6f7d21163f3adb76187132b157356d78000316301d22c8dc4d",
+      "manifest_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/incorrect_units/manifest.json",
+      "manifest_sha256": "b79415004e36bc40a0e3adfce52a1f388df1a330dcbdc82323a18eb30b4d7633",
+      "provenance": "synthetic control generated from nominal 097 CAD"
+    },
+    {
+      "role": "degenerate_normals",
+      "cloud_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/degenerate_normals/synthetic_scan.pcd",
+      "cloud_sha256": "85a843eb62caaf104348d34fb34ccfe5f70df0ed551b1f2243f3762355d379c7",
+      "manifest_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/degenerate_normals/manifest.json",
+      "manifest_sha256": "6d5c6dc8965a6956f795b6f7e0333488f965cab7fa5528b1eed145e4394543ae",
+      "provenance": "synthetic control generated from nominal 097 CAD"
+    },
+    {
+      "role": "wrong_cad_identity",
+      "cloud_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/wrong_cad_identity/synthetic_scan.pcd",
+      "cloud_sha256": "1622837b0e3e7a6f7d21163f3adb76187132b157356d78000316301d22c8dc4d",
+      "manifest_path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/wrong_cad_identity/manifest.json",
+      "manifest_sha256": "bc0047525978cb533066cd7e00ddb7f21d50d16e85655af2a87e95209ac8635f",
+      "provenance": "synthetic control generated from nominal 097 CAD"
+    }
+  ],
+  "metrics": {
+    "projection_selfcheck_max_difference_mm": 0.0,
+    "cases_passed": 4,
+    "cases_rejected_as_expected": 3,
+    "unexpected_failures": 0,
+    "error_budget_p95_mm": 0.3997524320665963,
+    "supports_0_1mm_target": false
+  },
+  "failures": [
+    {
+      "case": "incorrect_units",
+      "status": "rejected_expected",
+      "reason": "Cloud extent is inconsistent with explicit units and nominal 097 CAD",
+      "expected": true
+    },
+    {
+      "case": "degenerate_normals",
+      "status": "rejected_expected",
+      "reason": "Normal regions do not constrain six rigid pose DOFs",
+      "expected": true
+    },
+    {
+      "case": "wrong_cad_identity",
+      "status": "rejected_expected",
+      "reason": "CAD identity hash does not match nominal 097 CAD",
+      "expected": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/known_transform/synthetic_scan.pcd",
+      "sha256": "1622837b0e3e7a6f7d21163f3adb76187132b157356d78000316301d22c8dc4d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/known_transform/manifest.json",
+      "sha256": "2a8cf75c039ac11f5be0d21274470c6dfa5ff01ae2f3fd3464c5f0ffbf003e2a"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/known_transform/case.json",
+      "sha256": "cef5a0dfd84600c09b2003f4f434723d2d360f56725fc6705427966c73399d35"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/noisy/synthetic_scan.pcd",
+      "sha256": "ab90d3b369ac5077d0fe374f189ae12970d35d019db96041999f3b3a996d1834"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/noisy/manifest.json",
+      "sha256": "66089443f5b979fc1cccdefb1cc51bc2fcab0f41d475256592839fa7730d5870"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/noisy/case.json",
+      "sha256": "b6ef147719b73802ccceaebb411995bd23f9a07a1c6c5e4a242e4acfe74911ec"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/dropout/synthetic_scan.pcd",
+      "sha256": "502383d9a06a1db6e9d26efe805ed3953532e9a11a278706001cd3bad742101a"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/dropout/manifest.json",
+      "sha256": "da2d553fd3f20652e512c1a6bf73bd3c96e49bc96efc1d88387a7b63f21caf9c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/dropout/case.json",
+      "sha256": "de0f87a6b0efbb69111f662350763348c68100c2856c311a8468dba06f93c8c8"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/occluded/synthetic_scan.pcd",
+      "sha256": "52aa25337e8988bf2ebf4e5080fcda6601454b5cd8728158d318098dbc77660a"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/occluded/manifest.json",
+      "sha256": "c14f35c9a741f68433994ed28301af4e09d52952ce3d4a25facc61f36bd748ae"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/occluded/case.json",
+      "sha256": "5378c398f28c4d1478dc4d30e25f952b76f6f33981cc10e02106f51d4d7f0a09"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/incorrect_units/synthetic_scan.pcd",
+      "sha256": "1622837b0e3e7a6f7d21163f3adb76187132b157356d78000316301d22c8dc4d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/incorrect_units/manifest.json",
+      "sha256": "b79415004e36bc40a0e3adfce52a1f388df1a330dcbdc82323a18eb30b4d7633"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/incorrect_units/case.json",
+      "sha256": "cd6a51f7e8f9befa2ea94a512b0cf239b7562d5232518cb589047a2d8e74f47f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/degenerate_normals/synthetic_scan.pcd",
+      "sha256": "85a843eb62caaf104348d34fb34ccfe5f70df0ed551b1f2243f3762355d379c7"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/degenerate_normals/manifest.json",
+      "sha256": "6d5c6dc8965a6956f795b6f7e0333488f965cab7fa5528b1eed145e4394543ae"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/degenerate_normals/case.json",
+      "sha256": "6e3108d27095aaa3f47d408140297a6fd20bd08fd3402fd1002ac517a93b205f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/wrong_cad_identity/synthetic_scan.pcd",
+      "sha256": "1622837b0e3e7a6f7d21163f3adb76187132b157356d78000316301d22c8dc4d"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/wrong_cad_identity/manifest.json",
+      "sha256": "bc0047525978cb533066cd7e00ddb7f21d50d16e85655af2a87e95209ac8635f"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/wrong_cad_identity/case.json",
+      "sha256": "b375623f8b78958ece1c91fbd29101895e1e5aa1cc08f9b113fa7860cb943666"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/error_budget.json",
+      "sha256": "e9e7cc66ad92ef1d148d944db83c99dff7eab5e4c5228ec2222b5b7011710447"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/import_schema.json",
+      "sha256": "c87c7f262732d145c22aa69cf3672fad4d10fdc6f559ca6bcc45b963a28f2f87"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/summary.json",
+      "sha256": "8862c3bfdfcec2f9e9491d01f981dbb069d68484d3113ad6ad5f71aaf028d687"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/registration/report.md",
+      "sha256": "ec3e6008d660cd407450b053f967050fea430da2f47aac09ca63b8d70d2d1ac3"
+    }
+  ],
+  "real_data_pending": {
+    "confirmed_camera_model_and_serial": true,
+    "measured_intrinsics_and_distance_error": true,
+    "measured_camera_extrinsics": true,
+    "turntable_encoder_axis_and_angle_calibration": true,
+    "fixture_and_tcp_lever_arm_calibration": true,
+    "independent_real_097_scan_with_holdout_labels": true,
+    "note": "097 real-scan fitting remains false; no synthetic result is real evidence."
+  }
+}

@@ -1,0 +1,886 @@
+{
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/thin_120483_finite_01",
+  "rate_mm_s": 0.009,
+  "pose_sample_interval_s": 0.1,
+  "command_phase_matches_feedback": true,
+  "plan_total_s": 163.15318953157504,
+  "plan_phase_seconds": {
+    "grasp": 8.099999977601598,
+    "lift": 7.125,
+    "transfer": 40.95669366420586,
+    "approach": 28.799999999999898,
+    "trace": 6.33281232428115,
+    "retract": 18.000000000000128,
+    "return": 40.72082642263064,
+    "release": 8.742857142855996,
+    "home": 4.374999999999773
+  },
+  "exported_trace_seconds_by_segment": {
+    "1": 2.506017448439053,
+    "2": 1.1171016201861903,
+    "3": 1.3461197313405933,
+    "4": 1.3635735243153135
+  },
+  "paths": [
+    {
+      "segment_id": 1,
+      "feed_mm_s": 10,
+      "regrind": {
+        "registered_target_ids": [
+          1
+        ],
+        "support_anchor_count": 13,
+        "minimum_observations": 25,
+        "minimum_lower_mm": 0.3025381123119158,
+        "source_segment_id": 1,
+        "truth_used_for_control": false
+      }
+    },
+    {
+      "segment_id": 2,
+      "feed_mm_s": 10,
+      "regrind": {
+        "registered_target_ids": [
+          1
+        ],
+        "support_anchor_count": 9,
+        "minimum_observations": 25,
+        "minimum_lower_mm": 0.30683160134029913,
+        "source_segment_id": 2,
+        "truth_used_for_control": false
+      }
+    },
+    {
+      "segment_id": 3,
+      "feed_mm_s": 10,
+      "regrind": {
+        "registered_target_ids": [
+          1,
+          2
+        ],
+        "support_anchor_count": 8,
+        "minimum_observations": 25,
+        "minimum_lower_mm": 0.30185196807870707,
+        "source_segment_id": 3,
+        "truth_used_for_control": false
+      }
+    },
+    {
+      "segment_id": 4,
+      "feed_mm_s": 10,
+      "regrind": {
+        "registered_target_ids": [
+          1,
+          2
+        ],
+        "support_anchor_count": 8,
+        "minimum_observations": 25,
+        "minimum_lower_mm": 0.30185196807870707,
+        "source_segment_id": 4,
+        "truth_used_for_control": false
+      }
+    }
+  ],
+  "tool": {
+    "key": "belt",
+    "label": "固定砂带加工面 · 75 × 140 mm",
+    "geom": "abrasive_belt",
+    "contact_world_m": [
+      -1.2608838,
+      -0.0024748,
+      1.1165946
+    ],
+    "normal_world": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "half_size_m": [
+      0.0005,
+      0.037596,
+      0.069995
+    ],
+    "geometry_source": "1 mm functional abrasive layer in front of the supplied belt CAD backing plate (x=-1.2618838, y=-0.04007..0.03512, z=1.04660..1.18659); belt material/thickness/speed are assumptions",
+    "real_process_calibrated": false
+  },
+  "task_status": "partial",
+  "motion_gate_passed": true,
+  "observational_release": false,
+  "controller_stopping": {
+    "source": "observed normal excess, motion safety, path availability and pass budget",
+    "truth_used_for_control": false,
+    "normal_height_quantile": 0.8,
+    "target_remaining_height_mm": 0.3,
+    "reason": "reinspection_requires_review"
+  },
+  "final_quality": [
+    {
+      "id": 1,
+      "status": "needs_rework",
+      "anchors": 96,
+      "observed_anchors": 96,
+      "peak_mm": 0.34357649213523506,
+      "lower_peak_mm": -0.03593312789822913,
+      "upper_peak_mm": 0.36217159230665863
+    },
+    {
+      "id": 2,
+      "status": "uncertain_measurement",
+      "anchors": 49,
+      "observed_anchors": 49,
+      "peak_mm": 0.2893897245056887,
+      "lower_peak_mm": -0.03868890441843244,
+      "upper_peak_mm": 0.30606091894945586
+    }
+  ],
+  "scope": "postprocessing actual feedback and saved excess geometry",
+  "footprint_time_method": "fixed first-reinspection-height markers at 0.1 s actual-pose samples; opportunities continue after stock has been exhausted",
+  "geometry_time_method": "net positive excess at a CAD-normal mesh intersection divided by nominal rate; barycentric net equivalent, not exact vertex contact log",
+  "truth_used_for_control": false,
+  "anchors": [
+    {
+      "target_id": 1,
+      "anchor_index": 17,
+      "point": [
+        -0.1305127511698077,
+        0.008186127187970349,
+        0.36100039148351215
+      ],
+      "normal": [
+        -8.577011012683934e-07,
+        -5.020061399807658e-07,
+        0.9999999999995061
+      ],
+      "measured_before_mm": 0.32622990030680893,
+      "positive_lower_mm": 0.31153331843783927,
+      "upper_mm": 0.3409264821757786,
+      "winning_view": 5,
+      "fixed_height_footprint_opportunity_s": 3.6,
+      "nominal_rate_opportunity_capacity_mm": 0.0324,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.3030685003172203,
+      "saved_excess_normal_ray_after_mm": 0.2736122362419443,
+      "net_positive_excess_removed_mm": 0.029456264075276017,
+      "net_removal_rate_equivalent_seconds": 3.2729182305862246,
+      "minimum_seconds_to_0_3_from_positive_lower": 1.2814798264265868
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 18,
+      "point": [
+        -0.1315797874674371,
+        0.008256800534100162,
+        0.3610003859371508
+      ],
+      "normal": [
+        9.03883900493517e-06,
+        4.559331113282143e-06,
+        0.9999999999487559
+      ],
+      "measured_before_mm": 0.3172193793567,
+      "positive_lower_mm": 0.30254252594122805,
+      "upper_mm": 0.331896232772172,
+      "winning_view": 5,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.3277612840629215,
+      "saved_excess_normal_ray_after_mm": 0.29550710520830453,
+      "net_positive_excess_removed_mm": 0.032254178854616955,
+      "net_removal_rate_equivalent_seconds": 3.583797650512995,
+      "minimum_seconds_to_0_3_from_positive_lower": 0.2825028823586731
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 19,
+      "point": [
+        -0.13264456756579485,
+        0.00832730368445972,
+        0.361000410108987
+      ],
+      "normal": [
+        -4.749602599516006e-06,
+        -2.4924215727992014e-06,
+        0.9999999999856145
+      ],
+      "measured_before_mm": 0.3172147516147098,
+      "positive_lower_mm": 0.3025381123119158,
+      "upper_mm": 0.3318913909175038,
+      "winning_view": 5,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.3256864933855656,
+      "saved_excess_normal_ray_after_mm": 0.29337147415237197,
+      "net_positive_excess_removed_mm": 0.03231501923319363,
+      "net_removal_rate_equivalent_seconds": 3.5905576925770704,
+      "minimum_seconds_to_0_3_from_positive_lower": 0.2820124791017564
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 23,
+      "point": [
+        -0.1382285134728799,
+        0.009252691757993592,
+        0.36100039983389837
+      ],
+      "normal": [
+        2.4248098942016017e-05,
+        1.2337725722224083e-05,
+        0.9999999996299052
+      ],
+      "measured_before_mm": 0.3745782208278765,
+      "positive_lower_mm": 0.3585685294217672,
+      "upper_mm": 0.3905879122339858,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.01921161399285577,
+      "saved_excess_normal_ray_after_mm": 0.012631567397656406,
+      "net_positive_excess_removed_mm": 0.006580046595199363,
+      "net_removal_rate_equivalent_seconds": 0.7311162883554848,
+      "minimum_seconds_to_0_3_from_positive_lower": 6.507614380196357
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 25,
+      "point": [
+        -0.13898566887537267,
+        0.00874727384624796,
+        0.36100040858387383
+      ],
+      "normal": [
+        -8.591700592367531e-06,
+        -4.4573662666674875e-06,
+        0.9999999999531574
+      ],
+      "measured_before_mm": 0.39923672648937025,
+      "positive_lower_mm": 0.3832268577905576,
+      "upper_mm": 0.4152465951881829,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.3515383244806965,
+      "saved_excess_normal_ray_after_mm": 0.32301811540009273,
+      "net_positive_excess_removed_mm": 0.028520209080603764,
+      "net_removal_rate_equivalent_seconds": 3.1689121200670853,
+      "minimum_seconds_to_0_3_from_positive_lower": 9.24742864339529
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 26,
+      "point": [
+        -0.14003465560703782,
+        0.00881676621674643,
+        0.3610003823729861
+      ],
+      "normal": [
+        -2.6433669965857454e-06,
+        -1.4152401756487546e-06,
+        0.9999999999955048
+      ],
+      "measured_before_mm": 0.4198308378799443,
+      "positive_lower_mm": 0.4038210013234182,
+      "upper_mm": 0.4358406744364704,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.34667507492711663,
+      "saved_excess_normal_ray_after_mm": 0.3182691339737118,
+      "net_positive_excess_removed_mm": 0.028405940953404818,
+      "net_removal_rate_equivalent_seconds": 3.1562156614894246,
+      "minimum_seconds_to_0_3_from_positive_lower": 11.535666813713135
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 28,
+      "point": [
+        -0.14078830352881905,
+        0.008312872760290857,
+        0.361000403204067
+      ],
+      "normal": [
+        1.9926582067162546e-07,
+        3.855307755002526e-08,
+        0.9999999999999793
+      ],
+      "measured_before_mm": 0.3348719368326579,
+      "positive_lower_mm": 0.3206103607487287,
+      "upper_mm": 0.3491335129165872,
+      "winning_view": 4,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.18750629078240863,
+      "saved_excess_normal_ray_after_mm": 0.16950609618606993,
+      "net_positive_excess_removed_mm": 0.018000194596338698,
+      "net_removal_rate_equivalent_seconds": 2.000021621815411,
+      "minimum_seconds_to_0_3_from_positive_lower": 2.290040083192076
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 29,
+      "point": [
+        -0.1421260107191747,
+        0.008955275704269072,
+        0.36100038278438173
+      ],
+      "normal": [
+        -2.1199663790639335e-05,
+        -1.0905392852979227e-05,
+        0.9999999997158233
+      ],
+      "measured_before_mm": 0.3618097528240895,
+      "positive_lower_mm": 0.3457998191030192,
+      "upper_mm": 0.3778196865451598,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.32163960353532006,
+      "saved_excess_normal_ray_after_mm": 0.2934269652985937,
+      "net_positive_excess_removed_mm": 0.028212638236726373,
+      "net_removal_rate_equivalent_seconds": 3.134737581858486,
+      "minimum_seconds_to_0_3_from_positive_lower": 5.0888687892243585
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 30,
+      "point": [
+        -0.14346088904457321,
+        0.009596322043902317,
+        0.3610003605426712
+      ],
+      "normal": [
+        1.793998030380104e-05,
+        9.111596628003732e-06,
+        0.9999999997975679
+      ],
+      "measured_before_mm": 0.3589374944975786,
+      "positive_lower_mm": 0.34292776571976435,
+      "upper_mm": 0.37494722327539287,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.04858533777712818,
+      "saved_excess_normal_ray_after_mm": 0.039272768442254385,
+      "net_positive_excess_removed_mm": 0.009312569334873795,
+      "net_removal_rate_equivalent_seconds": 1.0347299260970884,
+      "minimum_seconds_to_0_3_from_positive_lower": 4.769751746640486
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 31,
+      "point": [
+        -0.14287582241426722,
+        0.008452328850465707,
+        0.3610003604701919
+      ],
+      "normal": [
+        1.7939980301377873e-05,
+        9.111596578240442e-06,
+        0.9999999997975679
+      ],
+      "measured_before_mm": 0.32107418794024106,
+      "positive_lower_mm": 0.30683160134029913,
+      "upper_mm": 0.335316774540183,
+      "winning_view": 4,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.1906687549982089,
+      "saved_excess_normal_ray_after_mm": 0.17139660687461541,
+      "net_positive_excess_removed_mm": 0.019272148123593486,
+      "net_removal_rate_equivalent_seconds": 2.1413497915103874,
+      "minimum_seconds_to_0_3_from_positive_lower": 0.7590668155887937
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 32,
+      "point": [
+        -0.14450078547485296,
+        0.009664569740857554,
+        0.3610004189249929
+      ],
+      "normal": [
+        3.288847112598512e-05,
+        1.675662735709531e-05,
+        0.9999999993187819
+      ],
+      "measured_before_mm": 0.3855549113369598,
+      "positive_lower_mm": 0.37101685449850064,
+      "upper_mm": 0.40009296817541895,
+      "winning_view": 5,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.05795623567806576,
+      "saved_excess_normal_ray_after_mm": 0.04797066602283965,
+      "net_positive_excess_removed_mm": 0.00998556965522611,
+      "net_removal_rate_equivalent_seconds": 1.1095077394695678,
+      "minimum_seconds_to_0_3_from_positive_lower": 7.890761610944517
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 33,
+      "point": [
+        -0.14553844997733806,
+        0.0097327063595547,
+        0.36100042658513287
+      ],
+      "normal": [
+        2.109538801212836e-06,
+        1.0155142979937284e-06,
+        0.9999999999972593
+      ],
+      "measured_before_mm": 0.3883233676513784,
+      "positive_lower_mm": 0.3723135560483312,
+      "upper_mm": 0.40433317925442563,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.06555739027872824,
+      "saved_excess_normal_ray_after_mm": 0.05512021087428327,
+      "net_positive_excess_removed_mm": 0.010437179404444975,
+      "net_removal_rate_equivalent_seconds": 1.1596866004938862,
+      "minimum_seconds_to_0_3_from_positive_lower": 8.034839560925693
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 35,
+      "point": [
+        -0.1462823109909775,
+        0.009230517940546079,
+        0.36100042312397596
+      ],
+      "normal": [
+        -1.0534732782336176e-05,
+        -5.451081348699877e-06,
+        0.9999999999296526
+      ],
+      "measured_before_mm": 0.3925333124675514,
+      "positive_lower_mm": 0.3765234361120209,
+      "upper_mm": 0.40854318882308194,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.3162767310666764,
+      "saved_excess_normal_ray_after_mm": 0.2879079685157805,
+      "net_positive_excess_removed_mm": 0.028368762550895932,
+      "net_removal_rate_equivalent_seconds": 3.152084727877326,
+      "minimum_seconds_to_0_3_from_positive_lower": 8.502604012446767
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 36,
+      "point": [
+        -0.14760719923849402,
+        0.009868572964109756,
+        0.3610004055320321
+      ],
+      "normal": [
+        -2.6358399446306843e-05,
+        -1.3543698832691543e-05,
+        0.9999999995609016
+      ],
+      "measured_before_mm": 0.3614005879727698,
+      "positive_lower_mm": 0.3453906320414012,
+      "upper_mm": 0.3774105439041384,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.07180968610026983,
+      "saved_excess_normal_ray_after_mm": 0.060629863390578916,
+      "net_positive_excess_removed_mm": 0.011179822709690916,
+      "net_removal_rate_equivalent_seconds": 1.2422025232989908,
+      "minimum_seconds_to_0_3_from_positive_lower": 5.0434035601556895
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 37,
+      "point": [
+        -0.1470245956194437,
+        0.008729395748829971,
+        0.3610004054598579
+      ],
+      "normal": [
+        -2.63583994851312e-05,
+        -1.3543698803816181e-05,
+        0.9999999995609016
+      ],
+      "measured_before_mm": 0.331085549560381,
+      "positive_lower_mm": 0.3169023269664062,
+      "upper_mm": 0.3452687721543558,
+      "winning_view": 4,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.2109283085212966,
+      "saved_excess_normal_ray_after_mm": 0.1899927228180931,
+      "net_positive_excess_removed_mm": 0.020935585703203502,
+      "net_removal_rate_equivalent_seconds": 2.326176189244834,
+      "minimum_seconds_to_0_3_from_positive_lower": 1.878036329600689
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 38,
+      "point": [
+        -0.1483472976986152,
+        0.009367318087798449,
+        0.3610003705470114
+      ],
+      "normal": [
+        -2.1564768940615694e-06,
+        -1.1662324567063437e-06,
+        0.9999999999969946
+      ],
+      "measured_before_mm": 0.3693676398893887,
+      "positive_lower_mm": 0.3533578065842138,
+      "upper_mm": 0.3853774731945636,
+      "winning_view": 0,
+      "fixed_height_footprint_opportunity_s": 3.7,
+      "nominal_rate_opportunity_capacity_mm": 0.033299999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "saved_excess_normal_ray_before_mm": 0.2948851134669088,
+      "saved_excess_normal_ray_after_mm": 0.266615415235322,
+      "net_positive_excess_removed_mm": 0.028269698231586815,
+      "net_removal_rate_equivalent_seconds": 3.141077581287424,
+      "minimum_seconds_to_0_3_from_positive_lower": 5.928645176023756
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 72,
+      "point": [
+        -0.18172554806137248,
+        0.008927464814810326,
+        0.3609995699196923
+      ],
+      "normal": [
+        -0.0003276980158755819,
+        3.5383771758820455e-05,
+        0.9999999456809981
+      ],
+      "measured_before_mm": 0.3353197430516213,
+      "positive_lower_mm": 0.32153087237348593,
+      "upper_mm": 0.3491086137297567,
+      "winning_view": 4,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.2842695165551381,
+      "saved_excess_normal_ray_after_mm": 0.23375687533842207,
+      "net_positive_excess_removed_mm": 0.05051264121671603,
+      "net_removal_rate_equivalent_seconds": 5.612515690746226,
+      "minimum_seconds_to_0_3_from_positive_lower": 2.3923191526095495
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 73,
+      "point": [
+        -0.18240398715309242,
+        0.008445550425096926,
+        0.36099936896524615
+      ],
+      "normal": [
+        -0.00020512826106141086,
+        1.7091458317083893e-05,
+        0.9999999788151391
+      ],
+      "measured_before_mm": 0.3353778537275395,
+      "positive_lower_mm": 0.3215865934478019,
+      "upper_mm": 0.34916911400727707,
+      "winning_view": 4,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.11732709038486193,
+      "saved_excess_normal_ray_after_mm": 0.09059202669420979,
+      "net_positive_excess_removed_mm": 0.026735063690652136,
+      "net_removal_rate_equivalent_seconds": 2.970562632294682,
+      "minimum_seconds_to_0_3_from_positive_lower": 2.3985103830890995
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 76,
+      "point": [
+        -0.18431663606431736,
+        0.008578669416808293,
+        0.3609993410090875
+      ],
+      "normal": [
+        8.186441865437683e-05,
+        9.590387957461474e-07,
+        0.9999999966486487
+      ],
+      "measured_before_mm": 0.33865539183448423,
+      "positive_lower_mm": 0.32262557475527365,
+      "upper_mm": 0.3588046263648683,
+      "winning_view": 3,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.22372761744837916,
+      "saved_excess_normal_ray_after_mm": 0.18271899432462985,
+      "net_positive_excess_removed_mm": 0.04100862312374931,
+      "net_removal_rate_equivalent_seconds": 4.55651368041659,
+      "minimum_seconds_to_0_3_from_positive_lower": 2.5139527505859625
+    },
+    {
+      "target_id": 1,
+      "anchor_index": 77,
+      "point": [
+        -0.18527015454458573,
+        0.008644938244349087,
+        0.36099946453013415
+      ],
+      "normal": [
+        0.00015228948175329102,
+        -4.030653893797959e-06,
+        0.9999999883958337
+      ],
+      "measured_before_mm": 0.34020509029446544,
+      "positive_lower_mm": 0.32099213831136403,
+      "upper_mm": 0.35941804227756685,
+      "winning_view": 2,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.2630955709340803,
+      "saved_excess_normal_ray_after_mm": 0.21527373515368944,
+      "net_positive_excess_removed_mm": 0.04782183578039087,
+      "net_removal_rate_equivalent_seconds": 5.313537308932319,
+      "minimum_seconds_to_0_3_from_positive_lower": 2.3324598123737825
+    },
+    {
+      "target_id": 2,
+      "anchor_index": 22,
+      "point": [
+        -0.18481762878252428,
+        0.009141944917611555,
+        0.36099977934167704
+      ],
+      "normal": [
+        6.303895101855732e-07,
+        9.949137967597271e-06,
+        0.9999999999503086
+      ],
+      "measured_before_mm": 0.32347642899352136,
+      "positive_lower_mm": 0.3042616171091151,
+      "upper_mm": 0.3426912408779276,
+      "winning_view": 1,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.23462789995286878,
+      "saved_excess_normal_ray_after_mm": 0.1911766170037099,
+      "net_positive_excess_removed_mm": 0.0434512829491589,
+      "net_removal_rate_equivalent_seconds": 4.827920327684322,
+      "minimum_seconds_to_0_3_from_positive_lower": 0.4735130121239002
+    },
+    {
+      "target_id": 2,
+      "anchor_index": 24,
+      "point": [
+        -0.18334797947538975,
+        0.009067126407430237,
+        0.36099977915960524
+      ],
+      "normal": [
+        -0.00035391220732520655,
+        3.005567219139933e-05,
+        0.999999936921401
+      ],
+      "measured_before_mm": 0.3210329521069065,
+      "positive_lower_mm": 0.30185196807870707,
+      "upper_mm": 0.340213936135106,
+      "winning_view": 2,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.3104855837735645,
+      "saved_excess_normal_ray_after_mm": 0.258149575215341,
+      "net_positive_excess_removed_mm": 0.05233600855822351,
+      "net_removal_rate_equivalent_seconds": 5.815112062024835,
+      "minimum_seconds_to_0_3_from_positive_lower": 0.20577423096745312
+    },
+    {
+      "target_id": 2,
+      "anchor_index": 25,
+      "point": [
+        -0.182612968043617,
+        0.009029145372552505,
+        0.361000227058496
+      ],
+      "normal": [
+        -0.0004307062576857433,
+        1.810964614381133e-05,
+        0.9999999070820759
+      ],
+      "measured_before_mm": 0.33526424756442624,
+      "positive_lower_mm": 0.3214776589472551,
+      "upper_mm": 0.3490508361815974,
+      "winning_view": 4,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.3404608688285005,
+      "saved_excess_normal_ray_after_mm": 0.28355371200178764,
+      "net_positive_excess_removed_mm": 0.05690715682671288,
+      "net_removal_rate_equivalent_seconds": 6.32301742519032,
+      "minimum_seconds_to_0_3_from_positive_lower": 2.3864065496950135
+    },
+    {
+      "target_id": 2,
+      "anchor_index": 26,
+      "point": [
+        -0.1818780666305417,
+        0.008991497930089132,
+        0.3610004136299297
+      ],
+      "normal": [
+        -0.0003042585699950787,
+        7.939019286743451e-06,
+        0.9999999536818462
+      ],
+      "measured_before_mm": 0.33532597459898306,
+      "positive_lower_mm": 0.3215368476699037,
+      "upper_mm": 0.3491151015280624,
+      "winning_view": 4,
+      "fixed_height_footprint_opportunity_s": 6.5,
+      "nominal_rate_opportunity_capacity_mm": 0.058499999999999996,
+      "opportunity_by_segment_s": {
+        "1": 2.6,
+        "2": 1.1,
+        "3": 1.4000000000000001,
+        "4": 1.4000000000000001
+      },
+      "saved_excess_normal_ray_before_mm": 0.3145540467979725,
+      "saved_excess_normal_ray_after_mm": 0.259955464545356,
+      "net_positive_excess_removed_mm": 0.05459858225261649,
+      "net_removal_rate_equivalent_seconds": 6.066509139179611,
+      "minimum_seconds_to_0_3_from_positive_lower": 2.3929830744337464
+    }
+  ]
+}

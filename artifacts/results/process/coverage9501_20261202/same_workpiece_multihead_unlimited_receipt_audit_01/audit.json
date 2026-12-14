@@ -1,0 +1,136 @@
+{
+  "original_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_unlimited_01",
+  "original_summary": {
+    "path": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_unlimited_01/summary.json",
+    "sha256": "dbfacbcc88eaef65b2f809d5a5d9049e954189f0c1d740ec887e5885006a529f"
+  },
+  "original_source_input_sha256": "dbf9fc944eab5ced6fcc10ad19850f64bfffe021794c8b234d084b4f715c2e73",
+  "existing_workstation_config": {
+    "path": "/home/dianrobot/daiyi_grinding/config/workstation.json",
+    "sha256": "b34132be0f3eb8c760e3b06aeef43449bdf4c18f7b00faf207a33cd74d9c3866"
+  },
+  "requested_operation_count": 2,
+  "passed_requested_operation_count": 2,
+  "all_requested_operations_passed": true,
+  "strict_gate_accepted_source_coverage": {
+    "source_rows": [
+      {
+        "source_segment_id": 1,
+        "length_mm": 9.05125943609612,
+        "covered_mm": 9.05125943609612,
+        "coverage_ratio": 1.0,
+        "intervals_mm": [
+          [
+            0.0,
+            9.05125943609612
+          ]
+        ]
+      },
+      {
+        "source_segment_id": 2,
+        "length_mm": 9.360332812156683,
+        "covered_mm": 9.360332812156683,
+        "coverage_ratio": 1.0,
+        "intervals_mm": [
+          [
+            0.0,
+            6.1801664060783414
+          ],
+          [
+            3.1801664060783414,
+            9.360332812156683
+          ]
+        ]
+      },
+      {
+        "source_segment_id": 3,
+        "length_mm": 10.448170961487293,
+        "covered_mm": 10.44817096148729,
+        "coverage_ratio": 0.9999999999999998,
+        "intervals_mm": [
+          [
+            0.0,
+            10.44817096148729
+          ]
+        ]
+      }
+    ],
+    "complete_source_segment_count": 3,
+    "source_coverage_ratio": 1.0
+  },
+  "original_source_denominator_mm": 28.859763209740095,
+  "operation_receipts": [
+    {
+      "prefix": "round_00_operation_01_",
+      "requested_path_count": 2,
+      "receipt_present": true,
+      "recorded_operation_status": "completed",
+      "fresh_full_preflight_passed": true,
+      "motion_receipt_gate": {
+        "passed": true,
+        "checks": {
+          "trace_tracking_p95_valid_and_below_limit": true,
+          "surface_tracking_p95_valid_and_below_limit": true,
+          "no_unexpected_contact": true,
+          "not_interrupted": true,
+          "last_phase_home": true,
+          "fixture_attached": true,
+          "grasp_released": true
+        },
+        "failed_checks": [],
+        "tracking_limit_mm": 1.0,
+        "tracking_comparison": "finite and 0 <= P95 < existing limit",
+        "tracking_trace_p95_mm": 0.07558536986494145,
+        "surface_tracking_p95_mm": 0.1105498267981206,
+        "simulation_or_commands_created": false
+      },
+      "requested_operation_passed": true,
+      "terminal_state_evidence": {
+        "fixture_attached": true,
+        "grasp_attached": false,
+        "simulation_time_s": 180.22000000013242,
+        "qpos_sha256": "6e811bc70d07365b95f181c09fac5ed466df7899a0884de66877c6863d65bd2b"
+      },
+      "original_feedback_not_recomputed": true,
+      "original_operation_file": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_unlimited_01/round_00_operation_01_operation.json"
+    },
+    {
+      "prefix": "round_00_operation_02_",
+      "requested_path_count": 2,
+      "receipt_present": true,
+      "recorded_operation_status": "completed",
+      "fresh_full_preflight_passed": true,
+      "motion_receipt_gate": {
+        "passed": true,
+        "checks": {
+          "trace_tracking_p95_valid_and_below_limit": true,
+          "surface_tracking_p95_valid_and_below_limit": true,
+          "no_unexpected_contact": true,
+          "not_interrupted": true,
+          "last_phase_home": true,
+          "fixture_attached": true,
+          "grasp_released": true
+        },
+        "failed_checks": [],
+        "tracking_limit_mm": 1.0,
+        "tracking_comparison": "finite and 0 <= P95 < existing limit",
+        "tracking_trace_p95_mm": 0.5810985165449121,
+        "surface_tracking_p95_mm": 0.5631873209209467,
+        "simulation_or_commands_created": false
+      },
+      "requested_operation_passed": true,
+      "terminal_state_evidence": {
+        "fixture_attached": true,
+        "grasp_attached": false,
+        "simulation_time_s": 374.35000000105936,
+        "qpos_sha256": "dd136a7880b242520ffbf1805428d4819aaa3a799e54133a9e8d7f2295070a23"
+      },
+      "original_feedback_not_recomputed": true,
+      "original_operation_file": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/coverage9501_20261202/same_workpiece_multihead_unlimited_01/round_00_operation_02_operation.json"
+    }
+  ],
+  "simulation_repeated": false,
+  "original_files_modified": false,
+  "simulation_or_controller_created": false,
+  "truth_used_for_decision": false
+}

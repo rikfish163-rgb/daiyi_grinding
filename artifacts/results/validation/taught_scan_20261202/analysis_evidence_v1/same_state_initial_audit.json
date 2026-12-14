@@ -1,0 +1,97 @@
+{
+  "source": "runs/enterprise_offline_20261123/taught_scan_20261202/thin_multiview_v1",
+  "session": "runs/enterprise_offline_20261123/taught_scan_20261202/continuous_thin_v1/operator_session",
+  "initial_material_checkpoint": "checkpoints/material_000003.npz",
+  "integration_state_equal": true,
+  "integration_state_max_abs_difference": 0.0,
+  "mesh_vertices_equal": true,
+  "observations": [
+    {
+      "source": "capture/pose_00_front_upper/observation.npz",
+      "initial_snapshot": "scans/scan_0001/analysis/view_00_observation.npz",
+      "fields_identical": {
+        "view_id": true,
+        "rgb": true,
+        "depth": true,
+        "reference_depth": true,
+        "reference_object_mask": true,
+        "K": true,
+        "T_workpiece_camera": true,
+        "T_world_camera": true,
+        "actual_q": true,
+        "requested_q": true,
+        "simulation_time_s": true
+      }
+    },
+    {
+      "source": "capture/pose_01_front_lower/observation.npz",
+      "initial_snapshot": "scans/scan_0001/analysis/view_01_observation.npz",
+      "fields_identical": {
+        "view_id": true,
+        "rgb": true,
+        "depth": true,
+        "reference_depth": true,
+        "reference_object_mask": true,
+        "K": true,
+        "T_workpiece_camera": true,
+        "T_world_camera": true,
+        "actual_q": true,
+        "requested_q": true,
+        "simulation_time_s": true
+      }
+    },
+    {
+      "source": "capture/pose_02_front_left/observation.npz",
+      "initial_snapshot": "scans/scan_0001/analysis/view_02_observation.npz",
+      "fields_identical": {
+        "view_id": true,
+        "rgb": true,
+        "depth": true,
+        "reference_depth": true,
+        "reference_object_mask": true,
+        "K": true,
+        "T_workpiece_camera": true,
+        "T_world_camera": true,
+        "actual_q": true,
+        "requested_q": true,
+        "simulation_time_s": true
+      }
+    },
+    {
+      "source": "capture/pose_03_front_right/observation.npz",
+      "initial_snapshot": "scans/scan_0001/analysis/view_03_observation.npz",
+      "fields_identical": {
+        "view_id": true,
+        "rgb": true,
+        "depth": true,
+        "reference_depth": true,
+        "reference_object_mask": true,
+        "K": true,
+        "T_workpiece_camera": true,
+        "T_world_camera": true,
+        "actual_q": true,
+        "requested_q": true,
+        "simulation_time_s": true
+      }
+    },
+    {
+      "source": "capture/pose_04_top/observation.npz",
+      "initial_snapshot": "scans/scan_0001/analysis/view_04_observation.npz",
+      "fields_identical": {
+        "view_id": true,
+        "rgb": true,
+        "depth": true,
+        "reference_depth": true,
+        "reference_object_mask": true,
+        "K": true,
+        "T_workpiece_camera": true,
+        "T_world_camera": true,
+        "actual_q": true,
+        "requested_q": true,
+        "simulation_time_s": true
+      }
+    }
+  ],
+  "truth_used_for_control": false,
+  "enterprise_measured": false
+}

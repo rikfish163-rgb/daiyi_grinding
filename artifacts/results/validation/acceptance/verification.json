@@ -1,0 +1,80 @@
+{
+  "schema": "daiyi-enterprise-verification-v1",
+  "task": "targeted enterprise evaluator and existing site compatibility verification",
+  "scope": "offline tests and lint only",
+  "commands": [
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "daiyi_grinding.enterprise_acceptance",
+        "--output",
+        "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.5578211079991888,
+      "name": "acceptance_cli",
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/acceptance_cli.log",
+      "log_sha256": "f3b044ffc8f9c34232ca8061f5f107ee2bd9d934c06a844bf0ababb5d6cd1a9f"
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "unittest",
+        "tests.test_enterprise_acceptance",
+        "tests.test_workstation_quality",
+        "-v"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.5983426259990665,
+      "name": "targeted_tests",
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/targeted_tests.log",
+      "log_sha256": "3b9398c027df3e3d39fdcff937926c814b1fcb6d6fac096d31ea1d0352f0d423",
+      "tests_run": 33
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src/daiyi_grinding/enterprise_acceptance.py",
+        "src/daiyi_grinding/workstation_delivery.py",
+        "tests/test_enterprise_acceptance.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.02339357099845074,
+      "name": "ruff_check",
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/ruff_check.log",
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/daiyi_grinding/enterprise_acceptance.py",
+        "src/daiyi_grinding/workstation_delivery.py",
+        "tests/test_enterprise_acceptance.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.021526206000999082,
+      "name": "ruff_format_check",
+      "cwd": "/home/dianrobot/daiyi_grinding",
+      "log": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/acceptance/ruff_format_check.log",
+      "log_sha256": "eee76f865de5a9f2456950f710ae5d5f9b5bd0ea02aa54f614c5eed6642a0bfd"
+    }
+  ],
+  "environment": {
+    "MUJOCO_GL": "egl",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "all_passed": true
+}

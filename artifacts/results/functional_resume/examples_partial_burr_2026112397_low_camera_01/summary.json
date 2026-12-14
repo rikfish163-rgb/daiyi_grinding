@@ -1,0 +1,137 @@
+{
+  "schema": "processing-example-v1",
+  "source_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/functional_resume/burr_2026112397_low_camera_01",
+  "task_status": "partial",
+  "motion_gate_passed": true,
+  "observational_release": false,
+  "geometric_goal_complete": false,
+  "goal_complete": false,
+  "enterprise_acceptance": "pending_site_measurements",
+  "reason": "followup_safety_rejected",
+  "execution_rounds": 1,
+  "reinspection_rounds": 1,
+  "rounds": [
+    {
+      "execution_round": 1,
+      "candidate_path_count": 2,
+      "admitted_path_count": 1,
+      "depth_frame_count": 150,
+      "view_count": 6,
+      "stopping_reason": "followup_safety_rejected",
+      "regrind": {
+        "source": "current repeated signed measurements at registered CAD anchors",
+        "truth_used_for_control": false,
+        "requires_fresh_motion_plan": true,
+        "source_trace_count": 2,
+        "positive_anchor_count": 88,
+        "unmapped_anchors": [
+          {
+            "target_id": 4,
+            "anchor_index": 5
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 6
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 7
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 8
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 12
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 13
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 14
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 15
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 22
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 23
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 70
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 78
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 79
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 80
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 81
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 86
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 87
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 88
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 89
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 90
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 91
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 92
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 93
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 94
+          },
+          {
+            "target_id": 4,
+            "anchor_index": 95
+          }
+        ],
+        "path_count": 1,
+        "reason": "unmapped_positive_excess",
+        "review_blocked_paths": [],
+        "duplicate_trace_count": 0,
+        "candidate_path_count": 1
+      }
+    }
+  ]
+}

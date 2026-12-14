@@ -1,0 +1,74 @@
+[
+  {
+    "id": "021_test_s2027090000_d01_overview_pre",
+    "group": "021_test_s2027090000",
+    "stage": "pre",
+    "split": "test",
+    "family": "021",
+    "rgb_shape": [
+      288,
+      384,
+      3
+    ],
+    "points": 56520,
+    "mask_pixels": 153,
+    "labeled_points": 153,
+    "tool": "fixed_abrasive_belt",
+    "nominal_path_points": 65,
+    "mujoco_integrated": false
+  },
+  {
+    "id": "021_test_s2027090000_d01_overview_rough_residual",
+    "group": "021_test_s2027090000",
+    "stage": "rough_residual",
+    "split": "test",
+    "family": "021",
+    "rgb_shape": [
+      288,
+      384,
+      3
+    ],
+    "points": 56528,
+    "mask_pixels": 141,
+    "labeled_points": 141,
+    "tool": "fixed_abrasive_belt",
+    "nominal_path_points": 65,
+    "mujoco_integrated": false
+  },
+  {
+    "id": "021_test_s2027090000_d01_overview_thin_stock",
+    "group": "021_test_s2027090000",
+    "stage": "thin_stock",
+    "split": "test",
+    "family": "021",
+    "rgb_shape": [
+      288,
+      384,
+      3
+    ],
+    "points": 56464,
+    "mask_pixels": 131,
+    "labeled_points": 131,
+    "tool": "fixed_abrasive_belt",
+    "nominal_path_points": 65,
+    "mujoco_integrated": false
+  },
+  {
+    "id": "021_test_s2027090000_d01_overview_normal",
+    "group": "021_test_s2027090000",
+    "stage": "normal",
+    "split": "test",
+    "family": "021",
+    "rgb_shape": [
+      288,
+      384,
+      3
+    ],
+    "points": 56465,
+    "mask_pixels": 0,
+    "labeled_points": 0,
+    "tool": "none",
+    "nominal_path_points": 0,
+    "mujoco_integrated": false
+  }
+]

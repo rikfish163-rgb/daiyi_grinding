@@ -1,0 +1,174 @@
+{
+  "failed_run": "/home/dianrobot/daiyi_grinding/runs/enterprise_offline_20261123/shape_sampling_20261202/evaluation_01",
+  "failed_run_preserved": true,
+  "lateral_bin_width_mm": 0.04,
+  "known_height_multiplier": 1.4,
+  "coordinate_roundoff_mm": 5.21022599734907e-12,
+  "arc_roundoff_mm": 7.033805096421244e-10,
+  "source_sha256": "f3ad329c5ffc33acd58d9b9dcd7baf69338fe8e850a141b5ddb694a8ad77a197",
+  "rows": [
+    {
+      "case": "height_x1_4",
+      "before": {
+        "station_count": 41,
+        "generated_supported_sections": 40,
+        "reference_supported_sections": 40,
+        "joint_supported_sections": 40,
+        "joint_supported_fraction": 0.975609756097561,
+        "reference_section_recall": 1.0,
+        "reference_sections_missing_in_generated": 0,
+        "generated_sections_missing_in_reference": 0,
+        "joint_two_flank_sections": 40,
+        "height_mm": {
+          "count": 40,
+          "rmse": 1.5148330364739473,
+          "mae": 1.4321564599556926,
+          "maximum_absolute": 2.2548235539038286
+        },
+        "observed_thickness_mm": {
+          "count": 40,
+          "rmse": 6.03710248516415e-15,
+          "mae": 2.148281552649678e-15,
+          "maximum_absolute": 2.55351295663786e-14
+        },
+        "two_flank_thickness_mm": {
+          "count": 40,
+          "rmse": 6.03710248516415e-15,
+          "mae": 2.148281552649678e-15,
+          "maximum_absolute": 2.55351295663786e-14
+        },
+        "normalized_contour_dtw": {
+          "count": 40,
+          "mean": 0.002143124738591372,
+          "maximum": 0.04638359065895425
+        },
+        "raw_contour_dtw_mm": {
+          "count": 40,
+          "mean": 0.3985931525567773,
+          "maximum": 0.6172798445552067
+        }
+      },
+      "after": {
+        "station_count": 41,
+        "generated_supported_sections": 40,
+        "reference_supported_sections": 40,
+        "joint_supported_sections": 40,
+        "joint_supported_fraction": 0.975609756097561,
+        "reference_section_recall": 1.0,
+        "reference_sections_missing_in_generated": 0,
+        "generated_sections_missing_in_reference": 0,
+        "joint_two_flank_sections": 40,
+        "height_mm": {
+          "count": 40,
+          "rmse": 1.5148330364739473,
+          "mae": 1.4321564599556926,
+          "maximum_absolute": 2.2548235539038286
+        },
+        "observed_thickness_mm": {
+          "count": 40,
+          "rmse": 6.03710248516415e-15,
+          "mae": 2.148281552649678e-15,
+          "maximum_absolute": 2.55351295663786e-14
+        },
+        "two_flank_thickness_mm": {
+          "count": 40,
+          "rmse": 6.03710248516415e-15,
+          "mae": 2.148281552649678e-15,
+          "maximum_absolute": 2.55351295663786e-14
+        },
+        "normalized_contour_dtw": {
+          "count": 40,
+          "mean": 3.697217647215099e-15,
+          "maximum": 1.3972545180097068e-14
+        },
+        "raw_contour_dtw_mm": {
+          "count": 40,
+          "mean": 0.4033445530345305,
+          "maximum": 0.6172798445552067
+        }
+      }
+    },
+    {
+      "case": "normal_strip_without_flash",
+      "before": {
+        "station_count": 41,
+        "generated_supported_sections": 40,
+        "reference_supported_sections": 40,
+        "joint_supported_sections": 40,
+        "joint_supported_fraction": 0.975609756097561,
+        "reference_section_recall": 1.0,
+        "reference_sections_missing_in_generated": 0,
+        "generated_sections_missing_in_reference": 0,
+        "joint_two_flank_sections": 40,
+        "height_mm": {
+          "count": 40,
+          "rmse": 3.787082591184868,
+          "mae": 3.580391149889233,
+          "maximum_absolute": 5.637058884759516
+        },
+        "observed_thickness_mm": {
+          "count": 40,
+          "rmse": 4.285158860738498e-15,
+          "mae": 1.9317880628477722e-15,
+          "maximum_absolute": 1.687538997430238e-14
+        },
+        "two_flank_thickness_mm": {
+          "count": 40,
+          "rmse": 4.285158860738498e-15,
+          "mae": 1.9317880628477722e-15,
+          "maximum_absolute": 1.687538997430238e-14
+        },
+        "normalized_contour_dtw": {
+          "count": 20,
+          "mean": 925129294.3327522,
+          "maximum": 18502585879.41158
+        },
+        "raw_contour_dtw_mm": {
+          "count": 20,
+          "mean": 2.245347712329017,
+          "maximum": 3.487241394660934
+        }
+      },
+      "after": {
+        "station_count": 41,
+        "generated_supported_sections": 40,
+        "reference_supported_sections": 40,
+        "joint_supported_sections": 40,
+        "joint_supported_fraction": 0.975609756097561,
+        "reference_section_recall": 1.0,
+        "reference_sections_missing_in_generated": 0,
+        "generated_sections_missing_in_reference": 0,
+        "joint_two_flank_sections": 40,
+        "height_mm": {
+          "count": 40,
+          "rmse": 3.787082591184868,
+          "mae": 3.580391149889233,
+          "maximum_absolute": 5.637058884759516
+        },
+        "observed_thickness_mm": {
+          "count": 40,
+          "rmse": 4.285158860738498e-15,
+          "mae": 1.9317880628477722e-15,
+          "maximum_absolute": 1.687538997430238e-14
+        },
+        "two_flank_thickness_mm": {
+          "count": 40,
+          "rmse": 4.285158860738498e-15,
+          "mae": 1.9317880628477722e-15,
+          "maximum_absolute": 1.687538997430238e-14
+        },
+        "normalized_contour_dtw": {
+          "count": 0,
+          "mean": null,
+          "maximum": null
+        },
+        "raw_contour_dtw_mm": {
+          "count": 0,
+          "mean": null,
+          "maximum": null
+        }
+      }
+    }
+  ],
+  "scope": "numerical regression on saved synthetic controls; no real data"
+}

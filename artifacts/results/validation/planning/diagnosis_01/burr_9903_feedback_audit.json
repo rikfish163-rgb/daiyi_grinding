@@ -1,0 +1,51 @@
+{
+  "task": "historical burr9903 feedback diagnosis",
+  "scope": "known development regression; failure not fixed by collision sampling",
+  "seed": 9903,
+  "max_trace_joint_step_rad": 0.0017958564850728553,
+  "tracking_trace_p95_mm": 1.7503395920724396,
+  "surface_tracking_p95_mm": 2.7223254424329935,
+  "unexpected_contact_count": 0,
+  "rows": [
+    {
+      "detection_id": 1,
+      "samples": 64,
+      "surface_p95_mm": 0.7505154855581466,
+      "surface_first_mm": 0.7516431931757597,
+      "surface_last_mm": 0.06999058185332203,
+      "grasp_deflection_p95_mm": 0.00039482369129216027
+    },
+    {
+      "detection_id": 2,
+      "samples": 65,
+      "surface_p95_mm": 0.09914856737023704,
+      "surface_first_mm": 0.11042088077549526,
+      "surface_last_mm": 0.061218219155864485,
+      "grasp_deflection_p95_mm": 0.00035607158873769766
+    },
+    {
+      "detection_id": 3,
+      "samples": 74,
+      "surface_p95_mm": 2.868994432190279,
+      "surface_first_mm": 0.22901284250008402,
+      "surface_last_mm": 2.8679904751897634,
+      "grasp_deflection_p95_mm": 0.0001886613304193121
+    }
+  ],
+  "finding": "no trace joint-branch jump; gripper servo/orientation dominates region3 surface tracking, not grasp deflection",
+  "controller_changed_using_this_truth": false,
+  "inputs": [
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/same_input_42/episodes/burr_9903/pass_00_execution.csv",
+      "sha256": "1d0836cd443e498b6d76dabce9120fe55dda461315fb9e89e00192d2a453582c"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/same_input_42/episodes/burr_9903/pass_00_execution.json",
+      "sha256": "99597335a787a372a6e9d00c4c8f5d2493c422dbbd1f2c67fed4655a56b1e8ad"
+    },
+    {
+      "path": "/home/dianrobot/daiyi_grinding/runs/daiyi_full_chain_20261122/same_input_42/episodes/burr_9903/motion_commands.json",
+      "sha256": "ce69bfe4ab8864d8ac4483e0d803852532439b762a40c729abfc16cb5775a513"
+    }
+  ]
+}

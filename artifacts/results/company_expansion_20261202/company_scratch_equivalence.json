@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "additional_integration_steps": 0,
+  "poses": 3474,
+  "packages": [
+    {
+      "sample": "s01",
+      "original_trajectory_poses": 1000,
+      "additional_poses": 192,
+      "identical": true,
+      "receipt": "check_placement_02_s01_sidefork_04/results.json"
+    },
+    {
+      "sample": "s02",
+      "original_trajectory_poses": 1006,
+      "additional_poses": 192,
+      "identical": true,
+      "receipt": "check_placement_02_s02_sidefork_02/results.json"
+    },
+    {
+      "sample": "s03",
+      "original_trajectory_poses": 892,
+      "additional_poses": 192,
+      "identical": true,
+      "receipt": "check_placement_02_s03_sidefork_03/results.json"
+    }
+  ],
+  "scope": "Compare original full-forward intermediate and current kinematic placement on each initial robot/stock model using saved joint commands; no workpiece quality re-release"
+}

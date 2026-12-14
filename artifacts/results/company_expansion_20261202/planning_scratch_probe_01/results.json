@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "source_sha256": "49909a5e70e8b93fc4cae121e2896c8ed4946a61f3c82a0f1a2abd9b180fa884",
+  "source": "runs/enterprise_offline_20261123/dataset_scale_20261124/closed_loop_demo/simulation_wmpc6ufb/plan_00.json",
+  "saved_command_poses": 993,
+  "seeded_other_poses": 192,
+  "phases": {
+    "grasp": 45,
+    "lift": 48,
+    "transfer": 522,
+    "approach": 32,
+    "trace": 83,
+    "retract": 32,
+    "return": 330,
+    "release": 49,
+    "home": 44
+  },
+  "counts": {
+    "poses_with_any_contact": 62,
+    "poses_with_unexpected_contacts": 62
+  },
+  "identical_properties": [
+    "qpos",
+    "xpos",
+    "xmat",
+    "geom_xpos",
+    "geom_xmat",
+    "site_xpos",
+    "site_xmat",
+    "qacc",
+    "contact.geom",
+    "contact.dist",
+    "contact.pos",
+    "contact.frame",
+    "unexpected_contacts"
+  ],
+  "seconds": {
+    "old": 0.6154697309866606,
+    "new": 0.29838300400751905
+  }
+}

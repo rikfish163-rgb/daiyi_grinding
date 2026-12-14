@@ -1,0 +1,172 @@
+{
+  "protocol": {
+    "dataset": "ZianYuCode/SSAL author-labelled injection-molded flash",
+    "source_url": "https://github.com/ZianYuCode/SSAL",
+    "license": "CC0-1.0",
+    "image_width_px": 800,
+    "development": [
+      "1_3648_2736",
+      "2_3648_2736",
+      "3_3648_2736",
+      "10_3648_2736"
+    ],
+    "holdout": [
+      "100_3648_2736",
+      "101_3648_2736",
+      "1_4032_3024",
+      "2_4032_3024"
+    ],
+    "methods": [
+      "silhouette_opening",
+      "intensity_tophat"
+    ],
+    "radius_candidates_px": [
+      6,
+      12,
+      24,
+      40
+    ],
+    "foreground_threshold_candidates": [
+      100,
+      140,
+      180,
+      210
+    ],
+    "selection_metric": "pooled development pixel F1",
+    "truth_access": "prediction accepts RGB and frozen parameters only",
+    "scope": "8-image transferred morphology stress test, no metal or independent-part generalization claim"
+  },
+  "selected_from_development": {
+    "silhouette_opening": {
+      "method": "silhouette_opening",
+      "radius_px": 40,
+      "threshold": 100,
+      "tp": 15472,
+      "fp": 6447,
+      "fn": 76367,
+      "precision": 0.7058716182307587,
+      "recall": 0.16846873332680015,
+      "f1": 0.2720160340371666
+    },
+    "intensity_tophat": {
+      "method": "intensity_tophat",
+      "radius_px": 40,
+      "threshold": 100,
+      "tp": 39765,
+      "fp": 70393,
+      "fn": 52074,
+      "precision": 0.36098149930100404,
+      "recall": 0.43298598634567015,
+      "f1": 0.39371871859483065
+    }
+  },
+  "holdout_results": [
+    {
+      "method": "silhouette_opening",
+      "sample_id": "100_3648_2736",
+      "runtime_s": 0.03863281699887011,
+      "tp": 1630,
+      "fp": 4779,
+      "fn": 4224,
+      "precision": 0.2543298486503355,
+      "recall": 0.2784420908780321,
+      "f1": 0.26584033270814644
+    },
+    {
+      "method": "silhouette_opening",
+      "sample_id": "101_3648_2736",
+      "runtime_s": 0.03806217400051537,
+      "tp": 1435,
+      "fp": 28917,
+      "fn": 8974,
+      "precision": 0.04727859778597786,
+      "recall": 0.1378614660390047,
+      "f1": 0.07041044135325433
+    },
+    {
+      "method": "silhouette_opening",
+      "sample_id": "1_4032_3024",
+      "runtime_s": 0.038402136000513565,
+      "tp": 2370,
+      "fp": 262,
+      "fn": 4350,
+      "precision": 0.9004559270516718,
+      "recall": 0.35267857142857145,
+      "f1": 0.5068434559452524
+    },
+    {
+      "method": "silhouette_opening",
+      "sample_id": "2_4032_3024",
+      "runtime_s": 0.03856638100114651,
+      "tp": 1015,
+      "fp": 377,
+      "fn": 5356,
+      "precision": 0.7291666666666666,
+      "recall": 0.15931564903468842,
+      "f1": 0.26149684400360684
+    },
+    {
+      "method": "intensity_tophat",
+      "sample_id": "100_3648_2736",
+      "runtime_s": 0.03895390199977555,
+      "tp": 4134,
+      "fp": 31398,
+      "fn": 1720,
+      "precision": 0.11634582911178656,
+      "recall": 0.7061838059446532,
+      "f1": 0.19977770260474556
+    },
+    {
+      "method": "intensity_tophat",
+      "sample_id": "101_3648_2736",
+      "runtime_s": 0.03810647999853245,
+      "tp": 7226,
+      "fp": 54185,
+      "fn": 3183,
+      "precision": 0.1176662161502011,
+      "recall": 0.6942069363051205,
+      "f1": 0.20122528543581175
+    },
+    {
+      "method": "intensity_tophat",
+      "sample_id": "1_4032_3024",
+      "runtime_s": 0.03836347100150306,
+      "tp": 4281,
+      "fp": 28236,
+      "fn": 2439,
+      "precision": 0.1316542116431405,
+      "recall": 0.6370535714285714,
+      "f1": 0.21821240155975224
+    },
+    {
+      "method": "intensity_tophat",
+      "sample_id": "2_4032_3024",
+      "runtime_s": 0.039052860000083456,
+      "tp": 2923,
+      "fp": 33354,
+      "fn": 3448,
+      "precision": 0.08057446867161011,
+      "recall": 0.4587976769737875,
+      "f1": 0.1370755955730632
+    }
+  ],
+  "holdout_summary": {
+    "silhouette_opening": {
+      "tp": 6450,
+      "fp": 34335,
+      "fn": 22904,
+      "precision": 0.15814637734461198,
+      "recall": 0.21973155276963957,
+      "f1": 0.18392050071999888
+    },
+    "intensity_tophat": {
+      "tp": 18564,
+      "fp": 147173,
+      "fn": 10790,
+      "precision": 0.11200878500274532,
+      "recall": 0.6324180690876883,
+      "f1": 0.1903111881122143
+    }
+  },
+  "source_sha256": "9cb2c8a74316b2a130d1d8582ada76b5ccdeafa3549fc6885196ab677f4c92d6"
+}
